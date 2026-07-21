@@ -10,17 +10,21 @@ import { scrape_trivia } from "./scrape_trivia.js";
 import scrape_external_links from "./scrape_external_links.js";
 import scrape_categories from "./scrape_categories.js";
 import scrape_student_introduction from "./scrape_student_introduction.js";
-import { scrape_character_infobox } from "./scrape_character_infobox.js";
+import { scrape_character_infobox } from "../helpers/scrape_character_infobox.js";
 import { scrape_name_in_other_languages } from "./scrape_names_in_other_languages.js";
-import type { Character, Character_Main_Page } from "../../types/models/character.js";
+import type { Character_Main_Page } from "../../types/models/character.js";
 
 export async function scrape_main_page(page: Page): Promise<Character_Main_Page | null> {
 
-    const name = await page.locator("h1#firstHeading").innerText()
+    let brief_introduction: null | string = null
+
+    if (await page.locator("table.infobox + p").isVisible({ timeout: 1000 })) {
+       brief_introduction = await page.locator("table.infobox + p").innerText()
+    }
     const biography_section = await scrape_biography(page)
 
     if (!isOk(biography_section)) {
-        return null 
+        return null
     }
 
     const appearance = await scrape_appearance(page)
@@ -83,13 +87,14 @@ export async function scrape_main_page(page: Page): Promise<Character_Main_Page 
     const infobox = await scrape_character_infobox(page)
 
     if (!isOk(infobox)) {
-        
+
         return null
     }
 
 
     const character: Character_Main_Page = {
 
+        brief_introduction: brief_introduction,
         biography: biography_section.value,
         appearance: appearance.value,
         event_appearances: event_appearances.value,
@@ -99,6 +104,7 @@ export async function scrape_main_page(page: Page): Promise<Character_Main_Page 
         external_links: external_links.value,
         page_categories: categories.value,
         infobox: infobox.value,
+        student_introduction: student_introduction.value,
         names_in_other_languages: names_in_other_languages.value
 
 

@@ -7,7 +7,7 @@ import { error, ok, parseError, type Result } from "../../types/result.js";
 export default async function scrape_categories(page: Page): Promise<Result<string[] | null, Error>> {
 
     try {
-        const ul_element = page.locator(SELECTORS.categories_list).first()
+        const ul_element = page.locator(SELECTORS.categories_items).first()
         const categories = await ul_element.locator("li").allTextContents()
 
         if (categories.length === 0) {

@@ -7,7 +7,7 @@ import { SELECTORS } from "../../variables/globals.js";
 export default async function scrape_event_appearances(page: Page): Promise<Result<string[] | null, Error>> {
 
     try {
-        const ul_elements = page.locator(SELECTORS.event_appearances_list)
+        const ul_elements = page.locator(SELECTORS.event_appearances_items)
         const li_elements = ul_elements.locator("> li")
         const texts = await li_elements.allInnerTexts()
 

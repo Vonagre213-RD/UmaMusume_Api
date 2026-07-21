@@ -14,9 +14,9 @@ export async function scrape_song_discography(page: Page): Promise<Result<Song_D
         for (const row of table_body_rows) {
 
             const inner_text = await row.locator("td").allTextContents()
-            const song_name = inner_text[0]!
+            const song_name = inner_text[0]!.replace("\n", "")
             const album = [inner_text[1]!]
-            const type = inner_text[2]!
+            const type = inner_text[2]!.replace("\n", "")
 
             if (inner_text.length < 3) {
 

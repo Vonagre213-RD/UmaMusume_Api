@@ -17,8 +17,8 @@ export async function scrape_biography(page: Page): Promise<Result<Biography_Ent
             quote = await page.locator("blockquote").innerText()
         }
 
-        if (await page.locator(SELECTORS.character_background_paragraphs).first().isVisible({ timeout: 5000 })) {
-            paragraphs = (await page.locator(SELECTORS.character_background_paragraphs).allTextContents()).map(p => p.replaceAll(REGEX.select_brackets_and_text_inside, "")).map(p => p.replaceAll(/\n/g, ""))
+        if (await page.locator(SELECTORS.background_paragraphs).first().isVisible({ timeout: 5000 })) {
+            paragraphs = (await page.locator(SELECTORS.background_paragraphs).allTextContents()).map(p => p.replaceAll(REGEX.select_brackets_and_text_inside, "")).map(p => p.replaceAll(/\n/g, ""))
         }
 
 
@@ -62,7 +62,7 @@ export async function scrape_biography(page: Page): Promise<Result<Biography_Ent
 
 
 
-        if (!await page.locator(SELECTORS.character_extra_info_paragraphs).isVisible({ timeout: 5000 })) {
+        if (!await page.locator(SELECTORS.extra_info_paragraphs).isVisible({ timeout: 5000 })) {
 
             return ok({
                 quote: quote,
@@ -71,8 +71,8 @@ export async function scrape_biography(page: Page): Promise<Result<Biography_Ent
                 introduction: null
             })
         }
-        const title = await page.locator(SELECTORS.wikitable_extra_info_div).nth(0).innerText()
-        let description = (await page.locator(SELECTORS.character_extra_info_paragraphs).allInnerTexts())
+        const title = await page.locator(SELECTORS.wikitable_siblings).nth(0).innerText()
+        let description = (await page.locator(SELECTORS.extra_info_paragraphs).allInnerTexts())
 
     
 

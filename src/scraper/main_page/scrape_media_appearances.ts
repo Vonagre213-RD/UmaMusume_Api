@@ -8,7 +8,7 @@ import { error, ok, parseError, type Result } from "../../types/result.js";
 export default async function scrape_media_appearances(page: Page): Promise<Result<Media_Appearance_Entry[] | null, Error>> {
 
     try {
-        const media_appearances_elements = await page.locator(SELECTORS.character_media_appearances_media_name_divs).all()
+        const media_appearances_elements = await page.locator(SELECTORS.media_appearances_sections).all()
 
         const entries: Media_Appearance_Entry[] = []
 

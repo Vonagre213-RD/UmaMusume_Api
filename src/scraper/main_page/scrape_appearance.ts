@@ -8,7 +8,7 @@ export async function scrape_appearance(page: Page): Promise<Result<string[] | n
 
     try {
 
-        const paragraphs = (await page.locator(SELECTORS.character_appearance_paragraphs).allInnerTexts()).map(p => p.replaceAll(/\n/g, ""))
+        const paragraphs = (await page.locator(SELECTORS.appearance_paragraphs).allInnerTexts()).map(p => p.replaceAll(/\n/g, ""))
 
         if (paragraphs.length === 0) {
             return ok(null)

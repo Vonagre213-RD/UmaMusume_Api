@@ -7,7 +7,7 @@ import { SELECTORS } from "../../variables/globals.js";
 export default async function scrape_external_links(page: Page): Promise<Result<string[] | null, Error>> {
 
     try {
-        const ul_element = page.locator(SELECTORS.external_links_list)
+        const ul_element = page.locator(SELECTORS.external_links_items)
         const links = await ul_element.locator(".reference-text").allTextContents()
 
         if (links.length === 0) {

@@ -3,12 +3,12 @@ import type { Relationship_Entry } from "../../types/models/character.js";
 import { type Result, ok, error, parseError } from "../../types/result.js";
 import { SELECTORS } from "../../variables/globals.js";
 import { add_error_to_report } from "../../variables/report.js";
-import { get_element_description } from "../../helpers/get_element_description.js";
+import { get_element_description } from "../helpers/get_element_description.js";
 
 
 export async function scrape_uma_relationships(page: Page): Promise<Result<Relationship_Entry[] | null, Error>> {
     try {
-        const relationships_list = page.locator(SELECTORS.character_relationships_list).first()
+        const relationships_list = page.locator(SELECTORS.relationships_items).first()
         const list_elements = await relationships_list.locator('li').all()
 
         const entries: Relationship_Entry[] = []

@@ -1,5 +1,5 @@
 import type { Page } from "playwright";
-import { get_element_description } from "../../helpers/get_element_description.js";
+import { get_element_description } from "../helpers/get_element_description.js";
 import type { Trivia_Entry } from "../../types/models/character.js"
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { add_error_to_report } from "../../variables/report.js";
@@ -9,7 +9,7 @@ import { SELECTORS } from "../../variables/globals.js";
 export async function scrape_trivia(page: Page): Promise<Result<Trivia_Entry[] | null, Error>> {
 
     try {
-        const ul_element = page.locator(SELECTORS.trivia_list)
+        const ul_element = page.locator(SELECTORS.trivia_items)
         const li_elements = await ul_element.locator("> li").all()
         const trivia_entries: Trivia_Entry[] = []
 

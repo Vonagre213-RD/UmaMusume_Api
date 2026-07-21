@@ -25,11 +25,14 @@ export default async function scrape_student_introduction(page: Page): Promise<R
             const video_url = href!.replace("-nocookie", "").replace("embed/", "watch?v=").match(REGEX.select_until_autoplay)![0]
             const video_title = await video_element.innerText()
             const video_path = `/resources/videos/student_introduction_videos/${uma_name}/${video_title}.mp4`
-            const region = (await figure.locator("figcaption").innerText()).match(REGEX.select_text_inside_parentesis)![1] ?? ""
+
+            const figcaption_text = await figure.locator("figcaption").innerText()
+            const region = figcaption_text.match(REGEX.select_text_inside_parentesis)![0].replaceAll(/[()]/g, "") ?? ""
             const image_url = await figure.locator("img").getAttribute("src") ?? ""
             const image_path = `/resources/images/student_introduction/${uma_name}/introduction_portrait_${region}.jpg`
 
-            entries.push({ video_url, video_title, video_path, region, image_path, image_url })
+        
+            entries.push({ video_url, video_title, video_path, region: String(region), image_path, image_url })
 
         }
         

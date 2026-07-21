@@ -1,6 +1,7 @@
 import type { Locator, Page } from "playwright";
-import { create_character_infobox_placeholder, type Character_InfoBox, type infobox_image_entry } from "../../types/models/character.js";
-import { BASE_URL, REGEX, SELECTORS } from "../../variables/globals.js";
+import { type Character_InfoBox, type infobox_image_entry } from "../../types/models/character.js";
+import { create_character_infobox_placeholder } from "./create_character_infobox_placeholder.js";
+import { BASE_URL, SELECTORS } from "../../variables/globals.js";
 import { type Result, error, ok, parseError } from "../../types/result.js";
 import { add_error_to_report } from "../../variables/report.js";
 
