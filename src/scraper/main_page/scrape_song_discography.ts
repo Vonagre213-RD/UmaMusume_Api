@@ -14,10 +14,13 @@ export async function scrape_song_discography(page: Page): Promise<Result<Song_D
         for (const row of table_body_rows) {
 
             const inner_text = await row.locator("td").allTextContents()
-            const song_name = inner_text[0]!.replace("\n", "")
+            const song_name = inner_text[0]!
             const album = [inner_text[1]!]
-            const type = inner_text[2]!.replace("\n", "")
+            let type = inner_text[2]!
 
+            if (type) {
+                type = type.replaceAll("\n", "")
+            }
             if (inner_text.length < 3) {
 
                 discography_entries[discography_entries.length - 1]?.album.push(song_name)
@@ -35,6 +38,7 @@ export async function scrape_song_discography(page: Page): Promise<Result<Song_D
 
     }
     catch (err) {
+        console.log(err)
         if (err instanceof Error) {
             add_error_to_report("error", "uma_page/scrape_song_discography.ts", page.url(), error(err))
             return error(err)

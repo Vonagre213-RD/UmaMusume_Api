@@ -14,8 +14,7 @@ async function main() {
 
     const franchices: Franchise_Media[] = ["Umamusume", "Supporting", "Anime-exclusive", "Cinderella_Gray", "Star_Blossom"]
 
-    test_scrape_uma("/Oguri_Cap", "C:\\Users\\Vonagre\\Documents\\Programacion\\Projects\\JS_TS_Projects\\projects_2\\UmaMusumeWiki_Scrapper\\data\\reports\\test.json")
-
+   
     const umas_data_tasks = []
 
     for (const franchise of franchices) {
