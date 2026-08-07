@@ -1,20 +1,29 @@
 import type { Page } from "playwright";
-import type { Song_Discography_Entry } from "../../types/models/character.js";
+import type { SongDiscographyEntry } from "../../types/models/character.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
-import { add_error_to_report } from "../../variables/report.js";
+import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
+import printReportError from "../helpers/print_report_error.js";
 import { SELECTORS } from "../../variables/globals.js";
+import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 
-export async function scrape_song_discography(page: Page): Promise<Result<Song_Discography_Entry[] | null, Error>> {
+export async function scrapeSongDiscography(page: Page): Promise<Result<SongDiscographyEntry[], Error>> {
 
     try {
-        const discography_table = page.locator(SELECTORS.song_discography_table)
-        const table_body_rows = await discography_table.locator("tr").all()
-        const discography_entries: Song_Discography_Entry[] = []
 
-        for (const row of table_body_rows) {
+        const hasSection = await page.locator("div:has(h2#Song_Discography)").locator(`${SELECTORS.sectionHasContent}[@id='Song_Discography']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
+
+        if (!hasSection) {
+            throw new ReportError('section not found', 'src/scraper/main_page/scrapeSongDiscography.ts', 'warning', page.url(), "section not found")
+        }
+
+        const discographyTable = page.locator(SELECTORS.songDiscographyTable)
+        const tableBodyRows = await discographyTable.locator("tr").all()
+        const discographyEntries: SongDiscographyEntry[] = []
+
+        for (const row of tableBodyRows) {
 
             const inner_text = await row.locator("td").allTextContents()
-            const song_name = inner_text[0]!
+            const songName = inner_text[0]!
             const album = [inner_text[1]!]
             let type = inner_text[2]!
 
@@ -23,28 +32,33 @@ export async function scrape_song_discography(page: Page): Promise<Result<Song_D
             }
             if (inner_text.length < 3) {
 
-                discography_entries[discography_entries.length - 1]?.album.push(song_name)
+                discographyEntries[discographyEntries.length - 1]?.album.push(songName)
 
                 continue
             }
-            discography_entries.push({ song_name, album, type })
+            discographyEntries.push({ songName, album, type })
         }
 
-        if (discography_entries.length === 0) {
-            return ok(null)
+        if (discographyEntries.length === 0) {
+            throw new ReportError('section not found', 'src/scraper/main_page/scrapeSongDiscography.ts', 'warning', page.url(), "discographyEntries length was 0")
         }
 
-        return ok(discography_entries)
+        return ok(discographyEntries)
 
     }
     catch (err) {
-        console.log(err)
+
+        if (err instanceof ReportError) {
+            printReportError(err)
+            addReportErrorToReport(err)
+            return error(err)
+        }
         if (err instanceof Error) {
-            add_error_to_report("error", "uma_page/scrape_song_discography.ts", page.url(), error(err))
+            addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeSongDiscography.ts", page.url(), err)
             return error(err)
         }
 
-        add_error_to_report("error", "uma_page/scrape_song_discography.ts", page.url(), error(parseError(err)))
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeSongDiscography.ts", page.url(), Error(String(err)))
         return error(parseError(err))
     }
 

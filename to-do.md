@@ -1,3 +1,42 @@
 
 
-make the scrape infobox, give it a field named "singular data"? (not sure about the name) for when the rows only has one column, for example the irl page of the uma.
+# Things I have to do 
+
+
+
+* create a text cleaner function so I can control it from the config, like decide when to replace the brackets or keep them without messing out with the constants, but that's for later, i'm tired,
+
+
+* ## sections for the scraper to add: 
+
+ - [ ] Add Party dash
+
+ - [ ] Media data
+
+ - [ ] skills (I'm surprised that they are with full info in the wiki! truly made my day brighter)
+
+ - [ ] Music
+
+ - [ ] Support cards 
+
+ - [ ] Trainees
+
+ - [ ] Scouts jp and en
+
+
+* ## other code things to add:
+
+- [ ] allow the user to select the level of quality in config
+
+- [ ] after finishing the scrapper add biome to the project(I will probabbly have to configure nvim for this thing **cries**)
+
+* ## not prioritary things:
+
+- [ ]  do optimizations with eval to parts with lots of data like songs not necessary at all, it's pretty fast 
+
+- [X]  ~~for the url scrapper make it also with the worker multiple system way or make it all in one single browser~~ 
+
+ > Just use an evaluate, it would fix the await playwright problem
+ > I did this right away lol
+
+- [ ] add various modes on how the program will function, like various browsers, test mode, single browser for perfomance

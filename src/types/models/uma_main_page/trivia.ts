@@ -1,4 +1,4 @@
-export type Trivia_Entry = {
+export type TriviaEntry = {
     description: string;
     facts: string[] | null
 

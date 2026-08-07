@@ -1,30 +1,36 @@
 import type { Biography_Entry } from "./uma_main_page/biography.js";
-import type { Character_InfoBox } from "./uma_main_page/infobox.js";
-import type { Relationship_Entry } from "./uma_main_page/relationship.js";
-import type { Song_Discography_Entry } from "./uma_main_page/music.js";
-import type { Trivia_Entry } from "./uma_main_page/trivia.js";
-import type { Name_In_Other_Languages } from "./uma_main_page/names.js";
-import type { Student_Introduction_Caption } from "./uma_main_page/student.js"
+import type { CharacterInfoBox } from "./uma_main_page/infobox.js";
+import type { RelationshipEntry } from "./uma_main_page/relationship.js";
+import type { SongDiscographyEntry } from "./uma_main_page/music.js";
+import type { TriviaEntry } from "./uma_main_page/trivia.js";
+import type { NameInOtherLanguages } from "./uma_main_page/names.js";
+import type { StudentIntroductionCaption } from "./uma_main_page/student.js"
+import type { MediaAppearanceEntry } from "./uma_main_page/media.js";
+import type { GallerySection } from "./uma_gallery_/gallery.js";
+import type { IrlPage } from "./irl_page/irl_page.js";
 
 export interface Character {
     name: string;
-    main_page: Character_Main_Page | null
+    main_page: CharacterMainPage | null
+    irl_page: IrlPage | null
+    gallery_page: GallerySection[] | null
 }
 
 
-export type Character_Main_Page = {
-    brief_introduction: string | null
-    biography: Biography_Entry | null
-    appearance: string[] | null
-    event_appearances: string[] | null
-    relationships: Relationship_Entry[] | null
-    song_discography: Song_Discography_Entry[] | null
-    trivia: Trivia_Entry[] | null
-    external_links: string[] | null
-    infobox: Character_InfoBox | null
-    page_categories: string[] | null
-    student_introduction: Student_Introduction_Caption[] | null
-    names_in_other_languages: Name_In_Other_Languages[] | null
+export type CharacterMainPage = {
+    briefIntroduction?: string 
+    biography?: Biography_Entry 
+    appearance?: string[] 
+    eventAppearances?: string[] 
+    mediaAppearances?: MediaAppearanceEntry[] 
+    relationships?: RelationshipEntry[] 
+    songDiscography?: SongDiscographyEntry[] 
+    trivia?: TriviaEntry[] 
+    externalLinks?: string[]
+    infobox?: CharacterInfoBox 
+    pageCategories?: string[] 
+    studentIntroduction?: StudentIntroductionCaption[]
+    namesInOtherLanguages?: NameInOtherLanguages[]
 }
 
 export type {
@@ -34,16 +40,16 @@ export type {
 } from "./uma_main_page/biography.js";
 
 export type {
-    Character_InfoBox,
-    Infobox_Profile,
-    Infobox_Names,
-    Three_Sizes,
-    infobox_image_entry
+    CharacterInfoBox,
+    InfoboxProfile,
+    InfoboxNames,
+    ThreeSizes,
+    InfoboxImageEntry
 } from "./uma_main_page/infobox.js";
 
-export type { Relationship_Entry } from "./uma_main_page/relationship.js";
-export type { Trivia_Entry } from "./uma_main_page/trivia.js";
-export type { Song_Discography_Entry, Music_Album_Entry } from "./uma_main_page/music.js";
-export type { Media_Appearance_Entry } from "./uma_main_page/media.js";
-export type { Name_In_Other_Languages } from "./uma_main_page/names.js";
-export type { Student_Introduction_Caption } from "./uma_main_page/student.js";
+export type { RelationshipEntry } from "./uma_main_page/relationship.js";
+export type { TriviaEntry } from "./uma_main_page/trivia.js";
+export type { SongDiscographyEntry, MusicAlbumEntry } from "./uma_main_page/music.js";
+export type { MediaAppearanceEntry } from "./uma_main_page/media.js";
+export type { NameInOtherLanguages } from "./uma_main_page/names.js";
+export type { StudentIntroductionCaption } from "./uma_main_page/student.js";

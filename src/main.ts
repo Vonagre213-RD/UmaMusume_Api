@@ -1,34 +1,64 @@
-import { chromium } from "playwright"
-import bulk_scrape_umas_data from "./scraper/bulk_scrape_umas_data.js"
-import type { Franchise_Media } from "./types/misc_types.js"
+import bulkScrapeUmasData from "./scraper/bulk_scrape_umas_data.js"
+import type { FranchiseMedia } from "./types/misc_types.js"
 import * as fs from "fs/promises"
-import { errors_report } from "./variables/report.js"
+import { errorsReport } from "./variables/report.js"
 import { initialize } from "./scraper/helpers/initialize.js"
-import { PATHS } from "./variables/globals.js"
-import { test_scrape_uma } from "./scraper/helpers/test_scrape_uma.js"
+import { FRANCHISES_DATA, FRANCHISES_URLS, PATHS } from "./variables/globals.js"
+import { testScrapeUma } from "./scraper/helpers/test_scrape_uma.js"
+import optimized_bulkScrapeUmasData from "./scraper/optimized_bulk_umas_data.js"
+import getCharacterUrls from "./scraper/get_characters_urls.js"
+import addCharacterTask, { processCharacterTasks } from "./helpers/add_character_task.js"
+import wtf from "wtfnode"
 
 
-async function main() {
+async function main(): Promise<void> {
+
+    const test = true;
 
     await initialize()
 
-    const franchices: Franchise_Media[] = ["Umamusume", "Supporting", "Anime-exclusive", "Cinderella_Gray", "Star_Blossom"]
+    const franchises: FranchiseMedia[] = ["Anime-exclusive", "Cinderella_Gray", "Star_Blossom"]
 
-   
-    const umas_data_tasks = []
+    await initializeFranchises(franchises)
 
-    for (const franchise of franchices) {
+    if (!test) {
 
-        umas_data_tasks.push((async () => {
-            const umas = await bulk_scrape_umas_data(franchise)
-            const umas_string = JSON.stringify(umas)
-            await fs.writeFile(`${PATHS.umas_data}/${franchise}.json`, umas_string)
-        })())
+        for (const franchise of FRANCHISES_URLS) {
+
+            addCharacterTask(optimized_bulkScrapeUmasData(franchise.franchise, franchise.urls))
+
+        }
+
+        await processCharacterTasks()
+
+
+        for (const franchiseData of FRANCHISES_DATA) {
+
+            await fs.writeFile(`${PATHS.umasData}/${franchiseData.franchise}.json`, JSON.stringify(franchiseData.characters))
+        }
+    }
+    else {
+        testScrapeUma("/Yayoi_Akikawa", `./data/reports/test_scrape_uma.json`)
     }
 
-    await Promise.all(umas_data_tasks)
-
-    await fs.writeFile(PATHS.errors, JSON.stringify(errors_report, null, 2))
+    await fs.writeFile(PATHS.errors, JSON.stringify(errorsReport, null, 2))
 }
 
-main()
+
+async function initializeFranchises(franchises: FranchiseMedia[]) {
+
+    for (const franchise of franchises) {
+
+        const franchiseUrls = {
+            franchise: franchise,
+            urls: await getCharacterUrls(franchise)
+        }
+
+        FRANCHISES_DATA.push({ franchise, characters: [] })
+        FRANCHISES_URLS.push(franchiseUrls)
+    }
+
+}
+
+await main()
+wtf.dump()

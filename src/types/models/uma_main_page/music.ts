@@ -1,12 +1,12 @@
-export type Song_Discography_Entry = {
+export type SongDiscographyEntry = {
 
-    song_name: string;
+    songName: string;
     album: string[];
     type: string
 }
 
-export type Music_Album_Entry = {
-    song_name: string,
+export type MusicAlbumEntry = {
+    songName: string,
     album: string
 
 }

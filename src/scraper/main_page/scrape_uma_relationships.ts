@@ -1,52 +1,68 @@
 import type { Page } from "playwright";
-import type { Relationship_Entry } from "../../types/models/character.js";
+import type { RelationshipEntry } from "../../types/models/character.js";
 import { type Result, ok, error, parseError } from "../../types/result.js";
 import { SELECTORS } from "../../variables/globals.js";
-import { add_error_to_report } from "../../variables/report.js";
-import { get_element_description } from "../helpers/get_element_description.js";
+import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
+import printReportError from "../helpers/print_report_error.js";
+import { getElementDescription } from "../helpers/get_element_description.js";
+import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 
 
-export async function scrape_uma_relationships(page: Page): Promise<Result<Relationship_Entry[] | null, Error>> {
+export async function scrapeUmaRelationships(page: Page): Promise<Result<RelationshipEntry[], Error>> {
     try {
-        const relationships_list = page.locator(SELECTORS.relationships_items).first()
-        const list_elements = await relationships_list.locator('li').all()
 
-        const entries: Relationship_Entry[] = []
+        const hasSection = await page.locator("div:has(h2#Relationships)").locator(`${SELECTORS.sectionHasContent}[@id='Relationships']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
 
-        for (const element of list_elements) {
+        if (!hasSection) {
+            throw new ReportError('section not found', 'src/scraper/main_page/scrapeUmaRelationships.ts', 'warning', page.url(), "section not found")
+        }
 
-            let character_name = []
+        const relationshipsList = page.locator(SELECTORS.relationshipsItems).first()
+        const listElements = await relationshipsList.locator('li').all()
+
+        const entries: RelationshipEntry[] = []
+
+        for (const element of listElements) {
+
+            let characterName = []
             let facts = null
 
-            const relationship_data = await get_element_description(element)
-            const description = relationship_data[0]!
+            const relationshipData = await getElementDescription(element)
+            const description = relationshipData[0]!
 
             if (!(await element.locator("> b").first().isVisible({ timeout: 5000 }))) {
                 continue
             }
 
-            if (relationship_data.length > 1) {
-                facts = relationship_data.slice(1)
+            if (relationshipData.length > 1) {
+                facts = relationshipData.slice(1)
             }
 
-            character_name = await element.locator("> b").allInnerTexts()
+            characterName = await element.locator("> b").allInnerTexts()
 
-            entries.push({ character_name, description, facts })
+            entries.push({ characterName, description, facts })
 
         }
         if (entries.length === 0) {
-            return ok(null)
+
+            throw new ReportError('section not found', 'src/scraper/main_page/scrapeUmaRelationships.ts', 'warning', page.url(), "entries length was 0")
         }
 
         return ok(entries)
     }
     catch (err) {
-        if (err instanceof Error) {
 
-            add_error_to_report("error", "uma_page/scrape_uma_relationships", page.url(), error(err))
+        if (err instanceof ReportError) {
+            printReportError(err)
+            addReportErrorToReport(err)
             return error(err)
         }
-        add_error_to_report("error", "uma_page/scrape_uma_relationships", page.url(), error(parseError(err)))
+        if (err instanceof Error) {
+
+            addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeUmaRelationships", page.url(), err)
+            return error(err)
+        }
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeUmaRelationships", page.url(), Error(String(err)))
         return error(parseError(err))
     }
 }

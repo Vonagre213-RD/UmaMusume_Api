@@ -1,4 +1,4 @@
-export type Name_In_Other_Languages = {
+export type NameInOtherLanguages = {
 
     language: string,
     name: string,

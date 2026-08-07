@@ -1,47 +1,47 @@
-export type infobox_image_entry = {
+export type InfoboxImageEntry = {
 
     name: string,
-    image_url: string,
-    image_path: string,
+    imageUrl: string,
+    imagePath: string,
 }
 
-export interface Character_InfoBox {
-    names: Infobox_Names;
-    title: string | null;
-    profile: Infobox_Profile | null;
-    infobox_images: infobox_image_entry[];
+export interface CharacterInfoBox {
+    names: InfoboxNames;
+    title?: string ;
+    profile: InfoboxProfile | null;
+    infoboxImages: InfoboxImageEntry[];
     voice: {
-        voice_actor: string | null;
+        voiceActor: string | null;
     };
     [key: string]: any;
 }
 
-export type Infobox_Profile = {
-    birthday: string | null;
-    dorm: string | null;
-    height: number | null;
-    three_sizes: Three_Sizes | null;
-    image_colors: string[] | null;
-    shoe_size: number[] | null;
-    roommate: string | null;
-    emoji: string | null;
-    calls_self: string | null;
-    solo_song: string[] | null;
+export type InfoboxProfile = {
+    birthday?: string | null;
+    dorm?: string;
+    height?: number;
+    threeSizes?: ThreeSizes;
+    imageColors?: string[];
+    shoeSize?: number[];
+    roommate?: string;
+    emoji?: string;
+    callsSelf?: string;
+    soloSong?: string[];
     [key: string]: any;
 };
 
-export type Infobox_Names = {
-    english: string | null;
-    korean: string | null;
-    japanese: string | null;
-    romaji: string | null;
-    chinese_traditional: string | null;
-    kana: string | null
-    chinese_simplified: string | null;
+export type InfoboxNames = {
+    english?: string;
+    korean?: string ;
+    japanese?: string ;
+    romaji?: string ;
+    chinese_traditional?: string ;
+    kana?: string 
+    chinese_simplified?: string;
     [key: string]: any;
 };
 
-export interface Three_Sizes {
+export interface ThreeSizes {
     bust: number | null;
     waist: number | null;
     hips: number | null;

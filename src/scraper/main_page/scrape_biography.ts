@@ -2,12 +2,19 @@ import type { Page } from "playwright"
 import type { Biography_Entry, Wikitable_Entry } from "../../types/models/character.js"
 import { REGEX, SELECTORS } from "../../variables/globals.js"
 import { ok, error, parseError, type Result } from "../../types/result.js"
-import { add_error_to_report } from "../../variables/report.js"
+import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js"
+import printReportError from "../helpers/print_report_error.js"
+import { CONFIGURATION_DATA } from "../../variables/configuration_data.js"
 
-export async function scrape_biography(page: Page): Promise<Result<Biography_Entry | null, Error>> {
+export async function scrapeBiography(page: Page): Promise<Result<Biography_Entry, Error>> {
 
     try {
 
+        const hasSection = await page.locator("div:has(h2#Biography)").locator(`${SELECTORS.sectionHasContent}[@id='Biography']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
+
+        if (!hasSection) {
+            throw new ReportError('section not found', 'src/scraper/main_page/scrapeBiography.ts', 'warning', page.url(), "section not found")
+        }
 
         let quote: string | null = null
         let paragraphs: string[] | null = null
@@ -17,25 +24,25 @@ export async function scrape_biography(page: Page): Promise<Result<Biography_Ent
             quote = await page.locator("blockquote").innerText()
         }
 
-        if (await page.locator(SELECTORS.background_paragraphs).first().isVisible({ timeout: 5000 })) {
-            paragraphs = (await page.locator(SELECTORS.background_paragraphs).allTextContents()).map(p => p.replaceAll(REGEX.select_brackets_and_text_inside, "")).map(p => p.replaceAll(/\n/g, ""))
+        if (await page.locator(SELECTORS.backgroundParagraphs).first().isVisible({ timeout: 5000 })) {
+            paragraphs = (await page.locator(SELECTORS.backgroundParagraphs).allTextContents()).map(p => p.replaceAll(REGEX.selectBracketsAndTextInside, "")).map(p => p.replaceAll(/\n/g, ""))
         }
 
 
-        const wikitable_rows = await page.locator(".wikitable:not(div:has(h2#Song_Discography) ~ .wikitable)").first().locator("tr").all()
+        const wikitableRows = await page.locator(SELECTORS.biographyWikitables).first().locator("tr").all()
 
-        if (await page.locator(".wikitable:not(div:has(h2#Song_Discography) ~ .wikitable)").first().isVisible({ timeout: 5000 })) {
+        if (await page.locator(SELECTORS.biographyWikitables).first().isVisible({ timeout: 5000 })) {
 
             entries = []
 
-            for (const [index, entry] of wikitable_rows.entries()) {
+            for (const [index, entry] of wikitableRows.entries()) {
 
                 try {
-                    const trait_element = entry.locator("th")
+                    const traitElement = entry.locator("th")
                     let trait = ""
 
-                    if (await trait_element.isVisible({ timeout: 4000 })) {
-                        trait = await trait_element.innerText()
+                    if (await traitElement.isVisible({ timeout: 4000 })) {
+                        trait = await traitElement.innerText()
                     }
 
                     const description = [await entry.locator("td").innerText()]
@@ -49,12 +56,18 @@ export async function scrape_biography(page: Page): Promise<Result<Biography_Ent
 
                 }
                 catch (err) {
+
+                    if (err instanceof ReportError) {
+                        printReportError(err)
+                        addReportErrorToReport(err)
+                        return error(err)
+                    }
                     if (err instanceof Error) {
-                        add_error_to_report("error", "scraper/scrape_biography.ts", page.url(), error(parseError(err)))
+                        addErrorToReport(err.message, "warning", "src/scraper/scraper/scrapeBiography.ts", page.url(), err)
                         return error(err)
 
                     }
-                    add_error_to_report("error", "scraper/scrape_biography.ts", page.url(), error(parseError(err)))
+                    addErrorToReport(Error(String(err)).message, "warning", "src/scraper/scraper/scrapeBiography.ts", page.url(), Error(String(err)))
                     return error(parseError(err))
                 }
             }
@@ -62,7 +75,7 @@ export async function scrape_biography(page: Page): Promise<Result<Biography_Ent
 
 
 
-        if (!await page.locator(SELECTORS.extra_info_paragraphs).isVisible({ timeout: 5000 })) {
+        if (!await page.locator(SELECTORS.extraInfoParagraphs).isVisible({ timeout: 5000 })) {
 
             return ok({
                 quote: quote,
@@ -71,8 +84,8 @@ export async function scrape_biography(page: Page): Promise<Result<Biography_Ent
                 introduction: null
             })
         }
-        const title = await page.locator(SELECTORS.wikitable_siblings).nth(0).innerText()
-        let description = (await page.locator(SELECTORS.extra_info_paragraphs).allInnerTexts())
+        const title = await page.locator(SELECTORS.wikitableSiblings).nth(0).innerText()
+        let description = (await page.locator(SELECTORS.extraInfoParagraphs).allInnerTexts())
 
     
 
@@ -91,12 +104,18 @@ export async function scrape_biography(page: Page): Promise<Result<Biography_Ent
         return ok(biography)
     }
     catch (err) {
+
+        if (err instanceof ReportError) {
+            printReportError(err)
+            addReportErrorToReport(err)
+            return error(err)
+        }
         if (err instanceof Error) {
-            add_error_to_report("error", "scraper/scrape_biography.ts", page.url(), error(err))
+            addErrorToReport(err.message, "warning", "src/scraper/scraper/scrapeBiography.ts", page.url(), err)
             return error(err)
         }
 
-        add_error_to_report("error", "scraper/scrape_biography.ts", page.url(), error(parseError(err)))
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/scraper/scrapeBiography.ts", page.url(), Error(String(err)))
         return error(parseError(err))
     }
 }

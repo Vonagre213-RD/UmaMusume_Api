@@ -1,4 +1,4 @@
-export type Media_Appearance_Entry = {
+export type MediaAppearanceEntry = {
     media: string;
     appearances: string[]
 

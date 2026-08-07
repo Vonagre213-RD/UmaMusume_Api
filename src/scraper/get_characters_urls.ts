@@ -1,17 +1,23 @@
 import { chromium } from "playwright";
-import type { Franchise_Media } from "../types/misc_types.js";
+import type { FranchiseMedia } from "../types/misc_types.js";
+import { SELECTORS } from "../variables/globals.js";
 
 
-export default async function get_characters_urls(franchise_media: Franchise_Media) {
+export default async function getCharacterUrls(franchise_media: FranchiseMedia): Promise<string[]> {
     const browser = await chromium.launch()
     const page = await browser.newPage()
     await page.goto("https://umamusu.wiki/List_of_Characters")
 
-    const uma_musume_section = page.locator(`div:has(#${franchise_media}) + div`).first()
-    const character_cards = await uma_musume_section.locator("div[class*='icon-box']").all()
+    const umaMusumeSection = page.locator(`div:has(#${franchise_media}) + div`).first()
+    const characterCards = umaMusumeSection.locator(SELECTORS.iconBox)
 
-    const data = await Promise.all(character_cards.map(c => c.locator('a').first().getAttribute('href')))
-    
-    return data
+    const data = await characterCards.evaluateAll(elements => {
+
+        return elements.map(element => element.getAttribute("href")).filter(href => href)
+
+    })
+
+    await browser.close()
+    return data as string[]
 
 }

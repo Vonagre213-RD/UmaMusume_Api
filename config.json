@@ -1,0 +1,7 @@
+{
+    "bestQualityImages": false,
+    "imageQuality": "max",
+    "headless": false,
+    "defaultTimeoutTime": 10000,
+    "errorsPrintLevels": []
+}

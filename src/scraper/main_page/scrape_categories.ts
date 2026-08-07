@@ -1,27 +1,42 @@
 import type { Page } from "playwright";
-import { add_error_to_report } from "../../variables/report.js";
+import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
+import printReportError from "../helpers/print_report_error.js";
 import { SELECTORS } from "../../variables/globals.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
+import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 
 
-export default async function scrape_categories(page: Page): Promise<Result<string[] | null, Error>> {
+export default async function scrapeCategories(page: Page): Promise<Result<string[], Error>> {
 
     try {
-        const ul_element = page.locator(SELECTORS.categories_items).first()
-        const categories = await ul_element.locator("li").allTextContents()
+
+        const hasSection = await page.locator(SELECTORS.categoriesItems).locator(`${SELECTORS.sectionHasContent}[@id='catlinks']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
+
+        if (!hasSection) {
+            throw new ReportError('section not found', 'src/scraper/main_page/scrapeCategories.ts', 'warning', page.url(), "section not found")
+        }
+
+        const ulElement = page.locator(SELECTORS.categoriesItems).first()
+        const categories = await ulElement.locator("li").allTextContents()
 
         if (categories.length === 0) {
-            return ok(null)
+            throw new ReportError('section not found', 'src/scraper/main_page/scrapeCategories.ts', 'warning', page.url(), "categories length was 0")
         }
 
         return ok(categories)
     }
     catch (err) {
-        if (err instanceof Error) {
-            add_error_to_report("error", "uma_page/scrape_categories.ts", page.url(), error(err))
+
+        if (err instanceof ReportError) {
+            printReportError(err)
+            addReportErrorToReport(err)
             return error(err)
         }
-        add_error_to_report("error", "uma_page/scrape_categories.ts", page.url(), error(parseError(err)))
+        if (err instanceof Error) {
+            addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeCategories.ts", page.url(), err)
+            return error(err)
+        }
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeCategories.ts", page.url(), Error(String(err)))
         return error(parseError(err))
 
     }

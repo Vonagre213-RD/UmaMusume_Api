@@ -1,19 +1,28 @@
 import type { Page } from "playwright";
-import type { Name_In_Other_Languages } from "../../types/models/character.js";
+import type { NameInOtherLanguages } from "../../types/models/character.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
-import { add_error_to_report } from "../../variables/report.js";
+import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
+import printReportError from "../helpers/print_report_error.js";
 import { SELECTORS } from "../../variables/globals.js";
+import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 
-export async function scrape_name_in_other_languages(page: Page): Promise<Result<Name_In_Other_Languages[] | null, Error>> {
+export async function scrapeNameInOtherLanguages(page: Page): Promise<Result<NameInOtherLanguages[], Error>> {
 
     try {
-        const discography_table = page.locator(SELECTORS.names_in_other_languages_table)
-        const table_body_rows = await discography_table.locator("tr").all()
-        const names_entries: Name_In_Other_Languages[] = []
 
-        for (let i = 1; i < table_body_rows.length; i++) {
+        const hasSection = await page.locator("div:has(h2#Names_in_Other_Languages)").locator(`${SELECTORS.sectionHasContent}[@id='Names_in_Other_Languages']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
 
-            const rows = await table_body_rows[i]!.locator("td").all()
+        if (!hasSection) {
+            throw new ReportError('section not found', 'src/scraper/main_page/scrape_names_in_other_languages.ts', 'warning', page.url(), "section not found")
+        }
+
+        const discographyTable = page.locator(SELECTORS.namesInOtherLanguagesTable)
+        const tableBodyRows = await discographyTable.locator("tr").all()
+        const namesEntries: NameInOtherLanguages[] = []
+
+        for (let i = 1; i < tableBodyRows.length; i++) {
+
+            const rows = await tableBodyRows[i]!.locator("td").all()
 
             const language = (await rows[0]!.textContent())!.replaceAll("\n", "")
             const name = (await rows[1]!.textContent())!.replaceAll("\n", "")
@@ -24,23 +33,30 @@ export async function scrape_name_in_other_languages(page: Page): Promise<Result
                 continue
             }
 
-            names_entries.push({ language, name, meaning, notes })
+            namesEntries.push({ language, name, meaning, notes })
         }
 
-        if (names_entries.length === 0) {
-            return ok(null)
+        if (namesEntries.length === 0) {
+
+            throw new ReportError('section not found', 'src/scraper/main_page/scrape_names_in_other_languages.ts', 'warning', page.url(), "namesEntries length was 0")
         }
 
-        return ok(names_entries)
+        return ok(namesEntries)
     }
 
     catch (err) {
+
+        if (err instanceof ReportError) {
+            printReportError(err)
+            addReportErrorToReport(err)
+            return error(err)
+        }
         if (err instanceof Error) {
-            add_error_to_report("error", "uma_page/scrape_name_in_other_languages.ts", page.url(), error(err))
+            addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeNameInOtherLanguages.ts", page.url(), err)
             return error(err)
         }
 
-        add_error_to_report("error", "uma_page/scrape_name_in_other_languages.ts", page.url(), error(parseError(err)))
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeNameInOtherLanguages.ts", page.url(), Error(String(err)))
         return error(parseError(err))
     }
 

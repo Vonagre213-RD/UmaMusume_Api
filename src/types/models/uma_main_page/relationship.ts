@@ -1,6 +1,6 @@
-export type Relationship_Entry = {
+export type RelationshipEntry = {
 
-    character_name: string[]
+    characterName: string[]
     description: string
     facts: string[] | null
 }

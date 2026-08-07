@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "type":"module",
+  "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev":"tsc & node dist/main.js"
+    "dev": "tsc & node dist/main.js"
   },
   "keywords": [],
   "author": "",
@@ -14,9 +14,11 @@
   "packageManager": "pnpm@10.29.3",
   "dependencies": {
     "playwright": "^1.61.1",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "wtfnode": "^0.10.1"
   },
   "devDependencies": {
-    "@types/node": "^26.1.1"
+    "@types/node": "^26.1.1",
+    "@types/wtfnode": "^0.10.0"
   }
 }

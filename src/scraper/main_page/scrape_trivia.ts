@@ -1,21 +1,30 @@
 import type { Page } from "playwright";
-import { get_element_description } from "../helpers/get_element_description.js";
-import type { Trivia_Entry } from "../../types/models/character.js"
+import { getElementDescription } from "../helpers/get_element_description.js";
+import type { TriviaEntry } from "../../types/models/character.js"
 import { error, ok, parseError, type Result } from "../../types/result.js";
-import { add_error_to_report } from "../../variables/report.js";
+import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
+import printReportError from "../helpers/print_report_error.js";
 import { SELECTORS } from "../../variables/globals.js";
+import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 
 
-export async function scrape_trivia(page: Page): Promise<Result<Trivia_Entry[] | null, Error>> {
+export async function scrapeTrivia(page: Page): Promise<Result<TriviaEntry[], Error>> {
 
     try {
-        const ul_element = page.locator(SELECTORS.trivia_items)
-        const li_elements = await ul_element.locator("> li").all()
-        const trivia_entries: Trivia_Entry[] = []
 
-        for (const li_element of li_elements) {
+        const hasSection = await page.locator("div:has(h2#Trivia)").locator(`${SELECTORS.sectionHasContent}[@id='Trivia']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
 
-            let data = await get_element_description(li_element)
+        if (!hasSection) {
+            throw new ReportError('section not found', 'src/scraper/main_page/scrapeTrivia.ts', 'warning', page.url(), "section not found")
+        }
+
+        const ulElement = page.locator(SELECTORS.triviaItems)
+        const liElements = await ulElement.locator("> li").all()
+        const triviaEntries: TriviaEntry[] = []
+
+        for (const li_element of liElements) {
+
+            let data = await getElementDescription(li_element)
 
             if (data[0] == undefined) {
                 continue
@@ -28,22 +37,28 @@ export async function scrape_trivia(page: Page): Promise<Result<Trivia_Entry[] |
             if (data.length > 1) {
                 facts = data.slice(1)
             }
-            trivia_entries.push({ description, facts })
+            triviaEntries.push({ description, facts })
 
         }
-        if (trivia_entries.length === 0) {
-            return ok(null)
+        if (triviaEntries.length === 0) {
+            throw new ReportError('section not found', 'src/scraper/main_page/scrapeTrivia.ts', 'warning', page.url(), "triviaEntries length was 0")
         }
 
-        return ok(trivia_entries)
+        return ok(triviaEntries)
     }
     catch (err) {
+
+        if (err instanceof ReportError) {
+            printReportError(err)
+            addReportErrorToReport(err)
+            return error(err)
+        }
         if (err instanceof Error) {
-            add_error_to_report("error", "uma_page/scrape_song_discography.ts", page.url(), error(err))
+            addErrorToReport(err.message, "warning", "src/scraper/main_page/scrapeTrivia.ts", page.url(), err)
             return error(err)
         }
 
-        add_error_to_report("error", "uma_page/scrape_song_discography.ts", page.url(), error(parseError(err)))
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/main_page/scrapeTrivia.ts", page.url(), Error(String(err)))
         return error(parseError(err))
     }
 }

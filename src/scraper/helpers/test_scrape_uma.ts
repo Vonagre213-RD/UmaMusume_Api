@@ -1,17 +1,17 @@
 import { chromium } from "playwright"
-import { scrape_uma_information } from "../scrape_uma_information.js"
+import { scrapeUmaInformation } from "../scrape_uma_information.js"
+import type { Character } from "../../types/models/character.js"
 import * as fs from "fs/promises"
 
-export async function test_scrape_uma(uma_path: string, output_path: string) {
+export async function testScrapeUma(uma_path: string, output_path: string): Promise<Character> {
     const browser = await chromium.launch({ headless: false })
     const page = await browser.newPage()
 
-    const result = await scrape_uma_information(uma_path, page)
-    console.log
+    const result = await scrapeUmaInformation(uma_path, page)
     const json = JSON.stringify(result, null, 2)
     await fs.writeFile(output_path, json)
 
-    await browser.close()
+    //    await browser.close()
 
     return result
 }

@@ -1,11 +1,11 @@
-export type Student_Introduction_Caption = {
+export type StudentIntroductionCaption = {
 
     region: string,
-    video_title: string,
-    video_url: string,
-    video_path: string,
-    image_url: string,
-    image_path: string,
+    videoTitle: string,
+    videoUrl: string,
+    videoPath: string,
+    imageUrl: string,
+    imagePath: string,
 
 
 }

@@ -1,0 +1,155 @@
+{
+  "name": "Yayoi Akikawa",
+  "main_page": {
+    "briefIntroduction": "Yayoi Akikawa is a character in Umamusume: Pretty Derby. She is Tracen Academy's director and chairwoman, and the main focus of the Gourmet Festival scenario.",
+    "infobox": {
+      "names": {
+        "english": "Yayoi Akikawa",
+        "japanese": "秋川やよい",
+        "kana": "あきかわやよい",
+        "romaji": "Akikawa Yayoi",
+        "chinese_traditional": "秋川彌生",
+        "chinese_simplified": "秋川弥生",
+        "korean": "아키카와 야요이"
+      },
+      "infoboxImages": [],
+      "profile": {
+        "birthday": "March 15",
+        "height": 140,
+        "image_colors": "     #FC8056     #D1BDBA"
+      },
+      "voice": {
+        "voiceActor": null,
+        "voice_actor": "Kaori Mizuhashi"
+      }
+    }
+  },
+  "irl_page": null,
+  "gallery_page": [
+    {
+      "sectionName": "1-koma",
+      "galleryEntries": [
+        {
+          "mediaName": "1koma_-_Akikawa_Yayoi_1",
+          "url": "/w/thumb.php?f=Akikawa_Yayoi_1koma_01.png&width=1080",
+          "path": "/resources/1-koma/1koma_-_Akikawa_Yayoi_1.png"
+        },
+        {
+          "mediaName": "1koma_-_Godolphin_Barb_1",
+          "url": "/w/thumb.php?f=Godolphin_Barb_1koma_01.png&width=1080",
+          "path": "/resources/1-koma/1koma_-_Godolphin_Barb_1.png"
+        },
+        {
+          "mediaName": "1koma_-_Hayakawa_Tazuna_1",
+          "url": "/w/thumb.php?f=Hayakawa_Tazuna_1koma_01.png&width=1080",
+          "path": "/resources/1-koma/1koma_-_Hayakawa_Tazuna_1.png"
+        },
+        {
+          "mediaName": "1koma_-_Mei_Satake_1",
+          "url": "/w/thumb.php?f=Satake_Mei_1koma_01.png&width=1080",
+          "path": "/resources/1-koma/1koma_-_Mei_Satake_1.png"
+        }
+      ]
+    },
+    {
+      "sectionName": "Socials",
+      "galleryEntries": [
+        {
+          "mediaName": "UmaYuru_Twitter_Art_Ep19",
+          "url": "/w/thumb.php?f=UmaYuru_twitter_promo_episode19.webp&width=1080",
+          "path": "/resources/Socials/UmaYuru_Twitter_Art_Ep19.png"
+        }
+      ]
+    },
+    {
+      "sectionName": "Support_Cards",
+      "galleryEntries": [
+        {
+          "mediaName": "Satake_Mei_SSR_Support_Card",
+          "url": "/w/thumb.php?f=Support_Card_30160.png&width=1080",
+          "path": "/resources/Support_Cards/Satake_Mei_SSR_Support_Card.png"
+        },
+        {
+          "mediaName": "Yayoi_Akikawa_SSR_Support_Card",
+          "url": "/w/thumb.php?f=Support_Card_30207.png&width=1080",
+          "path": "/resources/Support_Cards/Yayoi_Akikawa_SSR_Support_Card.png"
+        }
+      ]
+    },
+    {
+      "sectionName": "Merchandise",
+      "galleryEntries": [
+        {
+          "mediaName": "Cospa_Hand_Fan",
+          "url": "/w/thumb.php?f=4iXMp0dIxmmd.jpg&width=1080",
+          "path": "/resources/Merchandise/Cospa_Hand_Fan.png"
+        },
+        {
+          "mediaName": "Sunstar_Stationery_Sticky_Notes",
+          "url": "/w/thumb.php?f=F9c807a9f63ce50ddc09535e5675f221.jpg&width=1080",
+          "path": "/resources/Merchandise/Sunstar_Stationery_Sticky_Notes.png"
+        },
+        {
+          "mediaName": "Ichiban_Kuji_Chokonokko_Plush",
+          "url": "/w/thumb.php?f=Ichibankuji_Vol4_PrizeE.jpg&width=1080",
+          "path": "/resources/Merchandise/Ichiban_Kuji_Chokonokko_Plush.png"
+        }
+      ]
+    },
+    {
+      "sectionName": "Miscellaneous",
+      "galleryEntries": [
+        {
+          "mediaName": "Uma_Musume_Anthology_Cover",
+          "url": "/w/thumb.php?f=Anthology_Comic_Star_1.webp&width=1080",
+          "path": "/resources/Miscellaneous/Uma_Musume_Anthology_Cover.png"
+        },
+        {
+          "mediaName": "Party_Dash_Spritesheet",
+          "url": "/w/thumb.php?f=Declaration_chara_01.png&width=1080",
+          "path": "/resources/Miscellaneous/Party_Dash_Spritesheet.png"
+        },
+        {
+          "mediaName": "Harvest!_Full_Stomach!_Bountiful_Food_Festival_Scenario_KV",
+          "url": "/w/thumb.php?f=GOqt93WaQAAYmob.jpg&width=1080",
+          "path": "/resources/Miscellaneous/Harvest!_Full_Stomach!_Bountiful_Food_Festival_Scenario_KV.png"
+        },
+        {
+          "mediaName": "L'Arc_de_gloire",
+          "url": "/w/thumb.php?f=LArcDeGloire.png&width=1080",
+          "path": "/resources/Miscellaneous/L'Arc_de_gloire.png"
+        },
+        {
+          "mediaName": "UmaSugi!_Gourmet_Parade",
+          "url": "/w/thumb.php?f=UmaSugiGourmetParade.png&width=1080",
+          "path": "/resources/Miscellaneous/UmaSugi!_Gourmet_Parade.png"
+        }
+      ]
+    },
+    {
+      "sectionName": "Game_Assets",
+      "galleryEntries": [
+        {
+          "mediaName": "Chairwoman's_Outfit",
+          "url": "/w/thumb.php?f=Game_Asset_chara_stand_9002_900201.png&width=1080",
+          "path": "/resources/Game_Assets/Yayoi Akikawa/Chairwoman's_Outfit.png"
+        }
+      ]
+    },
+    {
+      "sectionName": "Stamps",
+      "galleryEntries": [
+        {
+          "mediaName": "In-game_stamp",
+          "url": "/w/thumb.php?f=100021.png&width=1080",
+          "path": "/resources/Stamps/In-game_stamp.png"
+        },
+        {
+          "mediaName": "In-game_stamp_(EN)",
+          "url": "/w/thumb.php?f=100021GL.png&width=1080",
+          "path": "/resources/Stamps/In-game_stamp_(EN).png"
+        }
+      ]
+    }
+  ]
+}

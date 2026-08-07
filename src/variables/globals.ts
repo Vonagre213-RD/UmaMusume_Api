@@ -1,32 +1,124 @@
+import { type Browser } from "playwright"
+import addCharacterTask from "../helpers/add_character_task.js"
+import optimized_bulk_scrape_umasData from "../scraper/optimized_bulk_umas_data.js"
+import type { FranchiseMedia } from "../types/misc_types.js"
+import type { Character } from "../types/models/character.js"
 
 const BASE_URL = "https://umamusu.wiki"
 
 const REGEX = {
 
-    select_brackets_and_text_inside: /\[.\]/g,
-    select_until_autoplay: /.*(?=\?autoplay)/,
-    select_text_inside_parentesis: /\(([a-zA-Z ]*)\)/g,
-    select_only_letters_of_text: /([A-Za-z])/g
+    selectBracketsAndTextInside: /\[.\]/g,
+    selectBracketsAndTextInsideGreedy: /\[.*\]/g,
+    selectUntilAutoplay: /.*(?=\?autoplay)/,
+    selectTextInsideParentheses: /\(([a-zA-Z ]*)\)/g,
+    selectOnlyLettersOfText: /([A-Za-z])/g,
+    selectTextAfterColon: /:(.*)/,
+    selectTextBeforeColon: /(.*):/,
+    selectParenthesesContent: /\(.*\)/,
+    selectEmptyParentheses: /\(\)/,
+    selectDotsAndSpaces: /[\.\, ]/g,
+    selectFParameter: /f=(.*?\&)/,
+    selectBeforeLastDash: /.*-/,
+    selectLetters: /[a-zA-Z]/g,
+    selectAfterColon: /:.*/g,
+    selectCitations: /\[[^\]]+]/g,
+    selectParentheses: /[()]/g,
+    selectMajorWin: /Major win:(.*)/g,
 }
 
 const SELECTORS = {
 
-    background_paragraphs: "blockquote ~  *:not(.wikitable ~ *):not(table)",
-    extra_info_paragraphs: ".wikitable + div:not(div:has(h2#Appearance)) ~ p:not(.wikitable + div ~ div ~ p)",
-    appearance_paragraphs: "div:has(> #Appearance) ~ p:not(div:has(> #Appearance) ~ div ~ p)",
-    relationships_items: "div:has(> h2#Relationships) + ul",
-    media_appearances_sections: "div:has(> h2#Media_Appearances) ~ div:not(div:has(h2#Event_Appearances) ~ div, div:has(h2#Event_Appearances))",
+    //concat with the id of the section, (this must be following a locator of that for example locator('div:has(section)').locator(sectionHasContent+[@id='section_id'])   )
+    sectionHasContent: "//*/following-sibling::*[not[h2]]/preceding::h2[1]",
+    
+    backgroundParagraphs:"//div[h2[@id='Biography']]/following::*[preceding::*[1][self::h2[@id='Biography'] or self::table]]",
+    extraInfoParagraphs: ".wikitable + div:not(div:has(h2#Appearance)) ~ p:not(.wikitable + div ~ div ~ p)",
+    appearanceParagraphs: "div:has(> #Appearance) ~ p:not(div:has(> #Appearance) ~ div ~ p)",
+    relationshipsItems: "div:has(> h2#Relationships) + ul",
+    mediaAppearancesSections: "//div[h2[@id='Media_Appearances']]/following::div[preceding::h2[1][@id='Media_Appearances']]",
 
-    infobox_table_body: "table.infobox > tbody",
-    character_title_row: "tr:has(th.infobox-title) + tr:has(th.infobox-subheader)",
-    wikitable_siblings: ".wikitable + div",
-    external_links_items: "div:has(h2#External_Links) + div > ol",
-    event_appearances_items: "div:has(h2#Event_Appearances) + ul",
-    trivia_items: "div:has(h2#Trivia) + ul",
-    song_discography_table: "div:has(h2#Song_Discography) + table",
-    names_in_other_languages_table: "div:has(h2#Names_in_other_languages) + table",
-    categories_items: "#catlinks > div > ul",
-    student_introduction_figures: "div:has(>h2#Student_Introduction) ~ figure"
+    infoboxTableBody: "table.infobox > tbody",
+    infoboxFollowingParagraph: "table.infobox + p",
+    characterTitleRow: "tr:has(th.infobox-title) + tr:has(th.infobox-subheader)",
+    wikitableSiblings: ".wikitable + div",
+    externalLinksItems: "div:has(h2#External_Links) + div > ol",
+    eventAppearancesItems: "div:has(h2#Event_Appearances) + ul",
+    triviaItems: "div:has(h2#Trivia) + ul",
+    songDiscographyTable: "div:has(h2#Song_Discography) + table",
+    namesInOtherLanguagesTable: "div:has(h2#Names_in_Other_Languages) + table",
+    categoriesItems: "#catlinks > div > ul",
+    studentIntroductionFigures: "div:has(>h2#Student_Introduction) ~ figure",
+
+    noArticleText: ".noarticletext.mw-content-ltr",
+
+    biographyWikitables: ".wikitable:not(div:has(h2#Song_Discography) ~ .wikitable)",
+    irlIntroductionParagraph: ".irl-horse-quote-wrapper + p",
+    irlReferencesList: "div:has(h2#References) + div > ol",
+
+    gallerySections: "div:has(h2):has(+ ul)",
+    sectionListItems: "+ ul > li",
+
+    racing_careerMediaFigures: "//div[h2[@id='Racing_career']]/following::figure[preceding::h2[1][@id='Racing_career']]",
+    racing_careerQuotes: "//div[h2[@id='Racing_career']]/following::blockquote[preceding::h2[1][@id='Racing_career']]",
+    racing_careerSections: "//div[h2[@id='Racing_career']]/following-sibling::*[self::div[not(h2)][h3] or self::div[not(h2)][h4]][preceding::h2[1][@id='Racing_career']]",
+
+    horseRelationshipsList: '//div[h2[@id="Relationships"]]/following::*[self::div[not(h2)]][preceding::h2[1][@id="Relationships"]]',
+    raceRecordsTable: "div:has(h2#RaceRecords) ~ div:has(table) > table",
+    tableHeaderCells: "thead > tr > th",
+    tableBodyRows: "tbody > tr",
+    horseHonorsItems: "div:has(h2#Honors) + ul > li",
+    horseNotesItems: "div:has(h2#Notes) + div > ol > li",
+    retirementParagraphs: "//div[h2[@id='Retirement_and_Death' or @id='Retirement,_Breeding_Career_&_Death']]/following::p[preceding::h2[1][@id='Retirement_and_Death' or @id='Retirement,_Breeding_Career_&_Death']]",
+    pedigreeTable: "div:has(h2#Pedigree) + table",
+    breedingCareerParagraphs: '//div[h2[@id="Breeding_career"]]/following::p[preceding::h2[1][@id="Breeding_career"]]',
+    retirement_and_breedingCareerParagraphs: '//div[h2[@id="Retirement_and_Breeding_Career" or @id="Retirement_&_Breeding_Career"]]/following::p[preceding::h2[1][@id="Retirement_and_Breeding_Career" or @id="Retirement_&_Breeding_Career"]]',
+
+    irl_backgroundParagraphs: "//div[h2[@id='Background']]/following::p[preceding::h2[1][@id='Background']]",
+
+    retirementAndDeathSection: '//div[h2[@id="Retirement,_Breeding_Career_&_Death" or @id="Retirement_and_Death"]]',
+    retirementBreedingCareerSection: "//div[h2[@id='Retirement_&_Breeding_Career' or @id='Retirement_and_Breeding_Career']]",
+    retirementBreedingCareerInformation: "//div[h2[@id='Retirement_&_Breeding_Career' or @id='Retirement_and_Breeding_Career']]/following-sibling::p[1]",
+
+    infoboxMayorWins: "//tr[th[b[text()='Major wins']]]/following::td[1]",
+    infoboxExternalLinksRows: "//tr[th[text()='External Links']]/following-sibling::tr[td]",
+
+    racing_careerMedia: "div:has(h2#Racing_career) ~ figure",
+    racing_careerQuotes_block: "div:has(h2#Racing_career) ~ blockquote",
+    racing_careerSection: "h2#Racing_career",
+
+    mediaAppearancesSection: "div:has(h2#Media_Appearances)",
+    studentIntroductionSection: "div:has(h2#Student_Introduction)",
+    triviaSection: "div:has(h2#Trivia)",
+    backgroundSection: "div:has(h2#Background)",
+    relationshipsSection: "div:has(h2#Relationships)",
+    breedingCareerSection: "div:has(h2#Breeding_career)",
+    breedingCareerInformation: "div:has(h2#Breeding_career) + p",
+
+    breedingRecordsSection: "div:has(h3#BreedingRecords)",
+    breedingRecordsTable: "div:has(h3#BreedingRecords) + p + table",
+    breedingRecordsDescription: "div:has(h3#BreedingRecords) + p",
+    breedingRecordsRows: "tr:has(td)",
+
+    quoteInfoboxBlockquote: ".infobox + blockquote",
+    blockquoteFollowingParagraph: "+ p",
+    relationshipSubItems: "+ ul > li",
+
+    videoEmbedLink: "a.embedvideo-loader__link",
+    tabberPanel: "article.tabber__panel",
+    pageHeading: "h1#firstHeading",
+    referenceText: ".reference-text",
+    irlQuoteContent: ".irl-horse-quote-content",
+    irlQuoteHeader: ".irl-horse-quote-header",
+    irlQuoteRef: ".irl-horse-quote-ref",
+
+
+
+    infoboxSilk: ".infobox .infobox-silk",
+    tabberTabs: ".tabber__tabs > a",
+    infoboxImageDescription: ".infobox tr:has(.infobox-image) + tr > td",
+    nameOriginParagraph: "div:has(h2#Name_Origin) + p",
+    iconBox: "div[class*='icon-box']",
 }
 
 
@@ -35,7 +127,16 @@ const PATHS = {
     data: "./data",
     reports: "./data/reports",
     errors: "./data/reports/errors.json",
-    umas_data: "./data/umas_data",
+    umasData: "./data/umasData",
 }
 
-export { BASE_URL, REGEX, SELECTORS, PATHS }
+
+const BROWSER_WORKERS = new Set()
+
+
+const FRANCHISES_URLS: { franchise: FranchiseMedia, urls: string[] }[] = []
+const FRANCHISES_DATA: { franchise: FranchiseMedia, characters: Character[] }[] = []
+
+const CHARACTER_TASKS: Set<Promise<void>> = new Set()
+
+export { BASE_URL, BROWSER_WORKERS, REGEX, SELECTORS, PATHS, FRANCHISES_URLS, FRANCHISES_DATA, CHARACTER_TASKS }

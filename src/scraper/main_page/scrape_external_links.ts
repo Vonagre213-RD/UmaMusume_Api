@@ -1,27 +1,46 @@
 import type { Page } from "playwright";
-import { add_error_to_report } from "../../variables/report.js";
+import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
+import printReportError from "../helpers/print_report_error.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { SELECTORS } from "../../variables/globals.js";
+import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 
 
-export default async function scrape_external_links(page: Page): Promise<Result<string[] | null, Error>> {
+export default async function scrapeExternalLinks(page: Page): Promise<Result<string[], Error>> {
 
     try {
-        const ul_element = page.locator(SELECTORS.external_links_items)
-        const links = await ul_element.locator(".reference-text").allTextContents()
+
+        const hasSection = await page.locator("div:has(h2#External_Links)").locator(`${SELECTORS.sectionHasContent}[@id='External_Links']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
+
+        if (!hasSection) {
+            throw new ReportError('section not found', 'src/scraper/main_page/scrapeExternalLinks.ts', 'warning', page.url(), "section not found")
+        }
+
+        let ulElement = page.locator(SELECTORS.externalLinksItems)
+
+        if (page.url().includes('IRL')) {
+            ulElement = page.locator(SELECTORS.irlReferencesList)
+        }
+        const links = await ulElement.locator(SELECTORS.referenceText).allTextContents()
 
         if (links.length === 0) {
-            return ok(null)
+            throw new ReportError('section not found', 'src/scraper/main_page/scrapeExternalLinks.ts', 'warning', page.url(), "links length was 0")
         }
 
         return ok(links)
     }
     catch (err) {
-        if (err instanceof Error) {
-            add_error_to_report("error", "uma_page/scrape_external_links.ts", page.url(), error(err))
+
+        if (err instanceof ReportError) {
+            printReportError(err)
+            addReportErrorToReport(err)
             return error(err)
         }
-        add_error_to_report("error", "uma_page/scrape_external_links.ts", page.url(), error(parseError(err)))
+        if (err instanceof Error) {
+            addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeExternalLinks.ts", page.url(), err)
+            return error(err)
+        }
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeExternalLinks.ts", page.url(), Error(String(err)))
         return error(parseError(err))
 
     }

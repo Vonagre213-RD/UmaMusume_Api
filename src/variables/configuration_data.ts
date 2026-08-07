@@ -1,0 +1,11 @@
+import type { Config } from "../types/config.js";
+
+export const CONFIGURATION_DATA: Config = {
+    config: {
+        bestQualityImages: false,
+        imageQuality: "max",
+        headless:false,
+        defaultTimeoutTime: 5000,
+        errorsPrintLevels: "All"
+    }
+}

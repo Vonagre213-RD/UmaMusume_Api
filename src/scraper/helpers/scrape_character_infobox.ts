@@ -1,82 +1,116 @@
 import type { Locator, Page } from "playwright";
-import { type Character_InfoBox, type infobox_image_entry } from "../../types/models/character.js";
-import { create_character_infobox_placeholder } from "./create_character_infobox_placeholder.js";
-import { BASE_URL, SELECTORS } from "../../variables/globals.js";
-import { type Result, error, ok, parseError } from "../../types/result.js";
-import { add_error_to_report } from "../../variables/report.js";
+import { type CharacterInfoBox, type InfoboxImageEntry } from "../../types/models/character.js";
+import { createCharacterInfoboxPlaceholder } from "./create_character_infobox_placeholder.js";
+import { BASE_URL, SELECTORS, REGEX } from "../../variables/globals.js";
+import { type Result, error, ok, parseError, isOk } from "../../types/result.js";
+import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
+import printReportError from "./print_report_error.js";
+import getImageUrlInBestQuality from "./get_img_url_in_best_quality.js";
+import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 
+export type ColumnWithHeaderAndSection = {
+    section: string,
+    header: string,
+    columnData: string
+}
 
-
-export async function scrape_character_infobox(page: Page): Promise<Result<Character_InfoBox, Error>> {
+export async function scrapeCharacterInfobox(page: Page): Promise<Result<CharacterInfoBox, Error>> {
     try {
 
+        const hasSection = await page.locator(SELECTORS.infoboxTableBody).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
 
-        const infobox_element = page.locator(SELECTORS.infobox_table_body)
+        if (!hasSection) {
+            throw new ReportError('section not found', 'src/scraper/helpers/scrapeCharacterInfobox.ts', 'warning', page.url(), "section not found")
+        }
 
-        const tr_elements = infobox_element.locator("tr")
 
-        const character_infoBox_table = await get_infobox_table_information(tr_elements)
+        const infoboxElement = page.locator(SELECTORS.infoboxTableBody)
 
-        const infobox = await create_character_infobox(character_infoBox_table, page)
+        const trElements = infoboxElement.locator("tr")
 
-        const infobox_images = await scrape_character_infobox_images(page)
-        infobox.infobox_images = infobox_images
+        const characterInfoboxTable = await getInfoboxTableInformation(trElements)
+
+        const infobox = await createCharacterInfobox(characterInfoboxTable, page)
+
+        const infoboxImages = await scrapeCharacterInfoboxImages(page)
+        infobox.infoboxImages = infoboxImages
         return ok(infobox)
     }
     catch (err) {
+
+        if (err instanceof ReportError) {
+            printReportError(err)
+            addReportErrorToReport(err)
+            return error(err)
+        }
         if (err instanceof Error) {
-            add_error_to_report("error", "uma_page/scrape_character_infobox.ts", page.url(), error(err))
+            addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeCharacterInfobox.ts", page.url(), err)
             return error(err)
         }
 
-        add_error_to_report("error", "uma_page/scrape_character_infobox.ts", page.url(), error(parseError(err)))
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeCharacterInfobox.ts", page.url(), Error(String(err)))
         return error(parseError(err))
     }
 }
 
-async function scrape_character_infobox_images(page: Page) {
+async function scrapeCharacterInfoboxImages(page: Page): Promise<InfoboxImageEntry[]> {
 
-    const infobox = await page.locator(".infobox").first().locator("article.tabber__panel").all()
-    const character_infobox_images: infobox_image_entry[] = []
+    const infobox = await page.locator(".infobox").first().locator(SELECTORS.tabberPanel).all()
+    const characterInfoboxImages: InfoboxImageEntry[] = []
 
     for (const article of infobox) {
 
-        const name = (await article.locator("a").getAttribute("href"))?.match(/\(([a-zA-Z ]*)\)/)
-        const image_url = (await article.locator("img").getAttribute("src"))?.replace(/width=.*/, "width=1080")
-        const uma_name = (await page.locator("#firstHeading").innerText()).replaceAll(" ", "_")
+        const name = (await article.locator("a").getAttribute("href"))?.match(REGEX.selectTextInsideParentheses)
+        let imageUrl = await article.locator("img").getAttribute("src")
 
-        
-        if (!name || !image_url || !name[1]) {
+        const anchorElementFileUrl = await article.locator('a').getAttribute('href')
+
+        if (anchorElementFileUrl) {
+            const result = await getImageUrlInBestQuality(page, anchorElementFileUrl, CONFIGURATION_DATA.config.imageQuality)
+
+            if (isOk(result) && result.value !== null) {
+                imageUrl = result.value as string
+            }
+        }
+
+        const umaName = (await page.locator("#firstHeading").innerText()).replaceAll(" ", "_")
+
+
+        if (!name || !imageUrl || !name[1]) {
             continue;
         }
 
-        character_infobox_images.push(
+        characterInfoboxImages.push(
             {
                 name: name[1],
-                image_url: `${BASE_URL}${image_url}`,
-                image_path: `/infobox_images/${uma_name}/${name[1]}.jpg`
+                imageUrl: `${BASE_URL}${imageUrl}`,
+                imagePath: `/resources/infoboxImages/${umaName}/${name[1]}.jpg`
             }
         )
 
     }
 
-    return character_infobox_images
+    return characterInfoboxImages
 
 }
-async function create_character_infobox(table: string[][], page: Page) {
-    const infobox = create_character_infobox_placeholder();
+async function createCharacterInfobox(table: ColumnWithHeaderAndSection[], page: Page): Promise<CharacterInfoBox> {
+    const infobox = createCharacterInfoboxPlaceholder();
     for (const row of table) {
-        update_character_infobox(infobox, row);
+        updateCharacterInfobox(infobox, row);
     }
 
-    infobox.title = await get_character_title(page)
+    const title = await getCharacterTitle(page)
+
+    if (title) {
+        infobox.title = title
+    }
     return infobox
 }
 
-async function get_character_title(page: Page) {
+async function getCharacterTitle(page: Page): Promise<string | null> {
 
 
-    const title = page.locator(SELECTORS.character_title_row)
+    const title = page.locator(SELECTORS.characterTitleRow)
 
     if (await title.isVisible() == false) {
         return null
@@ -84,66 +118,66 @@ async function get_character_title(page: Page) {
     return (await title.innerText()).replaceAll('"', "")
 }
 
-function update_character_infobox(infobox: Character_InfoBox, row: string[]) {
+function updateCharacterInfobox(infobox: CharacterInfoBox, row: ColumnWithHeaderAndSection): void {
 
-    if (row.length < 3 || infobox.profile === null) {
+    if (row == null || infobox.profile === null) {
 
         return
     }
 
-  
-    if (row[1] == "three_sizes") {
-        const numericThreeSizes = row[2]!.replaceAll(/[a-zA-Z]/g, "").split(" ");
+
+    if (row.header == "threeSizes") {
+        const numericThreeSizes = row.columnData!.replaceAll(REGEX.selectLetters, "").split(" ");
 
         const bust = Number(numericThreeSizes[0]) ?? null;
         const waist = Number(numericThreeSizes[1]) ?? null;
         const hips = Number(numericThreeSizes[2]) ?? null;
 
-        infobox.profile.three_sizes = { bust, waist, hips };
+        infobox.profile.threeSizes = { bust, waist, hips };
         return;
     }
-    if (row[1] == "height") {
-        const numeric_height = row[2]!.replaceAll(/[a-zA-Z]/g, "");
-        infobox.profile.height = Number(numeric_height) ?? null;
-     
-        return;
-    }
-
-    if (row[1] == "image_colors") {
-        const separated_hex = row[2]!.split(" ").map(c => c.trim()).filter(c => c !== "")
-        infobox.profile.image_colors = separated_hex
- 
-        return;
-    }
-
-    if (row[1] == "shoe_size") {
-        const shoe_sizes = row[2]!.replaceAll(/[a-zA-Z]/g, "").split(",").map(Number);
-        infobox.profile.shoe_size = shoe_sizes ?? null;
-   
-        return;
-    }
-    if (row[1] == "solo_song") {
-        infobox.profile.solo_song = row[2]!.split(",")
+    if (row.header == "height") {
+        const numericHeight = row.columnData!.replaceAll(REGEX.selectLetters, "");
+        infobox.profile.height = Number(numericHeight) ?? null;
 
         return;
     }
 
-    infobox[row[0]!][row[1]!] = row[2]
+    if (row.header == "imageColors") {
+        const separatedHex = row.columnData!.split(" ").map(c => c.trim()).filter(c => c !== "")
+        infobox.profile.imageColors = separatedHex
+
+        return;
+    }
+
+    if (row.header == "shoeSize") {
+        const shoeSizes = row.columnData!.replaceAll(REGEX.selectLetters, "").split(",").map(Number);
+        infobox.profile.shoeSize = shoeSizes ?? null;
+
+        return;
+    }
+    if (row.header == "soloSong") {
+        infobox.profile.soloSong = row.columnData!.split(",")
+
+        return;
+    }
+
+    infobox[row.section][row.header!] = row.columnData
 
 }
 
 
 
-export async function get_infobox_table_information(tr_elements: Locator) {
+export async function getInfoboxTableInformation(trElements: Locator): Promise<ColumnWithHeaderAndSection[]> {
 
-    return await tr_elements.evaluateAll(elements => {
+    return await trElements.evaluateAll(elements => {
         return elements
-            .map((e) => get_element_columns(e as HTMLElement))
+            .map((e) => getElementColumns(e as HTMLElement))
             .filter((e) => e !== null);
 
-        function get_element_columns(element: HTMLElement) {
+        function getElementColumns(element: HTMLElement): ColumnWithHeaderAndSection | null {
             const columns = element.querySelectorAll("td");
-            const section = get_element_section(element).innerText.toLowerCase().trim();
+            const section = getElementSection(element).innerText.toLowerCase().trim();
 
             if (
                 section === undefined ||
@@ -153,12 +187,12 @@ export async function get_infobox_table_information(tr_elements: Locator) {
                 return null;
             }
 
-            const first_column = columns[0].textContent
+            const firstColumn = columns[0].textContent
                 .toLowerCase()
                 .replaceAll(" ", "_")
                 .replaceAll(/[()]/g, "");
 
-            if (first_column == "solo_song") {
+            if (firstColumn == "soloSong") {
 
                 const songs = []
                 const anchors = columns[1].querySelectorAll("a")
@@ -166,13 +200,12 @@ export async function get_infobox_table_information(tr_elements: Locator) {
                 for (const anchor of anchors) {
                     songs.push(anchor.innerText)
                 }
-                return [section, first_column, songs.join(",")];
-
+                return { section: section, header: firstColumn, columnData: songs.join(',`') }
             }
-            return [section, first_column, columns[1].textContent];
+            return { section: section, header: firstColumn, columnData: columns[1].textContent! }
         }
 
-        function get_element_section(element: HTMLElement) {
+        function getElementSection(element: HTMLElement): HTMLElement {
             let prev = element;
             while (prev) {
 

@@ -1,27 +1,30 @@
-import get_characters_urls from "./get_characters_urls.js";
-import { scrape_uma_information } from "./scrape_uma_information.js";
-import type { Franchise_Media } from "../types/misc_types.js";
+import getCharacterUrls from "./get_characters_urls.js";
+import { scrapeUmaInformation } from "./scrape_uma_information.js";
+import type { FranchiseMedia } from "../types/misc_types.js";
+import type { Character } from "../types/models/character.js";
 import { chromium } from "playwright";
+import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
 
 
-export default async function bulk_scrape_umas_data(franchise_media: Franchise_Media) {
+export default async function bulkScrapeUmasData(franchiseMedia: FranchiseMedia): Promise<{ franchise: FranchiseMedia, characters: Character[] }> {
 
-    const urls = await get_characters_urls(franchise_media)
-    const browser = await chromium.launch({ headless: false })
+    const urls = await getCharacterUrls(franchiseMedia)
+    const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless })
+   
     const page = await browser.newPage()
 
 
 
     const characters = []
     for (const url of urls) {
-        const c = await scrape_uma_information(url!, page)
+        const c = await scrapeUmaInformation(url!, page)
         characters.push(c)
     }
 
     await browser.close()
 
     return {
-        franchise: franchise_media,
+        franchise: franchiseMedia,
         characters
     }
 
