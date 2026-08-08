@@ -26,9 +26,12 @@
 
 * ## other code things to add:
 
-- [ ] allow the user to select the level of quality in config
+- [X] allow the user to select the level of quality in config
+  > I forgot it was alredy there lol
 
 - [ ] after finishing the scrapper add biome to the project(I will probabbly have to configure nvim for this thing **cries**)
+
+- [x] add log messages and progress bar to give the user real time feedback
 
 * ## not prioritary things:
 
@@ -40,3 +43,5 @@
  > I did this right away lol
 
 - [ ] add various modes on how the program will function, like various browsers, test mode, single browser for perfomance
+
+

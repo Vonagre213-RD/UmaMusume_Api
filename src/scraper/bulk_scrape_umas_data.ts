@@ -8,7 +8,7 @@ import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
 
 export default async function bulkScrapeUmasData(franchiseMedia: FranchiseMedia): Promise<{ franchise: FranchiseMedia, characters: Character[] }> {
 
-    const urls = await getCharacterUrls(franchiseMedia)
+    const urls = await getCharacterUrls([franchiseMedia])
     const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless })
    
     const page = await browser.newPage()
@@ -16,7 +16,7 @@ export default async function bulkScrapeUmasData(franchiseMedia: FranchiseMedia)
 
 
     const characters = []
-    for (const url of urls) {
+    for (const url of urls[0]!.urls) {
         const c = await scrapeUmaInformation(url!, page)
         characters.push(c)
     }

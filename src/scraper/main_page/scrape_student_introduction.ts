@@ -1,6 +1,6 @@
 import type { Page } from "playwright";
 import { REGEX, SELECTORS } from "../../variables/globals.js";
-import type { MediaAppearanceEntry, StudentIntroductionCaption } from "../../types/models/character.js";
+import type { StudentIntroductionCaption } from "../../types/models/character.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import printReportError from "../helpers/print_report_error.js";
 import { error, ok, parseError, type Result, isOk } from "../../types/result.js";

@@ -1,7 +1,4 @@
-import type { InfoboxImageEntry } from "../uma_main_page/infobox.js"
-import type { RelationshipEntry } from "../uma_main_page/relationship.js"
 import type { TriviaEntry } from "../uma_main_page/trivia.js"
-import type { BasicMediaData } from "../basic_media_data.js"
 import type { HorseIrlRelationship } from "../../../scraper/irl_page/scrape_horse_relationships.js"
 
 import type { RacehorseInfoboxImageEntry, IrlExternalTypes, IrlHorseProfileInformation, RacehorseInfobox } from "./racehorse_infobox.js"

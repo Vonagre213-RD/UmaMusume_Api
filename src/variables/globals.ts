@@ -1,6 +1,3 @@
-import { type Browser } from "playwright"
-import addCharacterTask from "../helpers/add_character_task.js"
-import optimized_bulk_scrape_umasData from "../scraper/optimized_bulk_umas_data.js"
 import type { FranchiseMedia } from "../types/misc_types.js"
 import type { Character } from "../types/models/character.js"
 
@@ -134,7 +131,7 @@ const PATHS = {
 const BROWSER_WORKERS = new Set()
 
 
-const FRANCHISES_URLS: { franchise: FranchiseMedia, urls: string[] }[] = []
+const FRANCHISES_URLS: { franchise: FranchiseMedia, urls: string[], original_length: number }[] = []
 const FRANCHISES_DATA: { franchise: FranchiseMedia, characters: Character[] }[] = []
 
 const CHARACTER_TASKS: Set<Promise<void>> = new Set()

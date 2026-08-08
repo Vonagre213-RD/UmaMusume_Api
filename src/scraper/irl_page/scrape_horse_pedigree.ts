@@ -4,7 +4,7 @@ import { type Result, ok, error, parseError } from "../../types/result.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import printReportError from "../helpers/print_report_error.js";
 import { SELECTORS, REGEX } from "../../variables/globals.js";
-import { findHorse, addHorseParent, createHorse } from "../helpers/horse_utils.js";
+import { addHorseParent, createHorse } from "../helpers/horse_utils.js";
 import type { ScrapedHorseData } from "../../types/models/irl_page/scraped_horse_data.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 

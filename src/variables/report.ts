@@ -1,5 +1,3 @@
-import { type Result } from "../types/result.js";
-
 export const errorsReport: ReportError[] = []
 
 export type ErrorLevel =

@@ -13,11 +13,14 @@
   "license": "ISC",
   "packageManager": "pnpm@10.29.3",
   "dependencies": {
+    "chalk": "^6.0.0",
+    "cli-progress": "^3.12.0",
     "playwright": "^1.61.1",
     "typescript": "^7.0.2",
     "wtfnode": "^0.10.1"
   },
   "devDependencies": {
+    "@types/cli-progress": "^3.11.6",
     "@types/node": "^26.1.1",
     "@types/wtfnode": "^0.10.0"
   }
