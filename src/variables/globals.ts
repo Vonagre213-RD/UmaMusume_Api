@@ -119,6 +119,8 @@ const SELECTORS = {
 }
 
 
+export const LOGS: any[] = []
+
 
 const PATHS = {
     data: "./data",
@@ -128,12 +130,10 @@ const PATHS = {
 }
 
 
-const BROWSER_WORKERS = new Set()
 
 
 const FRANCHISES_URLS: { franchise: FranchiseMedia, urls: string[], original_length: number }[] = []
 const FRANCHISES_DATA: { franchise: FranchiseMedia, characters: Character[] }[] = []
 
-const CHARACTER_TASKS: Set<Promise<void>> = new Set()
 
-export { BASE_URL, BROWSER_WORKERS, REGEX, SELECTORS, PATHS, FRANCHISES_URLS, FRANCHISES_DATA, CHARACTER_TASKS }
+export { BASE_URL, REGEX, SELECTORS, PATHS, FRANCHISES_URLS, FRANCHISES_DATA}

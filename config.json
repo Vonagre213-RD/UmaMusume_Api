@@ -1,7 +1,17 @@
 {
-    "bestQualityImages": false,
-    "imageQuality": "max",
-    "headless": true,
-    "defaultTimeoutTime": 10000,
-    "errorsPrintLevels": []
+    "config": {
+        "bestQualityImages": false,
+        "imageQuality": "max",
+        "headless": true,
+        "defaultTimeoutTime": 10000,
+        "errorsPrintLevels": [],
+        "maxFranchiseScrapperTasks": 5
+    },
+    "scrappingSection": {
+        "franchiseMedia": [
+            "Anime-exclusive",
+            "Cinderella_Gray",
+            "Star_Blossom"
+        ]
+    }
 }

@@ -1,4 +1,3 @@
-import type { FranchiseMedia } from "./types/misc_types.js"
 import * as fs from "fs/promises"
 import { errorsReport } from "./variables/report.js"
 import { initialize } from "./scraper/helpers/initialize.js"
@@ -6,17 +5,16 @@ import { FRANCHISES_URLS, PATHS } from "./variables/globals.js"
 import wtf from "wtfnode"
 import bulkScrapeMainFranchises from "./scrapper/Bulk_Scrape_Franchises.js"
 import getCharacterUrls from "./scraper/get_characters_urls.js"
+import { CONFIGURATION_DATA } from "./variables/configuration_data.js"
 
 async function main(): Promise<void> {
 
-    const test =false;
+    const test = false;
 
     await initialize()
+    const urls = await getCharacterUrls(CONFIGURATION_DATA.scrappingSection.franchiseMedia)
 
-    const franchises: FranchiseMedia[] = ["Umamusume","Supporting","Anime-exclusive", "Cinderella_Gray", "Star_Blossom"]
-
-      const urls = await getCharacterUrls(franchises)
-      FRANCHISES_URLS.push(...urls)
+    FRANCHISES_URLS.push(...urls)
 
     if (!test) {
 
@@ -26,7 +24,7 @@ async function main(): Promise<void> {
 
     }
     else {
-        const d = await getCharacterUrls(franchises)
+        const d = await getCharacterUrls(CONFIGURATION_DATA.scrappingSection.franchiseMedia)
         console.log(d)
     }
 

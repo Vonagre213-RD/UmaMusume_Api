@@ -31,7 +31,13 @@
 
 - [ ] after finishing the scrapper add biome to the project(I will probabbly have to configure nvim for this thing **cries**)
 
+- [X] add for the config what it will scrap
+
+- [ ] in case of the config .json is wrong have default settings and create the actual file with those settings
+
 - [x] add log messages and progress bar to give the user real time feedback
+
+- [X] create a proper task processor way via a class
 
 * ## not prioritary things:
 

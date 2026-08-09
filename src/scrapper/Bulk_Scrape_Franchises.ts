@@ -1,30 +1,50 @@
-import addCharacterTask, { processCharacterTasks } from "../helpers/add_character_task.js";
 import optimized_bulkScrapeUmasData from "../scraper/optimized_bulk_umas_data.js";
 import { FRANCHISES_DATA, FRANCHISES_URLS, PATHS } from "../variables/globals.js";
 import * as fs from "fs/promises"
 import chalk from "chalk";
 import cliProgres from "cli-progress"
 import { CentralizedMultiBar } from "../helpers/classes/centralized_multiBar.js";
+import { TaskProcessor } from "../helpers/classes/task_processor.js";
+import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
 
 
 const format = `Franchise: {franchise} | Current Url: {current} | Progress: ${chalk.magentaBright('{bar}')} | {percentage}% | {value}/{total} urls`
-export const mainFranchisesMultiBar = new CentralizedMultiBar(cliProgres.Presets.shades_classic, format) 
+export const mainFranchisesMultiBar = new CentralizedMultiBar(cliProgres.Presets.shades_classic, format)
 export const franchisesBars = []
+export const franchisesScrapperTasks = new TaskProcessor(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks)
 
 export default async function bulkScrapeMainFranchises() {
+
+
+    const onCompleteCallback = () => {
+
+        const franchiseWithMostUrls = FRANCHISES_URLS.reduce((max, current) => {
+            return max.urls.length > current.urls.length ? max : current
+        })
+
+        while (franchisesScrapperTasks.getActiveTasks() < franchisesScrapperTasks.maxTasks && franchiseWithMostUrls.urls.length > 0) {
+
+
+            franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(franchiseWithMostUrls.franchise, franchiseWithMostUrls.urls, franchiseWithMostUrls.original_length), onCompleteCallback)
+
+        }
+
+    }
 
 
 
     for (const franchise of FRANCHISES_URLS) {
 
-        mainFranchisesMultiBar.addBar(franchise.franchise, franchise.original_length, 0, {franchise: franchise.franchise})
+        mainFranchisesMultiBar.addBar(franchise.franchise, franchise.original_length, 0, { franchise: franchise.franchise })
 
-        addCharacterTask(optimized_bulkScrapeUmasData(franchise.franchise, franchise.urls, franchise.original_length))
+        franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(franchise.franchise, franchise.urls, franchise.original_length), onCompleteCallback)
 
     }
 
-    await processCharacterTasks()
+    await franchisesScrapperTasks.processTasks()
 
+    mainFranchisesMultiBar.clearBars()
+    mainFranchisesMultiBar.stopMultibar()
 
     for (const franchiseData of FRANCHISES_DATA) {
 

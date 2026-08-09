@@ -21,8 +21,9 @@ export interface CentralizedMultiBar {
     deleteBar(barName: string): void
     clearBars(): void
     getBarValue(barName: string): number | null
-    updateBarPayload(barName: string,  updateBar: any): void
+    updateBarPayload(barName: string, updateBar: any): void
     incrementBar(barName: string, value: number): void
+    stopMultibar(): void
 
 }
 
@@ -73,10 +74,14 @@ export class CentralizedMultiBar implements CentralizedMultiBar {
         }
     }
 
+    public stopMultibar() {
+        this.multiBar.stop()
+    }
+
     public addBar(barName: string, total: number, initialValue: number, payload: any): Bar {
 
 
-        const bar = this.multiBar.create(total, initialValue,payload)
+        const bar = this.multiBar.create(total, initialValue, payload)
         this.bars.add({ name: barName, bar })
 
         return bar

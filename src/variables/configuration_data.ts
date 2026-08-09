@@ -4,8 +4,16 @@ export const CONFIGURATION_DATA: Config = {
     config: {
         bestQualityImages: false,
         imageQuality: "max",
-        headless:false,
+        headless: false,
         defaultTimeoutTime: 5000,
-        errorsPrintLevels: "All"
+        errorsPrintLevels: "All",
+        maxFranchiseScrapperTasks: 5
+    },
+    scrappingSection: {
+        franchiseMedia: [
+            "Anime-exclusive",
+            "Cinderella_Gray",
+            "Star_Blossom"
+        ]
     }
 }
