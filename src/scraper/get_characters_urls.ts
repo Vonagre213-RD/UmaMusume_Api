@@ -1,6 +1,6 @@
 import { chromium } from "playwright";
 import type { FranchiseMedia } from "../types/misc_types.js";
-import { SELECTORS } from "../variables/globals.js";
+import { SELECTORS, BASE_URL } from "../variables/globals.js";
 import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
 import chalk from "chalk";
 
@@ -8,7 +8,7 @@ import chalk from "chalk";
 export default async function getCharacterUrls(franchises: FranchiseMedia[]): Promise<{ franchise: FranchiseMedia, urls: string[], original_length: number }[]> {
     const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless })
     const page = await browser.newPage()
-    await page.goto("https://umamusu.wiki/List_of_Characters")
+    await page.goto(`${BASE_URL}/List_of_Characters`)
 
 
     const franchise_urls: { franchise: FranchiseMedia, urls: string[], original_length: number }[] = []
@@ -36,12 +36,12 @@ export default async function getCharacterUrls(franchises: FranchiseMedia[]): Pr
         }
 
         franchise_urls.push({ franchise, urls: data as string[], original_length: data.length })
-        console.log(chalk.yellow(`[${franchise} =====Url's Scraped=====]`))
+        console.log(chalk.cyan(`[URLs] ${franchise} - ${data.length} URLs collected`))
     }
 
     await browser.close()
 
-    console.log(chalk.yellow.bold("[=====All franchises Url's scrapped=====]"))
+    console.log(chalk.green("[Done] All character URLs collected."))
 
     return franchise_urls
 }

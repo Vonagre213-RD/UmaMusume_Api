@@ -1,10 +1,10 @@
-import type { BasicMediaData } from "../basic_media_data.js"
+import type { BasicImageType } from "../party_dash/party_dash.js"
 
 export type RacehorseInfoboxImageEntry = {
     type: string,
     description: string | null,
-    imageUrl: string,
-    imagePath: string,
+    url: string,
+    path: string,
 }
 
 export type IrlExternalTypes = {
@@ -17,7 +17,7 @@ export type IrlExternalTypes = {
 }
 
 export interface IrlHorseProfileInformation {
-    silks?: BasicMediaData | null;
+    silks?: BasicImageType | null;
     birthday?: string,
     foaled?: string | null;
     died?: string | null;

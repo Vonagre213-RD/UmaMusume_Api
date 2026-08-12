@@ -5,9 +5,10 @@ import { addErrorToReport, addReportErrorToReport, ReportError } from "../../var
 import printReportError from "../helpers/print_report_error.js";
 import getImageUrlInBestQuality from "../helpers/get_img_url_in_best_quality.js";
 import { createRacehorseInfoboxPlaceholder } from "../helpers/create_racehorse_infobox_placeholder.js";
+import { getPageInfoboxTitle } from "../helpers/Infobox_helpers.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import type { IrlHorseProfileInformation, RacehorseInfobox, RacehorseInfoboxImageEntry } from "../../types/models/irl_page/irl_page.js";
-import type { BasicMediaData } from "../../types/models/basic_media_data.js";
+import type { BasicImageType } from "../../types/models/party_dash/party_dash.js";
 
 
 
@@ -44,7 +45,7 @@ export async function scrapeHorseInfobox(page: Page): Promise<Result<RacehorseIn
             await getExternalLinks(infoboxElement, infobox)
         }
 
-        infobox.title = await getCharacterTitle(page)
+        infobox.title = await getPageInfoboxTitle(page)
 
         infobox.umaName = (await page.locator("#firstHeading").innerText()).replaceAll('IRL:', '').replaceAll("__", '_')
 
@@ -127,7 +128,7 @@ async function getExternalLinks(infoboxElement: Locator, infobox: RacehorseInfob
 
 }
 
-async function getSilksData(page: Page): Promise<BasicMediaData | null> {
+async function getSilksData(page: Page): Promise<BasicImageType | null> {
 
 
     const has_silk_element = await page.locator(SELECTORS.infoboxSilk).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
@@ -222,8 +223,8 @@ async function scrapeCharacterInfoboxImages(page: Page): Promise<RacehorseInfobo
             {
                 type: type,
                 description,
-                imageUrl: `${BASE_URL}${imageUrl}`,
-                imagePath
+                url: `${BASE_URL}${imageUrl}`,
+                path: imagePath
             }
 
         )
@@ -232,18 +233,6 @@ async function scrapeCharacterInfoboxImages(page: Page): Promise<RacehorseInfobo
 
     return characterInfoboxImages
 
-}
-
-
-async function getCharacterTitle(page: Page): Promise<string | null> {
-
-    const title = page.locator(SELECTORS.characterTitleRow)
-
-    if (await title.isVisible() == false) {
-        return null
-    }
-
-    return (await title.innerText()).replaceAll('"', "")
 }
 
 

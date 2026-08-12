@@ -13,5 +13,6 @@ export type Config = {
     },
     scrappingSection: {
         franchiseMedia: FranchiseMedia[]
+        partyDash: boolean
     }
 }

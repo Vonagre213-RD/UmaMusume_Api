@@ -116,6 +116,57 @@ const SELECTORS = {
     infoboxImageDescription: ".infobox tr:has(.infobox-image) + tr > td",
     nameOriginParagraph: "div:has(h2#Name_Origin) + p",
     iconBox: "div[class*='icon-box']",
+
+    // Party Dash selectors
+    synopsisParagraph: '//div[h2[@id="Synopsis"]]/following-sibling::p[1]',
+    transcriptParagraph: '//div[h2[@id="Transcript"]]/following-sibling::p[1]',
+    storyEpisodesDivs: "//div[h2[@id='Story']]/following-sibling::div[h3][preceding::h2[@id='Story']]",
+    eventsInEveryChapterTable: "div:has(h2#Events_in_every_chapter) + table",
+    rewardsDiv: "div:has(h2#Rewards)",
+    tabberNav: "nav.tabber__tabs",
+    slapdashStoryParagraphs: "//div[h2[@id='Story']]/following-sibling::p[preceding::h2[@id='Story']]",
+    gameplayParagraph: "div:has(> h2#Gameplay) + p",
+    partyDashBiographyParagraphs: "//div[h2[@id='Biography']]/following::p[preceding::h2[1][@id='Biography']]",
+    skillsGamemodesDivs: '//div[h2[@id="Skills"]]/following-sibling::div[h3][preceding::h2[1][@id="Skills"]]',
+    prologueSynopsisParagraph: "div:has(h2#Synopsis) + p",
+    prologueCharactersDivs: '//div[h3[@id="Characters"]]/following-sibling::div[preceding::h3[1][@id="Characters"]]',
+    aboutParagraph: "div:has(h2#About) + p",
+    storiesList: "div:has(h2#Stories) + ul",
+    partyDashInfoFigure: "figure + p",
+
+    // Gamemode icon selectors
+    hurtlingHurdlesIcon: "h3#Hurtling_Hurdles",
+    blazingBasketsIcon: "h3#Blazing_Baskets",
+    dodgeballDemolitionIcon: "h3#Dodgeball_Demolition",
+    gourmetGauntletIcon: "h3#Gourmet_Gauntlet",
+    gourmetGauntletServers: "div:has(> h3#Servers)",
+    gourmetGauntletEaters: "div:has(> h3#Eaters)",
+    specialDishesTable: "//div[h2[@id='Special_Dishes']]/following-sibling::table[1]",
+
+    // IRL page section selectors
+    notesSection: "div:has(h2#Notes)",
+    honorsSection: "div:has(h2#Honors)",
+    backgroundSectionDiv: "div:has(h2#Background)",
+    racingCareerSectionDiv: "div:has(h2#Racing_career)",
+    raceRecordsSection: "div:has(h2#RaceRecords)",
+    breedingCareerSectionDiv: "div:has(h2#Breeding_career)",
+    retirementAndDeathSectionDiv: 'div:has(h2#Retirement_and_Death)',
+    retirementBreedingCareerSectionDiv: "div:has(h2#Retirement_&_Breeding_Career)",
+    nameOriginSection: "div:has(h2#Name_Origin)",
+    pedigreeSection: "div:has(h2#Pedigree)",
+
+    // Main page section selectors
+    biographySection: "div:has(h2#Biography)",
+    appearanceSection: "div:has(h2#Appearance)",
+    triviaSectionDiv: "div:has(h2#Trivia)",
+    eventAppearancesSection: "div:has(h2#Event_Appearances)",
+    externalLinksSection: "div:has(h2#External_Links)",
+    namesInOtherLanguagesSection: "div:has(h2#Names_in_Other_Languages)",
+    songDiscographySection: "div:has(h2#Song_Discography)",
+    relationshipsSectionDiv: "div:has(h2#Relationships)",
+    mediaAppearancesSectionDiv: "div:has(h2#Media_Appearances)",
+    studentIntroductionSectionDiv: "div:has(h2#Student_Introduction)",
+    categoriesSection: "div:has(#catlinks)",
 }
 
 
@@ -127,6 +178,7 @@ const PATHS = {
     reports: "./data/reports",
     errors: "./data/reports/errors.json",
     umasData: "./data/umasData",
+    partyDashData: "./data/party_dash"
 }
 
 

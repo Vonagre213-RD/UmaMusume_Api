@@ -7,6 +7,7 @@ import { addErrorToReport, addReportErrorToReport, ReportError } from "../../var
 import printReportError from "./print_report_error.js";
 import getImageUrlInBestQuality from "./get_img_url_in_best_quality.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
+import { createPageInfobox, getInfoboxTableInformation } from "./Infobox_helpers.js";
 
 export type ColumnWithHeaderAndSection = {
     section: string,
@@ -16,51 +17,49 @@ export type ColumnWithHeaderAndSection = {
 
 export async function scrapeCharacterInfobox(page: Page): Promise<Result<CharacterInfoBox, Error>> {
     try {
-
         const hasSection = await page.locator(SELECTORS.infoboxTableBody).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
 
         if (!hasSection) {
-            throw new ReportError('section not found', 'src/scraper/helpers/scrapeCharacterInfobox.ts', 'warning', page.url(), "section not found")
+            throw new ReportError('section not found', 'src/scraper/helpers/scrape_character_infobox.ts', 'warning', page.url(), "section not found")
         }
 
-
         const infoboxElement = page.locator(SELECTORS.infoboxTableBody)
-
         const trElements = infoboxElement.locator("tr")
 
         const characterInfoboxTable = await getInfoboxTableInformation(trElements)
 
-        const infobox = await createCharacterInfobox(characterInfoboxTable, page)
+        const infobox = await createPageInfobox(createCharacterInfoboxPlaceholder(), characterInfoboxTable, page, updateCharacterInfobox)
 
         const infoboxImages = await scrapeCharacterInfoboxImages(page)
         infobox.infoboxImages = infoboxImages
         return ok(infobox)
     }
     catch (err) {
-
         if (err instanceof ReportError) {
             printReportError(err)
             addReportErrorToReport(err)
             return error(err)
         }
         if (err instanceof Error) {
-            addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeCharacterInfobox.ts", page.url(), err)
+            addErrorToReport(err.message, "warning", "src/scraper/helpers/scrape_character_infobox.ts", page.url(), err)
             return error(err)
         }
 
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeCharacterInfobox.ts", page.url(), Error(String(err)))
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/helpers/scrape_character_infobox.ts", page.url(), Error(String(err)))
         return error(parseError(err))
     }
 }
 
-async function scrapeCharacterInfoboxImages(page: Page): Promise<InfoboxImageEntry[]> {
+
+
+export async function scrapeCharacterInfoboxImages(page: Page): Promise<InfoboxImageEntry[]> {
 
     const infobox = await page.locator(".infobox").first().locator(SELECTORS.tabberPanel).all()
     const characterInfoboxImages: InfoboxImageEntry[] = []
 
     for (const article of infobox) {
 
-        const name = (await article.locator("a").getAttribute("href"))?.match(REGEX.selectTextInsideParentheses)
+        let name = (await article.locator("a").getAttribute("href"))?.match(REGEX.selectTextInsideParentheses)
         let imageUrl = await article.locator("img").getAttribute("src")
 
         const anchorElementFileUrl = await article.locator('a').getAttribute('href')
@@ -75,50 +74,38 @@ async function scrapeCharacterInfoboxImages(page: Page): Promise<InfoboxImageEnt
 
         const umaName = (await page.locator("#firstHeading").innerText()).replaceAll(" ", "_")
 
-
         if (!name || !imageUrl || !name[1]) {
+
+            const fallbackName = (await article.locator("a").getAttribute("href"))?.replace('#tabber-', '').trim() ?? null
+
+
+            characterInfoboxImages.push(
+                {
+                    name: fallbackName!,
+                    url: `${BASE_URL}${imageUrl}`,
+                    path: `/resources/infoboxImages/${umaName}/${fallbackName}.jpg`
+                }
+            )
+
+
             continue;
         }
 
         characterInfoboxImages.push(
             {
                 name: name[1],
-                imageUrl: `${BASE_URL}${imageUrl}`,
-                imagePath: `/resources/infoboxImages/${umaName}/${name[1]}.jpg`
+                url: `${BASE_URL}${imageUrl}`,
+                path: `/resources/infoboxImages/${umaName}/${name[1]}.jpg`
             }
         )
 
     }
 
     return characterInfoboxImages
-
-}
-async function createCharacterInfobox(table: ColumnWithHeaderAndSection[], page: Page): Promise<CharacterInfoBox> {
-    const infobox = createCharacterInfoboxPlaceholder();
-    for (const row of table) {
-        updateCharacterInfobox(infobox, row);
-    }
-
-    const title = await getCharacterTitle(page)
-
-    if (title) {
-        infobox.title = title
-    }
-    return infobox
 }
 
-async function getCharacterTitle(page: Page): Promise<string | null> {
-
-
-    const title = page.locator(SELECTORS.characterTitleRow)
-
-    if (await title.isVisible() == false) {
-        return null
-    }
-    return (await title.innerText()).replaceAll('"', "")
-}
-
-function updateCharacterInfobox(infobox: CharacterInfoBox, row: ColumnWithHeaderAndSection): void {
+//CharacterExclusive
+export function updateCharacterInfobox(infobox: CharacterInfoBox, row: ColumnWithHeaderAndSection): void {
 
     if (row == null || infobox.profile === null) {
 
@@ -168,55 +155,3 @@ function updateCharacterInfobox(infobox: CharacterInfoBox, row: ColumnWithHeader
 
 
 
-export async function getInfoboxTableInformation(trElements: Locator): Promise<ColumnWithHeaderAndSection[]> {
-
-    return await trElements.evaluateAll(elements => {
-        return elements
-            .map((e) => getElementColumns(e as HTMLElement))
-            .filter((e) => e !== null);
-
-        function getElementColumns(element: HTMLElement): ColumnWithHeaderAndSection | null {
-            const columns = element.querySelectorAll("td");
-            const section = getElementSection(element).innerText.toLowerCase().trim();
-
-            if (
-                section === undefined ||
-                columns[0] === undefined ||
-                columns[1] === undefined
-            ) {
-                return null;
-            }
-
-            const firstColumn = columns[0].textContent
-                .toLowerCase()
-                .replaceAll(" ", "_")
-                .replaceAll(/[()]/g, "");
-
-            if (firstColumn == "soloSong") {
-
-                const songs = []
-                const anchors = columns[1].querySelectorAll("a")
-
-                for (const anchor of anchors) {
-                    songs.push(anchor.innerText)
-                }
-                return { section: section, header: firstColumn, columnData: songs.join(',`') }
-            }
-            return { section: section, header: firstColumn, columnData: columns[1].textContent! }
-        }
-
-        function getElementSection(element: HTMLElement): HTMLElement {
-            let prev = element;
-            while (prev) {
-
-                const th = prev.querySelector("th");
-
-                if (th) {
-                    break;
-                }
-                prev = prev.previousElementSibling as HTMLElement;
-            }
-            return prev;
-        }
-    })
-}

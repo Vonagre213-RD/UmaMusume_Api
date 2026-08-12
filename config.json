@@ -11,7 +11,9 @@
         "franchiseMedia": [
             "Anime-exclusive",
             "Cinderella_Gray",
-            "Star_Blossom"
-        ]
+            "Star_Blossom",
+            "Supporting"
+        ],
+        "partyDash": true
     }
 }

@@ -1,0 +1,87 @@
+import type { Page } from "playwright";
+import { BASE_URL } from "../../variables/globals.js";
+import type { BasicImageType, BasicMainEventEsqueleton, HowToPlaySection, Instruction } from "../../types/models/party_dash/party_dash.js";
+import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
+import { error, isOk, ok, type Result } from "../../types/result.js";
+import { getImage } from "./scrape_story.js";
+
+export async function scrapeGamemodeBasicEsqueleton(page: Page, url: string): Promise<BasicMainEventEsqueleton> {
+
+    await page.goto(`${BASE_URL}${url}`)
+
+
+    const howToPlaySection = await getHowToPlay(page)
+    const cameos = await getCameos(page)
+    const images = await getGallery(page)
+    const portrait = await getImage(page, page.locator("figure"))
+    const introduction = await page.locator('p').first().innerText()
+
+    const esqueleton: BasicMainEventEsqueleton = {
+        introduction: introduction!,
+        portrait: portrait!,
+        howToPlay: howToPlaySection,
+        icon: null,
+        description: ""
+    }
+
+    if (isOk(cameos)) {
+        esqueleton.cameos = cameos.value
+    }
+    if (isOk(images)) {
+        esqueleton.gallery = images.value
+    }
+    return esqueleton
+}
+
+
+async function getGallery(page: Page): Promise<Result<BasicImageType[], Error>> {
+
+    const hasGallery = await page.locator('div:has( > h3#Gallery)').isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
+
+    if (!hasGallery) {
+        return error(Error(""))
+    }
+
+    const galleryElements = await page.locator('div:has(> h3#Gallery) + ul > li').all()
+
+    const images = await Promise.all(galleryElements.map(element => getImage(page, element)))
+    return ok(images.filter(image => image !== null))
+
+
+}
+
+async function getCameos(page: Page): Promise<Result<string[], Error>> {
+
+    const hasCameos = await page.locator('div:has(> h2#Cameos)').isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
+
+    if (!hasCameos) {
+        return error(Error(""))
+    }
+
+    const cameos = await page.locator('div:has(> h2#Cameos) + ul > li').allInnerTexts()
+
+    return ok(cameos)
+
+}
+
+async function getHowToPlay(page: Page): Promise<HowToPlaySection> {
+
+    const title_elements = await page.locator('//div[h2[@id="How_to_Play"]]/following-sibling::div[h3][preceding::h2[1][@id="How_to_Play"]]').all()
+
+    const instructions: Instruction[] = await Promise.all(title_elements.map(async title_element => {
+
+        const title = await title_element.innerText()!
+        const description = await title_element.locator('+ p').innerText()!
+
+        return {
+            title,
+            description
+        }
+    }))
+
+
+    return {
+        description: await page.locator("div:has(h2#How_to_Play) + p").innerText(),
+        instructions,
+    }
+}

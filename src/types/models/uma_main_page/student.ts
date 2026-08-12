@@ -4,8 +4,8 @@ export type StudentIntroductionCaption = {
     videoTitle: string,
     videoUrl: string,
     videoPath: string,
-    imageUrl: string,
-    imagePath: string,
+    url: string,
+    path: string,
 
 
 }

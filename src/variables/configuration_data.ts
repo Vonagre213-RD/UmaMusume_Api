@@ -13,7 +13,11 @@ export const CONFIGURATION_DATA: Config = {
         franchiseMedia: [
             "Anime-exclusive",
             "Cinderella_Gray",
-            "Star_Blossom"
-        ]
+            "Star_Blossom",
+            "Umamusume",
+            "Supporting"
+        ],
+        partyDash: true
+
     }
 }

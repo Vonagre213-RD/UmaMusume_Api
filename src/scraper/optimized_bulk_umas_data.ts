@@ -8,6 +8,7 @@ import printReportError from "./helpers/print_report_error.js";
 import { franchisesScrapperTasks, mainFranchisesMultiBar } from "../scrapper/Bulk_Scrape_Franchises.js";
 import { Bar } from "cli-progress";
 import * as fs from "fs/promises"
+import chalk from "chalk";
 
 
 
@@ -17,7 +18,7 @@ export default async function optimized_bulkScrapeUmasData(franchise_media: Fran
     let bar;
     try {
 
-        if (franchisesScrapperTasks.getActiveTasks() > 6) {
+        if (franchisesScrapperTasks.getActiveTasks() > 5) {
 
             return
         }
@@ -76,13 +77,13 @@ export default async function optimized_bulkScrapeUmasData(franchise_media: Fran
 
         if (TOTAL_URLS > 0) {
 
-
             if (bar) {
+                bar.bar.stop()
             }
             return
         }
         if (bar) {
-            //    bar.stop()
+              bar.bar.stop()
         }
 
 

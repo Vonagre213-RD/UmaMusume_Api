@@ -1,0 +1,50 @@
+import type { BasicImageType } from "./shared_types.js"
+import type { EventsInEveryChapterEntry, RewardsEntry } from "./events.js"
+
+export type Story = {
+    storyImage: BasicImageType | null;
+    transcript: null | {
+        title: string
+        chapter: number,
+        transcript: TranscriptEntry[]
+    }[],
+    transcriptLines: {
+        characters: string[],
+        amountOfDialogues: number
+    }[] | null,
+    sypnosis: string,
+    episodes: Episode[],
+    chapters: Chapter[]
+    eventsInEveryChapter: EventsInEveryChapterEntry[]
+    rewards: RewardsEntry[]
+}
+
+export type PrologueStory = {
+    sypnosis: string
+    transcript: TranscriptEntry[]
+    characters: { characterName: string, profileImage: BasicImageType }[]
+    lines: {
+        characters: string[],
+        amountOfDialogues: number
+    }[],
+    categories: string[]
+}
+
+export type TranscriptEntry = {
+    prologueImage: BasicImageType | null;
+    dialogues: {
+        speaker: null | string;
+        dialogue: string;
+    }[];
+};
+
+export type Episode = {
+    episode: number,
+    name: string
+    text: string | null
+}
+
+export type Chapter = {
+    chapter: number,
+    characters: string[]
+}

@@ -8,13 +8,12 @@ import { TaskProcessor } from "../helpers/classes/task_processor.js";
 import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
 
 
-const format = `Franchise: {franchise} | Current Url: {current} | Progress: ${chalk.magentaBright('{bar}')} | {percentage}% | {value}/{total} urls`
-export const mainFranchisesMultiBar = new CentralizedMultiBar(cliProgres.Presets.shades_classic, format)
+const format = `Franchise: {franchise} | Current Url: {current} | Progress: ${chalk.cyan('{bar}')} | {percentage}% | {value}/{total} urls`
+export const mainFranchisesMultiBar = new CentralizedMultiBar(cliProgres.Presets.shades_grey, format)
 export const franchisesBars = []
 export const franchisesScrapperTasks = new TaskProcessor(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks)
 
 export default async function bulkScrapeMainFranchises() {
-
 
     const onCompleteCallback = () => {
 

@@ -1,22 +1,22 @@
 
-
 # Things I have to do 
-
-
 
 * create a text cleaner function so I can control it from the config, like decide when to replace the brackets or keep them without messing out with the constants, but that's for later, i'm tired,
 
 
 * ## sections for the scraper to add: 
 
- - [ ] Add Party dash
+ - [X] Add Party dash
 
- - [ ] Media data
 
  - [ ] skills (I'm surprised that they are with full info in the wiki! truly made my day brighter)
 
- - [ ] Music
+--this will be last since their structure changes at lot and neither are prioritary so meh
 
+ - [ ] Media data
+
+ - [ ] Music
+--
  - [ ] Support cards 
 
  - [ ] Trainees
@@ -26,6 +26,8 @@
 
 * ## other code things to add:
 
+- [X] better progress messages
+
 - [X] allow the user to select the level of quality in config
   > I forgot it was alredy there lol
 
@@ -33,11 +35,14 @@
 
 - [X] add for the config what it will scrap
 
-- [ ] in case of the config .json is wrong have default settings and create the actual file with those settings
+- [X] in case of the config .json is wrong have default settings and create the actual file with those settings
 
 - [x] add log messages and progress bar to give the user real time feedback
 
 - [X] create a proper task processor way via a class
+
+- [ ] make more reutilizable functions
+    > I'm on it
 
 * ## not prioritary things:
 
@@ -50,4 +55,5 @@
 
 - [ ] add various modes on how the program will function, like various browsers, test mode, single browser for perfomance
 
-
+- [ ] adapt old scrapper sections to use the new helpers and the generic infobox scrappera(although I gotta add a way for it to no explode when theres no row Header? the one in bold like mayor wins)
+    > it's also partially done

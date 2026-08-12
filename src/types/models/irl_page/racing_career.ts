@@ -1,7 +1,7 @@
 export type RacingCareerMedia = {
     caption: string,
-    imageUrl: string,
-    imagePath: string,
+    url: string,
+    path: string,
 
 }
 

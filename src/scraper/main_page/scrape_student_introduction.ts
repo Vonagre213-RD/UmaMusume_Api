@@ -3,9 +3,9 @@ import { REGEX, SELECTORS } from "../../variables/globals.js";
 import type { StudentIntroductionCaption } from "../../types/models/character.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import printReportError from "../helpers/print_report_error.js";
-import { error, ok, parseError, type Result, isOk } from "../../types/result.js";
-import getImageUrlInBestQuality from "../helpers/get_img_url_in_best_quality.js";
+import { error, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
+import { getImage } from "../helpers/get_image.js";
 
 
 export default async function scrapeStudentIntroduction(page: Page): Promise<Result<StudentIntroductionCaption[], Error>> {
@@ -40,22 +40,11 @@ export default async function scrapeStudentIntroduction(page: Page): Promise<Res
 
             const figcaptionText = await figure.locator("figcaption").innerText()
             const region = figcaptionText.match(REGEX.selectTextInsideParentheses)![0].replaceAll(REGEX.selectParentheses, "") ?? ""
-            let imageUrl = await figure.locator("img").getAttribute("src") ?? ""
-
-            const anchorElementFileUrl = await figure.locator('a').first().getAttribute('href')
-
-            if (anchorElementFileUrl) {
-                const result = await getImageUrlInBestQuality(page, anchorElementFileUrl, CONFIGURATION_DATA.config.imageQuality)
-
-                if (isOk(result) && result.value !== null) {
-                    imageUrl = result.value as string
-                }
-            }
-
             const imagePath = `/resources/images/studentIntroduction/${umaName}/introduction_portrait_${region}.jpg`.replaceAll(" ", "_")
+            const imageData = await getImage(page, figure, `introduction_portrait_${region}`, imagePath)
+            const url = imageData?.url ?? ""
 
-
-            entries.push({ videoUrl, videoTitle, videoPath, region: String(region), imagePath, imageUrl })
+            entries.push({ videoUrl, videoTitle, videoPath, region: String(region), path: imageData?.path ?? imagePath, url })
 
         }
 

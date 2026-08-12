@@ -1,0 +1,824 @@
+[
+  {
+    "success": false,
+    "error": {
+      "log": [],
+      "name": "Error"
+    }
+  },
+  {
+    "success": false,
+    "error": {
+      "log": [],
+      "name": "Error"
+    }
+  },
+  {
+    "success": true,
+    "value": {
+      "sypnosis": "The members of Team Freesia assemble together to discuss their overall strategy for tackling the Slapdash Grand Prix, but it becomes quickly apparent that not everyone is on the same page. Will the team be able to come together as one in order to claim victory?",
+      "transcript": null,
+      "episodes": [
+        {
+          "episode": 1,
+          "name": "Fretful Freesias",
+          "text": null
+        },
+        {
+          "episode": 2,
+          "name": "Foggy Roads",
+          "text": null
+        },
+        {
+          "episode": 3,
+          "name": "A Major Mejiro Maneuver",
+          "text": null
+        },
+        {
+          "episode": 4,
+          "name": "The Empress Looms Tall",
+          "text": null
+        },
+        {
+          "episode": 5,
+          "name": "Tailwinds",
+          "text": null
+        },
+        {
+          "episode": 6,
+          "name": "Even Heaven has a Triple Points Day",
+          "text": null
+        },
+        {
+          "episode": 7,
+          "name": "One for All, All for One",
+          "text": null
+        }
+      ],
+      "chapters": [
+        {
+          "chapter": 1,
+          "characters": [
+            "Silence Suzuka",
+            "Air Groove",
+            "Mejiro Bright",
+            "Matikanefukukitaru and Mejiro Dober."
+          ]
+        },
+        {
+          "chapter": 2,
+          "characters": [
+            "Silence Suzuka",
+            "Air Groove",
+            "Mejiro Bright",
+            "Matikanefukukitaru",
+            "Mejiro Dober",
+            "Special Week",
+            "Seiun Sky",
+            "Satono Diamond and Kitazan Black."
+          ]
+        },
+        {
+          "chapter": 3,
+          "characters": [
+            "Silence Suzuka",
+            "Air Groove",
+            "Mejiro Bright",
+            "Matikanefukukitaru",
+            "Mejiro Dober and Mejiro McQueen."
+          ]
+        },
+        {
+          "chapter": 4,
+          "characters": [
+            "Silence Suzuka",
+            "Air Groove",
+            "Mejiro Bright",
+            "Matikanefukukitaru and Mejiro Dober."
+          ]
+        },
+        {
+          "chapter": 5,
+          "characters": [
+            "Silence Suzuka",
+            "Air Groove",
+            "Mejiro Bright",
+            "Matikanefukukitaru",
+            "Mejiro Dober",
+            "King Halo",
+            "Special Week",
+            "Seiun Sky",
+            "El Condor Pasa and Grass Wonder."
+          ]
+        },
+        {
+          "chapter": 6,
+          "characters": [
+            "Silence Suzuka",
+            "Air Groove",
+            "Mejiro Bright",
+            "Matikanefukukitaru and Mejiro Dober."
+          ]
+        },
+        {
+          "chapter": 7,
+          "characters": [
+            "Silence Suzuka",
+            "Air Groove",
+            "Mejiro Bright",
+            "Matikanefukukitaru",
+            "Mejiro Dober",
+            "Team Cosmos",
+            "Team Lily and Team Rose."
+          ]
+        }
+      ],
+      "eventsInEveryChapter": [
+        {
+          "chapter": "Chapter 1",
+          "event": "Dodgeball Demolition",
+          "characterOfThePlayer": "Anyone in Team Freesia",
+          "characterOfTheNPC": "Anyone in Team Freesia (except for the character that the player chooses)",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 2",
+          "event": "Gourmet Gauntlet",
+          "characterOfThePlayer": "Server Silence Suzuka, Eater Anyone in Team Freesia except for Suzuka",
+          "characterOfTheNPC": "Server Seiun Sky, Eater Special Week / Server Kitasan Black, Eater Satono Diamond",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 3",
+          "event": "Dodgeball Demolition",
+          "characterOfThePlayer": "Mejiro Dober",
+          "characterOfTheNPC": "Air Groove, Mejiro McQueen and Matikanefukukitaru",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 4",
+          "event": "Blazing Baskets",
+          "characterOfThePlayer": "Mejiro Dober, Mejiro Bright or Matikanefukukitaru",
+          "characterOfTheNPC": "Air Groove",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 5",
+          "event": "Hurtling Hurdles",
+          "characterOfThePlayer": "Silence Suzuka",
+          "characterOfTheNPC": "King Halo, Grass Wonder or Seiun Sky",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 6",
+          "event": "Dodgeball Demolition",
+          "characterOfThePlayer": "Anyone in Team Freesia",
+          "characterOfTheNPC": "One member of all of the other teams",
+          "difficulty": "Normal"
+        },
+        {
+          "chapter": "Chapter 7",
+          "event": "Slapdash Grand Prix",
+          "characterOfThePlayer": "Anyone in Team Freesia (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
+          "characterOfTheNPC": "One member of all of the other teams",
+          "difficulty": "Normal"
+        }
+      ],
+      "rewards": [
+        {
+          "chapter": "Chapter 1",
+          "event": "Dodgeball Demolition",
+          "characterOfThePlayer": "Anyone in Team Freesia",
+          "characterOfTheNPC": "Anyone in Team Freesia (except for the character that the player chooses)",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 2",
+          "event": "Gourmet Gauntlet",
+          "characterOfThePlayer": "Server Silence Suzuka, Eater Anyone in Team Freesia except for Suzuka",
+          "characterOfTheNPC": "Server Seiun Sky, Eater Special Week / Server Kitasan Black, Eater Satono Diamond",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 3",
+          "event": "Dodgeball Demolition",
+          "characterOfThePlayer": "Mejiro Dober",
+          "characterOfTheNPC": "Air Groove, Mejiro McQueen and Matikanefukukitaru",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 4",
+          "event": "Blazing Baskets",
+          "characterOfThePlayer": "Mejiro Dober, Mejiro Bright or Matikanefukukitaru",
+          "characterOfTheNPC": "Air Groove",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 5",
+          "event": "Hurtling Hurdles",
+          "characterOfThePlayer": "Silence Suzuka",
+          "characterOfTheNPC": "King Halo, Grass Wonder or Seiun Sky",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 6",
+          "event": "Dodgeball Demolition",
+          "characterOfThePlayer": "Anyone in Team Freesia",
+          "characterOfTheNPC": "One member of all of the other teams",
+          "difficulty": "Normal"
+        },
+        {
+          "chapter": "Chapter 7",
+          "event": "Slapdash Grand Prix",
+          "characterOfThePlayer": "Anyone in Team Freesia (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
+          "characterOfTheNPC": "One member of all of the other teams",
+          "difficulty": "Normal"
+        },
+        {
+          "chapter": "Chapter 1",
+          "event": "X160 Fans /X320 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 2",
+          "event": "X240 Fans /X450 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 3",
+          "event": "X270 Fans /X530 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 4",
+          "event": "X240 Fans /X450 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 5",
+          "event": "X190 Fans /X370 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 6",
+          "event": "X250 Fans /X470 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 7",
+          "event": "X2.150 Fans /X4.180 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+          "characterOfTheNPC": "X4.000 Fans /X14.000 Tracen Points/Unlock Satono Diamond"
+        }
+      ],
+      "storyImage": null,
+      "transcriptLines": null
+    }
+  },
+  {
+    "success": true,
+    "value": {
+      "sypnosis": "As foretold in the prophecies of yore, the four Great Generals have come together under the banner of the Golshi Realm to... form an athletic team? In a valiant display of leadership, Symboli Rudolf faces the first of their challenges: a Hurtling Hurdles scrimmage.",
+      "transcript": null,
+      "episodes": [
+        {
+          "episode": 1,
+          "name": "The Gathering of the Four Generals",
+          "text": null
+        },
+        {
+          "episode": 2,
+          "name": "There's No \"I\" in Basketball",
+          "text": null
+        },
+        {
+          "episode": 3,
+          "name": "Always Looking Out for You",
+          "text": null
+        },
+        {
+          "episode": 4,
+          "name": "Duel Demolition",
+          "text": null
+        },
+        {
+          "episode": 5,
+          "name": "Show 'Em Those Guts!",
+          "text": null
+        },
+        {
+          "episode": 6,
+          "name": "A Team in Top Form",
+          "text": null
+        },
+        {
+          "episode": 7,
+          "name": "A Slapdash Jaunt",
+          "text": null
+        }
+      ],
+      "chapters": [
+        {
+          "chapter": 1,
+          "characters": [
+            "Symboli Rudolf",
+            "Tokai Teio",
+            "Tsurumaru Tsuyoshi",
+            "Mejiro McQueen and Gold Ship."
+          ]
+        },
+        {
+          "chapter": 2,
+          "characters": [
+            "Symboli Rudolf",
+            "Tokai Teio",
+            "Tsurumaru Tsuyoshi",
+            "Mejiro McQueen",
+            "Gold Ship",
+            "King Halo and Seiun Sky."
+          ]
+        },
+        {
+          "chapter": 3,
+          "characters": [
+            "Symboli Rudolf",
+            "Tokai Teio",
+            "Tsurumaru Tsuyoshi",
+            "Mejiro McQueen and Gold Ship."
+          ]
+        },
+        {
+          "chapter": 4,
+          "characters": [
+            "Symboli Rudolf",
+            "Tokai Teio",
+            "Tsurumaru Tsuyoshi",
+            "Mejiro McQueen and Gold Ship."
+          ]
+        },
+        {
+          "chapter": 5,
+          "characters": [
+            "Symboli Rudolf",
+            "Tokai Teio",
+            "Tsurumaru Tsuyoshi",
+            "Mejiro McQueen and Gold Ship."
+          ]
+        },
+        {
+          "chapter": 6,
+          "characters": [
+            "Symboli Rudolf",
+            "Tokai Teio",
+            "Tsurumaru Tsuyoshi",
+            "Mejiro McQueen and Gold Ship."
+          ]
+        },
+        {
+          "chapter": 7,
+          "characters": [
+            "Symboli Rudolf",
+            "Tokai Teio",
+            "Tsurumaru Tsuyoshi",
+            "Mejiro McQueen and Gold Ship."
+          ]
+        }
+      ],
+      "eventsInEveryChapter": [
+        {
+          "chapter": "Chapter 1",
+          "event": "Hurtling Hurdles",
+          "characterOfThePlayer": "Symboli Rudolf",
+          "characterOfTheNPC": "Anyone in Team Freesia",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 2",
+          "event": "Blazing Baskets",
+          "characterOfThePlayer": "Tokai Teio or Tsurumaru Tsuyoshi",
+          "characterOfTheNPC": "King Halo or Seiun Sky",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 3",
+          "event": "Hurtling Hurdles",
+          "characterOfThePlayer": "Mejiro McQueen or Gold Ship",
+          "characterOfTheNPC": "Anyone in Team Cosmos and anyone in Team Lily",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 4",
+          "event": "Dodgeball Demolition",
+          "characterOfThePlayer": "Tokai Teio or Tsurumaru Tsuyoshi",
+          "characterOfTheNPC": "Symboli Rudolf",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 5",
+          "event": "Gourmet Gauntlet",
+          "characterOfThePlayer": "Server Tokai Teio or Mejiro McQueen, Eater Tsurumaru Tsuyoshi",
+          "characterOfTheNPC": "Anyone in Team Freesia and anyone in Team Lily",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 6",
+          "event": "Hurtling Hurdles",
+          "characterOfThePlayer": "Anyone in Team Rose except for Tsurumaru Tsuyoshi",
+          "characterOfTheNPC": "One member of all of the other teams",
+          "difficulty": "Normal"
+        },
+        {
+          "chapter": "Chapter 7",
+          "event": "Slapdash Grand Prix",
+          "characterOfThePlayer": "Anyone in Team Rose (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
+          "characterOfTheNPC": "One member of all of the other teams",
+          "difficulty": "Normal"
+        }
+      ],
+      "rewards": [
+        {
+          "chapter": "Chapter 1",
+          "event": "Hurtling Hurdles",
+          "characterOfThePlayer": "Symboli Rudolf",
+          "characterOfTheNPC": "Anyone in Team Freesia",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 2",
+          "event": "Blazing Baskets",
+          "characterOfThePlayer": "Tokai Teio or Tsurumaru Tsuyoshi",
+          "characterOfTheNPC": "King Halo or Seiun Sky",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 3",
+          "event": "Hurtling Hurdles",
+          "characterOfThePlayer": "Mejiro McQueen or Gold Ship",
+          "characterOfTheNPC": "Anyone in Team Cosmos and anyone in Team Lily",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 4",
+          "event": "Dodgeball Demolition",
+          "characterOfThePlayer": "Tokai Teio or Tsurumaru Tsuyoshi",
+          "characterOfTheNPC": "Symboli Rudolf",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 5",
+          "event": "Gourmet Gauntlet",
+          "characterOfThePlayer": "Server Tokai Teio or Mejiro McQueen, Eater Tsurumaru Tsuyoshi",
+          "characterOfTheNPC": "Anyone in Team Freesia and anyone in Team Lily",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 6",
+          "event": "Hurtling Hurdles",
+          "characterOfThePlayer": "Anyone in Team Rose except for Tsurumaru Tsuyoshi",
+          "characterOfTheNPC": "One member of all of the other teams",
+          "difficulty": "Normal"
+        },
+        {
+          "chapter": "Chapter 7",
+          "event": "Slapdash Grand Prix",
+          "characterOfThePlayer": "Anyone in Team Rose (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
+          "characterOfTheNPC": "One member of all of the other teams",
+          "difficulty": "Normal"
+        },
+        {
+          "chapter": "Chapter 1",
+          "event": "X160 Fans /X320 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 2",
+          "event": "X240 Fans /X450 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 3",
+          "event": "X270 Fans /X530 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 4",
+          "event": "X240 Fans /X450 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 5",
+          "event": "X190 Fans /X370 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 6",
+          "event": "X250 Fans /X470 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 7",
+          "event": "X2.150 Fans /X4.180 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+          "characterOfTheNPC": "X4.000 Fans /X14.000 Tracen Points/Unlock Mr. C.B."
+        }
+      ],
+      "storyImage": {
+        "url": "/w/thumb.php?f=A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending.png&width=400",
+        "name": "/w/thumb.php?f=A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending&width=400",
+        "path": "resources/party_dash/stories/w/thumb.php?f=A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending.png&width=400"
+      },
+      "transcriptLines": null
+    }
+  },
+  {
+    "success": true,
+    "value": {
+      "sypnosis": "Five members have been chosen to represent Team Lily in the Slapdash Grand Prix. They may have vastly different motives, but they all share the same goal—victory! To win, they'll need to train, and first up is Blazing Baskets.",
+      "transcript": null,
+      "episodes": [
+        {
+          "episode": 1,
+          "name": "(Un)balance in All Things",
+          "text": null
+        },
+        {
+          "episode": 2,
+          "name": "It's Not Cool to Go Alone",
+          "text": null
+        },
+        {
+          "episode": 3,
+          "name": "Magical Girl Meets Mascot ☆",
+          "text": null
+        },
+        {
+          "episode": 4,
+          "name": "Still a Secret",
+          "text": null
+        },
+        {
+          "episode": 5,
+          "name": "One, Two, Three - Team",
+          "text": null
+        },
+        {
+          "episode": 6,
+          "name": "Those We Wish to Fight",
+          "text": null
+        },
+        {
+          "episode": 7,
+          "name": "Blooming Dreams, Blossoming Lilies",
+          "text": null
+        }
+      ],
+      "chapters": [
+        {
+          "chapter": 1,
+          "characters": [
+            "Aston Machan",
+            "Sweep Tosho",
+            "Daiwa Scarlet",
+            "Vodka",
+            "and Still in Love."
+          ]
+        },
+        {
+          "chapter": 2,
+          "characters": [
+            "Aston Machan",
+            "Sweep Tosho",
+            "Daiwa Scarlet",
+            "Vodka",
+            "Still in Love",
+            "Symboli Rudolf",
+            "Mejiro Dober",
+            "Special Week",
+            "Tokai Teio",
+            "Air Groove",
+            "and Grass Wonder."
+          ]
+        },
+        {
+          "chapter": 3,
+          "characters": [
+            "Aston Machan",
+            "Sweep Tosho",
+            "Daiwa Scarlet",
+            "Vodka",
+            "Still in Love",
+            "Gold Ship",
+            "Matikanefukukitaru",
+            "and El Condor Pasa."
+          ]
+        },
+        {
+          "chapter": 4,
+          "characters": [
+            "Aston Machan",
+            "Sweep Tosho",
+            "Daiwa Scarlet",
+            "Vodka",
+            "Still in Love",
+            "and Kitasan Black."
+          ]
+        },
+        {
+          "chapter": 5,
+          "characters": [
+            "Aston Machan",
+            "Sweep Tosho",
+            "Still in Love",
+            "Vodka",
+            "and Daiwa Scarlet."
+          ]
+        },
+        {
+          "chapter": 6,
+          "characters": [
+            "Aston Machan",
+            "Sweep Tosho",
+            "Still in Love",
+            "Vodka",
+            "Daiwa Scarlet",
+            "Mejiro McQueen",
+            "Tokai Teio",
+            "Grass Wonder",
+            "Special Week",
+            "Mejiro Bright",
+            "and Mejiro Dober."
+          ]
+        },
+        {
+          "chapter": 7,
+          "characters": [
+            "Aston Machan",
+            "Sweep Tosho",
+            "Still in Love",
+            "Vodka",
+            "Daiwa Scarlet",
+            "and Kitasan Black."
+          ]
+        }
+      ],
+      "eventsInEveryChapter": [
+        {
+          "chapter": "Chapter 1",
+          "event": "Blazing Baskets",
+          "characterOfThePlayer": "Anyone in Team Lily",
+          "characterOfTheNPC": "Two other members of Team Lily",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 2",
+          "event": "Gourmet Gauntlet",
+          "characterOfThePlayer": "Daiwa Scarlet and Vodka",
+          "characterOfTheNPC": "Eater: Symboli Rudolf, Mejiro Dober and Special Week Server: Tokai Teio, Air Groove and Grass Wonder",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 3",
+          "event": "Blazing Baskets",
+          "characterOfThePlayer": "Sweep Tosho or Aston Machan",
+          "characterOfTheNPC": "Matikanefukukitaru, Gold Ship and El Condor Pasa",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 4",
+          "event": "Hurtling Hurdles",
+          "characterOfThePlayer": "Still in Love",
+          "characterOfTheNPC": "Sweep Tosho, Aston Machan and Kitasan Black",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 5",
+          "event": "Dodgeball Demolition",
+          "characterOfThePlayer": "Aston Machan, Still in Love, or Sweep Tosho",
+          "characterOfTheNPC": "Daiwa Scarlet and Vodka",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 6",
+          "event": "Blazing Baskets",
+          "characterOfThePlayer": "Anyone in Team Lily",
+          "characterOfTheNPC": "Three other members of Team Lily",
+          "difficulty": "Normal"
+        },
+        {
+          "chapter": "Chapter 7",
+          "event": "Slapdash Grand Prix",
+          "characterOfThePlayer": "Anyone in Team Lily (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
+          "characterOfTheNPC": "One member of all of the other teams",
+          "difficulty": "Normal"
+        }
+      ],
+      "rewards": [
+        {
+          "chapter": "Chapter 1",
+          "event": "Blazing Baskets",
+          "characterOfThePlayer": "Anyone in Team Lily",
+          "characterOfTheNPC": "Two other members of Team Lily",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 2",
+          "event": "Gourmet Gauntlet",
+          "characterOfThePlayer": "Daiwa Scarlet and Vodka",
+          "characterOfTheNPC": "Eater: Symboli Rudolf, Mejiro Dober and Special Week Server: Tokai Teio, Air Groove and Grass Wonder",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 3",
+          "event": "Blazing Baskets",
+          "characterOfThePlayer": "Sweep Tosho or Aston Machan",
+          "characterOfTheNPC": "Matikanefukukitaru, Gold Ship and El Condor Pasa",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 4",
+          "event": "Hurtling Hurdles",
+          "characterOfThePlayer": "Still in Love",
+          "characterOfTheNPC": "Sweep Tosho, Aston Machan and Kitasan Black",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 5",
+          "event": "Dodgeball Demolition",
+          "characterOfThePlayer": "Aston Machan, Still in Love, or Sweep Tosho",
+          "characterOfTheNPC": "Daiwa Scarlet and Vodka",
+          "difficulty": "Maiden"
+        },
+        {
+          "chapter": "Chapter 6",
+          "event": "Blazing Baskets",
+          "characterOfThePlayer": "Anyone in Team Lily",
+          "characterOfTheNPC": "Three other members of Team Lily",
+          "difficulty": "Normal"
+        },
+        {
+          "chapter": "Chapter 7",
+          "event": "Slapdash Grand Prix",
+          "characterOfThePlayer": "Anyone in Team Lily (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
+          "characterOfTheNPC": "One member of all of the other teams",
+          "difficulty": "Normal"
+        },
+        {
+          "chapter": "Chapter 1",
+          "event": "X160 Fans /X320 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 2",
+          "event": "X240 Fans /X450 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 3",
+          "event": "X270 Fans /X530 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 4",
+          "event": "X240 Fans /X450 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 5",
+          "event": "X190 Fans /X370 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 6",
+          "event": "X250 Fans /X470 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
+          "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
+        },
+        {
+          "chapter": "Chapter 7",
+          "event": "X2.150 Fans /X4.180 Tracen Points",
+          "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+          "characterOfTheNPC": "X4.000 Fans /X14.000 Tracen Points/Unlock Kitasan Black"
+        }
+      ],
+      "storyImage": null,
+      "transcriptLines": null
+    }
+  }
+]

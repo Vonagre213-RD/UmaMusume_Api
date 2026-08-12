@@ -4,8 +4,9 @@ import { type Result, ok, error, parseError, isOk } from "../../types/result.js"
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import printReportError from "../helpers/print_report_error.js";
 import { SELECTORS, REGEX } from "../../variables/globals.js";
-import getImageUrlInBestQuality from "../helpers/get_img_url_in_best_quality.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
+import { getImage } from "../helpers/get_image.js";
+
 
 
 export default async function scrapeHorseRacingCareer(page: Page): Promise<Result<RacingCareer, Error>> {
@@ -49,9 +50,9 @@ async function scrapeRacingCareerMedia(page: Page): Promise<Result<RacingCareerM
 
     try {
 
-        const hasMedia = page.locator(SELECTORS.racing_careerMedia).first().isVisible({timeout: 3000})
+        const hasMedia = page.locator(SELECTORS.racing_careerMedia).first().isVisible({ timeout: 3000 })
 
-        if(!hasMedia){
+        if (!hasMedia) {
             return error(Error("has no media in racing career"))
         }
 
@@ -59,25 +60,14 @@ async function scrapeRacingCareerMedia(page: Page): Promise<Result<RacingCareerM
 
         const images = await Promise.all(racing_careerQuoteElements.map(async figure => {
 
-            let imageUrl = await figure.locator('img').getAttribute('src') ?? ""
-
-            const anchorElementFileUrl = await figure.locator('a').getAttribute('href')
-
-            if (anchorElementFileUrl) {
-                const result = await getImageUrlInBestQuality(page, anchorElementFileUrl, CONFIGURATION_DATA.config.imageQuality)
-
-                if (isOk(result) && result.value !== null) {
-                    imageUrl = result.value as string
-                }
-            }
             const imageCaption = await figure.locator('figcaption').textContent()
-
             const imagePath = `/resources/irl_page_images/${imageCaption!.replaceAll(' ', '_')}.jpg`
+            const imageData = await getImage(page, figure, imageCaption!, imagePath)
 
             return {
                 caption: imageCaption as string,
-                imageUrl,
-                imagePath
+                url: imageData?.url ?? "",
+                path: imageData?.path ?? imagePath
             }
         }))
 
@@ -103,9 +93,9 @@ async function scrapeRacingCareerQuotes(page: Page): Promise<Result<RacingCareer
 
     try {
 
-        const hasQuotes = await page.locator(SELECTORS.racing_careerQuotes_block).first().isVisible({timeout: 5000})
+        const hasQuotes = await page.locator(SELECTORS.racing_careerQuotes_block).first().isVisible({ timeout: 5000 })
 
-        if(!hasQuotes){
+        if (!hasQuotes) {
 
             return error(Error("doesn't has quotes"))
         }

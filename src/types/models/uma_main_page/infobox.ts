@@ -1,8 +1,8 @@
 export type InfoboxImageEntry = {
 
     name: string,
-    imageUrl: string,
-    imagePath: string,
+    url: string,
+    path: string,
 }
 
 export interface CharacterInfoBox {
