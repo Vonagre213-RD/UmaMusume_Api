@@ -1,15 +1,18 @@
 import chalk from "chalk";
 import type { Page } from "playwright";
-import { error, ok, parseError } from "../../types/result.js";
+import type { Gamemodes } from "../../types/models/party_dash/gamemodes.js";
+import { error, isOk, ok, parseError, type Result } from "../../types/result.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import printReportError from "../helpers/print_report_error.js";
 import { scrapeSlapdashGrandPrix } from "./scrape_slapdash_grand_prix.js";
 
-export async function scrapePartyDashGamemodes(page: Page) {
+export async function scrapePartyDashGamemodes(page: Page): Promise<Result<Gamemodes>> {
 	try {
 		console.log(chalk.cyan("[Gamemode] Slapdash Grand Prix"));
 		const slapDashGrandPrix = await scrapeSlapdashGrandPrix(page);
-		return ok(slapDashGrandPrix);
+
+		const gamemodes = { slapDashGrandPrix: isOk(slapDashGrandPrix) ? slapDashGrandPrix.value : null };
+		return ok(gamemodes);
 	} catch (err) {
 		if (err instanceof ReportError) {
 			printReportError(err);

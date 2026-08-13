@@ -1,6 +1,7 @@
 import * as fs from "node:fs/promises";
 import chalk from "chalk";
 import { chromium, type Page } from "playwright";
+import { isOk } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { PATHS, SELECTORS } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
@@ -30,6 +31,7 @@ export default async function scrapePartyDashInformation() {
 
 		console.log(chalk.cyan("[Party Dash] Scraping gamemodes..."));
 		const gamemodes = await scrapePartyDashGamemodes(page);
+
 		console.log(chalk.green("[Done] Gamemodes scraped."));
 
 		await browser.close();
@@ -37,10 +39,18 @@ export default async function scrapePartyDashInformation() {
 
 		const teams = await scrapePartyDashTeams();
 
-		await fs.writeFile(`${PATHS.partyDashData}/mainPage.json`, JSON.stringify(mainPage, null, 2));
 		await fs.writeFile(`${PATHS.partyDashData}/stories.json`, JSON.stringify(stories, null, 2));
-		await fs.writeFile(`${PATHS.partyDashData}/gamemodes.json`, JSON.stringify(gamemodes, null, 2));
-		await fs.writeFile(`${PATHS.partyDashData}/teams.json`, JSON.stringify(teams, null, 2));
+
+		if (isOk(mainPage)) {
+			await fs.writeFile(`${PATHS.partyDashData}/mainPage.json`, JSON.stringify(mainPage.value, null, 2));
+		}
+		if (isOk(gamemodes)) {
+			await fs.writeFile(`${PATHS.partyDashData}/gamemodes.json`, JSON.stringify(gamemodes.value, null, 2));
+		}
+
+		if (isOk(teams)) {
+			await fs.writeFile(`${PATHS.partyDashData}/teams.json`, JSON.stringify(teams.value, null, 2));
+		}
 
 		console.log(chalk.green("[Done] Party Dash data saved."));
 	} catch (err) {
@@ -68,14 +78,19 @@ async function getStories(page: Page) {
 		if (url!.includes("Prologue")) {
 			console.log(chalk.cyan(`[Story] Prologue`));
 			const prologue = await scrapePrologueStory(page, url as string);
-			stories.push(prologue);
+
+			if (isOk(prologue)) {
+				stories.push(prologue);
+			}
 			continue;
 		}
 
 		console.log(chalk.cyan(`[Story] ${url}`));
 		const story = await scrapeStory(page, url as string);
 
-		stories.push(story);
+		if (isOk(story)) {
+			stories.push(story.value);
+		}
 	}
 
 	return stories;

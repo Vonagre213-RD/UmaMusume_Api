@@ -10,7 +10,7 @@ import printReportError from "../helpers/print_report_error.js";
 
 export default async function scrapeHorsePedigree(page: Page): Promise<Result<Horse, Error>> {
 	try {
-		const hasSection = await page.locator("div:has(h2#Pedigree)").locator(`${SELECTORS.sectionHasContent}[@id='Pedigree']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		const hasSection = await page.locator("div:has(h2#Pedigree)").locator(`//div[h2[@id='Pedigree']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
 			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorsePedigree.ts", "warning", page.url(), "section not found");

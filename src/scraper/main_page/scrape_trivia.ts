@@ -9,7 +9,7 @@ import printReportError from "../helpers/print_report_error.js";
 
 export async function scrapeTrivia(page: Page): Promise<Result<TriviaEntry[], Error>> {
 	try {
-		const hasSection = await page.locator("div:has(h2#Trivia)").locator(`${SELECTORS.sectionHasContent}[@id='Trivia']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		const hasSection = await page.locator("div:has(h2#Trivia)").locator(`//div[h2[@id='Trivia']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
 			throw new ReportError("section not found", "src/scraper/main_page/scrapeTrivia.ts", "warning", page.url(), "section not found");

@@ -7,7 +7,7 @@ import printReportError from "../helpers/print_report_error.js";
 
 export default async function scrapeCategories(page: Page): Promise<Result<string[], Error>> {
 	try {
-		const hasSection = await page.locator(SELECTORS.categoriesItems).locator(`${SELECTORS.sectionHasContent}[@id='catlinks']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		const hasSection = await page.locator(SELECTORS.categoriesItems).locator(`//div[h2[@id='catlinks']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
 			throw new ReportError("section not found", "src/scraper/main_page/scrapeCategories.ts", "warning", page.url(), "section not found");

@@ -1,574 +1,83 @@
 {
-  "success": true,
-  "value": {
-    "success": true,
-    "value": {
-      "introduction": "The Slapdash Grand Prix is one of the gamemodes in the Umamusume: Pretty Derby - Party Dash game. This mode is a gauntlet of all 4 Main Events, Hurtling Hurdles, Blazing Baskets, Dodgeball Demolition, and Gourmet Gauntlet",
-      "story": [
-        "The Slapdash Grand Prix was created by Yayoi Akikawa as a part of the Spring Fan Fest, her and Tazuna Hayakawa planned four events for it: Hurtling Hurdles, Blazing Baskets, Dodgeball Demolition, and Gourmet Gauntlet. These events are played in the game for four teams: Team Cosmos, Team Freesia, Team Rose, and Team Lily.\n",
-        "It is said in chapter 7 of Team Cosmos's story that the prize for winning the event is one year worth of carrots from Akikawa's personal garden.\n",
-        "In Slapdash Grand Prix, you are free to chose any team you want, or create a custom team with various Umamusume. In story mode, your team will automatically set to the team that you are using during story. You will be participating in all 4 events in succession in order:\n",
-        "Blazing Baskets and Dodgeball Demolition can be shuffled at the start of the Grand Prix. Gourmet Gauntlet and Hurtling Hurdles are set in proper order every gameplay. At the end of each event, Points are tallied to team's total depending on team's final placing on each event. The team with the most points overall wins.\n",
-        "At the end of the Grand Prix, there will be also individual awards that grants additional points to the team's total depending on individual performances. These awards are announced by Misato Akasaka.\n"
+  "slapDashGrandPrix": {
+    "introduction": "The Slapdash Grand Prix is one of the gamemodes in the Umamusume: Pretty Derby - Party Dash game. This mode is a gauntlet of all 4 Main Events, Hurtling Hurdles, Blazing Baskets, Dodgeball Demolition, and Gourmet Gauntlet",
+    "story": [
+      "The Slapdash Grand Prix was created by Yayoi Akikawa as a part of the Spring Fan Fest, her and Tazuna Hayakawa planned four events for it: Hurtling Hurdles, Blazing Baskets, Dodgeball Demolition, and Gourmet Gauntlet. These events are played in the game for four teams: Team Cosmos, Team Freesia, Team Rose, and Team Lily.",
+      "It is said in chapter 7 of Team Cosmos's story that the prize for winning the event is one year worth of carrots from Akikawa's personal garden.",
+      "In Slapdash Grand Prix, you are free to chose any team you want, or create a custom team with various Umamusume. In story mode, your team will automatically set to the team that you are using during story. You will be participating in all 4 events in succession in order:",
+      "Blazing Baskets and Dodgeball Demolition can be shuffled at the start of the Grand Prix. Gourmet Gauntlet and Hurtling Hurdles are set in proper order every gameplay. At the end of each event, Points are tallied to team's total depending on team's final placing on each event. The team with the most points overall wins.",
+      "At the end of the Grand Prix, there will be also individual awards that grants additional points to the team's total depending on individual performances. These awards are announced by Misato Akasaka."
+    ],
+    "portrait": {
+      "url": "https://umamusu.wiki/w/thumb.php?f=Slapdash_Grand_Prix_Logo.png&width=400",
+      "name": "Slapdash_Grand_Prix_Logo.png",
+      "path": "resources/party_dash/stories/Slapdash_Grand_Prix_Logo.png"
+    },
+    "gameplay": {
+      "description": "In Slapdash Grand Prix, you are free to chose any team you want, or create a custom team with various Umamusume. In story mode, your team will automatically set to the team that you are using during story. You will be participating in all 4 events in succession in order:",
+      "succesionOrder": [
+        "Blazing Baskets\nDodgeball Demolition\nGourmet Gauntlet\nHurtling Hurdles"
       ],
-      "portrait": {
-        "url": "/w/thumb.php?f=Slapdash_Grand_Prix_Logo.png&width=400",
-        "name": "/w/thumb.php?f=Slapdash_Grand_Prix_Logo&width=400",
-        "path": "resources/party_dash/stories/w/thumb.php?f=Slapdash_Grand_Prix_Logo.png&width=400"
-      },
-      "gameplay": {
-        "description": "In Slapdash Grand Prix, you are free to chose any team you want, or create a custom team with various Umamusume. In story mode, your team will automatically set to the team that you are using during story. You will be participating in all 4 events in succession in order:",
-        "succesionOrder": [
-          "Blazing Baskets\nDodgeball Demolition\nGourmet Gauntlet\nHurtling Hurdles"
-        ],
-        "shufflingModes": "Blazing Baskets and Dodgeball Demolition can be shuffled at the start of the Grand Prix. Gourmet Gauntlet and Hurtling Hurdles are set in proper order every gameplay. At the end of each event, Points are tallied to team's total depending on team's final placing on each event. The team with the most points overall wins.",
-        "scoringSystem": [
-          {
-            "award": "Excellent Effort",
-            "pointsGained": "20"
-          },
-          {
-            "award": "Sick Skills",
-            "pointsGained": "20"
-          },
-          {
-            "award": "Spam Shooter",
-            "pointsGained": "60"
-          },
-          {
-            "award": "Knockout",
-            "pointsGained": "60"
-          },
-          {
-            "award": "Food Fighter",
-            "pointsGained": "60"
-          },
-          {
-            "award": "Most Valuable Player",
-            "pointsGained": "100"
-          }
-        ],
-        "endingRewards": "Individual Awards\nAward\tPoints gained\nExcellent Effort\t20\nSick Skills\t20\nSpam Shooter\t60\nKnockout\t60\nFood Fighter\t60\nMost Valuable Player\t100",
-        "individualAwards": []
-      },
-      "mainEvents": {
-        "hurtlingHurdles": {
-          "introduction": "Hurtling Hurdles is a Slapdash Grand Prix event in Party Dash where the objective is to acquire as many points as possible by running on a track full of obstacles.",
-          "portrait": {
-            "url": "/w/thumb.php?f=Hurtling_Hurdles_Eyecatch.jpg&width=400",
-            "name": "/w/thumb.php?f=Hurtling_Hurdles_Eyecatch.jpg&width=400",
-            "path": "resources/party_dash/stories/w/thumb.php?f=Hurtling_Hurdles_Eyecatch.jpg&width=400"
-          },
-          "howToPlay": {
-            "description": "In Hurtling Hurdles, aim to gather the most points over the 5 sections of track. Players move forward automatically, and can move up or down a set number of horizontal lanes along the way. The player with the most points at the end of the race wins.",
-            "instructions": [
-              {
-                "title": "Dashing",
-                "description": "Players can dash, draining a set amount of stamina, which will move them forward a set distance as well as breaking some obstacles in the way and slowing down players in their path."
-              },
-              {
-                "title": "Fever Mode",
-                "description": "Players can also enter Fever mode, which will slowly drain stamina and allow them to gain some speed while becoming immune to obstacles. Perfectly timing Fever mode at the start of certain obstacles will grant a speed boost. Activating Fever mode right as an opponent dashes through you will trigger a Counter Dash, staggering them as you boost forward."
-              },
-              {
-                "title": "Slipstreams",
-                "description": "Running directly behind another player will grant you a continuous small boost of speed, making it easier to pass them."
-              },
-              {
-                "title": "Points",
-                "description": "Points are earned in two ways: by reaching checkpoints at the end of each section, and by collecting Cleat Coins. At the end of each section, players are awarded 100, 80, 60, and 40 points respective to their finish order. Silver Cleat Coins are worth 1 point, Gold Cleat Coins are worth 5 points, and Rainbow Cleat Coins are worth 10 points."
-              }
-            ]
-          },
-          "icon": {
-            "url": "/w/thumb.php?f=HH_Icon.png&width=48",
-            "name": "/w/thumb.php?f=HH_Icon&width=48",
-            "path": "resources/party_dash/stories/w/thumb.php?f=HH_Icon.png&width=48"
-          },
-          "description": "An event where you have to run and be the first to cross the goal, avoiding obstacles not only on the school's field, but also on the city.",
-          "cameos": [
-            "Biwa Hayahide",
-            "Winning Ticket",
-            "Narita Taishin",
-            "Smart Falcon",
-            "Narita Brian",
-            "Ines Fujin",
-            "Haru Urara",
-            "Hishi Amazon",
-            "Fuji Kiseki",
-            "Agnes Digital",
-            "Oguri Cap",
-            "Special Week",
-            "Matikanefukukitaru",
-            "Tokai Teio",
-            "Twin Turbo",
-            "Sasami Ashinzawa",
-            "Yayoi Akikawa",
-            "Tazuna Hayakawa",
-            "Aoi Kiryuin",
-            "Tamamo Cross",
-            "Maruzensky",
-            "Inari One",
-            "Nakayama Festa"
-          ],
-          "items": [
-            {
-              "icon": {
-                "url": "/w/images/b/b3/HH_Staminade.png",
-                "name": "/w/images/b/b3/HH_Staminade",
-                "path": "resources/party_dash/stories/w/images/b/b3/HH_Staminade.png"
-              },
-              "itemName": "Staminade",
-              "effect": "Temporarily grants unlimited stamina. While active, the stamina bar turns rainbow."
-            },
-            {
-              "icon": {
-                "url": "/w/images/9/98/HH_Speedy_Shoes.png",
-                "name": "/w/images/9/98/HH_Speedy_Shoes",
-                "path": "resources/party_dash/stories/w/images/9/98/HH_Speedy_Shoes.png"
-              },
-              "itemName": "Speedy Shoes",
-              "effect": "Temporarily increases movement speed."
-            },
-            {
-              "icon": {
-                "url": "/w/images/8/8e/HH_Cleat_Coin.png",
-                "name": "/w/images/8/8e/HH_Cleat_Coin",
-                "path": "resources/party_dash/stories/w/images/8/8e/HH_Cleat_Coin.png"
-              },
-              "itemName": "Cleat Coin",
-              "effect": "Gain points when using."
-            },
-            {
-              "icon": {
-                "url": "/w/images/a/a0/HH_Banana_Peel.png",
-                "name": "/w/images/a/a0/HH_Banana_Peel",
-                "path": "resources/party_dash/stories/w/images/a/a0/HH_Banana_Peel.png"
-              },
-              "itemName": "Banana Peel",
-              "effect": "Throw either forward or backward. Anyone who steps on it will be temporarily stunned."
-            },
-            {
-              "icon": {
-                "url": "/w/images/9/97/HH_Goofy_Balloon.png",
-                "name": "/w/images/9/97/HH_Goofy_Balloon",
-                "path": "resources/party_dash/stories/w/images/9/97/HH_Goofy_Balloon.png"
-              },
-              "itemName": "Goofy Balloon",
-              "effect": "Throw either forward or backward. Anyone who steps on it will be suspended in midair temporarily."
-            },
-            {
-              "icon": {
-                "url": "/w/images/f/fb/HH_Penguin_Suit.png",
-                "name": "/w/images/f/fb/HH_Penguin_Suit",
-                "path": "resources/party_dash/stories/w/images/f/fb/HH_Penguin_Suit.png"
-              },
-              "itemName": "Penguin Suit",
-              "effect": "Throw either forward or backward. Anyone who steps on it will accidentally try it on, being shortly delayed."
-            },
-            {
-              "icon": {
-                "url": "/w/images/5/5c/HH_Sticky_Slime.png",
-                "name": "/w/images/5/5c/HH_Sticky_Slime",
-                "path": "resources/party_dash/stories/w/images/5/5c/HH_Sticky_Slime.png"
-              },
-              "itemName": "Sticky Slime",
-              "effect": "Throw either forward or backward. Anyone who steps on it will be slowed."
-            },
-            {
-              "icon": {
-                "url": "/w/images/8/8a/HH_Dream_Disc.png",
-                "name": "/w/images/8/8a/HH_Dream_Disc",
-                "path": "resources/party_dash/stories/w/images/8/8a/HH_Dream_Disc.png"
-              },
-              "itemName": "Dream Disc",
-              "effect": "Grants temporary immunity to dashes, skills, and obstacles. Will be given more often to players falling behind."
-            },
-            {
-              "icon": {
-                "url": "/w/images/e/e0/HH_Starlight_Mic.png",
-                "name": "/w/images/e/e0/HH_Starlight_Mic",
-                "path": "resources/party_dash/stories/w/images/e/e0/HH_Starlight_Mic.png"
-              },
-              "itemName": "Starlight Mic",
-              "effect": "Gives a ton of Cleat Coins when using."
-            }
-          ],
-          "hurtlingHurdlesStats": [
-            {
-              "stat": "Speed",
-              "effect": "Increases running speed."
-            },
-            {
-              "stat": "Stamina",
-              "effect": "Reduces stamina usage."
-            },
-            {
-              "stat": "Power",
-              "effect": "Increases acceleration."
-            },
-            {
-              "stat": "Guts",
-              "effect": "Reduces the effect of poor mood on stats."
-            },
-            {
-              "stat": "Wit",
-              "effect": "Makes your skill charge faster."
-            }
-          ]
+      "shufflingModes": "Blazing Baskets and Dodgeball Demolition can be shuffled at the start of the Grand Prix. Gourmet Gauntlet and Hurtling Hurdles are set in proper order every gameplay. At the end of each event, Points are tallied to team's total depending on team's final placing on each event. The team with the most points overall wins.",
+      "scoringSystem": [
+        {
+          "award": "Excellent Effort",
+          "pointsGained": "20"
         },
-        "blazingBaskets": {
-          "introduction": "Blazing Baskets is a Slapdash Grand Prix event in Party Dash where the objective is to score as many points by shooting a basketball into one or more hoops.",
-          "portrait": {
-            "url": "/w/thumb.php?f=Blazing_Baskets_Eyecatch.jpg&width=400",
-            "name": "/w/thumb.php?f=Blazing_Baskets_Eyecatch.jpg&width=400",
-            "path": "resources/party_dash/stories/w/thumb.php?f=Blazing_Baskets_Eyecatch.jpg&width=400"
-          },
-          "howToPlay": {
-            "description": "In Blazing Baskets, try to score the most number of points by successfully making shots into the hoops. While in possession of the ball, players will move slower. Multiple hoops will appear as the event goes on, as well as many field effects. After any successful shot, the hoops switch to the opposite side of the court. Any player reaching the point goal (normally 300 points) will end the game immediately with them as the winner. Otherwise, the player with the most points at the end of the time limit wins.",
-            "instructions": [
-              {
-                "title": "Shooting",
-                "description": "Holding the shoot button will show a meter that slowly fills. Releasing the shoot button when the meter is full will increase the chance the ball will go in. The further from the hoop, the harder it is to make a shot. Quickly tapping the shoot button once will feint, allowing you to trick players without releasing the ball. Shooting while running toward the basket will perform a dunk if close enough, always scoring a shot unless blocked. During a dunk, you can choose to press the shoot button again to perform a layup, which can get past attempted blocks."
-              },
-              {
-                "title": "Dashing",
-                "description": "Dashing uses stamina to move quickly forward. While in possession of the ball, dashing instead performs a spin, dodging any attempted steals. Otherwise, dashing through the player in possession of the ball will attempt to steal the ball. If you successfully steal, you will recover stamina, and if the other player times a spin correctly, you will be staggered."
-              },
-              {
-                "title": "Jumping",
-                "description": "Jumping into air while in possession of the ball can be used to avoid players stealing the ball by dashing. However, colliding with a player in mid air risks them stealing the ball from you. Jumping can also be used to block shots, reducing the chance the ball goes in, or even stealing the ball if perfectly timed."
-              },
-              {
-                "title": "Scoring",
-                "description": "Earn a base of 20 points per shot scored. Successfully making a shot from behind the 3 point line will score an extra 10 points, for 30 in total. Players can score more points by timing shots to land in multiple hoops, if they are available."
-              }
-            ]
-          },
-          "icon": {
-            "url": "/w/thumb.php?f=BB_Icon.png&width=48",
-            "name": "/w/thumb.php?f=BB_Icon&width=48",
-            "path": "resources/party_dash/stories/w/thumb.php?f=BB_Icon.png&width=48"
-          },
-          "description": "A four-person basketball game where you use court gimmicks and items to get the ball into the goal.",
-          "fieldEffects": [
-            {
-              "name": "Conveyor Belts",
-              "effect": "Move players around and make it harder to navigate the court."
-            },
-            {
-              "name": "Gale Warning",
-              "effect": "High winds will slow down players and the ball moving against it, while speeding up those going in the opposite direction."
-            },
-            {
-              "name": "UFO",
-              "effect": "An alien in a UFO will appear and randomly beam down, pulling up anyone standing under it into the air for a short time."
-            },
-            {
-              "name": "Vaulting Boxes",
-              "effect": "Rows of tall boxes will be wheeled over the court. They can be jumped on to get some high ground."
-            }
-          ],
-          "BallTypes": [
-            {
-              "texture": {
-                "url": "/w/images/8/82/BB_Normal_Ball.png",
-                "name": "/w/images/8/82/BB_Normal_Ball",
-                "path": "resources/party_dash/stories/w/images/8/82/BB_Normal_Ball.png"
-              },
-              "typeOfBall": "Normal Ball",
-              "effect": "No effect."
-            },
-            {
-              "texture": {
-                "url": "/w/images/e/e4/BB_Special_Ball.png",
-                "name": "/w/images/e/e4/BB_Special_Ball",
-                "path": "resources/party_dash/stories/w/images/e/e4/BB_Special_Ball.png"
-              },
-              "typeOfBall": "Special Ball",
-              "effect": "Keeping possession of the ball for a certain amount of time until it flashes gold will grant you a guaranteed shot. The time is lowered for players who are behind in points."
-            },
-            {
-              "texture": {
-                "url": "/w/images/1/13/BB_Bonus_Ball.png",
-                "name": "/w/images/1/13/BB_Bonus_Ball",
-                "path": "resources/party_dash/stories/w/images/1/13/BB_Bonus_Ball.png"
-              },
-              "typeOfBall": "Bonus Ball",
-              "effect": "Grants double points when scoring, after bonuses. Usually appear after a certain amount of time."
-            }
-          ],
-          "stats": [
-            {
-              "stat": "Speed",
-              "effect": "Increases movement speed."
-            },
-            {
-              "stat": "Stamina",
-              "effect": "Reduces stamina consumption."
-            },
-            {
-              "stat": "Power",
-              "effect": "Increases distance covered by dashes."
-            },
-            {
-              "stat": "Guts",
-              "effect": "No effect."
-            },
-            {
-              "stat": "Wit",
-              "effect": "Makes your skill charge faster."
-            }
-          ]
+        {
+          "award": "Sick Skills",
+          "pointsGained": "20"
         },
-        "dodgeballDemolition": {
-          "introduction": "Dodgeball Demolition is a Slapdash Grand Prix event in Party Dash where the objective is to be the last one standing in three rounds of dodgeball.",
-          "portrait": {
-            "url": "/w/thumb.php?f=Dodgeball_Demolition_Eyecatch.jpg&width=400",
-            "name": "/w/thumb.php?f=Dodgeball_Demolition_Eyecatch.jpg&width=400",
-            "path": "resources/party_dash/stories/w/thumb.php?f=Dodgeball_Demolition_Eyecatch.jpg&width=400"
-          },
-          "howToPlay": {
-            "description": "In Dodgeball Demolition, try to eliminate opponents by throwing dodgeballs, while avoiding any balls thrown at you. Two balls can be in the arena at the same time. Being hit will drain your HP and give you a few seconds of invulnerability. Running out of HP will knock you out of the current round. Points are awarded based off elimination order, or HP remaining in the case of time running out in a round. The highest score after 3 rounds wins.",
-            "instructions": [
-              {
-                "title": "Throwing",
-                "description": "When holding a ball, hold down the throw button to charge a shot. A blue crosshair will appear to mark your current target. Using movement controls while charging will allow you to switch targets. Releasing the throw button will then throw the ball at your target. The longer a shot is charged, the faster it will go and the more damage it will do. Charging until a gold flash appears will allow you to throw a Special shot. Special shots vary by character, and whether you are in the air or on the ground."
-              },
-              {
-                "title": "Catching",
-                "description": "Pressing the throw button at the right moment before a ball would hit you will let you catch a ball. Timing this perfectly will charge your Ultimate gauge."
-              },
-              {
-                "title": "Ultimates",
-                "description": "Holding your skill button will charge your Ultimate shot. While charging, you are vulnerable to incoming throws, as you cannot move or catch. When your Ultimate is fully charged, pressing the button while holding a ball will release your Ultimate shot, which varies by character. All Ultimate shots are uncatchable and can hit multiple players at the same time."
-              },
-              {
-                "title": "Scoring",
-                "description": "Points are awarded when a player is eliminated or at the end of a round. The first player eliminated gets 40 points, then 60, 80, and 100 points respectively for all players after that. Points are awarded at the same rate for all currently alive players if time expires, with the player at the highest HP getting the most points."
-              }
-            ]
-          },
-          "icon": {
-            "url": "/w/thumb.php?f=DD_Icon.png&width=48",
-            "name": "/w/thumb.php?f=DD_Icon&width=48",
-            "path": "resources/party_dash/stories/w/thumb.php?f=DD_Icon.png&width=48"
-          },
-          "description": "A battle royale-like game where you dodge the ball until you're the last one standing.",
-          "BallTypes": [
-            {
-              "texture": {
-                "url": "/w/images/a/ad/DD_Heavy_Ball.png",
-                "name": "/w/images/a/ad/DD_Heavy_Ball",
-                "path": "resources/party_dash/stories/w/images/a/ad/DD_Heavy_Ball.png"
-              },
-              "ballType": "Heavy Ball",
-              "effect": "Slows you down while holding it, and is thrown slower. Does more damage than a standard ball."
-            },
-            {
-              "texture": {
-                "url": "/w/images/f/f5/DD_Light_Ball.png",
-                "name": "/w/images/f/f5/DD_Light_Ball",
-                "path": "resources/party_dash/stories/w/images/f/f5/DD_Light_Ball.png"
-              },
-              "ballType": "Light Ball",
-              "effect": "Is thrown faster than a standard ball, but does less damage."
-            },
-            {
-              "texture": {
-                "url": "/w/images/e/e1/DD_Super_Ball.png",
-                "name": "/w/images/e/e1/DD_Super_Ball",
-                "path": "resources/party_dash/stories/w/images/e/e1/DD_Super_Ball.png"
-              },
-              "ballType": "Super Ball",
-              "effect": "Allows you to throw Special shots without charging them."
-            },
-            {
-              "texture": {
-                "url": "/w/images/4/46/DD_Giant_Ball.png",
-                "name": "/w/images/4/46/DD_Giant_Ball",
-                "path": "resources/party_dash/stories/w/images/4/46/DD_Giant_Ball.png"
-              },
-              "ballType": "Giant Ball",
-              "effect": "Damages in a larger area."
-            },
-            {
-              "texture": {
-                "url": "/w/images/4/4a/DD_Pickpocket_Ball.png",
-                "name": "/w/images/4/4a/DD_Pickpocket_Ball",
-                "path": "resources/party_dash/stories/w/images/4/4a/DD_Pickpocket_Ball.png"
-              },
-              "ballType": "Pickpocket Ball",
-              "effect": "Being hit with this ball will steal a small number of points and drop them on the ground as Cleat Coins for anyone to pick up."
-            }
-          ],
-          "stats": [
-            {
-              "stat": "Speed",
-              "effect": "Increases movement speed."
-            },
-            {
-              "stat": "Stamina",
-              "effect": "Allows you to hold a charged special for longer."
-            },
-            {
-              "stat": "Power",
-              "effect": "Increases throw damage."
-            },
-            {
-              "stat": "Guts",
-              "effect": "Reduces the effect of poor mood on stats, and increases HP."
-            },
-            {
-              "stat": "Wit",
-              "effect": "Makes your Ultimate gauge charge faster."
-            }
-          ]
+        {
+          "award": "Spam Shooter",
+          "pointsGained": "60"
         },
-        "gourmetGauntlet": {
-          "introduction": "Gourmet Gauntlet is a Slapdash Grand Prix event in Party Dash where the objective is to serve your Eater as much food as possible in order to rack up the most dishes at the end.",
-          "portrait": {
-            "url": "/w/thumb.php?f=Gourmet_Gauntlet_Eyecatch.jpg&width=400",
-            "name": "/w/thumb.php?f=Gourmet_Gauntlet_Eyecatch.jpg&width=400",
-            "path": "resources/party_dash/stories/w/thumb.php?f=Gourmet_Gauntlet_Eyecatch.jpg&width=400"
-          },
-          "howToPlay": {
-            "description": "In Gourmet Gauntlet, you pick two characters to play. The first will be the Server, and the second will be the Eater. Players control the Server, and run around the field to gather dishes to bring back to their table to feed the Eater. The team with the most dishes eaten at the end of the time limit wins.",
-            "instructions": [
-              {
-                "title": "Dashing",
-                "description": "Dashing will move your Server quickly forward at the cost of stamina."
-              },
-              {
-                "title": "Plates",
-                "description": "Press the pick up button to pick up the nearest plate on the ground. Servers can carry up to two dishes at a time. You can drop the last dish you picked up by pressing the drop button. To serve a dish, go to the area by the table your Eater is at and press the pick up button. Only 5 plates can be on the table at any time."
-              },
-              {
-                "title": "Combos",
-                "description": "Each dish on the ground will have a certain color of plate. Serving a dish with the same color as the last dish you served will rack up a Combo, increasing the speed the Eater can eat at. Serving a dish with a different color will break the combo, slowing down the Eater. If you manage to have all 4 colors (red, yellow, green, and blue) of dish on the table at the same time, your Eater will gain speed back. Special rainbow dishes will act as wild cards, allowing you to transition to another color of plate without breaking your combo."
-              },
-              {
-                "title": "Skills",
-                "description": "Eaters will charge their skill by eating food, and Servers will charge their skill slowly over time. Skills differ by character, and are different when acting as an Eater or a Server."
-              }
-            ]
-          },
-          "icon": {
-            "url": "/w/thumb.php?f=GG_Icon.png&width=48",
-            "name": "/w/thumb.php?f=GG_Icon&width=48",
-            "path": "resources/party_dash/stories/w/thumb.php?f=GG_Icon.png&width=48"
-          },
-          "description": "An eating contest where you need to compete to see who eats the more, using combos and skills.",
-          "gallery": [
-            {
-              "url": "/w/thumb.php?f=Gourmet_Gauntlet_Eyecatch.jpg&width=120",
-              "name": "/w/thumb.php?f=Gourmet_Gauntlet_Eyecatch.jpg&width=120",
-              "path": "resources/party_dash/stories/w/thumb.php?f=Gourmet_Gauntlet_Eyecatch.jpg&width=120"
-            },
-            {
-              "url": "/w/thumb.php?f=Gourmet_Gauntlet_Introduction.png&width=120",
-              "name": "/w/thumb.php?f=Gourmet_Gauntlet_Introduction&width=120",
-              "path": "resources/party_dash/stories/w/thumb.php?f=Gourmet_Gauntlet_Introduction.png&width=120"
-            },
-            {
-              "url": "/w/thumb.php?f=Gourmet_Gauntlet_Start.png&width=120",
-              "name": "/w/thumb.php?f=Gourmet_Gauntlet_Start&width=120",
-              "path": "resources/party_dash/stories/w/thumb.php?f=Gourmet_Gauntlet_Start.png&width=120"
-            },
-            {
-              "url": "/w/thumb.php?f=Gourmet_Gauntlet_Game.png&width=120",
-              "name": "/w/thumb.php?f=Gourmet_Gauntlet_Game&width=120",
-              "path": "resources/party_dash/stories/w/thumb.php?f=Gourmet_Gauntlet_Game.png&width=120"
-            },
-            {
-              "url": "/w/thumb.php?f=Gourmet_Gauntlet_Win.png&width=120",
-              "name": "/w/thumb.php?f=Gourmet_Gauntlet_Win&width=120",
-              "path": "resources/party_dash/stories/w/thumb.php?f=Gourmet_Gauntlet_Win.png&width=120"
-            }
-          ],
-          "specialDishes": [
-            {
-              "icon": {
-                "url": "/w/images/a/a6/GG_Pleasing_Parfait.png",
-                "name": "/w/images/a/a6/GG_Pleasing_Parfait",
-                "path": "resources/party_dash/stories/w/images/a/a6/GG_Pleasing_Parfait.png"
-              },
-              "name": "Pleasing Parfait",
-              "effect": "No additional effects. Is the most common."
-            },
-            {
-              "icon": {
-                "url": "/w/images/a/ad/GG_Mountain_of_Carrots.png",
-                "name": "/w/images/a/ad/GG_Mountain_of_Carrots",
-                "path": "resources/party_dash/stories/w/images/a/ad/GG_Mountain_of_Carrots.png"
-              },
-              "name": "Mountain of Carrots",
-              "effect": "Is scored as 5 plates when eaten."
-            },
-            {
-              "icon": {
-                "url": "/w/images/1/1f/GG_Carrot_Hamburger_Steak.png",
-                "name": "/w/images/1/1f/GG_Carrot_Hamburger_Steak",
-                "path": "resources/party_dash/stories/w/images/1/1f/GG_Carrot_Hamburger_Steak.png"
-              },
-              "name": "Carrot Hamburger Steak",
-              "effect": "Instantly charges your Eater skill to full when eaten."
-            }
-          ],
-          "stats": [
-            {
-              "title": "Servers",
-              "list": [
-                {
-                  "stat": "Speed",
-                  "effect": "Increases movement speed."
-                },
-                {
-                  "stat": "Stamina",
-                  "effect": "Increases stamina efficiency and recovery."
-                },
-                {
-                  "stat": "Power",
-                  "effect": "Increases acceleration."
-                },
-                {
-                  "stat": "Guts",
-                  "effect": "Reduces the effect of poor mood on stats."
-                },
-                {
-                  "stat": "Wit",
-                  "effect": "Makes your server skill charge faster."
-                }
-              ]
-            },
-            {
-              "title": "Eaters",
-              "list": [
-                {
-                  "stat": "Speed",
-                  "effect": "No effect."
-                },
-                {
-                  "stat": "Stamina",
-                  "effect": "No effect."
-                },
-                {
-                  "stat": "Power",
-                  "effect": "Increases eating speed."
-                },
-                {
-                  "stat": "Guts",
-                  "effect": "Amplifies the rate at which eating speed increases."
-                },
-                {
-                  "stat": "Wit",
-                  "effect": "Makes your eater skill charge faster."
-                }
-              ]
-            }
-          ]
+        {
+          "award": "Knockout",
+          "pointsGained": "60"
+        },
+        {
+          "award": "Food Fighter",
+          "pointsGained": "60"
+        },
+        {
+          "award": "Most Valuable Player",
+          "pointsGained": "100"
         }
-      }
+      ],
+      "endingRewards": "At the end of the Grand Prix, there will be also individual awards that grants additional points to the team's total depending on individual performances. These awards are announced by Misato Akasaka.",
+      "individualAwards": [
+        {
+          "award": "Excellent Effort",
+          "pointsGained": "20"
+        },
+        {
+          "award": "Sick Skills",
+          "pointsGained": "20"
+        },
+        {
+          "award": "Spam Shooter",
+          "pointsGained": "60"
+        },
+        {
+          "award": "Knockout",
+          "pointsGained": "60"
+        },
+        {
+          "award": "Food Fighter",
+          "pointsGained": "60"
+        },
+        {
+          "award": "Most Valuable Player",
+          "pointsGained": "100"
+        }
+      ]
+    },
+    "mainEvents": {
+      "hurtlingHurdles": null,
+      "blazingBaskets": null,
+      "dodgeballDemolition": null,
+      "gourmetGauntlet": null
     }
   }
 }

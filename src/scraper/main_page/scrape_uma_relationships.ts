@@ -9,7 +9,7 @@ import printReportError from "../helpers/print_report_error.js";
 
 export async function scrapeUmaRelationships(page: Page): Promise<Result<RelationshipEntry[], Error>> {
 	try {
-		const hasSection = await page.locator("div:has(h2#Relationships)").locator(`${SELECTORS.sectionHasContent}[@id='Relationships']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		const hasSection = await page.locator("div:has(h2#Relationships)").locator(`//div[h2[@id='Relationships']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
 			throw new ReportError("section not found", "src/scraper/main_page/scrapeUmaRelationships.ts", "warning", page.url(), "section not found");

@@ -65,18 +65,18 @@ export async function basicTableScrapper<T extends object>(tableElement: Locator
 				}
 
 				if (!name) {
-					const name = imageUrl.replace("/File:", "");
+					const name = imageUrl.match(/f=([^&]+)/)![1] ?? imageUrl.replace("/", "_");
 					return {
 						url: imageUrl!,
-						name: name.replace(".png", ""),
-						path: `resources/party_dash/stories${imageUrl.replace("/File:", "")}`
+						name: name.replaceAll(".png", ""),
+						path: `resources/party_dash/stories/${name}`
 					};
 				}
 
 				return {
 					url: imageUrl!,
-					name: name,
-					path: `resources/party_dash/stories/${imageUrl.replace("/File:", "")}`
+					name: name.replaceAll(".png", ""),
+					path: `resources/party_dash/stories/${name}.png`
 				};
 			}
 		},

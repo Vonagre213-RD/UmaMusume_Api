@@ -2,7 +2,7 @@
     "config": {
         "bestQualityImages": false,
         "imageQuality": "max",
-        "headless": false,
+        "headless": true,
         "defaultTimeoutTime": 10000,
         "errorsPrintLevels": [],
         "maxFranchiseScrapperTasks": 5
@@ -12,8 +12,10 @@
             "Anime-exclusive",
             "Cinderella_Gray",
             "Star_Blossom",
-            "Supporting"
+            "Supporting",
+            "Umamusume"
         ],
-        "partyDash": true
+        "partyDash": true,
+        "skills": true
     }
 }

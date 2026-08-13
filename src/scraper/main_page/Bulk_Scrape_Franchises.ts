@@ -1,11 +1,11 @@
 import * as fs from "node:fs/promises";
 import chalk from "chalk";
 import cliProgres from "cli-progress";
-import { CentralizedMultiBar } from "../helpers/classes/centralized_multiBar.js";
-import { TaskProcessor } from "../helpers/classes/task_processor.js";
-import optimized_bulkScrapeUmasData from "../scraper/optimized_bulk_umas_data.js";
-import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
-import { FRANCHISES_DATA, FRANCHISES_URLS, PATHS } from "../variables/globals.js";
+import { CentralizedMultiBar } from "../../helpers/classes/centralized_multiBar.js";
+import { TaskProcessor } from "../../helpers/classes/task_processor.js";
+import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
+import { FRANCHISES_DATA, FRANCHISES_URLS, PATHS } from "../../variables/globals.js";
+import optimized_bulkScrapeUmasData from "../optimized_bulk_umas_data.js";
 
 const format = `Franchise: {franchise} | Current Url: {current} | Progress: ${chalk.cyan("{bar}")} | {percentage}% | {value}/{total} urls`;
 export const mainFranchisesMultiBar = new CentralizedMultiBar(cliProgres.Presets.shades_grey, format);

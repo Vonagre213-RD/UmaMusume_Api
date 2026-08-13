@@ -7,7 +7,7 @@ import printReportError from "../helpers/print_report_error.js";
 
 export default async function scrapeHorseBreedingCareer(page: Page): Promise<Result<string[], Error>> {
 	try {
-		const hasSection = await page.locator("div:has(h2#Breeding_career)").locator(`${SELECTORS.sectionHasContent}[@id='Breeding_career']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		const hasSection = await page.locator("div:has(h2#Breeding_career)").locator(`//div[h2[@id='Breeding_career']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
 			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseBreedingCareer.ts", "warning", page.url(), "section not found");

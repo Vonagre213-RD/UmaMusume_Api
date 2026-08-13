@@ -8,7 +8,7 @@ import printReportError from "../helpers/print_report_error.js";
 
 export default async function scrapeMediaAppearances(page: Page): Promise<Result<MediaAppearanceEntry[], Error>> {
 	try {
-		const hasSection = await page.locator("div:has(h2#Media_Appearances)").locator(`${SELECTORS.sectionHasContent}[@id='Media_Appearances']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		const hasSection = await page.locator("div:has(h2#Media_Appearances)").locator(`//div[h2[@id='Media_Appearances']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
 			throw new ReportError("section not found", "src/scraper/main_page/scrapeMediaAppearances.ts", "warning", page.url(), "section not found");

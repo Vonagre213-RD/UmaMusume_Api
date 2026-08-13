@@ -8,7 +8,7 @@ import printReportError from "../helpers/print_report_error.js";
 
 export async function scrapeNameInOtherLanguages(page: Page): Promise<Result<NameInOtherLanguages[], Error>> {
 	try {
-		const hasSection = await page.locator("div:has(h2#Names_in_Other_Languages)").locator(`${SELECTORS.sectionHasContent}[@id='Names_in_Other_Languages']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		const hasSection = await page.locator("div:has(h2#Names_in_Other_Languages)").locator(`//div[h2[@id='Names_in_Other_Languages']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
 			throw new ReportError("section not found", "src/scraper/main_page/scrape_names_in_other_languages.ts", "warning", page.url(), "section not found");

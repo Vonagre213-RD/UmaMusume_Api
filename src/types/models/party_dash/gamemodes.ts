@@ -1,7 +1,7 @@
 import type { BasicImageType, UmaStat } from "./shared_types.js";
 
 export interface Gamemodes {
-	slapDashGrandPrix: SlapdashGrandPrix;
+	slapDashGrandPrix: SlapdashGrandPrix | null;
 }
 
 export interface MainEvents {

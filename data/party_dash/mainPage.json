@@ -1,64 +1,76 @@
 {
-  "success": true,
-  "value": {
-    "infobox": {
-      "title": "Umamusume: Pretty Derby – Party Dash",
-      "imageEntries": [
-        {
-          "name": "/File:PartyDashLogo.png",
-          "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogo.png&width=150",
-          "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogo.png.jpg"
-        },
-        {
-          "name": "/File:PartyDashLogoJP.png",
-          "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoJP.png&width=150",
-          "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogoJP.png.jpg"
-        },
-        {
-          "name": "/File:PartyDashLogoTW.png",
-          "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoTW.png&width=150",
-          "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogoTW.png.jpg"
-        },
-        {
-          "name": "/File:PartyDashLogoCN.png",
-          "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoCN.png&width=150",
-          "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogoCN.png.jpg"
-        },
-        {
-          "name": "/File:PartyDashLogoKR.png",
-          "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoKR.png&width=150",
-          "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogoKR.png.jpg"
-        }
-      ],
-      "names": {
-        "english": "Umamusume: Pretty Derby – Party Dash",
-        "kanji": "ウマ娘 プリティーダービー 熱血ハチャメチャ大感謝祭!",
-        "romaji": "Umamusume Puritī Dābī Nekketsu Hachamecha Daikanshasai!",
-        "chinese_traditional": "",
-        "traditional_chinese": "賽馬娘Pretty Derby 熱血喧鬧大感謝祭！"
+  "infobox": {
+    "title": "Umamusume: Pretty Derby – Party Dash",
+    "imageEntries": [
+      {
+        "name": "/File:PartyDashLogo.png",
+        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogo.png&width=150",
+        "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogo.png.jpg"
       },
-      "gameInformation": {
-        "developer": [
-          "Cygames",
-          "ARC SYSTEM WORKS"
-        ],
-        "publisher": "Cygames",
-        "platforms": [
-          "Windows (through Steam)",
-          "PlayStation 4/5",
-          "Nintendo Switch"
-        ],
-        "release": "August 30th, 2024",
-        "engine": "Proprietary (Modified BlazBlue Engine)"
+      {
+        "name": "/File:PartyDashLogoJP.png",
+        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoJP.png&width=150",
+        "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogoJP.png.jpg"
+      },
+      {
+        "name": "/File:PartyDashLogoTW.png",
+        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoTW.png&width=150",
+        "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogoTW.png.jpg"
+      },
+      {
+        "name": "/File:PartyDashLogoCN.png",
+        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoCN.png&width=150",
+        "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogoCN.png.jpg"
+      },
+      {
+        "name": "/File:PartyDashLogoKR.png",
+        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoKR.png&width=150",
+        "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogoKR.png.jpg"
       }
+    ],
+    "names": {
+      "english": "Umamusume: Pretty Derby – Party Dash",
+      "kanji": "ウマ娘 プリティーダービー 熱血ハチャメチャ大感謝祭!",
+      "romaji": "Umamusume Puritī Dābī Nekketsu Hachamecha Daikanshasai!",
+      "chinese_traditional": "",
+      "traditional_chinese": "賽馬娘Pretty Derby 熱血喧鬧大感謝祭！",
+      "publisher": "Cygames",
+      "release": "August 30th, 2024",
+      "engine": "Proprietary (Modified BlazBlue Engine)"
     },
-    "introduction": "Umamusume: Pretty Derby – Party Dash (ウマ娘 プリティーダービー 熱血ハチャメチャ大感謝祭!, Umamusume Puritī Dābī Nekketsu Hachamecha Daikanshasai!) is a spin-off party video game produced by Cygames and ARC SYSTEM WORKS released on Steam, Nintendo Switch and PlayStation 4/5 in August 30th, 2024. The game was announced at a Nintendo Direct live stream on June 21st, 2023.",
-    "about": "Tracen Academy's time-honored Spring Fan Fest will play host to a very special event this time—the Slapdash Grand Prix. Pick a team from a pixelated roster of fan-favorite Umamusume, and conquer all four events to take home the trophy![1]",
-    "trivia": null,
-    "gamePicture": {
-      "url": "/w/thumb.php?f=Umamusume_Pretty_Derby_%E2%80%93_Party_Dash_Reveal_Trailer_-_YouTube_-_0-0-07.jpeg&width=300",
-      "name": "All the events in the game, pictured from the release trailer.",
-      "path": "resources/party_dash/stories//w/thumb.php?f=Umamusume_Pretty_Derby_%E2%80%93_Party_Dash_Reveal_Trailer_-_YouTube_-_0-0-07.jpeg&width=300"
+    "gameInformation": {
+      "developer": [
+        "Cygames",
+        "ARC SYSTEM WORKS"
+      ],
+      "publisher": "",
+      "platforms": [
+        "Windows (through Steam)",
+        "PlayStation 4/5",
+        "Nintendo Switch"
+      ],
+      "release": "",
+      "engine": ""
     }
+  },
+  "introduction": "Umamusume: Pretty Derby – Party Dash (ウマ娘 プリティーダービー 熱血ハチャメチャ大感謝祭!, Umamusume Puritī Dābī Nekketsu Hachamecha Daikanshasai!) is a spin-off party video game produced by Cygames and ARC SYSTEM WORKS released on Steam, Nintendo Switch and PlayStation 4/5 in August 30th, 2024. The game was announced at a Nintendo Direct live stream on June 21st, 2023.",
+  "about": "Tracen Academy's time-honored Spring Fan Fest will play host to a very special event this time—the Slapdash Grand Prix. Pick a team from a pixelated roster of fan-favorite Umamusume, and conquer all four events to take home the trophy![1]",
+  "trivia": [
+    {
+      "description": "Each team has its own theme:",
+      "facts": [
+        "Team Cosmos and Team Freesia consist of racehorses from 1996 to 1999, split in two.",
+        "Team Rose consists of 2 separate families in real life: Symboli Rudolf and his sired horses, Tokai Teio and Tsurumaru Tsuyoshi, and Gold Ship and his damsire, Mejiro McQueen.",
+        "Team Lily consists of mares who raced from 2002 to 2007.",
+        "Team Iris consists of new characters featured in Season 3 of the main series anime.",
+        "Team Germanium consists of characters featured in the Beginning of a New Era movie.",
+        "Team Primrose consists of characters featured in the Star Blossom manga."
+      ]
+    }
+  ],
+  "gamePicture": {
+    "url": "https://umamusu.wiki/w/thumb.php?f=Umamusume_Pretty_Derby_%E2%80%93_Party_Dash_Reveal_Trailer_-_YouTube_-_0-0-07.jpeg&width=300",
+    "name": "All the events in the game, pictured from the release trailer.",
+    "path": "resources/party_dash/stories/All the events in the game, pictured from the release trailer..png"
   }
 }

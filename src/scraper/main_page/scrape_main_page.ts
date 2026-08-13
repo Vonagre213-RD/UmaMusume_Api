@@ -60,6 +60,7 @@ export async function scrapeMainPage(page: Page): Promise<CharacterMainPage | nu
 	}
 
 	const trivia = await scrapeTrivia(page);
+
 	if (isOk(trivia)) {
 		character.trivia = trivia.value;
 	}

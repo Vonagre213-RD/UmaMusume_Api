@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "level": "warning",
+    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
+    "module": "src/scraper/party_dash/scrape_prologue_story.ts",
+    "name": "Error"
+  },
+  {
+    "level": "warning",
+    "url": "https://umamusu.wiki/Transcript:_Beyond_Our_Dreams!_(Party_Dash)",
+    "module": "src/scraper/party_dash/scrape_story.ts",
+    "name": "Error"
+  },
+  {
+    "level": "warning",
+    "url": "https://umamusu.wiki/Party_Dash:Hurtling_Hurdles",
+    "module": "src/scraper/party_dash/scrape_hurtling_hurdles.ts",
+    "name": "Error"
+  },
+  {
+    "level": "warning",
+    "url": "https://umamusu.wiki/Party_Dash:Blazing_Baskets",
+    "module": "src/scraper/party_dash/scrape_blazing_baskets.ts",
+    "name": "Error"
+  },
+  {
+    "level": "warning",
+    "url": "https://umamusu.wiki/Party_Dash:Dodgeball_Demolition",
+    "module": "src/scraper/party_dash/scrape_dodgeball_demolition.ts",
+    "name": "Error"
+  },
+  {
+    "level": "warning",
+    "url": "https://umamusu.wiki/Party_Dash:Gourmet_Gauntlet",
+    "module": "src/scraper/party_dash/scrape_gourmet_gauntlet.ts",
+    "name": "Error"
+  }
+]

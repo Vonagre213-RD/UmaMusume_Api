@@ -7,7 +7,7 @@ import printReportError from "../helpers/print_report_error.js";
 
 export async function scrapeAppearance(page: Page): Promise<Result<string[], Error>> {
 	try {
-		const hasSection = await page.locator("div:has(h2#Appearance)").locator(`${SELECTORS.sectionHasContent}[@id='Appearance']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		const hasSection = await page.locator("div:has(h2#Appearance)").locator(`//div[h2[@id='Appearance']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
 			throw new ReportError("section not found", "src/scraper/main_page/scrapeAppearance.ts", "warning", page.url(), "section not found");

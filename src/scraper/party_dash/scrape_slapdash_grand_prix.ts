@@ -16,7 +16,7 @@ export async function scrapeSlapdashGrandPrix(page: Page): Promise<Result<Slapda
 		await page.goto(`${BASE_URL}/Slapdash_Grand_Prix`);
 		const introduction = await page.locator(SELECTORS.partyDashInfoFigure).innerText();
 		const portrait = (await getImage(page, page.locator("figure"))) as BasicImageType;
-		const story = await page.locator(SELECTORS.slapdashStoryParagraphs).allTextContents();
+		const story = (await page.locator(SELECTORS.slapdashStoryParagraphs).allTextContents()).map((p) => p.replaceAll("\n", "").trim());
 
 		const description = await page.locator(SELECTORS.gameplayParagraph).innerText();
 		const succesionOrder = await page.locator("ul").first().allTextContents();
@@ -26,11 +26,13 @@ export async function scrapeSlapdashGrandPrix(page: Page): Promise<Result<Slapda
 			placing: number;
 			pointsGained: number;
 		}>(page.locator(".wikitable").nth(1), "empty");
-		const endingRewards = await page.locator(".wikitable").nth(1).innerText();
+
+		const endingRewards = await page.locator("//table[contains(@class,'wikitable')][1]/following-sibling::p[1]").innerText();
+
 		const individualAwards = await basicTableScrapper<{
 			award: string;
 			pointsGained: string;
-		}>(page.locator(".wikitable").nth(2), "empty");
+		}>(page.locator(".wikitable").nth(1), "empty");
 
 		console.log(chalk.cyan("[Main Event] Hurtling Hurdles"));
 		const hurtlingHurdlesResult = await scrapeHurtlingHurdles(page);

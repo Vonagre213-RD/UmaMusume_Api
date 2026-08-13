@@ -11,6 +11,7 @@ export const CONFIGURATION_DATA: Config = {
 	},
 	scrappingSection: {
 		franchiseMedia: ["Anime-exclusive", "Cinderella_Gray", "Star_Blossom", "Umamusume", "Supporting"],
-		partyDash: true
+		partyDash: true,
+		skills: true
 	}
 };

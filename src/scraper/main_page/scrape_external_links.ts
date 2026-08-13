@@ -7,7 +7,7 @@ import printReportError from "../helpers/print_report_error.js";
 
 export default async function scrapeExternalLinks(page: Page): Promise<Result<string[], Error>> {
 	try {
-		const hasSection = await page.locator("div:has(h2#External_Links)").locator(`${SELECTORS.sectionHasContent}[@id='External_Links']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		const hasSection = await page.locator("div:has(h2#External_Links)").locator(`//div[h2[@id='External_Links']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
 			throw new ReportError("section not found", "src/scraper/main_page/scrapeExternalLinks.ts", "warning", page.url(), "section not found");

@@ -1,13 +1,14 @@
-import type { Locator, Page } from "playwright";
+import type { Page } from "playwright";
 import type { BasicImageType } from "../../types/models/party_dash/shared_types.js";
 import type { Skill, SkillEffect, SkillInfo } from "../../types/models/skills/skill.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
+import { basicTableKeyValueScrapper, type keyValueRow } from "../helpers/basic_table_key_value_scrapper.js";
 import { getImage } from "../helpers/get_image.js";
 import printReportError from "../helpers/print_report_error.js";
-import { urlTypeMap } from "../skill/scrape_skills_information.js";
+import { urlTypeMap } from "./scrape_skills_information.js";
 
 export default async function scrapeSkill(page: Page, url: string, rarity: string): Promise<Result<Skill, Error>> {
 	try {
@@ -71,13 +72,6 @@ export default async function scrapeSkill(page: Page, url: string, rarity: strin
 	}
 }
 
-//helpers
-
-export type keyValueRow = {
-	key: string;
-	value: (BasicImageType & { text?: string }) | string;
-};
-
 async function updateSkillInfo(skillInfoRows: keyValueRow[]) {
 	const skillInfo: SkillInfo = {
 		skillPoints: 0,
@@ -124,7 +118,7 @@ async function updateSkillInfo(skillInfoRows: keyValueRow[]) {
 
 	return skillInfo;
 }
-export async function getSkillEffects(page: Page) {
+async function getSkillEffects(page: Page) {
 	const blocks = await page.locator(".skill-effect-wrapper.fit-content").all();
 
 	const skillEffects: SkillEffect[] = [];
@@ -137,7 +131,7 @@ export async function getSkillEffects(page: Page) {
 			.map((effect) => {
 				return {
 					...effect,
-					value: Number((effect.value as string).replaceAll(/[a-zA-Z]/g, "").trim)
+					value: Number((effect.value as string).replaceAll(/[a-zA-Z %]/g, ""))
 				};
 			});
 
@@ -146,9 +140,9 @@ export async function getSkillEffects(page: Page) {
 		const trElements = tables.nth(1).locator("tr");
 
 		if ((await trElements.count()) === 2) {
-			conditions = (await trElements.nth(1).innerText()).split("AND").map((text) => text.trim());
+			conditions = (await trElements.nth(1).locator("td").innerText()).split("AND").map((text) => text.trim());
 
-			const preConditions = (await trElements.nth(0).innerText()).split("AND").map((text) => text.trim());
+			const preConditions = (await trElements.nth(0).locator("td").innerText()).split("AND").map((text) => text.trim());
 
 			skillEffects.push({
 				effects: effects,
@@ -158,69 +152,10 @@ export async function getSkillEffects(page: Page) {
 			continue;
 		}
 
-		conditions = (await trElements.nth(0).innerText()).split("AND").map((text) => text.trim());
+		conditions = (await trElements.nth(0).locator("td").innerText()).split("AND").map((text) => text.trim());
 
 		skillEffects.push({ effects: effects, conditions: conditions });
 	}
 
 	return skillEffects;
-}
-
-export async function basicTableKeyValueScrapper(tableElement: Locator) {
-	const trElements = tableElement.locator("tr");
-
-	const table = await trElements.evaluateAll((elements, baseUrl: string) => {
-		function getImage(element: HTMLElement, name?: string): BasicImageType | null {
-			const imageUrl = element.querySelector("img")!.getAttribute("src");
-
-			if (!imageUrl) {
-				return null;
-			}
-
-			if (!name) {
-				const name = element.querySelector("a")!.getAttribute("href")!.replace("/File:", "");
-				return {
-					url: `${baseUrl}/${imageUrl}`,
-					name: name.replace(".png", ""),
-					path: `resources/party_dash/stories${imageUrl.replace("/File:", "")}`
-				};
-			}
-
-			return {
-				url: `${baseUrl}/${imageUrl}`,
-				name: name,
-				path: `resources/party_dash/stories/${imageUrl.replace("/File:", "")}`
-			};
-		}
-
-		const data: keyValueRow[] = elements.map((element) => {
-			const tdElement = element.querySelector("td");
-			const thElement = element.querySelector("th");
-
-			let tdImage: BasicImageType | string = "";
-
-			const row: keyValueRow = {
-				key: (thElement as HTMLElement).innerText,
-				value: (tdElement as HTMLElement).innerText
-			};
-
-			const imgElement = tdElement!.querySelector("img");
-
-			if (imgElement) {
-				tdImage = getImage(tdElement as HTMLElement) ?? "";
-				row.value = tdImage;
-				const text = tdElement!.innerText.trim();
-
-				if (text !== "") {
-					(row.value as BasicImageType & { text?: string }).text = text;
-				}
-			}
-
-			return row;
-		});
-
-		return data;
-	}, BASE_URL);
-
-	return table;
 }
