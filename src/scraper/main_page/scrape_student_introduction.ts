@@ -1,76 +1,71 @@
 import type { Page } from "playwright";
-import { REGEX, SELECTORS } from "../../variables/globals.js";
 import type { StudentIntroductionCaption } from "../../types/models/character.js";
-import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
-import printReportError from "../helpers/print_report_error.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
+import { REGEX, SELECTORS } from "../../variables/globals.js";
+import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import { getImage } from "../helpers/get_image.js";
-
+import printReportError from "../helpers/print_report_error.js";
 
 export default async function scrapeStudentIntroduction(page: Page): Promise<Result<StudentIntroductionCaption[], Error>> {
+	try {
+		const hasSection = await page.locator("div:has(h2#Student_Introduction)").locator(`${SELECTORS.sectionHasContent}[@id='Student_Introduction']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-    try {
+		if (!hasSection) {
+			throw new ReportError("section not found", "src/scraper/main_page/scrapeStudentIntroduction.ts", "warning", page.url(), "section not found");
+		}
 
-        const hasSection = await page.locator("div:has(h2#Student_Introduction)").locator(`${SELECTORS.sectionHasContent}[@id='Student_Introduction']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
+		const figureCaptions = await page.locator(SELECTORS.studentIntroductionFigures).all();
 
-        if (!hasSection) {
-            throw new ReportError('section not found', 'src/scraper/main_page/scrapeStudentIntroduction.ts', 'warning', page.url(), "section not found")
-        }
+		const entries: StudentIntroductionCaption[] = [];
 
-        const figureCaptions = await page.locator(SELECTORS.studentIntroductionFigures).all()
+		for (const figure of figureCaptions) {
+			const isVisibleVideoElement = await figure.locator(SELECTORS.videoEmbedLink).first().isVisible({ timeout: 15000 });
+			if (!isVisibleVideoElement) {
+				continue;
+			}
 
-        const entries: StudentIntroductionCaption[] = []
+			const umaName = await page.locator(SELECTORS.pageHeading).innerText();
+			const videoElement = figure.locator(SELECTORS.videoEmbedLink).first();
+			const href = await videoElement.getAttribute("href");
+			const videoUrl = href!.replace("-nocookie", "").replace("embed/", "watch?v=").match(REGEX.selectUntilAutoplay)![0];
 
-        for (const figure of figureCaptions) {
+			const videoTitle = await videoElement.innerText();
+			const videoPath = `/resources/videos/student_introduction_videos/${umaName}/${videoTitle}.mp4`.replaceAll(" ", "_");
 
-            const isVisibleVideoElement = await figure.locator(SELECTORS.videoEmbedLink).first().isVisible({ timeout: 15000 })
-            if (!isVisibleVideoElement) {
-                continue
-            }
+			const figcaptionText = await figure.locator("figcaption").innerText();
+			const region = figcaptionText.match(REGEX.selectTextInsideParentheses)![0].replaceAll(REGEX.selectParentheses, "") ?? "";
+			const imagePath = `/resources/images/studentIntroduction/${umaName}/introduction_portrait_${region}.jpg`.replaceAll(" ", "_");
+			const imageData = await getImage(page, figure, `introduction_portrait_${region}`, imagePath);
+			const url = imageData?.url ?? "";
 
-            const umaName = await page.locator(SELECTORS.pageHeading).innerText()
-            const videoElement = figure.locator(SELECTORS.videoEmbedLink).first()
-            const href = await videoElement.getAttribute("href")
-            const videoUrl = href!.replace("-nocookie", "").replace("embed/", "watch?v=").match(REGEX.selectUntilAutoplay)![0]
+			entries.push({
+				videoUrl,
+				videoTitle,
+				videoPath,
+				region: String(region),
+				path: imageData?.path ?? imagePath,
+				url
+			});
+		}
 
-            const videoTitle = await videoElement.innerText()
-            const videoPath = `/resources/videos/student_introduction_videos/${umaName}/${videoTitle}.mp4`.replaceAll(" ", "_")
+		if (entries.length === 0) {
+			throw new ReportError("section not found", "src/scraper/main_page/scrapeStudentIntroduction.ts", "warning", page.url(), "entries length was 0");
+		}
 
+		return ok(entries);
+	} catch (err) {
+		if (err instanceof ReportError) {
+			printReportError(err);
+			addReportErrorToReport(err);
+			return error(err);
+		}
+		if (err instanceof Error) {
+			addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeStudentIntroduction.ts", page.url(), err);
+			return error(err);
+		}
+		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeStudentIntroduction.ts", page.url(), Error(String(err)));
 
-            const figcaptionText = await figure.locator("figcaption").innerText()
-            const region = figcaptionText.match(REGEX.selectTextInsideParentheses)![0].replaceAll(REGEX.selectParentheses, "") ?? ""
-            const imagePath = `/resources/images/studentIntroduction/${umaName}/introduction_portrait_${region}.jpg`.replaceAll(" ", "_")
-            const imageData = await getImage(page, figure, `introduction_portrait_${region}`, imagePath)
-            const url = imageData?.url ?? ""
-
-            entries.push({ videoUrl, videoTitle, videoPath, region: String(region), path: imageData?.path ?? imagePath, url })
-
-        }
-
-        if (entries.length === 0) {
-
-            throw new ReportError('section not found', 'src/scraper/main_page/scrapeStudentIntroduction.ts', 'warning', page.url(), "entries length was 0")
-        }
-
-        return ok(entries)
-
-
-    } catch (err) {
-
-        if (err instanceof ReportError) {
-            printReportError(err)
-            addReportErrorToReport(err)
-            return error(err)
-        }
-        if (err instanceof Error) {
-            addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeStudentIntroduction.ts", page.url(), err)
-            return error(err)
-
-        }
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeStudentIntroduction.ts", page.url(), Error(String(err)))
-
-        return error(parseError(err))
-
-    }
+		return error(parseError(err));
+	}
 }

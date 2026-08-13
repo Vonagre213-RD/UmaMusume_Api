@@ -1,7 +1,1 @@
-
-
-export default function getPartyDashCharactersUrls(){
-
-    
-
-}
+export default function getPartyDashCharactersUrls() {}

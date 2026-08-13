@@ -1,4 +1,4 @@
 export type ColumnWithHeader = {
-    header: string,
-    columnData: string
-}
+	header: string;
+	columnData: string;
+};

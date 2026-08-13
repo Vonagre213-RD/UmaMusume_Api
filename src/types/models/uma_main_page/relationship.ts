@@ -1,6 +1,5 @@
 export type RelationshipEntry = {
-
-    characterName: string[]
-    description: string
-    facts: string[] | null
-}
+	characterName: string[];
+	description: string;
+	facts: string[] | null;
+};

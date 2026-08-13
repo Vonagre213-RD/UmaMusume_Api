@@ -2,7 +2,7 @@
     "config": {
         "bestQualityImages": false,
         "imageQuality": "max",
-        "headless": true,
+        "headless": false,
         "defaultTimeoutTime": 10000,
         "errorsPrintLevels": [],
         "maxFranchiseScrapperTasks": 5

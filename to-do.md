@@ -9,7 +9,7 @@
  - [X] Add Party dash
 
 
- - [ ] skills (I'm surprised that they are with full info in the wiki! truly made my day brighter)
+ - [X] skills (I'm surprised that they are with full info in the wiki! truly made my day brighter)(Got sick while doing this and finished at four am  lol)
 
 --this will be last since their structure changes at lot and neither are prioritary so meh
 
@@ -31,7 +31,9 @@
 - [X] allow the user to select the level of quality in config
   > I forgot it was alredy there lol
 
-- [ ] after finishing the scrapper add biome to the project(I will probabbly have to configure nvim for this thing **cries**)
+- [X] after finishing the scrapper add biome to the project(I will probabbly have to configure nvim for this thing **cries**)
+    > finally added, no needed to config at all, but, I really don't need this
+    > I infact need comfy, why is it putting everything in vertical!?!?!?
 
 - [X] add for the config what it will scrap
 

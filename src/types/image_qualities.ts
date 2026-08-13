@@ -1,5 +1,1 @@
-export type ImageQualities =
-    | "low"
-    | "medium"
-    | "high"
-    | "max"
+export type ImageQualities = "low" | "medium" | "high" | "max";

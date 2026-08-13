@@ -1,163 +1,133 @@
 import type { Locator, Page } from "playwright";
-import { type Horse } from "../../types/models/irl_page/irl_page.js"
-import { type Result, ok, error, parseError } from "../../types/result.js";
-import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
-import printReportError from "../helpers/print_report_error.js";
-import { SELECTORS, REGEX } from "../../variables/globals.js";
-import { addHorseParent, createHorse } from "../helpers/horse_utils.js";
+import type { Horse } from "../../types/models/irl_page/irl_page.js";
 import type { ScrapedHorseData } from "../../types/models/irl_page/scraped_horse_data.js";
+import { error, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
+import { REGEX, SELECTORS } from "../../variables/globals.js";
+import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
+import { addHorseParent, createHorse } from "../helpers/horse_utils.js";
+import printReportError from "../helpers/print_report_error.js";
 
 export default async function scrapeHorsePedigree(page: Page): Promise<Result<Horse, Error>> {
+	try {
+		const hasSection = await page.locator("div:has(h2#Pedigree)").locator(`${SELECTORS.sectionHasContent}[@id='Pedigree']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-    try {
+		if (!hasSection) {
+			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorsePedigree.ts", "warning", page.url(), "section not found");
+		}
 
-        const hasSection = await page.locator("div:has(h2#Pedigree)").locator(`${SELECTORS.sectionHasContent}[@id='Pedigree']`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })
+		const table = page.locator(SELECTORS.pedigreeTable);
 
-        if (!hasSection) {
-            throw new ReportError('section not found', 'src/scraper/irl_page/scrapeHorsePedigree.ts', 'warning', page.url(), "section not found")
-        }
+		const scrapedHorseData = await getHorsesScrapedData(table);
 
-        const table = page.locator(SELECTORS.pedigreeTable);
+		const horseName = (await page.locator("#firstHeading").textContent())!.match(REGEX.selectTextAfterColon)![1];
 
-        const scrapedHorseData = await getHorsesScrapedData(table)
+		const horseCountry = (await table.locator("> caption").textContent())!.match(REGEX.selectParenthesesContent)![0].replaceAll(REGEX.selectParentheses, "");
 
-        const horseName = (await page.locator('#firstHeading').textContent())!.match(REGEX.selectTextAfterColon)![1]
+		const baseHorse = createHorse(horseName!, horseCountry, null);
 
-        const horseCountry = (await table.locator('> caption').textContent())!.match(REGEX.selectParenthesesContent)![0].replaceAll(REGEX.selectParentheses, "")
+		const pedigree = formatScrapedHorseDataToPedigree(baseHorse, scrapedHorseData);
 
-        const baseHorse = createHorse(horseName!, horseCountry, null)
-
-        const pedigree = formatScrapedHorseDataToPedigree(baseHorse, scrapedHorseData)
-
-        return ok(pedigree)
-
-
-    } catch (err) {
-
-        if (err instanceof ReportError) {
-            printReportError(err)
-            addReportErrorToReport(err)
-            return error(err)
-        }
-        if (err instanceof Error) {
-            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorsePedigree.ts", page.url(), err)
-            return error(err)
-        }
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorsePedigree.ts", page.url(), Error(String(err)))
-        return error(parseError(err))
-
-    }
-
-
+		return ok(pedigree);
+	} catch (err) {
+		if (err instanceof ReportError) {
+			printReportError(err);
+			addReportErrorToReport(err);
+			return error(err);
+		}
+		if (err instanceof Error) {
+			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorsePedigree.ts", page.url(), err);
+			return error(err);
+		}
+		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorsePedigree.ts", page.url(), Error(String(err)));
+		return error(parseError(err));
+	}
 }
 
 async function getHorsesScrapedData(table: Locator): Promise<ScrapedHorseData[]> {
+	const horsesData = await table.evaluate((table) => {
+		const rows = table.querySelectorAll("tbody > tr");
 
-    const horsesData = await table.evaluate(table => {
+		const horses = [];
+		for (const row of rows) {
+			const rowData = [...row.querySelectorAll("td, th")];
 
-        const rows = table.querySelectorAll("tbody > tr");
+			for (const data of rowData) {
+				const pedigreeHorseName = data.textContent
+					.replace(/\(.*\)/g, "")
+					.replace("Dam", "")
+					.replace("Sire", "")
+					.trim();
 
-        const horses = [];
-        for (const row of rows) {
-            const rowData = [...row.querySelectorAll("td, th")];
+				const nameExtraData = data.textContent.split(",");
 
-            for (const data of rowData) {
-                const pedigreeHorseName = data.textContent
-                    .replace(/\(.*\)/g, "")
-                    .replace("Dam", "")
-                    .replace("Sire", "")
-                    .trim();
+				const pedigreeHorseCountry = nameExtraData[0]!.match(/\(.*\)/)![0].replaceAll(/[()]/g, "");
 
-                const nameExtraData = data.textContent.split(',')
+				const pedigreeHorseGender = (data as Element & { style: { backgroundColor: string } }).style.backgroundColor === "rgb(209, 224, 238)" ? "sire" : "dam";
 
-                const pedigreeHorseCountry = nameExtraData[0]!.match(/\(.*\)/)![0].replaceAll(/[()]/g, "");
+				const regex = /:(.*)/;
+				let family = null;
 
-                const pedigreeHorseGender = (data as Element & { style: any }).style.backgroundColor === "rgb(209, 224, 238)" ? "sire" : "dam";
+				if (nameExtraData.length === 2) {
+					family = nameExtraData[1]!.match(regex)![1]!.replaceAll(")", "").trim();
+				}
 
-                const regex = /\:(.*)/
-                let family = null
+				const rowspan = Number(data.getAttribute("rowspan")) ?? 0;
+				const scrapedHorse = {
+					pedigreeHorseName,
+					pedigreeHorseCountry,
+					pedigreeHorseGender,
+					rowspan,
+					family
+				};
 
-                if (nameExtraData.length === 2) {
-                    family = nameExtraData[1]!.match(regex)![1]!.replaceAll(")", "").trim()
-                }
+				horses.push(scrapedHorse);
+			}
+		}
+		return horses;
+	});
 
-                const rowspan = Number(data.getAttribute("rowspan")) ?? 0;
-                const scrapedHorse = {
-                    pedigreeHorseName,
-                    pedigreeHorseCountry,
-                    pedigreeHorseGender,
-                    rowspan,
-                    family,
-                };
-
-                horses.push(scrapedHorse);
-            }
-        }
-        return horses
-
-
-    })
-
-    return horsesData
+	return horsesData;
 }
-
 
 function formatScrapedHorseDataToPedigree(baseHorse: Horse, horses: ScrapedHorseData[]): Horse {
-    let prevHorse = null;
-    let lastInLine = 0;
-    for (const [index, scrapedHorse] of horses.entries()) {
-        const parsedHorse = createHorse(
-            scrapedHorse.pedigreeHorseName,
-            scrapedHorse.pedigreeHorseCountry,
-            scrapedHorse.family
-        );
+	let prevHorse = null;
+	let lastInLine = 0;
+	for (const [index, scrapedHorse] of horses.entries()) {
+		const parsedHorse = createHorse(scrapedHorse.pedigreeHorseName, scrapedHorse.pedigreeHorseCountry, scrapedHorse.family);
 
-        if (prevHorse && lastInLine === 2) {
-            prevHorse = horses[prevHorse.index! - 1];
-            lastInLine = 0;
-        }
+		if (prevHorse && lastInLine === 2) {
+			prevHorse = horses[prevHorse.index! - 1];
+			lastInLine = 0;
+		}
 
-        if (scrapedHorse.rowspan === 8) {
-            baseHorse[scrapedHorse.pedigreeHorseGender] = parsedHorse;
-        }
+		if (scrapedHorse.rowspan === 8) {
+			baseHorse[scrapedHorse.pedigreeHorseGender] = parsedHorse;
+		}
 
-        if (prevHorse && prevHorse.rowspan! > scrapedHorse.rowspan) {
-            addHorseParent(
-                baseHorse,
-                prevHorse.pedigreeHorseName!,
-                parsedHorse,
-                scrapedHorse.pedigreeHorseGender
-            );
-        }
+		if (prevHorse && prevHorse.rowspan! > scrapedHorse.rowspan) {
+			addHorseParent(baseHorse, prevHorse.pedigreeHorseName!, parsedHorse, scrapedHorse.pedigreeHorseGender);
+		}
 
-        if (prevHorse && prevHorse.rowspan === 0 && scrapedHorse.rowspan == 4) {
-            const closestParent = index > 15 ? horses[15] : horses[0];
+		if (prevHorse && prevHorse.rowspan === 0 && scrapedHorse.rowspan === 4) {
+			const closestParent = index > 15 ? horses[15] : horses[0];
 
-            prevHorse = { ...closestParent, index };
+			prevHorse = { ...closestParent, index };
 
-            if (!closestParent) {
-                continue
-            }
-            addHorseParent(
-                baseHorse,
-                closestParent.pedigreeHorseName,
-                parsedHorse,
-                scrapedHorse.pedigreeHorseGender
-            );
-        }
+			if (!closestParent) {
+				continue;
+			}
+			addHorseParent(baseHorse, closestParent.pedigreeHorseName, parsedHorse, scrapedHorse.pedigreeHorseGender);
+		}
 
+		if (scrapedHorse.rowspan !== 0) {
+			prevHorse = { ...scrapedHorse, index };
+		}
 
-
-        if (scrapedHorse.rowspan !== 0) {
-            prevHorse = { ...scrapedHorse, index };
-        }
-
-        if (scrapedHorse.rowspan === 0) {
-            lastInLine++;
-        }
-    }
-//this return is not necessary, but I feel more comfortable with it there
-    return baseHorse
+		if (scrapedHorse.rowspan === 0) {
+			lastInLine++;
+		}
+	}
+	//this return is not necessary, but I feel more comfortable with it there
+	return baseHorse;
 }
-

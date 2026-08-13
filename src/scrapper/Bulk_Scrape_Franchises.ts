@@ -1,57 +1,40 @@
-import optimized_bulkScrapeUmasData from "../scraper/optimized_bulk_umas_data.js";
-import { FRANCHISES_DATA, FRANCHISES_URLS, PATHS } from "../variables/globals.js";
-import * as fs from "fs/promises"
+import * as fs from "node:fs/promises";
 import chalk from "chalk";
-import cliProgres from "cli-progress"
+import cliProgres from "cli-progress";
 import { CentralizedMultiBar } from "../helpers/classes/centralized_multiBar.js";
 import { TaskProcessor } from "../helpers/classes/task_processor.js";
+import optimized_bulkScrapeUmasData from "../scraper/optimized_bulk_umas_data.js";
 import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
+import { FRANCHISES_DATA, FRANCHISES_URLS, PATHS } from "../variables/globals.js";
 
-
-const format = `Franchise: {franchise} | Current Url: {current} | Progress: ${chalk.cyan('{bar}')} | {percentage}% | {value}/{total} urls`
-export const mainFranchisesMultiBar = new CentralizedMultiBar(cliProgres.Presets.shades_grey, format)
-export const franchisesBars = []
-export const franchisesScrapperTasks = new TaskProcessor(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks)
+const format = `Franchise: {franchise} | Current Url: {current} | Progress: ${chalk.cyan("{bar}")} | {percentage}% | {value}/{total} urls`;
+export const mainFranchisesMultiBar = new CentralizedMultiBar(cliProgres.Presets.shades_grey, format);
+export const franchisesBars = [];
+export const franchisesScrapperTasks = new TaskProcessor(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
 
 export default async function bulkScrapeMainFranchises() {
+	const onCompleteCallback = () => {
+		const franchiseWithMostUrls = FRANCHISES_URLS.reduce((max, current) => {
+			return max.urls.length > current.urls.length ? max : current;
+		});
 
-    const onCompleteCallback = () => {
+		while (franchisesScrapperTasks.getActiveTasks() < franchisesScrapperTasks.maxTasks && franchiseWithMostUrls.urls.length > 0) {
+			franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(franchiseWithMostUrls.franchise, franchiseWithMostUrls.urls, franchiseWithMostUrls.original_length), onCompleteCallback);
+		}
+	};
 
-        const franchiseWithMostUrls = FRANCHISES_URLS.reduce((max, current) => {
-            return max.urls.length > current.urls.length ? max : current
-        })
+	for (const franchise of FRANCHISES_URLS) {
+		mainFranchisesMultiBar.addBar(franchise.franchise, franchise.original_length, 0, { franchise: franchise.franchise });
 
-        while (franchisesScrapperTasks.getActiveTasks() < franchisesScrapperTasks.maxTasks && franchiseWithMostUrls.urls.length > 0) {
+		franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(franchise.franchise, franchise.urls, franchise.original_length), onCompleteCallback);
+	}
 
+	await franchisesScrapperTasks.processTasks();
 
-            franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(franchiseWithMostUrls.franchise, franchiseWithMostUrls.urls, franchiseWithMostUrls.original_length), onCompleteCallback)
+	mainFranchisesMultiBar.clearBars();
+	mainFranchisesMultiBar.stopMultibar();
 
-        }
-
-    }
-
-
-
-    for (const franchise of FRANCHISES_URLS) {
-
-        mainFranchisesMultiBar.addBar(franchise.franchise, franchise.original_length, 0, { franchise: franchise.franchise })
-
-        franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(franchise.franchise, franchise.urls, franchise.original_length), onCompleteCallback)
-
-    }
-
-    await franchisesScrapperTasks.processTasks()
-
-    mainFranchisesMultiBar.clearBars()
-    mainFranchisesMultiBar.stopMultibar()
-
-    for (const franchiseData of FRANCHISES_DATA) {
-
-        await fs.writeFile(`${PATHS.umasData}/${franchiseData.franchise}.json`, JSON.stringify(franchiseData.characters))
-    }
-
+	for (const franchiseData of FRANCHISES_DATA) {
+		await fs.writeFile(`${PATHS.umasData}/${franchiseData.franchise}.json`, JSON.stringify(franchiseData.characters));
+	}
 }
-
-
-
-

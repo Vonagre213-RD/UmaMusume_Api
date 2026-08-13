@@ -1,45 +1,54 @@
-import type { TriviaEntry } from "../uma_main_page/trivia.js"
-import type { HorseIrlRelationship } from "../../../scraper/irl_page/scrape_horse_relationships.js"
+import type { HorseIrlRelationship } from "../../../scraper/irl_page/scrape_horse_relationships.js";
+import type { TriviaEntry } from "../uma_main_page/trivia.js";
+import type { BreedingRecord } from "./breeding_record.js";
+import type { Horse } from "./horse.js";
+import type { IrlHorseQuote } from "./irl_horse_quote.js";
+import type { RaceRecordEntry } from "./race_record.js";
+import type { RacehorseInfobox } from "./racehorse_infobox.js";
+import type { RacingCareer } from "./racing_career.js";
 
-import type { RacehorseInfoboxImageEntry, IrlExternalTypes, IrlHorseProfileInformation, RacehorseInfobox } from "./racehorse_infobox.js"
-import type { RacingCareerMedia, RacingCareerQuotes, RacingCareerParagraph, RacingCareer } from "./racing_career.js"
-import type { RaceRecordEntry } from "./race_record.js"
-import { createRaceRecordEntryPlaceHolder } from "./race_record.js"
-import type { Horse, Pedigree } from "./horse.js"
-import type { CompactRacingRecord, BreedingRecordEntry, BreedingRecord } from "./breeding_record.js"
-import { createBreedingRecordPlaceholder } from "./breeding_record.js"
-import type { IrlHorseQuote } from "./irl_horse_quote.js"
-import type { Notes } from "./notes.js"
-
-export type { RacehorseInfoboxImageEntry, IrlExternalTypes, IrlHorseProfileInformation, RacehorseInfobox } from "./racehorse_infobox.js"
-export type { RacingCareerMedia, RacingCareerQuotes, RacingCareerParagraph, RacingCareer } from "./racing_career.js"
-export type { RaceRecordEntry } from "./race_record.js"
-export { createRaceRecordEntryPlaceHolder } from "./race_record.js"
-export type { Horse, Pedigree } from "./horse.js"
-export type { CompactRacingRecord, BreedingRecordEntry, BreedingRecord } from "./breeding_record.js"
-export { createBreedingRecordPlaceholder } from "./breeding_record.js"
-export type { IrlHorseQuote } from "./irl_horse_quote.js"
-export type { Notes } from "./notes.js"
-
+export type {
+	BreedingRecord,
+	BreedingRecordEntry,
+	CompactRacingRecord
+} from "./breeding_record.js";
+export { createBreedingRecordPlaceholder } from "./breeding_record.js";
+export type { Horse, Pedigree } from "./horse.js";
+export type { IrlHorseQuote } from "./irl_horse_quote.js";
+export type { Notes } from "./notes.js";
+export type { RaceRecordEntry } from "./race_record.js";
+export { createRaceRecordEntryPlaceHolder } from "./race_record.js";
+export type {
+	IrlExternalTypes,
+	IrlHorseProfileInformation,
+	RacehorseInfobox,
+	RacehorseInfoboxImageEntry
+} from "./racehorse_infobox.js";
+export type {
+	RacingCareer,
+	RacingCareerMedia,
+	RacingCareerParagraph,
+	RacingCareerQuotes
+} from "./racing_career.js";
 
 export interface IrlPage {
-    irlHorseQuote?: IrlHorseQuote;
-    introduction?: string;
-    nameOrigin?: string;
-    racingCareer?: RacingCareer;
-    deathAndRetirement?: string[];
-    retirementAndBreedingCareer?:string[];
-    retirement?: string[]
-    background?: string[];
-    breedingCareer?: string[];
-    honors?: string[];
-    relationships?: HorseIrlRelationship[];
-    raceRecord?: RaceRecordEntry[];
-    pedigree?: Horse;
-    trivia?: TriviaEntry[]
-    breedingRecord?: BreedingRecord
-    externalReferences?: string[];
-    notes?: string[];
-    categories?: string[];
-    infobox?: RacehorseInfobox
+	irlHorseQuote?: IrlHorseQuote;
+	introduction?: string;
+	nameOrigin?: string;
+	racingCareer?: RacingCareer;
+	deathAndRetirement?: string[];
+	retirementAndBreedingCareer?: string[];
+	retirement?: string[];
+	background?: string[];
+	breedingCareer?: string[];
+	honors?: string[];
+	relationships?: HorseIrlRelationship[];
+	raceRecord?: RaceRecordEntry[];
+	pedigree?: Horse;
+	trivia?: TriviaEntry[];
+	breedingRecord?: BreedingRecord;
+	externalReferences?: string[];
+	notes?: string[];
+	categories?: string[];
+	infobox?: RacehorseInfobox;
 }

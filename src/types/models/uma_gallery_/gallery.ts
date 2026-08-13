@@ -1,13 +1,10 @@
 export interface GallerySection {
-
-    sectionName: string;
-    galleryEntries: GalleryEntry[]
-
+	sectionName: string;
+	galleryEntries: GalleryEntry[];
 }
 
 export type GalleryEntry = {
-
-    url: string;
-    path: string
-    mediaName: string;
-}
+	url: string;
+	path: string;
+	mediaName: string;
+};

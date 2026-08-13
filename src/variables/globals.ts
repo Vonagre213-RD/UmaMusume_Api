@@ -1,10 +1,9 @@
-import type { FranchiseMedia } from "../types/misc_types.js"
-import type { Character } from "../types/models/character.js"
+import type { FranchiseMedia } from "../types/misc_types.js";
+import type { Character } from "../types/models/character.js";
 
-const BASE_URL = "https://umamusu.wiki"
+const BASE_URL = "https://umamusu.wiki";
 
 const REGEX = {
-
     selectBracketsAndTextInside: /\[.\]/g,
     selectBracketsAndTextInsideGreedy: /\[.*\]/g,
     selectUntilAutoplay: /.*(?=\?autoplay)/,
@@ -14,22 +13,25 @@ const REGEX = {
     selectTextBeforeColon: /(.*):/,
     selectParenthesesContent: /\(.*\)/,
     selectEmptyParentheses: /\(\)/,
-    selectDotsAndSpaces: /[\.\, ]/g,
-    selectFParameter: /f=(.*?\&)/,
+    selectDotsAndSpaces: /[., ]/g,
+    selectFParameter: /f=(.*?&)/,
     selectBeforeLastDash: /.*-/,
     selectLetters: /[a-zA-Z]/g,
     selectAfterColon: /:.*/g,
     selectCitations: /\[[^\]]+]/g,
     selectParentheses: /[()]/g,
     selectMajorWin: /Major win:(.*)/g,
-}
+    selectAfterDash: /- (.*)/,
+    selectDigitBeforeColon: /([0-9]):/,
+    selectRankImageName: /Rank_((.*)\.)/,
+    selectFParameterValue: /f=([^&]+)/
+};
 
 const SELECTORS = {
-
     //concat with the id of the section, (this must be following a locator of that for example locator('div:has(section)').locator(sectionHasContent+[@id='section_id'])   )
     sectionHasContent: "//*/following-sibling::*[not[h2]]/preceding::h2[1]",
-    
-    backgroundParagraphs:"//div[h2[@id='Biography']]/following::*[preceding::*[1][self::h2[@id='Biography'] or self::table]]",
+
+    backgroundParagraphs: "//div[h2[@id='Biography']]/following::*[preceding::*[1][self::h2[@id='Biography'] or self::table]]",
     extraInfoParagraphs: ".wikitable + div:not(div:has(h2#Appearance)) ~ p:not(.wikitable + div ~ div ~ p)",
     appearanceParagraphs: "div:has(> #Appearance) ~ p:not(div:has(> #Appearance) ~ div ~ p)",
     relationshipsItems: "div:has(> h2#Relationships) + ul",
@@ -109,8 +111,6 @@ const SELECTORS = {
     irlQuoteHeader: ".irl-horse-quote-header",
     irlQuoteRef: ".irl-horse-quote-ref",
 
-
-
     infoboxSilk: ".infobox .infobox-silk",
     tabberTabs: ".tabber__tabs > a",
     infoboxImageDescription: ".infobox tr:has(.infobox-image) + tr > td",
@@ -150,7 +150,7 @@ const SELECTORS = {
     racingCareerSectionDiv: "div:has(h2#Racing_career)",
     raceRecordsSection: "div:has(h2#RaceRecords)",
     breedingCareerSectionDiv: "div:has(h2#Breeding_career)",
-    retirementAndDeathSectionDiv: 'div:has(h2#Retirement_and_Death)',
+    retirementAndDeathSectionDiv: "div:has(h2#Retirement_and_Death)",
     retirementBreedingCareerSectionDiv: "div:has(h2#Retirement_&_Breeding_Career)",
     nameOriginSection: "div:has(h2#Name_Origin)",
     pedigreeSection: "div:has(h2#Pedigree)",
@@ -166,26 +166,28 @@ const SELECTORS = {
     relationshipsSectionDiv: "div:has(h2#Relationships)",
     mediaAppearancesSectionDiv: "div:has(h2#Media_Appearances)",
     studentIntroductionSectionDiv: "div:has(h2#Student_Introduction)",
-    categoriesSection: "div:has(#catlinks)",
-}
+    categoriesSection: "div:has(#catlinks)"
+};
 
-
-export const LOGS: any[] = []
-
+export const LOGS: unknown[] = [];
 
 const PATHS = {
     data: "./data",
     reports: "./data/reports",
     errors: "./data/reports/errors.json",
     umasData: "./data/umasData",
-    partyDashData: "./data/party_dash"
-}
+    partyDashData: "./data/party_dash",
+    skills: "./data/skills"
+};
 
+const FRANCHISES_URLS: {
+    franchise: FranchiseMedia;
+    urls: string[];
+    original_length: number;
+}[] = [];
+const FRANCHISES_DATA: {
+    franchise: FranchiseMedia;
+    characters: Character[];
+}[] = [];
 
-
-
-const FRANCHISES_URLS: { franchise: FranchiseMedia, urls: string[], original_length: number }[] = []
-const FRANCHISES_DATA: { franchise: FranchiseMedia, characters: Character[] }[] = []
-
-
-export { BASE_URL, REGEX, SELECTORS, PATHS, FRANCHISES_URLS, FRANCHISES_DATA}
+export { BASE_URL, FRANCHISES_DATA, FRANCHISES_URLS, PATHS, REGEX, SELECTORS };

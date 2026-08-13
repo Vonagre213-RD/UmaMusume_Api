@@ -1,5 +1,4 @@
 export type MediaAppearanceEntry = {
-    media: string;
-    appearances: string[]
-
-}
+	media: string;
+	appearances: string[];
+};

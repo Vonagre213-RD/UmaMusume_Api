@@ -1,15 +1,14 @@
 export type Horse = {
-    name: string;
-    country: string;
-    sire: Horse | null;
-    dam: Horse | null;
+	name: string;
+	country: string;
+	sire: Horse | null;
+	dam: Horse | null;
 
-    [key: string]: Horse | null | string
-
+	[key: string]: Horse | null | string;
 };
 
 export type Pedigree = {
-    subject: Horse;
-    sire?: Horse;
-    dam?: Horse;
+	subject: Horse;
+	sire?: Horse;
+	dam?: Horse;
 };
