@@ -4,7 +4,7 @@ import { BASE_URL } from "../../variables/globals.js";
 
 export type keyValueRow = {
 	key: string;
-	value: (BasicImageType & { text?: string }) | string;
+	value: BasicImageType | (BasicImageType & { text?: string }) | string;
 };
 
 export async function basicTableKeyValueScrapper(tableElement: Locator) {

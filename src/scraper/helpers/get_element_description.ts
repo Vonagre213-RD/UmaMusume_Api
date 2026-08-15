@@ -1,41 +1,43 @@
 import type { Locator } from "playwright";
+import type { TriviaEntry } from "../../types/models/character.js";
 
-export async function getElementDescription(element: Locator): Promise<string[]> {
-	const fullDescription: string[] = [];
-	const mainDescription = await element.evaluate((p) =>
-		Array.from(p.childNodes)
-			.filter((n) => {
-				if (n.nodeType === n.TEXT_NODE) {
-					return n.textContent;
-				}
-				if (n.nodeName === "A") {
-					return n.textContent;
-				}
-				return false;
-			})
-			.map((n) => n.textContent?.replace(" - ", "").replace(/^,/, ""))
-			.join("")
-			.trim()
-	);
+export async function getElementDescription(element: Locator): Promise<TriviaEntry[]> {
+    const fullDescription: TriviaEntry[] = [];
+    const mainDescription = await element.evaluate((p) =>
+        Array.from(p.childNodes)
+            .filter((n) => {
+                if (n.nodeType === n.TEXT_NODE) {
+                    return n.textContent;
+                }
+                if (n.nodeName === "A") {
+                    return n.textContent;
+                }
+                return false;
+            })
+            .map((n) => n.textContent?.replace(" - ", "").replace(/^,/, ""))
+            .join("")
+            .trim()
+    );
 
-	fullDescription.push(mainDescription);
+    const hasSubElements = await element.locator("ul").first().isVisible({ timeout: 5000 });
 
-	const hasSubElements = await element.locator("ul").first().isVisible({ timeout: 5000 });
+    const currentMainList = { description: mainDescription, facts: hasSubElements === true ? [] : null };
 
-	if (hasSubElements) {
-		const ulElement = element.locator("> ul").first();
-		const listElements = await ulElement.locator("li").all();
+    if (hasSubElements) {
+        const ulElement = element.locator("> ul").first();
+        const listElements = await ulElement.locator("li").all();
 
-		const description: string[] = [];
+        const description: TriviaEntry[] = [];
 
-		for (const li of listElements) {
-			const text = await getElementDescription(li);
-			description.push(...text);
-		}
+        for (const li of listElements) {
+            const text = await getElementDescription(li);
+            description.push(...text);
+        }
 
-		fullDescription.push(...description);
-	}
+        (currentMainList.facts as TriviaEntry[]).push(...description)
+    }
 
-	const sanitizedDescription = new Set(fullDescription);
-	return Array.from(sanitizedDescription);
+    fullDescription.push(currentMainList)
+
+    return fullDescription;
 }

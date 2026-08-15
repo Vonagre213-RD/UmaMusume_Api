@@ -1,5 +1,6 @@
 import * as fs from "node:fs/promises";
 import chalk from "chalk";
+import { chromium } from "playwright";
 import wtf from "wtfnode";
 import getCharacterUrls from "./scraper/get_characters_urls.js";
 import { initialize } from "./scraper/helpers/initialize.js";
@@ -9,9 +10,10 @@ import { scrapeSkillsInformation } from "./scraper/skills/scrape_skills_informat
 import { CONFIGURATION_DATA } from "./variables/configuration_data.js";
 import { FRANCHISES_URLS, PATHS } from "./variables/globals.js";
 import { errorsReport } from "./variables/report.js";
+import scrapeTraineesInformation from "./scraper/trainees/scrape_trainees_information.js";
 
 async function main(): Promise<void> {
-    const test = false;
+    const test = true;
 
     await initialize();
 
@@ -33,7 +35,7 @@ async function main(): Promise<void> {
         await scrapeSkillsInformation();
         console.log(chalk.green("[Done] skills scraped."));
     } else {
-        await scrapePartyDashInformation();
+        await scrapeTraineesInformation();
     }
 
     await fs.writeFile(PATHS.errors, JSON.stringify(errorsReport, null, 2));

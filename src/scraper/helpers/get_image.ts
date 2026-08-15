@@ -6,42 +6,42 @@ import { BASE_URL } from "../../variables/globals.js";
 import getImageUrlInBestQuality from "./get_img_url_in_best_quality.js";
 
 export async function getImage(page: Page, element: Locator, name?: string, path?: string): Promise<BasicImageType | null> {
-	const hrefLink = await element.locator("a").first().getAttribute("href");
+    const hrefLink = await element.locator("a").first().getAttribute("href");
 
-	let imageUrl = await element.locator("img").getAttribute("src");
+    let imageUrl = await element.locator("img").getAttribute("src");
 
-	if (hrefLink) {
-		const result = await getImageUrlInBestQuality(page, hrefLink, CONFIGURATION_DATA.config.imageQuality);
+    if (hrefLink) {
+        const result = await getImageUrlInBestQuality(page, hrefLink, CONFIGURATION_DATA.config.imageQuality);
 
-		if (isOk(result)) {
-			imageUrl = result.value;
-		}
-	}
+        if (isOk(result)) {
+            imageUrl = result.value;
+        }
+    }
 
-	if (!imageUrl) {
-		return null;
-	}
+    if (!imageUrl) {
+        return null;
+    }
 
-	if (!name) {
-		const name = imageUrl.match(/f=([^&]+)/)![1] ?? imageUrl.replace("/", "_");
+    if (!name) {
+        const name = imageUrl.match(/f=([^&]+)/)![1] ?? imageUrl.replace("/", "_");
 
-		return {
-			url: `${BASE_URL}${imageUrl!}`,
-			name: name,
-			path: `resources/party_dash/stories/${name}`
-		};
-	}
-	if (!path) {
-		return {
-			url: `${BASE_URL}${imageUrl!}`,
-			name: name,
-			path: `resources/party_dash/stories/${name}.png`
-		};
-	}
+        return {
+            url: `${BASE_URL}${imageUrl!}`,
+            name: name,
+            path: `resources/party_dash/stories/${name}`
+        };
+    }
+    if (!path) {
+        return {
+            url: `${BASE_URL}${imageUrl!}`,
+            name: name,
+            path: `resources/party_dash/stories/${name}.png`
+        };
+    }
 
-	return {
-		url: imageUrl!,
-		name: name,
-		path: path
-	};
+    return {
+        url: imageUrl!,
+        name: name,
+        path: path
+    };
 }

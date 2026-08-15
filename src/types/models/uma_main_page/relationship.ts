@@ -1,5 +1,6 @@
+import type { TriviaEntry } from "./trivia.js";
+
 export type RelationshipEntry = {
-	characterName: string[];
-	description: string;
-	facts: string[] | null;
+    characterName: string[];
+    facts: TriviaEntry[]
 };

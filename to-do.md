@@ -1,3 +1,5 @@
+Deprecated version xd, just noticed The wiki lacks lots of information of the skills, so I will lock in and use gametora, which I didn't wanted to do because it has obfuscated classes which make everything more annoying              
+
 
 # Things I have to do 
 
@@ -20,6 +22,7 @@
  - [ ] Support cards 
 
  - [ ] Trainees
+
 
  - [ ] Scouts jp and en
 
