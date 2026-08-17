@@ -2,7 +2,7 @@ import type { Page } from "playwright";
 import type { StudentIntroductionCaption } from "../../types/models/character.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { REGEX, SELECTORS } from "../../variables/globals.js";
+import { REGEX, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import { getImage } from "../helpers/get_image.js";
 import printReportError from "../helpers/print_report_error.js";
@@ -20,7 +20,7 @@ export default async function scrapeStudentIntroduction(page: Page): Promise<Res
 		const entries: StudentIntroductionCaption[] = [];
 
 		for (const figure of figureCaptions) {
-			const isVisibleVideoElement = await figure.locator(SELECTORS.videoEmbedLink).first().isVisible({ timeout: 15000 });
+			const isVisibleVideoElement = await figure.locator(SELECTORS.videoEmbedLink).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 			if (!isVisibleVideoElement) {
 				continue;
 			}
@@ -36,16 +36,14 @@ export default async function scrapeStudentIntroduction(page: Page): Promise<Res
 			const figcaptionText = await figure.locator("figcaption").innerText();
 			const region = figcaptionText.match(REGEX.selectTextInsideParentheses)![0].replaceAll(REGEX.selectParentheses, "") ?? "";
 			const imagePath = `/resources/images/studentIntroduction/${umaName}/introduction_portrait_${region}.jpg`.replaceAll(" ", "_");
-			const imageData = await getImage(page, figure, `introduction_portrait_${region}`, imagePath);
-			const url = imageData?.url ?? "";
+			const imageData = await getImage(page, figure, UMAMUSUME_WIKI_BASE_URL, `introduction_portrait_${umaName}_${region}`, imagePath);
 
 			entries.push({
 				videoUrl,
 				videoTitle,
 				videoPath,
 				region: String(region),
-				path: imageData?.path ?? imagePath,
-				url
+				portrait: imageData!
 			});
 		}
 

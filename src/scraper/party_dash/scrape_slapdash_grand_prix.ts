@@ -2,20 +2,21 @@ import chalk from "chalk";
 import type { Page } from "playwright";
 import type { BasicImageType, SlapdashGrandPrix } from "../../types/models/party_dash/party_dash.js";
 import { error, isOk, ok, parseError, type Result } from "../../types/result.js";
-import { BASE_URL, SELECTORS } from "../../variables/globals.js";
+import { RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
+import { basicTableScrapper } from "../helpers/basic_table_scrapper.js";
+import { getImage } from "../helpers/get_image.js";
 import printReportError from "../helpers/print_report_error.js";
 import { scrapeBlazingBaskets } from "./scrape_blazing_baskets.js";
 import { scrapeDodgeballDemolition } from "./scrape_dodgeball_demolition.js";
 import { scrapeGourmetGauntlet } from "./scrape_gourmet_gauntlet.js";
 import { scrapeHurtlingHurdles } from "./scrape_hurtling_hurdles.js";
-import { basicTableScrapper, getImage } from "./scrape_story.js";
 
 export async function scrapeSlapdashGrandPrix(page: Page): Promise<Result<SlapdashGrandPrix, Error>> {
 	try {
-		await page.goto(`${BASE_URL}/Slapdash_Grand_Prix`);
+		await page.goto(`${UMAMUSUME_WIKI_BASE_URL}/Slapdash_Grand_Prix`);
 		const introduction = await page.locator(SELECTORS.partyDashInfoFigure).innerText();
-		const portrait = (await getImage(page, page.locator("figure"))) as BasicImageType;
+		const portrait = (await getImage(page, page.locator("figure"), UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.gamemodes)) as BasicImageType;
 		const story = (await page.locator(SELECTORS.slapdashStoryParagraphs).allTextContents()).map((p) => p.replaceAll("\n", "").trim());
 
 		const description = await page.locator(SELECTORS.gameplayParagraph).innerText();

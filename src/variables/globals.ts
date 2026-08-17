@@ -1,7 +1,8 @@
 import type { FranchiseMedia } from "../types/misc_types.js";
 import type { Character } from "../types/models/character.js";
 
-const BASE_URL = "https://umamusu.wiki";
+const UMAMUSUME_WIKI_BASE_URL = "https://umamusu.wiki";
+const GAMETORA_BASE_URL = "https://gametora.com";
 
 const REGEX = {
     selectBracketsAndTextInside: /\[.\]/g,
@@ -15,7 +16,7 @@ const REGEX = {
     selectEmptyParentheses: /\(\)/,
     selectDotsAndSpaces: /[., ]/g,
     selectFParameter: /f=(.*?&)/,
-    selectBeforeLastDash: /.*-/,
+    selectBeforeLastDash: /.?-(.*)/,
     selectLetters: /[a-zA-Z]/g,
     selectAfterColon: /:.*/g,
     selectCitations: /\[[^\]]+]/g,
@@ -73,6 +74,7 @@ const SELECTORS = {
     pedigreeTable: "div:has(h2#Pedigree) + table",
     breedingCareerParagraphs: '//div[h2[@id="Breeding_career"]]/following::p[preceding::h2[1][@id="Breeding_career"]]',
     retirement_and_breedingCareerParagraphs: '//div[h2[@id="Retirement_and_Breeding_Career" or @id="Retirement_&_Breeding_Career"]]/following::p[preceding::h2[1][@id="Retirement_and_Breeding_Career" or @id="Retirement_&_Breeding_Career"]]',
+
 
     irl_backgroundParagraphs: "//div[h2[@id='Background']]/following::p[preceding::h2[1][@id='Background']]",
 
@@ -152,7 +154,7 @@ const SELECTORS = {
     raceRecordsSection: "div:has(h2#RaceRecords)",
     breedingCareerSectionDiv: "div:has(h2#Breeding_career)",
     retirementAndDeathSectionDiv: "div:has(h2#Retirement_and_Death)",
-    retirementBreedingCareerSectionDiv: "div:has(h2#Retirement_&_Breeding_Career)",
+    retirementBreedingCareerSectionDiv: "div:has(h2#Retirement_\\&_Breeding_Career)",
     nameOriginSection: "div:has(h2#Name_Origin)",
     pedigreeSection: "div:has(h2#Pedigree)",
 
@@ -170,8 +172,6 @@ const SELECTORS = {
     categoriesSection: "div:has(#catlinks)"
 };
 
-export const LOGS: unknown[] = [];
-
 const PATHS = {
     data: "./data",
     reports: "./data/reports",
@@ -179,6 +179,27 @@ const PATHS = {
     umasData: "./data/umasData",
     partyDashData: "./data/party_dash",
     skills: "./data/skills"
+};
+
+const BASERESOURCEPATH = "resources/media";
+const RESOURCESPATHS = {
+    real_life: {
+        silks: "/real_life/silks",
+        infobox: "/real_life/infobox",
+        racingCareer: "real_life/racingCareer"
+    },
+    main_page: {
+        infobox: "/main_page/infobox"
+    },
+    party_dash: {
+        stories: "/party_dash/stories",
+        gamemodes: "/party_dash/gamemodes"
+    },
+    game: {
+        skills: "/game/skills",
+        scenarios: "/game/scenarios",
+        characters: "/game/characters"
+    }
 };
 
 const FRANCHISES_URLS: {
@@ -191,4 +212,4 @@ const FRANCHISES_DATA: {
     characters: Character[];
 }[] = [];
 
-export { BASE_URL, FRANCHISES_DATA, FRANCHISES_URLS, PATHS, REGEX, SELECTORS };
+export { BASERESOURCEPATH, FRANCHISES_DATA, FRANCHISES_URLS, GAMETORA_BASE_URL, PATHS, REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL };

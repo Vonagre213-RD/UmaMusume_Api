@@ -1,15 +1,10 @@
-export type InfoboxImageEntry = {
-	name: string;
-	url: string;
-	path: string;
-	[key: string]: string;
-};
+import type { BasicImageType } from "../party_dash/shared_types.js";
 
 export interface CharacterInfoBox {
 	names: InfoboxNames;
 	title?: string;
 	profile: InfoboxProfile | null;
-	infoboxImages: InfoboxImageEntry[];
+	infoboxImages: BasicImageType[];
 	voice: {
 		voiceActor: string | null;
 		[key: string]: string | null;
@@ -17,7 +12,7 @@ export interface CharacterInfoBox {
 	[key: string]:
 		| string
 		| null
-		| InfoboxImageEntry[]
+		| BasicImageType[]
 		| InfoboxNames
 		| {
 				voiceActor: string | null;

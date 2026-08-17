@@ -1,6 +1,7 @@
 import type { Page } from "playwright";
 import type { IrlPage } from "../../types/models/irl_page/irl_page.js";
 import { isOk } from "../../types/result.js";
+import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { SELECTORS } from "../../variables/globals.js";
 import scrapeCategories from "../main_page/scrape_categories.js";
 import scrapeExternalLinks from "../main_page/scrape_external_links.js";
@@ -22,7 +23,7 @@ import scrapeHorseRetirementAndDeath from "./scrape_horse_retirement_and_death.j
 import scrapeHorseRetirementAndBreedingCareer from "./scrape_horse_retirement_breeding_career.js";
 
 export default async function scrapeIrlPage(page: Page): Promise<IrlPage | null> {
-	const isNotAPage = await page.locator(SELECTORS.noArticleText).isVisible({ timeout: 3000 });
+	const isNotAPage = await page.locator(SELECTORS.noArticleText).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 	if (isNotAPage === true) {
 		return null;

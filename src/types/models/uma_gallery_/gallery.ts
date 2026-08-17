@@ -1,10 +1,6 @@
+import type { BasicImageType } from "../party_dash/shared_types.js";
+
 export interface GallerySection {
 	sectionName: string;
-	galleryEntries: GalleryEntry[];
+	galleryEntries: BasicImageType[];
 }
-
-export type GalleryEntry = {
-	url: string;
-	path: string;
-	mediaName: string;
-};

@@ -1,11 +1,7 @@
 import type { Locator } from "playwright";
+import type { keyValueRow } from "../../types/helpers/key_value_row.js";
 import type { BasicImageType } from "../../types/models/party_dash/shared_types.js";
-import { BASE_URL } from "../../variables/globals.js";
-
-export type keyValueRow = {
-	key: string;
-	value: BasicImageType | (BasicImageType & { text?: string }) | string;
-};
+import { UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 
 export async function basicTableKeyValueScrapper(tableElement: Locator) {
 	const trElements = tableElement.locator("tr");
@@ -62,7 +58,7 @@ export async function basicTableKeyValueScrapper(tableElement: Locator) {
 		});
 
 		return data;
-	}, BASE_URL);
+	}, UMAMUSUME_WIKI_BASE_URL);
 
 	return table;
 }

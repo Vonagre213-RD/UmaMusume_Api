@@ -40,7 +40,6 @@ export type {
 
 export type {
 	CharacterInfoBox,
-	InfoboxImageEntry,
 	InfoboxNames,
 	InfoboxProfile,
 	ThreeSizes

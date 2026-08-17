@@ -1,0 +1,19 @@
+import type { BasicImageType } from "../party_dash/shared_types.js";
+
+export type SkillTableEntry = {
+	icon: BasicImageType[];
+	type: string;
+	effectWhenActivated: string;
+};
+
+export interface SkillTypeSection {
+	title: string;
+	tables: SkillTableEntry[][];
+	description: string | null;
+}
+
+export interface SkillsPage {
+	introduction: string;
+	howToObtain: string;
+	skillTypes: SkillTypeSection[];
+}

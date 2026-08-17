@@ -2,7 +2,7 @@ import type { Page } from "playwright";
 import type { RacingCareer, RacingCareerMedia, RacingCareerParagraph, RacingCareerQuotes } from "../../types/models/irl_page/irl_page.js";
 import { error, isOk, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { REGEX, SELECTORS } from "../../variables/globals.js";
+import { REGEX, RESOURCESPATHS, SELECTORS } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import { getImage } from "../helpers/get_image.js";
 import printReportError from "../helpers/print_report_error.js";
@@ -41,7 +41,7 @@ export default async function scrapeHorseRacingCareer(page: Page): Promise<Resul
 
 async function scrapeRacingCareerMedia(page: Page): Promise<Result<RacingCareerMedia[] | null, Error>> {
 	try {
-		const hasMedia = page.locator(SELECTORS.racing_careerMedia).first().isVisible({ timeout: 3000 });
+		const hasMedia = page.locator(SELECTORS.racing_careerMedia).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasMedia) {
 			return error(Error("has no media in racing career"));
@@ -52,8 +52,8 @@ async function scrapeRacingCareerMedia(page: Page): Promise<Result<RacingCareerM
 		const images = await Promise.all(
 			racing_careerQuoteElements.map(async (figure) => {
 				const imageCaption = await figure.locator("figcaption").textContent();
-				const imagePath = `/resources/irl_page_images/${imageCaption!.replaceAll(" ", "_")}.jpg`;
-				const imageData = await getImage(page, figure, imageCaption!, imagePath);
+				const imagePath = `${RESOURCESPATHS.real_life.racingCareer}/${imageCaption!.replaceAll(" ", "_")}.png`;
+				const imageData = await getImage(page, figure, imageCaption!, undefined, imagePath);
 
 				return {
 					caption: imageCaption as string,
@@ -80,7 +80,7 @@ async function scrapeRacingCareerMedia(page: Page): Promise<Result<RacingCareerM
 }
 async function scrapeRacingCareerQuotes(page: Page): Promise<Result<RacingCareerQuotes[] | null, Error>> {
 	try {
-		const hasQuotes = await page.locator(SELECTORS.racing_careerQuotes_block).first().isVisible({ timeout: 5000 });
+		const hasQuotes = await page.locator(SELECTORS.racing_careerQuotes_block).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasQuotes) {
 			return error(Error("doesn't has quotes"));

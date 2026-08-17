@@ -1,16 +1,16 @@
 import type { Page } from "playwright";
 import type { BasicImageType, PartyDashMainPage } from "../../types/models/party_dash/party_dash.js";
 import { error, isOk, ok, parseError, type Result } from "../../types/result.js";
-import { BASE_URL, SELECTORS } from "../../variables/globals.js";
+import { RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
+import { getImage } from "../helpers/get_image.js";
 import printReportError from "../helpers/print_report_error.js";
 import { scrapeTrivia } from "../main_page/scrape_trivia.js";
 import { scrapePartyDashMainPageInfobox } from "./scrape_party_dash_main_page_infobox.js";
-import { getImage } from "./scrape_story.js";
 
 export async function scrapePartyDashMainPage(page: Page): Promise<Result<PartyDashMainPage, Error>> {
 	try {
-		await page.goto(`${BASE_URL}/Umamusume:_Pretty_Derby_%E2%80%93_Party_Dash`);
+		await page.goto(`${UMAMUSUME_WIKI_BASE_URL}/Umamusume:_Pretty_Derby_%E2%80%93_Party_Dash`);
 
 		const mainPage: PartyDashMainPage = {
 			infobox: null,
@@ -33,9 +33,9 @@ export async function scrapePartyDashMainPage(page: Page): Promise<Result<PartyD
 			mainPage.trivia = trivia.value;
 		}
 
-		mainPage.gamePicture = (await getImage(page, page.locator("figure"), "All the events in the game, pictured from the release trailer.")) as BasicImageType;
+		mainPage.gamePicture = (await getImage(page, page.locator("figure"), "All the events in the game, pictured from the release trailer.", undefined, RESOURCESPATHS.party_dash.gamemodes)) as BasicImageType;
 
-		await page.goto(`${BASE_URL}/Umamusume:_Pretty_Derby_%E2%80%93_Party_Dash`);
+		await page.goto(`${UMAMUSUME_WIKI_BASE_URL}/Umamusume:_Pretty_Derby_%E2%80%93_Party_Dash`);
 
 		return ok(mainPage);
 	} catch (err) {

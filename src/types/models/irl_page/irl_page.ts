@@ -1,7 +1,7 @@
-import type { HorseIrlRelationship } from "../../../scraper/irl_page/scrape_horse_relationships.js";
 import type { TriviaEntry } from "../uma_main_page/trivia.js";
 import type { BreedingRecord } from "./breeding_record.js";
 import type { Horse } from "./horse.js";
+import type { HorseIrlRelationship } from "./horse_irl_relationship.js";
 import type { IrlHorseQuote } from "./irl_horse_quote.js";
 import type { RaceRecordEntry } from "./race_record.js";
 import type { RacehorseInfobox } from "./racehorse_infobox.js";

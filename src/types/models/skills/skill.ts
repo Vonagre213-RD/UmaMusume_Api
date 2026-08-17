@@ -1,38 +1,44 @@
 import type { BasicImageType } from "../party_dash/shared_types.js";
 
-export interface Skill {
-    icon: BasicImageType;
-    descriptionEN?: string;
-    descriptionJP?: string;
-    nameEN?: string;
-    nameJP?: string;
-    skillEffects: SkillEffect[];
-    skillType: string;
-    skillRarity: string;
-    skillInfo: SkillInfo;
-}
-
-export type SkillInfo = {
-    upgradesTo?: string;
-    upgradesFrom?: string;
-    skillPoints: number;
-    skillPointsFromPreviousUpgrades?: number;
-    evaluationPoints: number;
-    uniqueSkillFor?: string;
-    pointRatio: number;
-    evolutionFor?: string;
-    evolvesFrom?: string;
-
-    [key: string]: string | number;
+export type TriggerGroup = {
+	conditions: string[][];
+	preconditions: string[][] | null;
+	baseDuration: number | "Infinite";
+	baseCooldown: number | null;
+	effects: {
+		name: string;
+		amount: number;
+		target: string | null;
+	}[];
 };
 
-export type SkillEffect = {
-    effects: Effect[];
-    conditions: string[][];
-    preconditions?: string[][];
+export type PossibleEvolution = {
+	source: string;
+	evolutionName: string;
 };
 
-export type Effect = {
-    name: string;
-    value: number;
+export type Skill = {
+	icon: BasicImageType | null;
+	basicNamingInfo: {
+		enName: string | null;
+		jpName: string | null;
+		jpDescription: string;
+		enDescription: string;
+	};
+	obtentionData: {
+		characters: string[] | null;
+		charactersEvent: string[] | null;
+		supportHints: string[] | null;
+		supportEvents: string[] | null;
+	};
+	variants: {
+		possibleEvolutions: PossibleEvolution[] | null;
+		evolvedFrom: string | null;
+		otherVersions: string[] | null;
+	};
+	triggersGroup: TriggerGroup[];
+	scenarios: string[] | null;
+	baseCost: number;
+	activation: string;
+	rarity: string;
 };

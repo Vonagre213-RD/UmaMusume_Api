@@ -1,15 +1,11 @@
 import type { Locator, Page } from "playwright";
+import type { HorseIrlRelationship } from "../../types/models/irl_page/horse_irl_relationship.js";
 import type { HorseRelationshipEntry } from "../../types/models/irl_page/horse_relationship_entry.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { SELECTORS } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import printReportError from "../helpers/print_report_error.js";
-
-export type HorseIrlRelationship = {
-	type: string;
-	relationships: HorseRelationshipEntry[];
-};
 
 export default async function scrapeHorseRelationships(page: Page): Promise<Result<HorseIrlRelationship[], Error>> {
 	try {
@@ -81,7 +77,7 @@ async function scrapeHorseRelationshipDescription(entry: Locator): Promise<Horse
 		return { name: relationshipName, relationshipType, subRelationships };
 	});
 
-	const hasSubElements = await entry.locator("ul").first().isVisible({ timeout: 5000 });
+	const hasSubElements = await entry.locator("ul").first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 	if (hasSubElements) {
 		data.subRelationships = [];

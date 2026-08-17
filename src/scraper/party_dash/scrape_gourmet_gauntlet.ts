@@ -1,10 +1,11 @@
 import type { Page } from "playwright";
 import type { BasicImageType, GourmetGauntlet, MainEventsStats } from "../../types/models/party_dash/party_dash.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
-import { BASE_URL, SELECTORS } from "../../variables/globals.js";
+import { RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
+import { basicTableScrapper } from "../helpers/basic_table_scrapper.js";
+import { getImage } from "../helpers/get_image.js";
 import printReportError from "../helpers/print_report_error.js";
-import { basicTableScrapper, getImage } from "./scrape_story.js";
 import { scrapeGamemodeBasicEsqueleton } from "./scrapeGamemodeBasicEsqueleton.js";
 
 export async function scrapeGourmetGauntlet(page: Page): Promise<Result<GourmetGauntlet, Error>> {
@@ -37,9 +38,9 @@ export async function scrapeGourmetGauntlet(page: Page): Promise<Result<GourmetG
 }
 
 async function getIcon(page: Page) {
-	page.goto(`${BASE_URL}/Party_Dash`);
+	page.goto(`${UMAMUSUME_WIKI_BASE_URL}/Party_Dash`);
 	const iconElement = page.locator(SELECTORS.gourmetGauntletIcon);
-	const image = await getImage(page, iconElement);
+	const image = await getImage(page, iconElement, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.gamemodes);
 	return image;
 }
 
@@ -49,7 +50,7 @@ async function getSpecialDishes(page: Page) {
 		icon: BasicImageType;
 		name: string;
 		effect: string;
-	}>(specialDishesTableElement, "empty", ["icon", "name", "effect"]);
+	}>(specialDishesTableElement, "empty", ["icon", "name", "effect"], undefined, undefined, RESOURCESPATHS.party_dash.gamemodes);
 
 	return [...dishes];
 }

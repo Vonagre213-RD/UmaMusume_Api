@@ -3,6 +3,7 @@ import type { FranchiseMedia } from "../types/misc_types.js";
 import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
 import { FRANCHISES_DATA } from "../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../variables/report.js";
+import { getDomImage } from "./helpers/get_image.js";
 import printReportError from "./helpers/print_report_error.js";
 import { franchisesScrapperTasks, mainFranchisesMultiBar } from "./main_page/Bulk_Scrape_Franchises.js";
 import { scrapeUmaInformation } from "./scrape_uma_information.js";
@@ -10,6 +11,7 @@ import { scrapeUmaInformation } from "./scrape_uma_information.js";
 export default async function optimized_bulkScrapeUmasData(franchise_media: FranchiseMedia, urls: string[], _totalLength: number): Promise<void> {
 	let browser: Browser | null = null;
 	let page: Page | null = null;
+
 	try {
 		if (franchisesScrapperTasks.getActiveTasks() > 5) {
 			return;
@@ -20,6 +22,7 @@ export default async function optimized_bulkScrapeUmasData(franchise_media: Fran
 		});
 
 		page = await browser.newPage();
+		await page.exposeFunction("getDomImage", getDomImage);
 
 		while (urls.length > 0) {
 			const url = urls.pop();

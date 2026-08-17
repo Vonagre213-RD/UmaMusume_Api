@@ -14,7 +14,7 @@ export default async function scrapeHorseQuote(page: Page): Promise<Result<IrlHo
 			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseQuote.ts", "warning", page.url(), "section not found");
 		}
 
-		const hasStilizedQuote = await page.locator(SELECTORS.irlQuoteContent).isVisible({ timeout: 3000 });
+		const hasStilizedQuote = await page.locator(SELECTORS.irlQuoteContent).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasStilizedQuote) {
 			const hasQuoteRawText = await page.locator(SELECTORS.quoteInfoboxBlockquote).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });

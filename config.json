@@ -3,9 +3,9 @@
         "bestQualityImages": false,
         "imageQuality": "max",
         "headless": true,
-        "defaultTimeoutTime": 10000,
+        "defaultTimeoutTime": 120000,
         "errorsPrintLevels": [],
-        "maxFranchiseScrapperTasks": 5
+        "maxFranchiseScrapperTasks": 4
     },
     "scrappingSection": {
         "franchiseMedia": [

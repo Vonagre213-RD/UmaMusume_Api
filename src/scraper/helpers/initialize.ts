@@ -18,7 +18,7 @@ export async function initialize(): Promise<void> {
 		if (sf.existsSync("./config.json")) {
 			const raw = await fs.readFile("./config.json", { encoding: "utf-8" });
 
-			const parsedData: Config = JSON.parse(raw);
+			const parsedData: Config = await JSON.parse(raw);
 
 			if (!parsedData) {
 				return;
@@ -26,6 +26,7 @@ export async function initialize(): Promise<void> {
 
 			if (parsedData.config) {
 				CONFIGURATION_DATA.config = parsedData.config;
+				CONFIGURATION_DATA.config.maxFranchiseScrapperTasks = parsedData.config.maxFranchiseScrapperTasks;
 			}
 			if (parsedData.scrappingSection) {
 				CONFIGURATION_DATA.scrappingSection = parsedData.scrappingSection;

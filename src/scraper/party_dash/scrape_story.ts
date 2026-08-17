@@ -2,21 +2,17 @@ import type { Page } from "playwright";
 import type { Chapter, Episode, EventsInEveryChapterEntry, RewardsEntry, Story, TranscriptEntry } from "../../types/models/party_dash/party_dash.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { BASE_URL, REGEX, SELECTORS } from "../../variables/globals.js";
+import { REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import { basicTableScrapper } from "../helpers/basic_table_scrapper.js";
 import { getImage } from "../helpers/get_image.js";
+import { getLines } from "../helpers/get_lines.js";
 import printReportError from "../helpers/print_report_error.js";
-import { getLines, getTranscript } from "./scrape_prologue_story.js";
-
-export { basicTableScrapper } from "../helpers/basic_table_scrapper.js";
-export { getImage } from "../helpers/get_image.js";
-export { stringToCamelCase } from "../helpers/string_to_camel_case.js";
-export { stringToPascalCase } from "../helpers/string_to_pascal_case.js";
+import { getTranscript } from "./scrape_prologue_story.js";
 
 export default async function scrapeStory(page: Page, url: string): Promise<Result<Story, Error>> {
 	try {
-		await page.goto(`${BASE_URL}${url}`);
+		await page.goto(`${UMAMUSUME_WIKI_BASE_URL}${url}`);
 
 		const sypnosis = await page.locator(SELECTORS.synopsisParagraph).innerText();
 
@@ -81,7 +77,7 @@ export default async function scrapeStory(page: Page, url: string): Promise<Resu
 		let storyImage = null;
 
 		if (figure) {
-			storyImage = await getImage(page, page.locator("figure").first());
+			storyImage = await getImage(page, page.locator("figure").first(), UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.stories);
 		}
 
 		const story: Story = {
@@ -132,7 +128,7 @@ async function scrapeChaptersTranscription(
 		}[]
 	]
 > {
-	await page.goto(`${BASE_URL}${url}`);
+	await page.goto(`${UMAMUSUME_WIKI_BASE_URL}${url}`);
 
 	const chaptersButtons = await page.locator(SELECTORS.tabberNav).locator("a").all();
 

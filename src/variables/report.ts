@@ -7,6 +7,7 @@ export class ReportError extends Error {
 	url: string = "";
 	module: string = "";
 	cause: unknown;
+	message: string = "";
 
 	constructor(message: string, module: string, level: ErrorLevel, url: string, cause: unknown) {
 		super(message);
@@ -22,6 +23,7 @@ export function addErrorToReport(message: string, level: ErrorLevel, module: str
 	const err: ReportError = new ReportError(message, module, level, url, error.cause);
 
 	err.name = error.name;
+	err.message = error.message;
 
 	errorsReport.push(err);
 }

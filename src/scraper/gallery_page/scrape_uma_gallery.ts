@@ -1,5 +1,6 @@
 import type { Locator, Page } from "playwright";
-import type { GalleryEntry, GallerySection } from "../../types/models/uma_gallery_/gallery.js";
+import type { BasicImageType } from "../../types/models/party_dash/shared_types.js";
+import type { GallerySection } from "../../types/models/uma_gallery_/gallery.js";
 import { error, isOk, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { SELECTORS } from "../../variables/globals.js";
@@ -40,39 +41,30 @@ export default async function scrapeUmaGallery(page: Page): Promise<Result<Galle
 	}
 }
 
-async function getSectionMedia(section: Locator, page: Page): Promise<GalleryEntry[] | null> {
+async function getSectionMedia(section: Locator, page: Page): Promise<BasicImageType[] | null> {
 	const sectionName = await section.locator("h2").getAttribute("id");
 	const mediaList = section.locator(SELECTORS.sectionListItems);
 
-	const rawEntries = await mediaList.evaluateAll((elements, sectionName) => {
-		const entries = [];
+	const rawEntries: (BasicImageType & { href: string | null })[] = await mediaList.evaluateAll((elements, sectionName) => {
+		const entries: (BasicImageType & { href: string | null })[] = [];
 
 		for (const element of elements) {
 			try {
-				const mediaName = element.querySelector("div.gallerytext")?.textContent.replaceAll(" ", "_");
-				const anchorElement = element.querySelector("a");
-				const href = anchorElement?.getAttribute("href") ?? null;
-				const imgSrc =
-					element
-						.querySelector("img")
-						?.getAttribute("src")
-						?.replace(/width=.*/, "width=1080") ?? null;
-
-				if (mediaName === undefined) {
-					continue;
-				}
+				const image = window.getDomImage(element as HTMLElement, "https://umamusu.wiki/", undefined) as BasicImageType & { href: string | null };
 
 				if (sectionName === "Game_Assets") {
 					const characterName = document.querySelector("#firstHeading")!.querySelector("span")!.textContent.replace(/\/.*/g, "");
-					const path = `/resources/${sectionName}/${characterName}/${mediaName.replaceAll(" ", "_")}.png`;
+					const path = `/gallery${sectionName}/${characterName}/${image.name.replaceAll(" ", "_")}.png`;
 
-					entries.push({ mediaName, href, imgSrc, path });
-
+					image.path = path;
+					entries.push(image);
 					continue;
 				}
-				const path = `/resources/${sectionName}/${mediaName}.png`;
 
-				entries.push({ mediaName, href, imgSrc, path });
+				const path = `/gallery${sectionName}/${image.name}.png`;
+
+				image.path = path;
+				entries.push(image);
 			} catch (err) {
 				console.error("warning", "src/scraper/gallery_page/scrapeUmaGallery.ts", page.url(), err);
 				if (err instanceof Error) {
@@ -86,24 +78,17 @@ async function getSectionMedia(section: Locator, page: Page): Promise<GalleryEnt
 		return entries;
 	}, sectionName);
 
-	const galleryEntries: GalleryEntry[] = [];
+	const galleryEntries: BasicImageType[] = [];
 
 	for (const entry of rawEntries) {
-		let url = entry.imgSrc ?? "";
+		const betterQualityImage = await getImageUrlInBestQuality(page, entry.url, CONFIGURATION_DATA.config.imageQuality);
 
-		if (entry.href !== null) {
-			const result = await getImageUrlInBestQuality(page, entry.href, CONFIGURATION_DATA.config.imageQuality);
-
-			if (isOk(result) && result.value !== null) {
-				url = result.value as string;
-			}
-		}
-
-		if (!url) {
+		if (isOk(betterQualityImage) && betterQualityImage.value !== null) {
+			galleryEntries.push({ path: entry.path, url: betterQualityImage.value, name: entry.name });
 			continue;
 		}
 
-		galleryEntries.push({ mediaName: entry.mediaName, url, path: entry.path });
+		galleryEntries.push({ path: entry.path, url: entry.url, name: entry.name });
 	}
 
 	return galleryEntries;

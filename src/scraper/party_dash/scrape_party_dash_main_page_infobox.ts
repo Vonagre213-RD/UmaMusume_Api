@@ -1,10 +1,10 @@
 import type { Page } from "playwright";
 import type { PartyDashMainPageInfoBox } from "../../types/models/party_dash/party_dash.js";
+import type { ColumnWithHeaderAndSection } from "../../types/models/uma_main_page/column_with_header_and_section.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import { createPartyDashMainPageInfoBoxPlaceholder } from "../helpers/create_party_dash_main_page_infobox_placeholder.js";
 import { getInfoBoxName } from "../helpers/get_infobox_name.js";
-import type { ColumnWithHeaderAndSection } from "../helpers/Infobox_helpers.js";
 import { createPageInfobox, getInfoboxTableInformation } from "../helpers/Infobox_helpers.js";
 import printReportError from "../helpers/print_report_error.js";
 import { scrapeCharacterInfoboxImages } from "../helpers/scrape_character_infobox.js";

@@ -1,11 +1,8 @@
 import type { BasicImageType } from "../party_dash/party_dash.js";
 
 export type RacehorseInfoboxImageEntry = {
-	type: string;
 	description: string | null;
-	url: string;
-	path: string;
-};
+} & BasicImageType;
 
 export type IrlExternalTypes = {
 	wikipedia?: string;

@@ -1,12 +1,12 @@
 import type { Locator, Page } from "playwright";
 import type { IrlHorseProfileInformation, RacehorseInfobox, RacehorseInfoboxImageEntry } from "../../types/models/irl_page/irl_page.js";
 import type { BasicImageType } from "../../types/models/party_dash/party_dash.js";
-import { error, isOk, ok, parseError, type Result } from "../../types/result.js";
+import { error, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { BASE_URL, REGEX, SELECTORS } from "../../variables/globals.js";
+import { REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import { createRacehorseInfoboxPlaceholder } from "../helpers/create_racehorse_infobox_placeholder.js";
-import getImageUrlInBestQuality from "../helpers/get_img_url_in_best_quality.js";
+import { getImage } from "../helpers/get_image.js";
 import { getPageInfoboxTitle } from "../helpers/Infobox_helpers.js";
 import printReportError from "../helpers/print_report_error.js";
 
@@ -31,7 +31,7 @@ export async function scrapeHorseInfobox(page: Page): Promise<Result<RacehorseIn
 		infobox.infoboxImages = await scrapeCharacterInfoboxImages(page);
 		infobox.profileInformation.silks = await getSilksData(page);
 
-		const hasMayorWins = await infoboxElement.locator("b").getByText("Major wins").isVisible({ timeout: 5000 });
+		const hasMayorWins = await infoboxElement.locator("b").getByText("Major wins").isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 		const hasInfoboxExternalLinks = await infoboxElement.locator("th").getByText("External Links").isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (hasMayorWins) {
@@ -116,28 +116,7 @@ async function getSilksData(page: Page): Promise<BasicImageType | null> {
 
 	const silksElement = page.locator(SELECTORS.infoboxSilk);
 
-	let imageUrl = await silksElement.locator("img").getAttribute("src");
-
-	const name = imageUrl!.match(REGEX.selectFParameter)![1]!.replaceAll("&", "");
-
-	if (!name) {
-		return null;
-	}
-	const anchorElementFileUrl = await silksElement.locator("a").getAttribute("href");
-
-	if (anchorElementFileUrl) {
-		const result = await getImageUrlInBestQuality(page, anchorElementFileUrl, CONFIGURATION_DATA.config.imageQuality);
-
-		if (isOk(result) && result.value !== null) {
-			imageUrl = result.value as string;
-		}
-	}
-
-	return {
-		name: name.replaceAll(".png", "").replaceAll(".", ""),
-		url: `${BASE_URL}${imageUrl}`,
-		path: `/resources/real_life/silks/${name}`
-	};
+	return getImage(page, silksElement, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.real_life.silks);
 }
 
 async function scrapeCharacterInfoboxImages(page: Page): Promise<RacehorseInfoboxImageEntry[]> {
@@ -148,9 +127,9 @@ async function scrapeCharacterInfoboxImages(page: Page): Promise<RacehorseInfobo
 	for (const [index, article] of infobox.entries()) {
 		await tabs[index]!.click({ button: "left" });
 
-		const type = (await article.getAttribute("id"))!.split(" ")[0]!.replace(REGEX.selectBeforeLastDash, "");
+		const type = (await article.getAttribute("id"))!.match(REGEX.selectBeforeLastDash)![1];
 
-		const hasDescription = await page.locator(SELECTORS.infoboxImageDescription).isVisible({ timeout: 5000 });
+		const hasDescription = await page.locator(SELECTORS.infoboxImageDescription).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		let description = null;
 
@@ -162,36 +141,13 @@ async function scrapeCharacterInfoboxImages(page: Page): Promise<RacehorseInfobo
 			}
 		}
 
-		let imageUrl = await article.locator("img").getAttribute("src");
+		const image: BasicImageType = (await getImage(page, article, UMAMUSUME_WIKI_BASE_URL, type, RESOURCESPATHS.real_life.infobox)) as BasicImageType;
 
-		const anchorElementFileUrl = await article.locator("a").getAttribute("href");
-
-		if (anchorElementFileUrl) {
-			const result = await getImageUrlInBestQuality(page, anchorElementFileUrl, CONFIGURATION_DATA.config.imageQuality);
-
-			if (isOk(result) && result.value !== null) {
-				imageUrl = result.value as string;
-			}
-		}
-
-		const umaName = (await page.locator("#firstHeading").innerText()).replaceAll(REGEX.selectDotsAndSpaces, "_").replaceAll("IRL:", "").replaceAll("__", "_");
-
-		if (!type || !imageUrl) {
-			continue;
-		}
-
-		let imagePath = `/resources/infoboxImages/${umaName}/irl_${umaName}_${type}.jpg`;
-
-		if (description) {
-			imagePath = `/resources/infoboxImages/${umaName}/${description.replaceAll(REGEX.selectDotsAndSpaces, "_").replaceAll("IRL:", "").replaceAll("__", "_")}.jpg`;
-		}
-
-		characterInfoboxImages.push({
-			type: type,
-			description,
-			url: `${BASE_URL}${imageUrl}`,
-			path: imagePath
-		});
+		const infoboxImage: RacehorseInfoboxImageEntry = {
+			description: description,
+			...image
+		};
+		characterInfoboxImages.push(infoboxImage);
 	}
 
 	return characterInfoboxImages;

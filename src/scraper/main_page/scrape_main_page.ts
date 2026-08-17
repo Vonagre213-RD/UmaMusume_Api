@@ -1,6 +1,7 @@
 import type { Page } from "playwright";
 import type { CharacterMainPage } from "../../types/models/character.js";
 import { isOk } from "../../types/result.js";
+import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { SELECTORS } from "../../variables/globals.js";
 import { scrapeCharacterInfobox } from "../helpers/scrape_character_infobox.js";
 import { scrapeAppearance } from "./scrape_appearance.js";
@@ -18,7 +19,7 @@ import { scrapeUmaRelationships } from "./scrape_uma_relationships.js";
 export async function scrapeMainPage(page: Page): Promise<CharacterMainPage | null> {
 	const character: CharacterMainPage = {};
 
-	if (await page.locator(SELECTORS.infoboxFollowingParagraph).isVisible({ timeout: 1000 })) {
+	if (await page.locator(SELECTORS.infoboxFollowingParagraph).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })) {
 		const briefIntroduction = await page.locator(SELECTORS.infoboxFollowingParagraph).innerText();
 
 		character.briefIntroduction = briefIntroduction;

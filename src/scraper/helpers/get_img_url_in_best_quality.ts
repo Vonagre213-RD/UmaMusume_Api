@@ -3,7 +3,7 @@ import { clamp } from "../../helpers/math_clamp.js";
 import type { ImageQualities } from "../../types/image_qualities.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { BASE_URL } from "../../variables/globals.js";
+import { UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import printReportError from "../helpers/print_report_error.js";
 
@@ -16,7 +16,7 @@ export default async function getImageUrlInBestQuality(page: Page, file_url: str
 		}
 
 		let index = 0;
-		const siteUrl = `${BASE_URL}${file_url}`;
+		const siteUrl = `${UMAMUSUME_WIKI_BASE_URL}${file_url}`;
 
 		await page.goto(siteUrl);
 
@@ -43,7 +43,7 @@ export default async function getImageUrlInBestQuality(page: Page, file_url: str
 		await page.goBack();
 
 		const bestQualityUrl = urls[index] as string;
-		return ok(`${BASE_URL}${bestQualityUrl}`);
+		return ok(`${UMAMUSUME_WIKI_BASE_URL}${bestQualityUrl}`);
 	} catch (err) {
 		if (err instanceof ReportError) {
 			printReportError(err);

@@ -1,11 +1,6 @@
 import type { Locator, Page } from "playwright";
+import type { ColumnWithHeaderAndSection } from "../../types/models/uma_main_page/column_with_header_and_section.js";
 import { SELECTORS } from "../../variables/globals.js";
-
-export type ColumnWithHeaderAndSection = {
-	section: string;
-	header: string;
-	columnData: string;
-};
 
 //This is a really tuff implementation, I'm trully the goat ::Alucin::
 export async function createPageInfobox<T>(infobox: T, table: ColumnWithHeaderAndSection[], page: Page, updateFn: (infobox: T, row: ColumnWithHeaderAndSection) => void): Promise<T> {

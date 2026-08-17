@@ -342,193 +342,41 @@
     ]
   },
   {
-    "name": "Team Primrose",
-    "teamStory": "Team Primrose is part of DLC Vol. 3, included in the Special Edition of the game and in the Team Bundle DLC. This team DLC was released on December 26, 2024.",
-    "description": "Team Primrose is part of DLC Vol. 3, included in the Special Edition of the game and in the Team Bundle DLC. This team DLC was released on December 26, 2024.",
+    "name": "Unlockable Umamusume",
+    "teamStory": "The more you play, the more horse girls you can add to your roster!",
+    "description": "The more you play, the more horse girls you can add to your roster!",
     "members": [
       {
         "characterSprite": {
-          "name": "Sakura Laurel's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=SALU_Pose.png&width=300",
-          "path": "resources/party_dash/character/Sakura_Laurel's_game_sprite.png"
+          "name": "Mr. C.B.'s game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=MRCB_pose.gif&width=300",
+          "path": "resources/party_dash/character/Mr._C.B.'s_game_sprite.png"
         },
         "skills": [
           {
             "mainEvent": "Hurtling Hurdles",
-            "name": " Unfaltering Flower",
+            "name": " To Protect My Freedom",
             "skillIcon": {
-              "name": " Unfaltering Flower",
-              "url": "https://umamusu.wiki/w/images/1/18/PD_RunSkill_LaserStaminaCut.png",
-              "path": "resources/party_dash/skills/_Unfaltering_Flower.png"
-            },
-            "description": "Sakura Laurel exhausts the stamina of opponents directly ahead of her."
-          }
-        ],
-        "biography": "A fearless optimist whose positive outlook is all the more striking given the fragile legs she was born with. No matter how many times injuries knock Sakura Laurel down, she gets right back up, perhaps driven by her goal of one day defeating Narita Brian, who she shares a special rivalry with.",
-        "stats": [
-          {
-            "name": "Speed",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Stamina",
-            "rank": "S",
-            "statImage": {
-              "name": "Rank_S",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
-              "path": "resources/game/stats/Rank_S.png"
-            }
-          },
-          {
-            "name": "Power",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Guts",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Wit",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          }
-        ]
-      },
-      {
-        "characterSprite": {
-          "name": "Marvelous Sunday's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=MASN_Pose.png&width=300",
-          "path": "resources/party_dash/character/Marvelous_Sunday's_game_sprite.png"
-        },
-        "skills": [
-          {
-            "mainEvent": "Hurtling Hurdles",
-            "name": " ☆ Massively Marvelous Beam ★",
-            "skillIcon": {
-              "name": " ☆ Massively Marvelous Beam ★",
-              "url": "https://umamusu.wiki/w/images/e/e0/PD_RunSkill_LaserSpeedRob.png",
-              "path": "resources/party_dash/skills/_☆_Massively_Marvelous_Beam_★.png"
-            },
-            "description": "Marvelous Sunday slows opponents directly ahead of her."
-          }
-        ],
-        "biography": "Marvelous Sunday has always been gifted with an exuberant excess of energy, but didn't always have a purpose to channel that energy toward when she was a young child. Everything changed however, when she learned the word \"marvelous\" from her grandmother. From that day on, her eyes have seen the world in one color and one color only: marvelous! She now spends her days looking for marvelous, spreading marvelous, and simply being marvelous. ☆",
-        "stats": [
-          {
-            "name": "Speed",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Stamina",
-            "rank": "C",
-            "statImage": {
-              "name": "Rank_C",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
-              "path": "resources/game/stats/Rank_C.png"
-            }
-          },
-          {
-            "name": "Power",
-            "rank": "S",
-            "statImage": {
-              "name": "Rank_S",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
-              "path": "resources/game/stats/Rank_S.png"
-            }
-          },
-          {
-            "name": "Guts",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Wit",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          }
-        ]
-      },
-      {
-        "characterSprite": {
-          "name": "Samson Big's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=SABG_Pose.png&width=300",
-          "path": "resources/party_dash/character/Samson_Big's_game_sprite.png"
-        },
-        "skills": [
-          {
-            "mainEvent": "Hurtling Hurdles",
-            "name": " Clenched Fist of a Challenger",
-            "skillIcon": {
-              "name": " Clenched Fist of a Challenger",
+              "name": " To Protect My Freedom",
               "url": "https://umamusu.wiki/w/images/c/ce/PD_RunSkill_StaminaCut.png",
-              "path": "resources/party_dash/skills/_Clenched_Fist_of_a_Challenger.png"
+              "path": "resources/party_dash/skills/_To_Protect_My_Freedom.png"
             },
-            "description": "Samson Big exhausts the stamina of opponents around her."
+            "description": "Mr. C.B. exhausts the stamina of opponents around her."
           }
         ],
-        "biography": "A tenacious spirit who dreams of becoming a running sensation so big that her footsteps are heard around the world. Samson Big recognizes the undeniable gap between her dreams and reality, but she nevertheless challenges herself to overcome any obstacles in her way. Rumor has it that, for whatever reason, she's earned the respect of her classmate Narita Brian.",
+        "biography": "A living legend, she steals the show every time with her aloof charisma. Her ability to march to the beat of her own drum with unwavering confidence attracts others to her. Perhaps what makes her seem so free-spirited is the fact that she can't bring herself to do anything she doesn't believe in—in which case, she may be more awkward than most.",
         "stats": [
           {
             "name": "Speed",
-            "rank": "C",
+            "rank": "A",
             "statImage": {
-              "name": "Rank_C",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
-              "path": "resources/game/stats/Rank_C.png"
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
             }
           },
           {
             "name": "Stamina",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Power",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Guts",
             "rank": "S",
             "statImage": {
               "name": "Rank_S",
@@ -537,35 +385,53 @@
             }
           },
           {
-            "name": "Wit",
+            "name": "Power",
             "rank": "B",
             "statImage": {
               "name": "Rank_B",
               "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
               "path": "resources/game/stats/Rank_B.png"
             }
+          },
+          {
+            "name": "Guts",
+            "rank": "C",
+            "statImage": {
+              "name": "Rank_C",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
+              "path": "resources/game/stats/Rank_C.png"
+            }
+          },
+          {
+            "name": "Wit",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
           }
         ]
       },
       {
         "characterSprite": {
-          "name": "Mayano Top Gun's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=MATO_Pose.png&width=300",
-          "path": "resources/party_dash/character/Mayano_Top_Gun's_game_sprite.png"
+          "name": "Oguri Cap's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=OGCP_pose.gif&width=300",
+          "path": "resources/party_dash/character/Oguri_Cap's_game_sprite.png"
         },
         "skills": [
           {
             "mainEvent": "Hurtling Hurdles",
-            "name": " Spinning ☆ Sonic Boom",
+            "name": " For My Team and My Home",
             "skillIcon": {
-              "name": " Spinning ☆ Sonic Boom",
+              "name": " For My Team and My Home",
               "url": "https://umamusu.wiki/w/images/0/07/PD_RunSkill_BackTornado.png",
-              "path": "resources/party_dash/skills/_Spinning_☆_Sonic_Boom.png"
+              "path": "resources/party_dash/skills/_For_My_Team_and_My_Home.png"
             },
-            "description": "Mayano Top Gun surges ahead and greatly slows opponents directly behind her."
+            "description": "Oguri Cap surges ahead and greatly slows opponents directly behind her."
           }
         ],
-        "biography": "A rambunctious young genius of an Umamusume who seeks affection from everyone she meets. Having a pilot for a father, Mayano Top Gun often mixes aviation lingo into her speech. Her tendency to obsess over whatever new and exciting thing is in front of her betrays how far she is from becoming the mature, sophisticated lady of her dreams. However, she does possess incredible intuition and an almost supernatural sense of the right thing to do in any situation.",
+        "biography": "Originally hailing from the countryside, she enrolled in Tracen Academy after dominating the racing scene back home. She works hard to make her hometown proud, but try as she might, her clumsy side always comes out. At the academy, she's known as a fearsome gourmand, able to empty an entire pot of rice in the blink of an eye.",
         "stats": [
           {
             "name": "Speed",
@@ -574,6 +440,73 @@
               "name": "Rank_B",
               "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
               "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Stamina",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Power",
+            "rank": "S",
+            "statImage": {
+              "name": "Rank_S",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
+              "path": "resources/game/stats/Rank_S.png"
+            }
+          },
+          {
+            "name": "Guts",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Wit",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          }
+        ]
+      },
+      {
+        "characterSprite": {
+          "name": "Kitasan Black's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=KIBL_pose.gif&width=300",
+          "path": "resources/party_dash/character/Kitasan_Black's_game_sprite.png"
+        },
+        "skills": [
+          {
+            "mainEvent": "Hurtling Hurdles",
+            "name": " I'll Lead the Way!",
+            "skillIcon": {
+              "name": " I'll Lead the Way!",
+              "url": "https://umamusu.wiki/w/images/3/35/PD_RunSkill_Splash.png",
+              "path": "resources/party_dash/skills/_I'll_Lead_the_Way!.png"
+            },
+            "description": "Kitasan Black surges ahead and stuns opponents directly behind her."
+          }
+        ],
+        "biography": "Ever bright and cheerful, she loves festivals more than anyone else. Her innate altruism makes her unable to ignore a person in need, and she's always ready to lend an ear. Her bottomless kindness has earned her the admiration of those around her, but when she gets too excited she's known to use some rather crude language. With a smile as bright as the sun, she continues to run towards the dazzling horizons of her dreams.",
+        "stats": [
+          {
+            "name": "Speed",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
             }
           },
           {
@@ -601,6 +534,73 @@
               "name": "Rank_B",
               "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
               "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Wit",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          }
+        ]
+      },
+      {
+        "characterSprite": {
+          "name": "Satono Diamond's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=SADA_pose.gif&width=300",
+          "path": "resources/party_dash/character/Satono_Diamond's_game_sprite.png"
+        },
+        "skills": [
+          {
+            "mainEvent": "Hurtling Hurdles",
+            "name": " I'll Shine Like a Diamond",
+            "skillIcon": {
+              "name": " I'll Shine Like a Diamond",
+              "url": "https://umamusu.wiki/w/images/1/18/PD_RunSkill_LaserStaminaCut.png",
+              "path": "resources/party_dash/skills/_I'll_Shine_Like_a_Diamond.png"
+            },
+            "description": "Satono Diamond exhausts the stamina of opponents directly ahead of her."
+          }
+        ],
+        "biography": "Born to an influential house, she was showered with love and affection growing up. This sheltered upbringing has made her gentle and honest, but she remains rather naive when it comes to affairs of the outside world. To break the Satono family's jinx and bring honor to her family, she carries on with a will tougher than diamonds.",
+        "stats": [
+          {
+            "name": "Speed",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Stamina",
+            "rank": "S",
+            "statImage": {
+              "name": "Rank_S",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
+              "path": "resources/game/stats/Rank_S.png"
+            }
+          },
+          {
+            "name": "Power",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Guts",
+            "rank": "C",
+            "statImage": {
+              "name": "Rank_C",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
+              "path": "resources/game/stats/Rank_C.png"
             }
           },
           {
@@ -616,40 +616,40 @@
       },
       {
         "characterSprite": {
-          "name": "Narita Brian's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=NABN_Pose.png&width=300",
-          "path": "resources/party_dash/character/Narita_Brian's_game_sprite.png"
+          "name": "Happy Meek's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=HAME_pose.gif&width=300",
+          "path": "resources/party_dash/character/Happy_Meek's_game_sprite.png"
         },
         "skills": [
           {
             "mainEvent": "Hurtling Hurdles",
-            "name": " Pulverizing Step",
+            "name": " I'm Going to Pass You",
             "skillIcon": {
-              "name": " Pulverizing Step",
-              "url": "https://umamusu.wiki/w/images/3/35/PD_RunSkill_Splash.png",
-              "path": "resources/party_dash/skills/_Pulverizing_Step.png"
+              "name": " I'm Going to Pass You",
+              "url": "https://umamusu.wiki/w/images/f/f8/PD_RunSkill_SpeedRob.png",
+              "path": "resources/party_dash/skills/_I'm_Going_to_Pass_You.png"
             },
-            "description": "Narita Brian surges ahead and stuns opponents directly behind her."
+            "description": "Happy Meek slows opponents around her."
           }
         ],
-        "biography": "A lone wolf of few words and ample strength, Narita Brian is feared throughout the academy due to both her personality and her performance on the turf. She herself has little interest in anything besides running, and even that she does only to quench her own endless thirst. Off the racecourse, she is a little sister to Biwa Hayahide and, for some reason, a student council vice president.",
+        "biography": "Scatterbrained and absent-minded, she doesn't talk much and spaces out time and time again. It's hard to tell what she's thinking most of the time—probably because she isn't thinking of anything at all. Under the guidance of her trainer, Aoi Kiryuin, she strives to make a name for herself in the Twinkle Series.",
         "stats": [
           {
             "name": "Speed",
-            "rank": "S",
-            "statImage": {
-              "name": "Rank_S",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
-              "path": "resources/game/stats/Rank_S.png"
-            }
-          },
-          {
-            "name": "Stamina",
             "rank": "A",
             "statImage": {
               "name": "Rank_A",
               "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
               "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Stamina",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
             }
           },
           {
@@ -663,20 +663,20 @@
           },
           {
             "name": "Guts",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Wit",
             "rank": "B",
             "statImage": {
               "name": "Rank_B",
               "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
               "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Wit",
-            "rank": "C",
-            "statImage": {
-              "name": "Rank_C",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
-              "path": "resources/game/stats/Rank_C.png"
             }
           }
         ]
@@ -1026,6 +1026,690 @@
     ]
   },
   {
+    "name": "Team Primrose",
+    "teamStory": "Team Primrose is part of DLC Vol. 3, included in the Special Edition of the game and in the Team Bundle DLC. This team DLC was released on December 26, 2024.",
+    "description": "Team Primrose is part of DLC Vol. 3, included in the Special Edition of the game and in the Team Bundle DLC. This team DLC was released on December 26, 2024.",
+    "members": [
+      {
+        "characterSprite": {
+          "name": "Sakura Laurel's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=SALU_Pose.png&width=300",
+          "path": "resources/party_dash/character/Sakura_Laurel's_game_sprite.png"
+        },
+        "skills": [
+          {
+            "mainEvent": "Hurtling Hurdles",
+            "name": " Unfaltering Flower",
+            "skillIcon": {
+              "name": " Unfaltering Flower",
+              "url": "https://umamusu.wiki/w/images/1/18/PD_RunSkill_LaserStaminaCut.png",
+              "path": "resources/party_dash/skills/_Unfaltering_Flower.png"
+            },
+            "description": "Sakura Laurel exhausts the stamina of opponents directly ahead of her."
+          }
+        ],
+        "biography": "A fearless optimist whose positive outlook is all the more striking given the fragile legs she was born with. No matter how many times injuries knock Sakura Laurel down, she gets right back up, perhaps driven by her goal of one day defeating Narita Brian, who she shares a special rivalry with.",
+        "stats": [
+          {
+            "name": "Speed",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Stamina",
+            "rank": "S",
+            "statImage": {
+              "name": "Rank_S",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
+              "path": "resources/game/stats/Rank_S.png"
+            }
+          },
+          {
+            "name": "Power",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Guts",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Wit",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          }
+        ]
+      },
+      {
+        "characterSprite": {
+          "name": "Marvelous Sunday's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=MASN_Pose.png&width=300",
+          "path": "resources/party_dash/character/Marvelous_Sunday's_game_sprite.png"
+        },
+        "skills": [
+          {
+            "mainEvent": "Hurtling Hurdles",
+            "name": " ☆ Massively Marvelous Beam ★",
+            "skillIcon": {
+              "name": " ☆ Massively Marvelous Beam ★",
+              "url": "https://umamusu.wiki/w/images/e/e0/PD_RunSkill_LaserSpeedRob.png",
+              "path": "resources/party_dash/skills/_☆_Massively_Marvelous_Beam_★.png"
+            },
+            "description": "Marvelous Sunday slows opponents directly ahead of her."
+          }
+        ],
+        "biography": "Marvelous Sunday has always been gifted with an exuberant excess of energy, but didn't always have a purpose to channel that energy toward when she was a young child. Everything changed however, when she learned the word \"marvelous\" from her grandmother. From that day on, her eyes have seen the world in one color and one color only: marvelous! She now spends her days looking for marvelous, spreading marvelous, and simply being marvelous. ☆",
+        "stats": [
+          {
+            "name": "Speed",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Stamina",
+            "rank": "C",
+            "statImage": {
+              "name": "Rank_C",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
+              "path": "resources/game/stats/Rank_C.png"
+            }
+          },
+          {
+            "name": "Power",
+            "rank": "S",
+            "statImage": {
+              "name": "Rank_S",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
+              "path": "resources/game/stats/Rank_S.png"
+            }
+          },
+          {
+            "name": "Guts",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Wit",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          }
+        ]
+      },
+      {
+        "characterSprite": {
+          "name": "Samson Big's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=SABG_Pose.png&width=300",
+          "path": "resources/party_dash/character/Samson_Big's_game_sprite.png"
+        },
+        "skills": [
+          {
+            "mainEvent": "Hurtling Hurdles",
+            "name": " Clenched Fist of a Challenger",
+            "skillIcon": {
+              "name": " Clenched Fist of a Challenger",
+              "url": "https://umamusu.wiki/w/images/c/ce/PD_RunSkill_StaminaCut.png",
+              "path": "resources/party_dash/skills/_Clenched_Fist_of_a_Challenger.png"
+            },
+            "description": "Samson Big exhausts the stamina of opponents around her."
+          }
+        ],
+        "biography": "A tenacious spirit who dreams of becoming a running sensation so big that her footsteps are heard around the world. Samson Big recognizes the undeniable gap between her dreams and reality, but she nevertheless challenges herself to overcome any obstacles in her way. Rumor has it that, for whatever reason, she's earned the respect of her classmate Narita Brian.",
+        "stats": [
+          {
+            "name": "Speed",
+            "rank": "C",
+            "statImage": {
+              "name": "Rank_C",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
+              "path": "resources/game/stats/Rank_C.png"
+            }
+          },
+          {
+            "name": "Stamina",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Power",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Guts",
+            "rank": "S",
+            "statImage": {
+              "name": "Rank_S",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
+              "path": "resources/game/stats/Rank_S.png"
+            }
+          },
+          {
+            "name": "Wit",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          }
+        ]
+      },
+      {
+        "characterSprite": {
+          "name": "Mayano Top Gun's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=MATO_Pose.png&width=300",
+          "path": "resources/party_dash/character/Mayano_Top_Gun's_game_sprite.png"
+        },
+        "skills": [
+          {
+            "mainEvent": "Hurtling Hurdles",
+            "name": " Spinning ☆ Sonic Boom",
+            "skillIcon": {
+              "name": " Spinning ☆ Sonic Boom",
+              "url": "https://umamusu.wiki/w/images/0/07/PD_RunSkill_BackTornado.png",
+              "path": "resources/party_dash/skills/_Spinning_☆_Sonic_Boom.png"
+            },
+            "description": "Mayano Top Gun surges ahead and greatly slows opponents directly behind her."
+          }
+        ],
+        "biography": "A rambunctious young genius of an Umamusume who seeks affection from everyone she meets. Having a pilot for a father, Mayano Top Gun often mixes aviation lingo into her speech. Her tendency to obsess over whatever new and exciting thing is in front of her betrays how far she is from becoming the mature, sophisticated lady of her dreams. However, she does possess incredible intuition and an almost supernatural sense of the right thing to do in any situation.",
+        "stats": [
+          {
+            "name": "Speed",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Stamina",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Power",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Guts",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Wit",
+            "rank": "S",
+            "statImage": {
+              "name": "Rank_S",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
+              "path": "resources/game/stats/Rank_S.png"
+            }
+          }
+        ]
+      },
+      {
+        "characterSprite": {
+          "name": "Narita Brian's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=NABN_Pose.png&width=300",
+          "path": "resources/party_dash/character/Narita_Brian's_game_sprite.png"
+        },
+        "skills": [
+          {
+            "mainEvent": "Hurtling Hurdles",
+            "name": " Pulverizing Step",
+            "skillIcon": {
+              "name": " Pulverizing Step",
+              "url": "https://umamusu.wiki/w/images/3/35/PD_RunSkill_Splash.png",
+              "path": "resources/party_dash/skills/_Pulverizing_Step.png"
+            },
+            "description": "Narita Brian surges ahead and stuns opponents directly behind her."
+          }
+        ],
+        "biography": "A lone wolf of few words and ample strength, Narita Brian is feared throughout the academy due to both her personality and her performance on the turf. She herself has little interest in anything besides running, and even that she does only to quench her own endless thirst. Off the racecourse, she is a little sister to Biwa Hayahide and, for some reason, a student council vice president.",
+        "stats": [
+          {
+            "name": "Speed",
+            "rank": "S",
+            "statImage": {
+              "name": "Rank_S",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
+              "path": "resources/game/stats/Rank_S.png"
+            }
+          },
+          {
+            "name": "Stamina",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Power",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Guts",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Wit",
+            "rank": "C",
+            "statImage": {
+              "name": "Rank_C",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
+              "path": "resources/game/stats/Rank_C.png"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Team Rose",
+    "teamStory": "Team Story: A Band of Heroes Must Band Together",
+    "description": "As foretold in the prophecies of yore, the four Great Generals have come together under the banner of the Golshi Realm to... form an athletic team? In a valiant display of leadership, Symboli Rudolf faces the first of their challenges: a Hurtling Hurdles scrimmage.",
+    "members": [
+      {
+        "characterSprite": {
+          "name": "Tokai Teio's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=TOTI_pose.gif&width=300",
+          "path": "resources/party_dash/character/Tokai_Teio's_game_sprite.png"
+        },
+        "skills": [
+          {
+            "mainEvent": "Hurtling Hurdles",
+            "name": " Mighty Teio's Mighty Advance!",
+            "skillIcon": {
+              "name": " Mighty Teio's Mighty Advance!",
+              "url": "https://umamusu.wiki/w/images/3/35/PD_RunSkill_Splash.png",
+              "path": "resources/party_dash/skills/_Mighty_Teio's_Mighty_Advance!.png"
+            },
+            "description": "Tokai Teio surges ahead and stuns opponents directly behind her."
+          }
+        ],
+        "biography": "A bright, bubbly Umamusume with a natural knack for racing. She's long looked up to the student council president, Symboli Rudolf, and is dead set on taking the title of \"Emperor\" from her. Fans can't get enough of Teio's boundless confidence and have lovingly dubbed her upbeat march the \"Teio Step.\"",
+        "stats": [
+          {
+            "name": "Speed",
+            "rank": "S",
+            "statImage": {
+              "name": "Rank_S",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
+              "path": "resources/game/stats/Rank_S.png"
+            }
+          },
+          {
+            "name": "Stamina",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Power",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Guts",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Wit",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          }
+        ]
+      },
+      {
+        "characterSprite": {
+          "name": "Tsurumaru Tsuyoshi's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=TSTY_pose.gif&width=300",
+          "path": "resources/party_dash/character/Tsurumaru_Tsuyoshi's_game_sprite.png"
+        },
+        "skills": [
+          {
+            "mainEvent": "Hurtling Hurdles",
+            "name": " I'll Give This Everything I've Got!",
+            "skillIcon": {
+              "name": " I'll Give This Everything I've Got!",
+              "url": "https://umamusu.wiki/w/images/f/f8/PD_RunSkill_SpeedRob.png",
+              "path": "resources/party_dash/skills/_I'll_Give_This_Everything_I've_Got!.png"
+            },
+            "description": "Tsurumaru Tsuyoshi slows opponents around her."
+          }
+        ],
+        "biography": "Pushing her limits further each day despite her delicate constitution, she wants nothing more than to achieve a Triple Crown legacy. She approaches life with a positive and energetic attitude, and those around her can tell that she puts her heart and soul into everything she does. Though her body tragically won't let her show her full potential, she gets back up after every fall to run toward her dream at full speed.",
+        "stats": [
+          {
+            "name": "Speed",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Stamina",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Power",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Guts",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Wit",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          }
+        ]
+      },
+      {
+        "characterSprite": {
+          "name": "Symboli Rudolf's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=SYRD_pose.gif&width=300",
+          "path": "resources/party_dash/character/Symboli_Rudolf's_game_sprite.png"
+        },
+        "skills": [
+          {
+            "mainEvent": "Hurtling Hurdles",
+            "name": " On Top of the World",
+            "skillIcon": {
+              "name": " On Top of the World",
+              "url": "https://umamusu.wiki/w/images/0/07/PD_RunSkill_BackTornado.png",
+              "path": "resources/party_dash/skills/_On_Top_of_the_World.png"
+            },
+            "description": "Symboli Rudolf surges ahead and greatly slows opponents directly behind her."
+          }
+        ],
+        "biography": "Well-versed in the ways of racing, she is known as the \"Emperor\", and serves as the evenhanded president of the student council at Tracen Academy. Despite her high standing, she does not wish to come off as egotistical. Instead, she seeks to be approachable by any Umamusume and is keenly aware of the example that she sets. Her dream is to tend to the birth of an era in which all Umamusume can live in true happiness. She is especially admired by Tokai Teio.",
+        "stats": [
+          {
+            "name": "Speed",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Stamina",
+            "rank": "S",
+            "statImage": {
+              "name": "Rank_S",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
+              "path": "resources/game/stats/Rank_S.png"
+            }
+          },
+          {
+            "name": "Power",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Guts",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Wit",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          }
+        ]
+      },
+      {
+        "characterSprite": {
+          "name": "Mejiro McQueen's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=MEMQ_pose.gif&width=300",
+          "path": "resources/party_dash/character/Mejiro_McQueen's_game_sprite.png"
+        },
+        "skills": [
+          {
+            "mainEvent": "Hurtling Hurdles",
+            "name": " I Shall Lead the Pack!",
+            "skillIcon": {
+              "name": " I Shall Lead the Pack!",
+              "url": "https://umamusu.wiki/w/images/c/ce/PD_RunSkill_StaminaCut.png",
+              "path": "resources/party_dash/skills/_I_Shall_Lead_the_Pack!.png"
+            },
+            "description": "Mejiro McQueen exhausts the stamina of opponents around her."
+          }
+        ],
+        "biography": "Born into a family of racing legends, Mejiro McQueen is the envy of her peers. She has the class and decorum befitting her prestige, and is determined to take first at the Tenno Sho, like many Mejiro racers before her. When she's not hard at work training, she enjoys having afternoon tea at the Mejiro estate.",
+        "stats": [
+          {
+            "name": "Speed",
+            "rank": "C",
+            "statImage": {
+              "name": "Rank_C",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
+              "path": "resources/game/stats/Rank_C.png"
+            }
+          },
+          {
+            "name": "Stamina",
+            "rank": "S",
+            "statImage": {
+              "name": "Rank_S",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
+              "path": "resources/game/stats/Rank_S.png"
+            }
+          },
+          {
+            "name": "Power",
+            "rank": "C",
+            "statImage": {
+              "name": "Rank_C",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
+              "path": "resources/game/stats/Rank_C.png"
+            }
+          },
+          {
+            "name": "Guts",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Wit",
+            "rank": "S",
+            "statImage": {
+              "name": "Rank_S",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
+              "path": "resources/game/stats/Rank_S.png"
+            }
+          }
+        ]
+      },
+      {
+        "characterSprite": {
+          "name": "Gold Ship's game sprite",
+          "url": "https://umamusu.wiki/w/thumb.php?f=GOSP_pose.gif&width=300",
+          "path": "resources/party_dash/character/Gold_Ship's_game_sprite.png"
+        },
+        "skills": [
+          {
+            "mainEvent": "Hurtling Hurdles",
+            "name": " Get a Taste of This Golshi-Stamped Pie",
+            "skillIcon": {
+              "name": " Get a Taste of This Golshi-Stamped Pie",
+              "url": "https://umamusu.wiki/w/images/e/ed/PD_RunSkill_PieShot.png",
+              "path": "resources/party_dash/skills/_Get_a_Taste_of_This_Golshi-Stamped_Pie.png"
+            },
+            "description": "Gold Ship lobs irresistible pies that entice opponents to stop and take a bite, delaying them."
+          }
+        ],
+        "biography": "An unpredictable firebrand, she tends to rope others into a great variety of eccentric schemes. She operates under the simple outlook that if something seems fun, then it is worth doing. This makes her prone to some dramatic swings in mood and motivation—one moment she could be setting up an elaborate punchline, and in the next you would be hard-pressed to get her to move. She seems to get along with anyone and everyone, but it is unclear just how she views her bonds with others.",
+        "stats": [
+          {
+            "name": "Speed",
+            "rank": "B",
+            "statImage": {
+              "name": "Rank_B",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
+              "path": "resources/game/stats/Rank_B.png"
+            }
+          },
+          {
+            "name": "Stamina",
+            "rank": "S",
+            "statImage": {
+              "name": "Rank_S",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
+              "path": "resources/game/stats/Rank_S.png"
+            }
+          },
+          {
+            "name": "Power",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Guts",
+            "rank": "A",
+            "statImage": {
+              "name": "Rank_A",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
+              "path": "resources/game/stats/Rank_A.png"
+            }
+          },
+          {
+            "name": "Wit",
+            "rank": "C",
+            "statImage": {
+              "name": "Rank_C",
+              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
+              "path": "resources/game/stats/Rank_C.png"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "Team Lily",
     "teamStory": "Team Story: Five Flowers, Five Dreams",
     "description": "Five members have been chosen to represent Team Lily in the Slapdash Grand Prix. They may have vastly different motives, but they all share the same goal—victory! To win, they'll need to train, and first up is Blazing Baskets.",
@@ -1352,348 +2036,6 @@
               "name": "Rank_S",
               "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
               "path": "resources/game/stats/Rank_S.png"
-            }
-          },
-          {
-            "name": "Wit",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "name": "Unlockable Umamusume",
-    "teamStory": "The more you play, the more horse girls you can add to your roster!",
-    "description": "The more you play, the more horse girls you can add to your roster!",
-    "members": [
-      {
-        "characterSprite": {
-          "name": "Mr. C.B.'s game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=MRCB_pose.gif&width=300",
-          "path": "resources/party_dash/character/Mr._C.B.'s_game_sprite.png"
-        },
-        "skills": [
-          {
-            "mainEvent": "Hurtling Hurdles",
-            "name": " To Protect My Freedom",
-            "skillIcon": {
-              "name": " To Protect My Freedom",
-              "url": "https://umamusu.wiki/w/images/c/ce/PD_RunSkill_StaminaCut.png",
-              "path": "resources/party_dash/skills/_To_Protect_My_Freedom.png"
-            },
-            "description": "Mr. C.B. exhausts the stamina of opponents around her."
-          }
-        ],
-        "biography": "A living legend, she steals the show every time with her aloof charisma. Her ability to march to the beat of her own drum with unwavering confidence attracts others to her. Perhaps what makes her seem so free-spirited is the fact that she can't bring herself to do anything she doesn't believe in—in which case, she may be more awkward than most.",
-        "stats": [
-          {
-            "name": "Speed",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Stamina",
-            "rank": "S",
-            "statImage": {
-              "name": "Rank_S",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
-              "path": "resources/game/stats/Rank_S.png"
-            }
-          },
-          {
-            "name": "Power",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Guts",
-            "rank": "C",
-            "statImage": {
-              "name": "Rank_C",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
-              "path": "resources/game/stats/Rank_C.png"
-            }
-          },
-          {
-            "name": "Wit",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          }
-        ]
-      },
-      {
-        "characterSprite": {
-          "name": "Oguri Cap's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=OGCP_pose.gif&width=300",
-          "path": "resources/party_dash/character/Oguri_Cap's_game_sprite.png"
-        },
-        "skills": [
-          {
-            "mainEvent": "Hurtling Hurdles",
-            "name": " For My Team and My Home",
-            "skillIcon": {
-              "name": " For My Team and My Home",
-              "url": "https://umamusu.wiki/w/images/0/07/PD_RunSkill_BackTornado.png",
-              "path": "resources/party_dash/skills/_For_My_Team_and_My_Home.png"
-            },
-            "description": "Oguri Cap surges ahead and greatly slows opponents directly behind her."
-          }
-        ],
-        "biography": "Originally hailing from the countryside, she enrolled in Tracen Academy after dominating the racing scene back home. She works hard to make her hometown proud, but try as she might, her clumsy side always comes out. At the academy, she's known as a fearsome gourmand, able to empty an entire pot of rice in the blink of an eye.",
-        "stats": [
-          {
-            "name": "Speed",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Stamina",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Power",
-            "rank": "S",
-            "statImage": {
-              "name": "Rank_S",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
-              "path": "resources/game/stats/Rank_S.png"
-            }
-          },
-          {
-            "name": "Guts",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Wit",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          }
-        ]
-      },
-      {
-        "characterSprite": {
-          "name": "Kitasan Black's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=KIBL_pose.gif&width=300",
-          "path": "resources/party_dash/character/Kitasan_Black's_game_sprite.png"
-        },
-        "skills": [
-          {
-            "mainEvent": "Hurtling Hurdles",
-            "name": " I'll Lead the Way!",
-            "skillIcon": {
-              "name": " I'll Lead the Way!",
-              "url": "https://umamusu.wiki/w/images/3/35/PD_RunSkill_Splash.png",
-              "path": "resources/party_dash/skills/_I'll_Lead_the_Way!.png"
-            },
-            "description": "Kitasan Black surges ahead and stuns opponents directly behind her."
-          }
-        ],
-        "biography": "Ever bright and cheerful, she loves festivals more than anyone else. Her innate altruism makes her unable to ignore a person in need, and she's always ready to lend an ear. Her bottomless kindness has earned her the admiration of those around her, but when she gets too excited she's known to use some rather crude language. With a smile as bright as the sun, she continues to run towards the dazzling horizons of her dreams.",
-        "stats": [
-          {
-            "name": "Speed",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Stamina",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Power",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Guts",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Wit",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          }
-        ]
-      },
-      {
-        "characterSprite": {
-          "name": "Satono Diamond's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=SADA_pose.gif&width=300",
-          "path": "resources/party_dash/character/Satono_Diamond's_game_sprite.png"
-        },
-        "skills": [
-          {
-            "mainEvent": "Hurtling Hurdles",
-            "name": " I'll Shine Like a Diamond",
-            "skillIcon": {
-              "name": " I'll Shine Like a Diamond",
-              "url": "https://umamusu.wiki/w/images/1/18/PD_RunSkill_LaserStaminaCut.png",
-              "path": "resources/party_dash/skills/_I'll_Shine_Like_a_Diamond.png"
-            },
-            "description": "Satono Diamond exhausts the stamina of opponents directly ahead of her."
-          }
-        ],
-        "biography": "Born to an influential house, she was showered with love and affection growing up. This sheltered upbringing has made her gentle and honest, but she remains rather naive when it comes to affairs of the outside world. To break the Satono family's jinx and bring honor to her family, she carries on with a will tougher than diamonds.",
-        "stats": [
-          {
-            "name": "Speed",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Stamina",
-            "rank": "S",
-            "statImage": {
-              "name": "Rank_S",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
-              "path": "resources/game/stats/Rank_S.png"
-            }
-          },
-          {
-            "name": "Power",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Guts",
-            "rank": "C",
-            "statImage": {
-              "name": "Rank_C",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
-              "path": "resources/game/stats/Rank_C.png"
-            }
-          },
-          {
-            "name": "Wit",
-            "rank": "S",
-            "statImage": {
-              "name": "Rank_S",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
-              "path": "resources/game/stats/Rank_S.png"
-            }
-          }
-        ]
-      },
-      {
-        "characterSprite": {
-          "name": "Happy Meek's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=HAME_pose.gif&width=300",
-          "path": "resources/party_dash/character/Happy_Meek's_game_sprite.png"
-        },
-        "skills": [
-          {
-            "mainEvent": "Hurtling Hurdles",
-            "name": " I'm Going to Pass You",
-            "skillIcon": {
-              "name": " I'm Going to Pass You",
-              "url": "https://umamusu.wiki/w/images/f/f8/PD_RunSkill_SpeedRob.png",
-              "path": "resources/party_dash/skills/_I'm_Going_to_Pass_You.png"
-            },
-            "description": "Happy Meek slows opponents around her."
-          }
-        ],
-        "biography": "Scatterbrained and absent-minded, she doesn't talk much and spaces out time and time again. It's hard to tell what she's thinking most of the time—probably because she isn't thinking of anything at all. Under the guidance of her trainer, Aoi Kiryuin, she strives to make a name for herself in the Twinkle Series.",
-        "stats": [
-          {
-            "name": "Speed",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Stamina",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Power",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Guts",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
             }
           },
           {
@@ -2045,348 +2387,6 @@
               "name": "Rank_B",
               "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
               "path": "resources/game/stats/Rank_B.png"
-            }
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "name": "Team Rose",
-    "teamStory": "Team Story: A Band of Heroes Must Band Together",
-    "description": "As foretold in the prophecies of yore, the four Great Generals have come together under the banner of the Golshi Realm to... form an athletic team? In a valiant display of leadership, Symboli Rudolf faces the first of their challenges: a Hurtling Hurdles scrimmage.",
-    "members": [
-      {
-        "characterSprite": {
-          "name": "Tokai Teio's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=TOTI_pose.gif&width=300",
-          "path": "resources/party_dash/character/Tokai_Teio's_game_sprite.png"
-        },
-        "skills": [
-          {
-            "mainEvent": "Hurtling Hurdles",
-            "name": " Mighty Teio's Mighty Advance!",
-            "skillIcon": {
-              "name": " Mighty Teio's Mighty Advance!",
-              "url": "https://umamusu.wiki/w/images/3/35/PD_RunSkill_Splash.png",
-              "path": "resources/party_dash/skills/_Mighty_Teio's_Mighty_Advance!.png"
-            },
-            "description": "Tokai Teio surges ahead and stuns opponents directly behind her."
-          }
-        ],
-        "biography": "A bright, bubbly Umamusume with a natural knack for racing. She's long looked up to the student council president, Symboli Rudolf, and is dead set on taking the title of \"Emperor\" from her. Fans can't get enough of Teio's boundless confidence and have lovingly dubbed her upbeat march the \"Teio Step.\"",
-        "stats": [
-          {
-            "name": "Speed",
-            "rank": "S",
-            "statImage": {
-              "name": "Rank_S",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
-              "path": "resources/game/stats/Rank_S.png"
-            }
-          },
-          {
-            "name": "Stamina",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Power",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Guts",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Wit",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          }
-        ]
-      },
-      {
-        "characterSprite": {
-          "name": "Tsurumaru Tsuyoshi's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=TSTY_pose.gif&width=300",
-          "path": "resources/party_dash/character/Tsurumaru_Tsuyoshi's_game_sprite.png"
-        },
-        "skills": [
-          {
-            "mainEvent": "Hurtling Hurdles",
-            "name": " I'll Give This Everything I've Got!",
-            "skillIcon": {
-              "name": " I'll Give This Everything I've Got!",
-              "url": "https://umamusu.wiki/w/images/f/f8/PD_RunSkill_SpeedRob.png",
-              "path": "resources/party_dash/skills/_I'll_Give_This_Everything_I've_Got!.png"
-            },
-            "description": "Tsurumaru Tsuyoshi slows opponents around her."
-          }
-        ],
-        "biography": "Pushing her limits further each day despite her delicate constitution, she wants nothing more than to achieve a Triple Crown legacy. She approaches life with a positive and energetic attitude, and those around her can tell that she puts her heart and soul into everything she does. Though her body tragically won't let her show her full potential, she gets back up after every fall to run toward her dream at full speed.",
-        "stats": [
-          {
-            "name": "Speed",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Stamina",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Power",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Guts",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Wit",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          }
-        ]
-      },
-      {
-        "characterSprite": {
-          "name": "Symboli Rudolf's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=SYRD_pose.gif&width=300",
-          "path": "resources/party_dash/character/Symboli_Rudolf's_game_sprite.png"
-        },
-        "skills": [
-          {
-            "mainEvent": "Hurtling Hurdles",
-            "name": " On Top of the World",
-            "skillIcon": {
-              "name": " On Top of the World",
-              "url": "https://umamusu.wiki/w/images/0/07/PD_RunSkill_BackTornado.png",
-              "path": "resources/party_dash/skills/_On_Top_of_the_World.png"
-            },
-            "description": "Symboli Rudolf surges ahead and greatly slows opponents directly behind her."
-          }
-        ],
-        "biography": "Well-versed in the ways of racing, she is known as the \"Emperor\", and serves as the evenhanded president of the student council at Tracen Academy. Despite her high standing, she does not wish to come off as egotistical. Instead, she seeks to be approachable by any Umamusume and is keenly aware of the example that she sets. Her dream is to tend to the birth of an era in which all Umamusume can live in true happiness. She is especially admired by Tokai Teio.",
-        "stats": [
-          {
-            "name": "Speed",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Stamina",
-            "rank": "S",
-            "statImage": {
-              "name": "Rank_S",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
-              "path": "resources/game/stats/Rank_S.png"
-            }
-          },
-          {
-            "name": "Power",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Guts",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Wit",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          }
-        ]
-      },
-      {
-        "characterSprite": {
-          "name": "Mejiro McQueen's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=MEMQ_pose.gif&width=300",
-          "path": "resources/party_dash/character/Mejiro_McQueen's_game_sprite.png"
-        },
-        "skills": [
-          {
-            "mainEvent": "Hurtling Hurdles",
-            "name": " I Shall Lead the Pack!",
-            "skillIcon": {
-              "name": " I Shall Lead the Pack!",
-              "url": "https://umamusu.wiki/w/images/c/ce/PD_RunSkill_StaminaCut.png",
-              "path": "resources/party_dash/skills/_I_Shall_Lead_the_Pack!.png"
-            },
-            "description": "Mejiro McQueen exhausts the stamina of opponents around her."
-          }
-        ],
-        "biography": "Born into a family of racing legends, Mejiro McQueen is the envy of her peers. She has the class and decorum befitting her prestige, and is determined to take first at the Tenno Sho, like many Mejiro racers before her. When she's not hard at work training, she enjoys having afternoon tea at the Mejiro estate.",
-        "stats": [
-          {
-            "name": "Speed",
-            "rank": "C",
-            "statImage": {
-              "name": "Rank_C",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
-              "path": "resources/game/stats/Rank_C.png"
-            }
-          },
-          {
-            "name": "Stamina",
-            "rank": "S",
-            "statImage": {
-              "name": "Rank_S",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
-              "path": "resources/game/stats/Rank_S.png"
-            }
-          },
-          {
-            "name": "Power",
-            "rank": "C",
-            "statImage": {
-              "name": "Rank_C",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
-              "path": "resources/game/stats/Rank_C.png"
-            }
-          },
-          {
-            "name": "Guts",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Wit",
-            "rank": "S",
-            "statImage": {
-              "name": "Rank_S",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
-              "path": "resources/game/stats/Rank_S.png"
-            }
-          }
-        ]
-      },
-      {
-        "characterSprite": {
-          "name": "Gold Ship's game sprite",
-          "url": "https://umamusu.wiki/w/thumb.php?f=GOSP_pose.gif&width=300",
-          "path": "resources/party_dash/character/Gold_Ship's_game_sprite.png"
-        },
-        "skills": [
-          {
-            "mainEvent": "Hurtling Hurdles",
-            "name": " Get a Taste of This Golshi-Stamped Pie",
-            "skillIcon": {
-              "name": " Get a Taste of This Golshi-Stamped Pie",
-              "url": "https://umamusu.wiki/w/images/e/ed/PD_RunSkill_PieShot.png",
-              "path": "resources/party_dash/skills/_Get_a_Taste_of_This_Golshi-Stamped_Pie.png"
-            },
-            "description": "Gold Ship lobs irresistible pies that entice opponents to stop and take a bite, delaying them."
-          }
-        ],
-        "biography": "An unpredictable firebrand, she tends to rope others into a great variety of eccentric schemes. She operates under the simple outlook that if something seems fun, then it is worth doing. This makes her prone to some dramatic swings in mood and motivation—one moment she could be setting up an elaborate punchline, and in the next you would be hard-pressed to get her to move. She seems to get along with anyone and everyone, but it is unclear just how she views her bonds with others.",
-        "stats": [
-          {
-            "name": "Speed",
-            "rank": "B",
-            "statImage": {
-              "name": "Rank_B",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_B.png&width=56",
-              "path": "resources/game/stats/Rank_B.png"
-            }
-          },
-          {
-            "name": "Stamina",
-            "rank": "S",
-            "statImage": {
-              "name": "Rank_S",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_S.png&width=56",
-              "path": "resources/game/stats/Rank_S.png"
-            }
-          },
-          {
-            "name": "Power",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Guts",
-            "rank": "A",
-            "statImage": {
-              "name": "Rank_A",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_A.png&width=56",
-              "path": "resources/game/stats/Rank_A.png"
-            }
-          },
-          {
-            "name": "Wit",
-            "rank": "C",
-            "statImage": {
-              "name": "Rank_C",
-              "url": "https://umamusu.wiki/w/thumb.php?f=Rank_C.png&width=56",
-              "path": "resources/game/stats/Rank_C.png"
             }
           }
         ]

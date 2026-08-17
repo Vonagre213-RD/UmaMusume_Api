@@ -2,16 +2,16 @@ import type { Page } from "playwright";
 import type { BasicImageType, BasicMainEventEsqueleton, HowToPlaySection, Instruction } from "../../types/models/party_dash/party_dash.js";
 import { error, isOk, ok, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { BASE_URL } from "../../variables/globals.js";
-import { getImage } from "./scrape_story.js";
+import { RESOURCESPATHS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
+import { getImage } from "../helpers/get_image.js";
 
 export async function scrapeGamemodeBasicEsqueleton(page: Page, url: string): Promise<BasicMainEventEsqueleton> {
-	await page.goto(`${BASE_URL}${url}`);
+	await page.goto(`${UMAMUSUME_WIKI_BASE_URL}${url}`);
 
 	const howToPlaySection = await getHowToPlay(page);
 	const cameos = await getCameos(page);
 	const images = await getGallery(page);
-	const portrait = await getImage(page, page.locator("figure"));
+	const portrait = await getImage(page, page.locator("figure"), UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.gamemodes);
 	const introduction = await page.locator("p").first().innerText();
 
 	const esqueleton: BasicMainEventEsqueleton = {
@@ -40,7 +40,7 @@ async function getGallery(page: Page): Promise<Result<BasicImageType[], Error>> 
 
 	const galleryElements = await page.locator("div:has(> h3#Gallery) + ul > li").all();
 
-	const images = await Promise.all(galleryElements.map((element) => getImage(page, element)));
+	const images = await Promise.all(galleryElements.map((element) => getImage(page, element, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.stories)));
 	return ok(images.filter((image) => image !== null));
 }
 

@@ -3,29 +3,29 @@
     "title": "Umamusume: Pretty Derby – Party Dash",
     "imageEntries": [
       {
-        "name": "/File:PartyDashLogo.png",
         "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogo.png&width=150",
-        "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogo.png.jpg"
+        "name": "WW logo",
+        "path": "/main_page/infobox/WW_logo.png"
       },
       {
-        "name": "/File:PartyDashLogoJP.png",
         "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoJP.png&width=150",
-        "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogoJP.png.jpg"
+        "name": "JP logo",
+        "path": "/main_page/infobox/JP_logo.png"
       },
       {
-        "name": "/File:PartyDashLogoTW.png",
         "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoTW.png&width=150",
-        "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogoTW.png.jpg"
+        "name": "TW logo",
+        "path": "/main_page/infobox/TW_logo.png"
       },
       {
-        "name": "/File:PartyDashLogoCN.png",
         "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoCN.png&width=150",
-        "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogoCN.png.jpg"
+        "name": "CN logo",
+        "path": "/main_page/infobox/CN_logo.png"
       },
       {
-        "name": "/File:PartyDashLogoKR.png",
         "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoKR.png&width=150",
-        "path": "/resources/infoboxImages/Umamusume:_Pretty_Derby_–_Party_Dash//File:PartyDashLogoKR.png.jpg"
+        "name": "KR logo",
+        "path": "/main_page/infobox/KR_logo.png"
       }
     ],
     "names": {
@@ -59,18 +59,36 @@
     {
       "description": "Each team has its own theme:",
       "facts": [
-        "Team Cosmos and Team Freesia consist of racehorses from 1996 to 1999, split in two.",
-        "Team Rose consists of 2 separate families in real life: Symboli Rudolf and his sired horses, Tokai Teio and Tsurumaru Tsuyoshi, and Gold Ship and his damsire, Mejiro McQueen.",
-        "Team Lily consists of mares who raced from 2002 to 2007.",
-        "Team Iris consists of new characters featured in Season 3 of the main series anime.",
-        "Team Germanium consists of characters featured in the Beginning of a New Era movie.",
-        "Team Primrose consists of characters featured in the Star Blossom manga."
+        {
+          "description": "Team Cosmos and Team Freesia consist of racehorses from 1996 to 1999, split in two.",
+          "facts": null
+        },
+        {
+          "description": "Team Rose consists of 2 separate families in real life: Symboli Rudolf and his sired horses, Tokai Teio and Tsurumaru Tsuyoshi, and Gold Ship and his damsire, Mejiro McQueen.",
+          "facts": null
+        },
+        {
+          "description": "Team Lily consists of mares who raced from 2002 to 2007.",
+          "facts": null
+        },
+        {
+          "description": "Team Iris consists of new characters featured in Season 3 of the main series anime.",
+          "facts": null
+        },
+        {
+          "description": "Team Germanium consists of characters featured in the Beginning of a New Era movie.",
+          "facts": null
+        },
+        {
+          "description": "Team Primrose consists of characters featured in the Star Blossom manga.",
+          "facts": null
+        }
       ]
     }
   ],
   "gamePicture": {
-    "url": "https://umamusu.wiki/w/thumb.php?f=Umamusume_Pretty_Derby_%E2%80%93_Party_Dash_Reveal_Trailer_-_YouTube_-_0-0-07.jpeg&width=300",
-    "name": "All the events in the game, pictured from the release trailer.",
-    "path": "resources/party_dash/stories/All the events in the game, pictured from the release trailer..png"
+    "url": "All the events in the game, pictured from the release trailer./w/thumb.php?f=Umamusume_Pretty_Derby_%E2%80%93_Party_Dash_Reveal_Trailer_-_YouTube_-_0-0-07.jpeg&width=300",
+    "name": "thumb.php?f=Umamusume_Pretty_Derby_%E2%80%93_Party_Dash_Reveal_Trailer_-_YouTube_-_0-0-07.jpeg&width=300",
+    "path": "/party_dash/gamemodes/thumb.php?f=Umamusume_Pretty_Derby_%E2%80%93_Party_Dash_Reveal_Trailer_-_YouTube_-_0-0-07.jpeg&width=300.png"
   }
 }

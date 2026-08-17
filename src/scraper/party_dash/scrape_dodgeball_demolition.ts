@@ -1,10 +1,11 @@
 import type { Page } from "playwright";
 import type { BasicImageType, ballTypeEntry, DodgeballDemolition, MainEventsStats } from "../../types/models/party_dash/party_dash.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
-import { BASE_URL, SELECTORS } from "../../variables/globals.js";
+import { RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
+import { basicTableScrapper } from "../helpers/basic_table_scrapper.js";
+import { getImage } from "../helpers/get_image.js";
 import printReportError from "../helpers/print_report_error.js";
-import { basicTableScrapper, getImage } from "./scrape_story.js";
 import { scrapeGamemodeBasicEsqueleton } from "./scrapeGamemodeBasicEsqueleton.js";
 
 export async function scrapeDodgeballDemolition(page: Page): Promise<Result<DodgeballDemolition, Error>> {
@@ -37,15 +38,15 @@ export async function scrapeDodgeballDemolition(page: Page): Promise<Result<Dodg
 }
 
 async function getIcon(page: Page) {
-	page.goto(`${BASE_URL}/Party_Dash`);
+	page.goto(`${UMAMUSUME_WIKI_BASE_URL}/Party_Dash`);
 	const iconElement = page.locator(SELECTORS.dodgeballDemolitionIcon);
-	const image = await getImage(page, iconElement);
+	const image = await getImage(page, iconElement, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.gamemodes);
 	return image;
 }
 
 async function getBallTypes(page: Page) {
 	const ballTypesTableElement = page.locator("//div[h2[@id='Ball_Types']]/following-sibling::table[1]");
-	return await basicTableScrapper<ballTypeEntry>(ballTypesTableElement, "empty");
+	return await basicTableScrapper<ballTypeEntry>(ballTypesTableElement, "empty", undefined, undefined, undefined, RESOURCESPATHS.party_dash.gamemodes);
 }
 
 async function getStats(page: Page) {

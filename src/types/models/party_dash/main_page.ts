@@ -1,4 +1,4 @@
-import type { InfoboxImageEntry, TriviaEntry } from "../character.js";
+import type { TriviaEntry } from "../character.js";
 import type { Gamemodes } from "./gamemodes.js";
 import type { BasicImageType } from "./shared_types.js";
 import type { PrologueStory, Story } from "./story.js";
@@ -21,10 +21,10 @@ export type PartyDashMainPage = {
 
 export type PartyDashMainPageInfoBox = {
 	title: string;
-	imageEntries: InfoboxImageEntry[];
+	imageEntries: BasicImageType[];
 	names: InfoboxNames;
 	gameInformation: InfoboxGameInformation;
-	[key: string]: string | InfoboxImageEntry[] | InfoboxNames | InfoboxGameInformation;
+	[key: string]: string | BasicImageType[] | InfoboxNames | InfoboxGameInformation;
 };
 
 type InfoboxGameInformation = {

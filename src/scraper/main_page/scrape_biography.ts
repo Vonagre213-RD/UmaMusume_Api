@@ -18,17 +18,17 @@ export async function scrapeBiography(page: Page): Promise<Result<Biography_Entr
 		let paragraphs: string[] | null = null;
 		let entries: Wikitable_Entry[] | null = null;
 
-		if (await page.locator("blockquote").isVisible({ timeout: 5000 })) {
+		if (await page.locator("blockquote").isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })) {
 			quote = await page.locator("blockquote").innerText();
 		}
 
-		if (await page.locator(SELECTORS.backgroundParagraphs).first().isVisible({ timeout: 5000 })) {
+		if (await page.locator(SELECTORS.backgroundParagraphs).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })) {
 			paragraphs = (await page.locator(SELECTORS.backgroundParagraphs).allTextContents()).map((p) => p.replaceAll(REGEX.selectBracketsAndTextInside, "")).map((p) => p.replaceAll(/\n/g, ""));
 		}
 
 		const wikitableRows = await page.locator(SELECTORS.biographyWikitables).first().locator("tr").all();
 
-		if (await page.locator(SELECTORS.biographyWikitables).first().isVisible({ timeout: 5000 })) {
+		if (await page.locator(SELECTORS.biographyWikitables).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })) {
 			entries = [];
 
 			for (const [index, entry] of wikitableRows.entries()) {
@@ -36,7 +36,7 @@ export async function scrapeBiography(page: Page): Promise<Result<Biography_Entr
 					const traitElement = entry.locator("th");
 					let trait = "";
 
-					if (await traitElement.isVisible({ timeout: 4000 })) {
+					if (await traitElement.isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime })) {
 						trait = await traitElement.innerText();
 					}
 
@@ -64,7 +64,7 @@ export async function scrapeBiography(page: Page): Promise<Result<Biography_Entr
 			}
 		}
 
-		if (!(await page.locator(SELECTORS.extraInfoParagraphs).isVisible({ timeout: 5000 }))) {
+		if (!(await page.locator(SELECTORS.extraInfoParagraphs).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime }))) {
 			return ok({
 				quote: quote,
 				background: paragraphs,

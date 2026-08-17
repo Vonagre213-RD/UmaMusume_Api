@@ -2,13 +2,13 @@ import type { Locator, Page } from "playwright";
 import type { BasicImageType, PartyDashCharacter, PartyDashSkill, PartyDashStat, StatRanks } from "../../types/models/party_dash/party_dash.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { BASE_URL, REGEX, SELECTORS } from "../../variables/globals.js";
+import { REGEX, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import printReportError from "../helpers/print_report_error.js";
 
 export default async function scrapePartyDashCharacter(page: Page, url: string): Promise<Result<PartyDashCharacter>> {
 	try {
-		await page.goto(`${BASE_URL}${url}`);
+		await page.goto(`${UMAMUSUME_WIKI_BASE_URL}${url}`);
 
 		const biography = await getBiography(page);
 		const statsTable = await getStatsTable(page);
@@ -42,7 +42,7 @@ async function getCharacterImage(page: Page) {
 
 	const characterImage: BasicImageType = {
 		name: imageDescription,
-		url: `${BASE_URL}${imageUrl}`,
+		url: `${UMAMUSUME_WIKI_BASE_URL}${imageUrl}`,
 		path: `resources/party_dash/character/${imageDescription.replaceAll(" ", "_")}.png`
 	};
 
@@ -74,7 +74,7 @@ async function getStatsTable(page: Page) {
 
 			const statImage = {
 				name: rank![0].replaceAll(".", ""),
-				url: `${BASE_URL}${imageUrl!}`,
+				url: `${UMAMUSUME_WIKI_BASE_URL}${imageUrl!}`,
 				path: `resources/game/stats/${rank![0]!}png`
 			};
 			return {
@@ -130,7 +130,7 @@ async function getCharacterSkills(page: Page) {
 
 		const skillIcon = {
 			name,
-			url: `${BASE_URL}${skillIconUrl!}`,
+			url: `${UMAMUSUME_WIKI_BASE_URL}${skillIconUrl!}`,
 			path: `resources/party_dash/skills/${name.replaceAll(" ", "_")}.png`
 		};
 

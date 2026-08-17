@@ -12,6 +12,7 @@ export interface ITaskProcessor {
 	runNext(): void;
 	executeTask(task: () => Promise<void>, taskOnCompleteCallback?: TaskOnCompleteCallback): void;
 	onTaskComplete(promise: Promise<void>, taskOnCompleteCallback?: TaskOnCompleteCallback): void;
+	changeMaxTasks(value: number): void;
 }
 
 export class TaskProcessor implements ITaskProcessor {
@@ -21,6 +22,7 @@ export class TaskProcessor implements ITaskProcessor {
 	queue: TaskFunction[] = [];
 	maxTasks: number = 4;
 	private activeTasks = 0;
+	private hasChanged = false;
 
 	constructor(maxTasks: number) {
 		this.maxTasks = maxTasks;
@@ -34,6 +36,13 @@ export class TaskProcessor implements ITaskProcessor {
 		}
 	}
 
+	changeMaxTasks(value: number): void {
+		if (!this.hasChanged) {
+			this.maxTasks = value;
+
+			this.hasChanged = true;
+		}
+	}
 	getActiveTasks(): Readonly<number> {
 		return this.activeTasks;
 	}

@@ -2,14 +2,14 @@ import chalk from "chalk";
 import { chromium } from "playwright";
 import type { FranchiseMedia } from "../types/misc_types.js";
 import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
-import { BASE_URL, SELECTORS } from "../variables/globals.js";
+import { SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../variables/globals.js";
 
 export default async function getCharacterUrls(franchises: FranchiseMedia[]): Promise<{ franchise: FranchiseMedia; urls: string[]; original_length: number }[]> {
 	const browser = await chromium.launch({
 		headless: CONFIGURATION_DATA.config.headless
 	});
 	const page = await browser.newPage();
-	await page.goto(`${BASE_URL}/List_of_Characters`);
+	await page.goto(`${UMAMUSUME_WIKI_BASE_URL}/List_of_Characters`);
 
 	const franchise_urls: {
 		franchise: FranchiseMedia;

@@ -11,7 +11,7 @@ Deprecated version xd, just noticed The wiki lacks lots of information of the sk
  - [X] Add Party dash
 
 
- - [X] skills (I'm surprised that they are with full info in the wiki! truly made my day brighter)(Got sick while doing this and finished at four am  lol)
+ - [] skills (I'm surprised that they are with full info in the wiki! truly made my day brighter)(Got sick while doing this and finished at four am  lol)
 
 --this will be last since their structure changes at lot and neither are prioritary so meh
 
@@ -23,8 +23,12 @@ Deprecated version xd, just noticed The wiki lacks lots of information of the sk
 
  - [ ] Trainees
 
+ - [ ] Races
 
- - [ ] Scouts jp and en
+ - [ ] Scenarios
+
+    only after I finish
+
 
 
 * ## other code things to add:
