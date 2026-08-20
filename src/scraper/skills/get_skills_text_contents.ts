@@ -7,7 +7,7 @@ import { changeGametoraServer } from "../helpers/change_gametora_server.js";
 export async function getSkillsTextContents(page: Page) {
 	try {
 		await page.goto(`${GAMETORA_BASE_URL}/umamusume/skills`, { waitUntil: "domcontentloaded" });
-		await changeGametoraServer(page);
+		await changeGametoraServer(page, 0);
 
 		const showAllButton = page.locator("span", { hasText: "[Show all]" }).first();
 

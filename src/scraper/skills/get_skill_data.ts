@@ -1,7 +1,7 @@
 import type { Locator, Page } from "playwright";
 import type { PossibleEvolution, Skill, TriggerGroup } from "../../types/models/skills/skill.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { GAMETORA_BASE_URL, RESOURCESPATHS } from "../../variables/globals.js";
+import { GAMETORIA_MEDIA_BASE_URL, RESOURCESPATHS } from "../../variables/globals.js";
 import { getImage } from "../helpers/get_image.js";
 
 export default async function getSkillData(skillLocator: Locator, page: Page): Promise<Skill> {
@@ -75,7 +75,7 @@ export default async function getSkillData(skillLocator: Locator, page: Page): P
 async function getSkillNameAndIcon(page: Page, skillTooltip: Locator) {
 	const skillNamesAndIconElement = skillTooltip.locator(":scope > div").first();
 
-	const icon = await getImage(page, skillNamesAndIconElement, GAMETORA_BASE_URL, undefined, RESOURCESPATHS.game.skills);
+	const icon = await getImage(page, skillNamesAndIconElement, GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.skills);
 
 	const namesTexts = await skillNamesAndIconElement.locator("span > div").allTextContents();
 
@@ -137,7 +137,7 @@ async function getScenariosIds(page: Page, skillTooltip: Locator) {
 
 		scenarios = [];
 		for (const scenariosElement of scenariosSectionImgs) {
-			const scenariosImage = await getImage(page, scenariosElement, GAMETORA_BASE_URL, undefined, RESOURCESPATHS.game.scenarios);
+			const scenariosImage = await getImage(page, scenariosElement, GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.scenarios);
 
 			scenarios.push(scenariosImage!.name!);
 
@@ -184,7 +184,7 @@ async function getCharactersObtentionData(page: Page, skillTooltip: Locator, nam
 		const charactersSectionImgs = await skillTooltip.locator("div", { hasText: name }).locator("span:has(> img)").all();
 
 		for (const imgElement of charactersSectionImgs) {
-			const character = await getImage(page, imgElement, GAMETORA_BASE_URL, undefined, RESOURCESPATHS.game.characters);
+			const character = await getImage(page, imgElement, GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.characters);
 			characters = [];
 
 			if (character) {

@@ -5,12 +5,14 @@ import { initialize } from "./scraper/helpers/initialize.js";
 import bulkScrapeMainFranchises from "./scraper/main_page/Bulk_Scrape_Franchises.js";
 import scrapePartyDashInformation from "./scraper/party_dash/scrape_party_dash_information.js";
 import { scrapeSkillsInformation } from "./scraper/skills/scrape_skills_information.js";
+import getSupportInformation from "./scraper/supports/scrapeSupportInformation.js";
 import { CONFIGURATION_DATA } from "./variables/configuration_data.js";
 import { FRANCHISES_URLS, PATHS } from "./variables/globals.js";
 import { errorsReport } from "./variables/report.js";
+import { testScrapeSupport } from "./scraper/supports/testScrapeSupport.js";
 
 async function main(): Promise<void> {
-    const test = false;
+    const test = true;
 
     await initialize();
 
@@ -31,9 +33,17 @@ async function main(): Promise<void> {
         console.log(chalk.cyan("[Start] Scraping Skills..."));
         await scrapeSkillsInformation();
         console.log(chalk.green("[Done] skills scraped."));
+
+        console.log(chalk.cyan("[Start] Scraping Supports..."));
+        await getSupportInformation();
+        console.log(chalk.green("[Done] Supports scraped..."));
     } else {
-        // await testScrapeSkill();
-        await scrapeSkillsInformation();
+        //     await testScrapeSkill();
+        await testScrapeSupport();
+        //
+        //
+
+        //    await getSupportInformation();
     }
 
     await fs.writeFile(PATHS.errors, JSON.stringify(errorsReport, null, 2));

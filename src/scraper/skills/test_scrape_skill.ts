@@ -11,7 +11,7 @@ export async function testScrapeSkill() {
 
 	await page.goto(`${GAMETORA_BASE_URL}/umamusume/skills`, { waitUntil: "domcontentloaded", timeout: 120000 });
 
-	await changeGametoraServer(page);
+	await changeGametoraServer(page, 0);
 
 	const showAllButton = page!.locator("span", { hasText: "[Show all]" }).first();
 

@@ -13,30 +13,30 @@ export const franchisesBars = [];
 export const franchisesScrapperTasks = new TaskProcessor(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
 
 export default async function bulkScrapeMainFranchises() {
-    franchisesScrapperTasks.changeMaxTasks(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
+	franchisesScrapperTasks.changeMaxTasks(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
 
-    const onCompleteCallback = () => {
-        const franchiseWithMostUrls = FRANCHISES_URLS.reduce((max, current) => {
-            return max.urls.length > current.urls.length ? max : current;
-        });
+	const onCompleteCallback = () => {
+		const franchiseWithMostUrls = FRANCHISES_URLS.reduce((max, current) => {
+			return max.urls.length > current.urls.length ? max : current;
+		});
 
-        while (franchisesScrapperTasks.getActiveTasks() < franchisesScrapperTasks.maxTasks && franchiseWithMostUrls.urls.length > 0) {
-            franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(franchiseWithMostUrls.franchise, franchiseWithMostUrls.urls, franchiseWithMostUrls.original_length), onCompleteCallback);
-        }
-    };
+		while (franchisesScrapperTasks.getActiveTasks() < franchisesScrapperTasks.maxTasks && franchiseWithMostUrls.urls.length > 0) {
+			franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(franchiseWithMostUrls.franchise, franchiseWithMostUrls.urls, franchiseWithMostUrls.original_length), onCompleteCallback);
+		}
+	};
 
-    for (const franchise of FRANCHISES_URLS) {
-        mainFranchisesMultiBar.addBar(franchise.franchise, franchise.original_length, 0, { franchise: franchise.franchise, current: "none" });
+	for (const franchise of FRANCHISES_URLS) {
+		mainFranchisesMultiBar.addBar(franchise.franchise, franchise.original_length, 0, { franchise: franchise.franchise, current: "none" });
 
-        franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(franchise.franchise, franchise.urls, franchise.original_length), onCompleteCallback);
-    }
+		franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(franchise.franchise, franchise.urls, franchise.original_length), onCompleteCallback);
+	}
 
-    await franchisesScrapperTasks.processTasks();
+	await franchisesScrapperTasks.processTasks();
 
-    mainFranchisesMultiBar.clearBars();
-    mainFranchisesMultiBar.stopMultibar();
+	mainFranchisesMultiBar.clearBars();
+	mainFranchisesMultiBar.stopMultibar();
 
-    for (const franchiseData of FRANCHISES_DATA) {
-        await fs.writeFile(`${PATHS.umasData}/${franchiseData.franchise}.json`, JSON.stringify(franchiseData.characters));
-    }
+	for (const franchiseData of FRANCHISES_DATA) {
+		await fs.writeFile(`${PATHS.umasData}/${franchiseData.franchise}.json`, JSON.stringify(franchiseData.characters));
+	}
 }

@@ -3,6 +3,7 @@ import type { Character } from "../types/models/character.js";
 
 const UMAMUSUME_WIKI_BASE_URL = "https://umamusu.wiki";
 const GAMETORA_BASE_URL = "https://gametora.com";
+const GAMETORIA_MEDIA_BASE_URL = "https://media.gametora.com";
 
 const REGEX = {
     selectBracketsAndTextInside: /\[.\]/g,
@@ -74,7 +75,6 @@ const SELECTORS = {
     pedigreeTable: "div:has(h2#Pedigree) + table",
     breedingCareerParagraphs: '//div[h2[@id="Breeding_career"]]/following::p[preceding::h2[1][@id="Breeding_career"]]',
     retirement_and_breedingCareerParagraphs: '//div[h2[@id="Retirement_and_Breeding_Career" or @id="Retirement_&_Breeding_Career"]]/following::p[preceding::h2[1][@id="Retirement_and_Breeding_Career" or @id="Retirement_&_Breeding_Career"]]',
-
 
     irl_backgroundParagraphs: "//div[h2[@id='Background']]/following::p[preceding::h2[1][@id='Background']]",
 
@@ -178,7 +178,8 @@ const PATHS = {
     errors: "./data/reports/errors.json",
     umasData: "./data/umasData",
     partyDashData: "./data/party_dash",
-    skills: "./data/skills"
+    skills: "./data/skills",
+    supports: "./data/support"
 };
 
 const BASERESOURCEPATH = "resources/media";
@@ -198,7 +199,9 @@ const RESOURCESPATHS = {
     game: {
         skills: "/game/skills",
         scenarios: "/game/scenarios",
-        characters: "/game/characters"
+        characters: "/game/characters",
+        rarities: "/games/rarities",
+        supports: "/games/support"
     }
 };
 
@@ -212,4 +215,4 @@ const FRANCHISES_DATA: {
     characters: Character[];
 }[] = [];
 
-export { BASERESOURCEPATH, FRANCHISES_DATA, FRANCHISES_URLS, GAMETORA_BASE_URL, PATHS, REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL };
+export { BASERESOURCEPATH, FRANCHISES_DATA, FRANCHISES_URLS, GAMETORA_BASE_URL, GAMETORIA_MEDIA_BASE_URL, PATHS, REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL };

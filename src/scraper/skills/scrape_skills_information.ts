@@ -18,29 +18,29 @@ export const skillsData: Skill[] = [];
 const skillsTaskProcesor = new TaskProcessor(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
 
 export async function scrapeSkillsInformation() {
-    skillsTaskProcesor.changeMaxTasks(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
-    console.log(chalk.cyan("[Skills] Launching browser..."));
-    const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
-    const page = await browser.newPage();
+	skillsTaskProcesor.changeMaxTasks(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
+	console.log(chalk.cyan("[Skills] Launching browser..."));
+	const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
+	const page = await browser.newPage();
 
-    skillsTexts = (await getSkillsTextContents(page)) as string[];
-    console.log(chalk.cyan(`[Skills] Found ${skillsTexts.length} skills`));
+	skillsTexts = (await getSkillsTextContents(page)) as string[];
+	console.log(chalk.cyan(`[Skills] Found ${skillsTexts.length} skills`));
 
-    await browser.close();
+	await browser.close();
 
-    console.log(chalk.cyan("[Skills] Setting up progress bar..."));
-    centralizedSkillsMultiBar.addBar("skillsBar", skillsTexts.length, 0, { current: "none" });
-    while (skillsTexts.length > 0 && skillsTaskProcesor.getActiveTasks() < skillsTaskProcesor.maxTasks) {
-        skillsTaskProcesor.addTask(() => optimizedSkillsScrapper());
-    }
+	console.log(chalk.cyan("[Skills] Setting up progress bar..."));
+	centralizedSkillsMultiBar.addBar("skillsBar", skillsTexts.length, 0, { current: "none" });
+	while (skillsTexts.length > 0 && skillsTaskProcesor.getActiveTasks() < skillsTaskProcesor.maxTasks) {
+		skillsTaskProcesor.addTask(() => optimizedSkillsScrapper());
+	}
 
-    console.log(chalk.cyan("[Skills] Processing tasks..."));
-    await skillsTaskProcesor.processTasks();
+	console.log(chalk.cyan("[Skills] Processing tasks..."));
+	await skillsTaskProcesor.processTasks();
 
-    centralizedSkillsMultiBar.clearBars()
-    centralizedSkillsMultiBar.stopMultibar()
-    console.log(chalk.cyan(`[Skills] ${skillsData.length} skills scraped`));
+	centralizedSkillsMultiBar.clearBars();
+	centralizedSkillsMultiBar.stopMultibar();
+	console.log(chalk.cyan(`[Skills] ${skillsData.length} skills scraped`));
 
-    await fs.writeFile(`${PATHS.skills}/skills.json`, JSON.stringify(skillsData, null, 2));
-    console.log(chalk.green("[Done] Skills data saved."));
+	await fs.writeFile(`${PATHS.skills}/skills.json`, JSON.stringify(skillsData, null, 2));
+	console.log(chalk.green("[Done] Skills data saved."));
 }
