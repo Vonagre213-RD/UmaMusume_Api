@@ -1,0 +1,16 @@
+import type { Page } from "playwright";
+import { GAMETORA_BASE_URL } from "../../variables/globals.js";
+import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
+import { changeGametoraServer } from "../helpers/change_gametora_server.js";
+
+export default async function getTraineesUrls(page: Page) {
+    await page.goto(`${GAMETORA_BASE_URL}/umamusume/characters`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+
+    await changeGametoraServer(page, 0);
+
+    await new Promise(resolve => setTimeout(resolve, 5000))
+    const anchorElements = page.getByText("Playable Character List", { exact: true }).locator(":scope + div + div + div a");
+
+    const urls = await anchorElements.evaluateAll(elements => elements.map(el => el.getAttribute("href")));
+    return urls.filter((url) => url !== null);
+}

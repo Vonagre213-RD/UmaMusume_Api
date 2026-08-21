@@ -179,7 +179,8 @@ const PATHS = {
     umasData: "./data/umasData",
     partyDashData: "./data/party_dash",
     skills: "./data/skills",
-    supports: "./data/support"
+    supports: "./data/support",
+    trainees: "./data/trainees"
 };
 
 const BASERESOURCEPATH = "resources/media";
@@ -201,7 +202,8 @@ const RESOURCESPATHS = {
         scenarios: "/game/scenarios",
         characters: "/game/characters",
         rarities: "/games/rarities",
-        supports: "/games/support"
+        supports: "/games/support",
+        items: "/games/items"
     }
 };
 

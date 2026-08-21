@@ -1,142 +1,103 @@
-import type { TriviaEntry } from "../character.js";
-import type { BasicImageType, StatRanks } from "../party_dash/shared_types.js";
+import type { SupportEventsSection } from "../../supports/support.js";
 
-export type Trainee = TraineeBasicData & {
-	stars: number;
-	aptitudes: AptitudesTable;
-	initialStatsAndBoons: InitialStatsBoonsTable;
-	levelsAndSkills: LevelAndSkillEntry[];
-	HowToUnlockSection?: HowToUnlockSection;
-	uniqueSkillName: string;
-};
-
-export type HowToUnlockSection = {
-	instructions: TriviaEntry[];
-	tazunaTip: string;
-};
+export interface Trainee {
+    basicInfo: {
+        event: string | null;
+        variantName: string;
+        trainee: string;
+        stars: number;
+    };
+    aptitudes: AptitudesTable;
+    inititalStats: InitialStatsBoonsTable;
+    epithet: string;
+    skills: {
+        awakeningsSkills: AwakeningSkill[];
+        evolutionSkill: EvolutionSkill[];
+        uniqueSkill: string;
+        innateSkills: string[];
+        eventSkills: string[];
+    };
+    objectives: Objective[];
+    trainingEvents: SupportEventsSection[];
+}
 
 export type AptitudesTable = {
-	tracks: {
-		turf: AptitudeEntry;
-		dirt: AptitudeEntry;
-		[key: string]: AptitudeEntry;
-	};
-	distances: {
-		long: AptitudeEntry;
-		middle: AptitudeEntry;
-		mile: AptitudeEntry;
-		sprint: AptitudeEntry;
-		[key: string]: AptitudeEntry;
-	};
-	runningStyles: {
-		end: AptitudeEntry;
-		late: AptitudeEntry;
-		pace: AptitudeEntry;
-		front: AptitudeEntry;
-		[key: string]: AptitudeEntry;
-	};
-	[key: string]: Record<string, AptitudeEntry>;
+    surface: {
+        turf: string;
+        dirt: string;
+        [key: string]: string;
+    };
+    distance: {
+        long: string;
+        middle: string;
+        mile: string;
+        sprint: string;
+        [key: string]: string;
+    };
+    strategy: {
+        end: string;
+        late: string;
+        pace: string;
+        front: string;
+        [key: string]: string;
+    };
+    [key: string]: Record<string, string>;
 };
 
 export type InitialStatsBoonsTable = {
-	stats: { starLevel: number & InitialStatsBoonsEntry }[];
-	bonuses: {
-		speed: number;
-		stamina: number;
-		power: number;
-		wit: number;
-		guts: number;
-	};
-};
-
-export type AptitudeEntry = {
-	icon: BasicImageType | null;
-	rank: StatRanks;
+    stats: { starLevel: number & InitialStatsBoonsEntry }[];
+    bonuses: {
+        speed: number;
+        stamina: number;
+        power: number;
+        wit: number;
+        guts: number;
+    };
 };
 
 export type InitialStatsBoonsEntry = {
-	speed: number;
-	stamina: number;
-	power: number;
-	wit: number;
-	guts: number;
+    speed: number;
+    stamina: number;
+    power: number;
+    wit: number;
+    guts: number;
 };
 
-export type LevelAndSkillEntry = {
-	level: number;
-	skills: {
-		icon: BasicImageType;
-		name: string;
-	}[];
-	evolutions:
-		| {
-				icon: BasicImageType;
-				name: string;
-		  }[]
-		| null;
+export type AwakeningSkill = {
+    level: number;
+    name: string;
+    items: string[];
 };
 
-export type TemporallevelAndSkillEntry = {
-	level: string;
-	skills: {
-		image: BasicImageType;
-		text: string;
-	}[];
-	evolutions:
-		| {
-				image: BasicImageType;
-				text: string;
-		  }[]
-		| null;
+export type EvolutionSkill = {
+    conditions: string[];
+    evolvesFrom: string;
+    skillName: string;
 };
 
-export interface TraineeBasicData {
-	stars: number;
-	names: {
-		english: string | null;
-		japanese: string | null;
-		englishTitle: string | null;
-		japaneseTitle: string | null;
-	};
-	globalReleaseDate: string | null;
-	japanReleaseDate: string | null;
-}
-export function createTraineeBasicDataPlaceholder(): TraineeBasicData {
-	return {
-		stars: 0,
-		names: {
-			english: null,
-			japanese: null,
-			englishTitle: null,
-			japaneseTitle: null
-		},
-		globalReleaseDate: null,
-		japanReleaseDate: null
-	};
-}
+export type Objective = {
+    goal: string;
+    type: string;
+    order: number;
+};
 
 export function createAptitudesTablePlaceholder(): AptitudesTable {
-	const defaultEntry: AptitudeEntry = {
-		icon: null,
-		rank: "G"
-	};
-
-	return {
-		tracks: {
-			turf: { ...defaultEntry },
-			dirt: { ...defaultEntry }
-		},
-		distances: {
-			sprint: { ...defaultEntry },
-			mile: { ...defaultEntry },
-			middle: { ...defaultEntry },
-			long: { ...defaultEntry }
-		},
-		runningStyles: {
-			front: { ...defaultEntry },
-			pace: { ...defaultEntry },
-			late: { ...defaultEntry },
-			end: { ...defaultEntry }
-		}
-	};
+    return {
+        surface: {
+            turf: "G",
+            dirt: "G"
+        },
+        distance: {
+            sprint: "G",
+            mile: "G",
+            middle: "G",
+            long: "G"
+        },
+        strategy: {
+            front: "G",
+            pace: "G",
+            late: "G",
+            end: "G"
+        }
+    };
 }

@@ -1,0 +1,2612 @@
+{
+    "basicInfo": {
+        "event": null,
+        "variantName": "[King of Emeralds]",
+        "trainee": "King Halo",
+        "stars": 1
+    },
+    "inititalStats": {
+        "stats": [
+            {
+                "speed": 87,
+                "stamina": 60,
+                "power": 93,
+                "guts": 73,
+                "wit": 87,
+                "starLevel": 1
+            },
+            {
+                "speed": 120,
+                "stamina": 82,
+                "power": 127,
+                "guts": 100,
+                "wit": 121,
+                "starLevel": 5
+            }
+        ],
+        "bonuses": {
+            "speed": 0,
+            "stamina": 0,
+            "power": 0.2,
+            "guts": 0.1,
+            "wit": 0
+        }
+    },
+    "aptitudes": {
+        "surface": {
+            "turf": "a",
+            "dirt": "g"
+        },
+        "distance": {
+            "short": "a",
+            "mile": "b",
+            "medium": "b",
+            "long": "c"
+        },
+        "strategy": {
+            "front": "g",
+            "pace": "b",
+            "late": "a",
+            "end": "d"
+        }
+    },
+    "epithet": "Generation King",
+    "skills": {
+        "awakeningsSkills": [
+            {
+                "level": 2,
+                "name": "軽やかステップ",
+                "items": [
+                    "item_icon_00001.png"
+                ]
+            },
+            {
+                "level": 3,
+                "name": "電撃の煌めき",
+                "items": [
+                    "item_icon_00001.png",
+                    "item_icon_00070.png",
+                    "item_icon_00073.png"
+                ]
+            },
+            {
+                "level": 4,
+                "name": "負けん気",
+                "items": [
+                    "item_icon_00001.png",
+                    "item_icon_00070.png",
+                    "item_icon_00073.png",
+                    "item_icon_00084.png",
+                    "item_icon_00092.png",
+                    "item_icon_00044.png"
+                ]
+            },
+            {
+                "level": 5,
+                "name": "大局観",
+                "items": [
+                    "item_icon_00001.png",
+                    "item_icon_00070.png",
+                    "item_icon_00073.png",
+                    "item_icon_00084.png",
+                    "item_icon_00092.png",
+                    "item_icon_00044.png"
+                ]
+            }
+        ],
+        "uniqueSkill": "Call me KINGCall Me King",
+        "innateSkills": [
+            "外枠得意○",
+            "詰め寄り",
+            "読解力"
+        ],
+        "eventSkills": [
+            "外差し準備",
+            "読解力"
+        ],
+        "evolutionSkill": [
+            {
+                "skillName": "Shocking Sweep",
+                "conditions": [
+                    "Win any G1 race 5 times",
+                    "Get at least 2 skills for Short aptitude"
+                ],
+                "evolvesFrom": "Blinding Flash "
+            },
+            {
+                "skillName": "Kingly View",
+                "conditions": [
+                    "Win any G1 race 5 times",
+                    "Get at least 3 Speed-type skills"
+                ],
+                "evolvesFrom": "The Bigger Picture "
+            }
+        ]
+    },
+    "trainingEvents": [
+        {
+            "name": "Costume Events",
+            "chainEvents": [
+                {
+                    "level": 0,
+                    "events": [
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Speed",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Power",
+                                                    "value": [
+                                                        20
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "私に1番似合う服"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Stamina",
+                                                    "value": [
+                                                        20
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Speed",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Power",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "走るだけがすべてではないのよ"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        20
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "random",
+                                                    "value": [
+                                                        null
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Stamina",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Wisdom",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "random",
+                                                    "value": [
+                                                        null
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "マナーくらい常識よ？"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Events With Choices",
+            "chainEvents": [
+                {
+                    "level": 0,
+                    "events": [
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Speed",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Stamina",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "映画は学びでいっぱいよ"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        1
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Power",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "キングは疲れ知らずよ"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Wisdom",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        15
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Outer Swell hint",
+                                                    "value": [
+                                                        1
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "学力だって一流よ"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Studious hint",
+                                                    "value": [
+                                                        1
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Speed",
+                                                    "value": [
+                                                        20
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "放課後サイダー"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Wisdom",
+                                                    "value": [
+                                                        20
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Stamina",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        15
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "三人寄れば一流の知恵"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "Randomly either (~90%)",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        30
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "or (~10%)",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        30
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Speed",
+                                                    "value": [
+                                                        -5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Power",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Get Slow Metabolism status",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "甘党の誘惑"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Date Events",
+            "chainEvents": [
+                {
+                    "level": 0,
+                    "events": [
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Speed",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "一流のスポット"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Power",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Speed",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Stamina",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "一流の収穫"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Power",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Wisdom",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "一流の条件"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Speed",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Power",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "人混みなんて問題じゃないわ"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Wisdom",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Speed",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Power",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "門限破りは二流よ"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Secret Events",
+            "chainEvents": [
+                {
+                    "level": 0,
+                    "events": [
+                        {
+                            "choices": [],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "王様のSMILE"
+                        },
+                        {
+                            "choices": [],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "有馬記念の後に・このキングにして"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Special Events",
+            "chainEvents": [
+                {
+                    "level": 0,
+                    "events": [
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        120
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "Bonusatstart"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "(random) Get Practice Poor status",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -1
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Last trained stat",
+                                                    "value": [
+                                                        -5
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "no note",
+                                            "bonuses": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "Randomly either",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -1
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Last trained stat",
+                                                    "value": [
+                                                        -10
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "(random) Get Practice Poor status",
+                                            "bonuses": [
+                                                {
+                                                    "name": "or",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Get Practice Perfect",
+                                                    "value": [
+                                                        null
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "Failedtrainingお大事に！"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "(random) Get Practice Poor status",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -2
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Last trained stat",
+                                                    "value": [
+                                                        -10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "2 random stats",
+                                                    "value": [
+                                                        -10
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "no note",
+                                            "bonuses": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "Randomly either",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -3
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Last trained stat",
+                                                    "value": [
+                                                        -10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "2 random stats",
+                                                    "value": [
+                                                        -10
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "Get Practice Poor status",
+                                            "bonuses": [
+                                                {
+                                                    "name": "or",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Get Practice Perfect",
+                                                    "value": [
+                                                        null
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "Failedtraining無茶は厳禁！"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Last trained stat",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "random",
+                                                    "value": [
+                                                        null
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Yayoi Akikawa bond",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "Extratraining追加の自主トレ"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Power",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "Secondyearsummer夏合宿（2年目）にて"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        1
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        30
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "ファンレター"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Speed",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "Dancelessonダンスレッスン"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        25
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        20
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        20
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "NewYear新年の抱負"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        30
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "All stats",
+                                                    "value": [
+                                                        8
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        35
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "Shrinevisit初詣"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "Randomly either (~30%)",
+                                            "bonuses": [
+                                                {
+                                                    "name": "All stats",
+                                                    "value": [
+                                                        20
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "or (~70%)",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -2
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "All stats",
+                                                    "value": [
+                                                        -15
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Get Night Owl status",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "Randomly either (~45%)",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Obtain Corner Recovery",
+                                                    "value": [
+                                                        null
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Obtain Straightaway Recovery skill",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "or (~55%)",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -20
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -2
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "Randomly either (~70%)",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Maximum Energy",
+                                                    "value": [
+                                                        12
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        40
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Heal all negative status effects",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "or (~30%)",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -20
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -2
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "Get Practice Poor status",
+                                            "bonuses": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "Randomly either (~85%)",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        20
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        1
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Get Charming",
+                                                    "value": [
+                                                        null
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "or (~15%)",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -10,
+                                                        -20
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -1
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "(random) Get Practice Poor status",
+                                            "bonuses": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "Acupunctureあんし～ん笹針師、参☆上"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "After a Race",
+            "chainEvents": [
+                {
+                    "level": 0,
+                    "events": [
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "(random) Hint for a skill related to the race",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -15
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "1 random stat",
+                                                    "value": [
+                                                        10,
+                                                        8,
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        45,
+                                                        35,
+                                                        30
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "no note",
+                                            "bonuses": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "Randomly either",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "1 random stat",
+                                                    "value": [
+                                                        10,
+                                                        8,
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        45,
+                                                        35,
+                                                        30
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "(random) Hint for a skill related to the race",
+                                            "bonuses": [
+                                                {
+                                                    "name": "or",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -20
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "1 random stat",
+                                                    "value": [
+                                                        10,
+                                                        8,
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        45,
+                                                        35,
+                                                        30
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "(random) Hint for a skill related to the race",
+                                            "bonuses": []
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "レース勝利！1st"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "(random) Hint for a skill related to the race",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -20
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "1 random stat",
+                                                    "value": [
+                                                        8,
+                                                        5,
+                                                        3
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        45,
+                                                        35,
+                                                        30
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "no note",
+                                            "bonuses": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "(random) Hint for a skill related to the race",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "1 random stat",
+                                                    "value": [
+                                                        8,
+                                                        5,
+                                                        3
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        45,
+                                                        35,
+                                                        30
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "(random) Hint for a skill related to the race",
+                                            "bonuses": [
+                                                {
+                                                    "name": "or",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -30
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "1 random stat",
+                                                    "value": [
+                                                        8,
+                                                        5,
+                                                        3
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        45,
+                                                        35,
+                                                        30
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "no note",
+                                            "bonuses": []
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "レース入着2nd-5th"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "(random) Hint for a skill related to the race",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -25
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "1 random stat",
+                                                    "value": [
+                                                        4,
+                                                        3,
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        25,
+                                                        20,
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "no note",
+                                            "bonuses": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "Randomly either",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -15
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "1 random stat",
+                                                    "value": [
+                                                        4,
+                                                        3,
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        25,
+                                                        20,
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "(random) Hint for a skill related to the race",
+                                            "bonuses": [
+                                                {
+                                                    "name": "or",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -35
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "1 random stat",
+                                                    "value": [
+                                                        4,
+                                                        3,
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        25,
+                                                        20,
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "(random) Hint for a skill related to the race",
+                                            "bonuses": []
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "レース敗北6thorworse"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "(random) Hint for a skill related to the race",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -15
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        1
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "1 random stat",
+                                                    "value": [
+                                                        10,
+                                                        8,
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        45,
+                                                        35,
+                                                        30
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Fans",
+                                                    "value": [
+                                                        500
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Etsuko Otonashi bond",
+                                                    "value": [
+                                                        15
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "乙名史記者の悦楽取材"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "Randomly either",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -25
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -1
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "1 random stat",
+                                                    "value": [
+                                                        4,
+                                                        3,
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        25,
+                                                        20,
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Etsuko Otonashi bond",
+                                                    "value": [
+                                                        -10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "or",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -15
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        1
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "1 random stat",
+                                                    "value": [
+                                                        4,
+                                                        3,
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        25,
+                                                        20,
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Etsuko Otonashi bond",
+                                                    "value": [
+                                                        15
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -20
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "1 random stat",
+                                                    "value": [
+                                                        4,
+                                                        3,
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        25,
+                                                        20,
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Etsuko Otonashi bond",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "乙名史記者の徹底取材"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Events Without Choices",
+            "chainEvents": [
+                {
+                    "level": 0,
+                    "events": [
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "追って、追われて"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "私たちはデビューした"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "私の脚"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Speed",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "一流の覚悟"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Speed",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "脚光の先に"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        -5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -1
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "キングの心配事"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "random",
+                                                    "value": [
+                                                        null
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "名指導"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "All stats",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "『一流ウマ娘、キングヘイロー』"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -1
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "どうしても苦手……"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        -10
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -1
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "一流の高笑い"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "no note",
+                                            "bonuses": [
+                                                {
+                                                    "name": "All stats",
+                                                    "value": [
+                                                        5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Skill points",
+                                                    "value": [
+                                                        30
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        2
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "random",
+                                                    "value": [
+                                                        null
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "幻のダンスフェス"
+                        },
+                        {
+                            "choices": [
+                                {
+                                    "position": "solo",
+                                    "outcomes": [
+                                        {
+                                            "note": "Randomly either",
+                                            "bonuses": [
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        15
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -1
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        -5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "or",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        15
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        -5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Get Slacker status",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "or",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Energy",
+                                                    "value": [
+                                                        15
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Mood",
+                                                    "value": [
+                                                        -1
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Guts",
+                                                    "value": [
+                                                        -5
+                                                    ]
+                                                },
+                                                {
+                                                    "name": "Get Slacker status",
+                                                    "value": [
+                                                        0
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ],
+                            "level": "random",
+                            "conditions": [],
+                            "showsAt": [],
+                            "scenarioLink": null,
+                            "name": "予想も余裕……で？"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "objectives": [
+        {
+            "type": "9002.png",
+            "goal": "Participate in the Junior Make Debut",
+            "order": 1
+        },
+        {
+            "type": "1024.png",
+            "goal": "Place 5th or better in the Hopeful Stakes",
+            "order": 2
+        },
+        {
+            "type": "1005.png",
+            "goal": "Place 5th or better in the Satsuki Sho",
+            "order": 3
+        },
+        {
+            "type": "1010.png",
+            "goal": "Place 5th or better in the Tokyo Yushun (Japanese Derby)",
+            "order": 4
+        },
+        {
+            "type": "1015.png",
+            "goal": "Participate in the Kikuka Sho",
+            "order": 5
+        },
+        {
+            "type": "1002.png",
+            "goal": "Place 1st in the Takamatsunomiya Kinen",
+            "order": 6
+        },
+        {
+            "type": "1011.png",
+            "goal": "Place 3rd or better in the Yasuda Kinen",
+            "order": 7
+        },
+        {
+            "type": "1013.png",
+            "goal": "Place 1st in the Sprinters Stakes",
+            "order": 8
+        },
+        {
+            "type": "1016.png",
+            "goal": "Place 1st in the Tenno Sho (Autumn)",
+            "order": 9
+        }
+    ]
+}

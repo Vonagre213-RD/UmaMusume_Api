@@ -7,6 +7,7 @@ import { changeGametoraServer } from "../helpers/change_gametora_server.js";
 import printReportError from "../helpers/print_report_error.js";
 import { getSupportData } from "./getSupportData.js";
 import { supportInformationBar, supportsData, supportsUrls } from "./scrapeSupportInformation.js";
+import useGlobalNames from "../helpers/useGlobalNames.js";
 
 export async function optimizedGetSupportInformation() {
     let browser: Browser | null = null;
@@ -18,6 +19,7 @@ export async function optimizedGetSupportInformation() {
 
         await page.goto(`${GAMETORA_BASE_URL}/umamusume`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
         await changeGametoraServer(page, 0);
+        await useGlobalNames(page!)
         while (supportsUrls.length > 0) {
             try {
                 const url = supportsUrls.pop();

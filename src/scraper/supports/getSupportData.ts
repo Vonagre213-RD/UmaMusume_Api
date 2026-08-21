@@ -30,7 +30,6 @@ export async function getSupportData(page: Page, url: string): Promise<Support> 
 
     const events = await getSupportEvents(page);
 
-    console.log(events[0]?.chainEvents[0]?.events[0]?.choices[0]?.outcomes[0]?.bonuses);
     const [jpReleaseDate, enReleaseDate] = await getReleaseDate(rightBlockDivs, page);
 
     const support = {
@@ -287,7 +286,7 @@ async function getEventsTitles(page: Page) {
     return titles.filter((t) => t !== "");
 }
 
-async function getSupportEvents(page: Page) {
+export async function getSupportEvents(page: Page) {
     const titles = await getEventsTitles(page);
 
     let currentLevel = 0;
@@ -347,8 +346,11 @@ async function getSectionEvents(page: Page, titleName: string): Promise<ChainEve
         }
         await chainEventElement.click({ button: "left" });
 
-        const windowElement = page.locator("[data-tippy-root] .tippy-content > div");
+        const windowElement = page.locator("[data-tippy-root] .tippy-content > div").last();
 
+        if (!(await windowElement.isVisible({ timeout: 2000 }))) {
+            await chainEventElement.click({ button: "left" });
+        }
         const conditions = [];
         const showsAt = [];
 
@@ -394,73 +396,90 @@ async function getSectionEvents(page: Page, titleName: string): Promise<ChainEve
 }
 
 async function getElementChoices(windowElement: Locator) {
-    const choiceElements = await windowElement.first().locator(":scope > div >div:nth-child(2) > div").all();
+    const choiceElements = await windowElement
+        .first()
+        .locator(":scope > div >div:nth-child(2) > div")
+        .filter({ hasNotText: /Conditions:|Reward:/ })
+        .all();
 
     const choices: EventChoice[] = [];
     let choicePosition: string = "solo";
 
     for (const choiceElement of choiceElements) {
-        const hasPosition = await choiceElement.locator(":scope > span").first().isVisible();
+        try {
+            const hasPosition = await choiceElement.locator(":scope > span").first().isVisible();
 
-        if (hasPosition) {
-            choicePosition = (await choiceElement.locator("span").first().textContent()) as string;
+            if (hasPosition) {
+                choicePosition = (await choiceElement.locator("span").first().textContent()) as string;
+            }
+            const arr = await getChoicesElementData(choiceElement.locator(":scope > div").filter({ hasNotText: "Conditions:" }).last());
+
+            if (!arr) {
+                continue;
+            }
+
+            const [data, notes] = arr;
+            const outcomes = await parseDataToChoices(data, notes);
+
+            choices.push({
+                position: choicePosition,
+                outcomes: outcomes
+            });
+        } catch (err) {
+            // silently skip failed choice parsing
         }
-
-        const [data, notes] = await getChoicesElementData(choiceElement.locator(":scope > div").last());
-
-        const outcomes = await parseDataToChoices(data, notes);
-
-        choices.push({
-            position: choicePosition,
-            outcomes: outcomes
-        });
     }
 
     return choices;
 }
 
-async function getChoicesElementData(choiceElement: Locator): Promise<[string[][], string[]]> {
-    console.log(await choiceElement.count());
-    const [data, notes] = await choiceElement.locator(":scope > div:not(.eventhelper_random_text__bpcCx)").evaluateAll((elements) => {
-        const data: string[][] = [];
-        const notes: string[] = [];
+async function getChoicesElementData(choiceElement: Locator): Promise<[string[][], string[]] | null> {
+    try {
+        await choiceElement.locator(":scope > div:not(.eventhelper_random_text__bpcCx)").first().waitFor({ state: "visible", timeout: 5000 });
+        const [data, notes] = await choiceElement.locator(":scope > div:not(.eventhelper_random_text__bpcCx)").evaluateAll((elements) => {
+            const data: string[][] = [];
+            const notes: string[] = [];
 
-        let currentData: string[] = [];
-        for (const element of elements) {
-            console.log(element.outerHTML);
-            const text = element.textContent;
+            let currentData: string[] = [];
+            for (const element of elements) {
+                const text = element.textContent;
 
-            if (text.includes("or ")) {
-                notes!.push(text);
-                data.push(currentData);
-                currentData = [];
-                continue;
+                if (text.includes("or ")) {
+                    notes!.push(text);
+                    data.push(currentData);
+                    currentData = [];
+                    continue;
+                }
+                currentData.push(text);
             }
-            currentData.push(text);
+            data.push(currentData);
+
+            return [data, notes];
+        });
+
+        const hasFirstNote = await choiceElement.locator(":scope > div.eventhelper_random_text__bpcCx").first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+
+        if (hasFirstNote) {
+            const firstNote = await choiceElement.locator(":scope > div.eventhelper_random_text__bpcCx").first().textContent();
+            notes.unshift(firstNote!);
         }
-        data.push(currentData);
 
         return [data, notes];
-    });
-
-    const hasFirstNote = await choiceElement.locator(":scope > div.eventhelper_random_text__bpcCx").first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
-
-    if (hasFirstNote) {
-        const firstNote = await choiceElement.locator(":scope > div.eventhelper_random_text__bpcCx").first().textContent();
-        notes.unshift(firstNote!);
+    } catch (err) {
+        return null;
     }
-
-    return [data, notes];
 }
 
 async function parseDataToChoices(data: string[][], notes: string[]) {
     return data.map((element, index) => {
         const statGains: StatGain[] = element.map((text) => {
-            const names = text.replaceAll(/\+.*/g, "").trim();
+            const valuesString = text.match(/([0-9 a-zA-Z]+)(.*)/);
+            const names = valuesString![1]!.trim();
 
-            const valuesString = text.replaceAll(/[0-9+\- a-zA-Z][0-9]/g, "");
-
-            const values = valuesString.replaceAll(/[a-zA-Z ]/g, '').split("/").map((string) => Number(string.trim()));
+            const values = valuesString![2]!
+                .replaceAll(/[a-zA-Z ]/g, "")
+                .split("/")
+                .map((string) => Number(string.trim()));
 
             return {
                 name: names,
