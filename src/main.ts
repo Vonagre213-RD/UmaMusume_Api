@@ -11,6 +11,8 @@ import { CONFIGURATION_DATA } from "./variables/configuration_data.js";
 import { FRANCHISES_URLS, PATHS } from "./variables/globals.js";
 import { errorsReport } from "./variables/report.js";
 import { testScrapeTrainee } from "./scraper/trainees/test_scrape_trainee.js";
+import { testScrapeItem } from "./scraper/items/testScrapeItem.js";
+import scrapeItemInformation from "./scraper/items/scrapeItemInformation.js";
 
 async function main(): Promise<void> {
     const test = true;
@@ -43,9 +45,11 @@ async function main(): Promise<void> {
         await scrapeTraineeInformation();
         console.log(chalk.green("[Done] Trainees scraped..."));
     } else {
-        await scrapeTraineeInformation();
         //
         //        await testScrapeTrainee();
+        //
+        //        await testScrapeItem()
+        await scrapeItemInformation()
     }
 
     await fs.writeFile(PATHS.errors, JSON.stringify(errorsReport, null, 2));

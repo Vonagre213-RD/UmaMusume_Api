@@ -180,7 +180,8 @@ const PATHS = {
     partyDashData: "./data/party_dash",
     skills: "./data/skills",
     supports: "./data/support",
-    trainees: "./data/trainees"
+    trainees: "./data/trainees",
+    items: "./data/items"
 };
 
 const BASERESOURCEPATH = "resources/media";
