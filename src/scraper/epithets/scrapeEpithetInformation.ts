@@ -18,27 +18,27 @@ export const epithetInformationBar = new CentralizedMultiBar(cliProgres.Presets.
 const epithetsTaskProcessor = new TaskProcessor(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
 
 export default async function scrapeEpithetInformation() {
-    epithetsTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
+	epithetsTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
 
-    console.log(chalk.cyan("[Epithets] Launching browser..."));
-    const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
-    const page = await browser.newPage();
+	console.log(chalk.cyan("[Epithets] Launching browser..."));
+	const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
+	const page = await browser.newPage();
 
-    epithetsContents = (await getEpithetsContents(page)) as string[];
-    console.log(chalk.cyan(`[Epithets] Found ${epithetsContents.length} epithets`));
+	epithetsContents = (await getEpithetsContents(page)) as string[];
+	console.log(chalk.cyan(`[Epithets] Found ${epithetsContents.length} epithets`));
 
-    epithetInformationBar.addBar("epithetsBar", epithetsContents.length, 0, { current: "none" });
-    while (epithetsTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.config.maxFranchiseScrapperTasks) {
-        epithetsTaskProcessor.addTask(() => optimizedGetEpithetInformation());
-    }
+	epithetInformationBar.addBar("epithetsBar", epithetsContents.length, 0, { current: "none" });
+	while (epithetsTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.config.maxFranchiseScrapperTasks) {
+		epithetsTaskProcessor.addTask(() => optimizedGetEpithetInformation());
+	}
 
-    await epithetsTaskProcessor.processTasks();
+	await epithetsTaskProcessor.processTasks();
 
-    epithetInformationBar.clearBars();
-    epithetInformationBar.stopMultibar();
-    console.log(chalk.cyan(`[Epithets] ${epithetsData.length} epithets scraped`));
+	epithetInformationBar.clearBars();
+	epithetInformationBar.stopMultibar();
+	console.log(chalk.cyan(`[Epithets] ${epithetsData.length} epithets scraped`));
 
-    console.log(chalk.cyan("[Epithets] Saving Epithets"));
-    await fs.writeFile(`${PATHS.epithets}/epithets.json`, JSON.stringify(epithetsData, null, 2));
-    console.log(chalk.cyan("[Epithets] Epithets Saved and file created"));
+	console.log(chalk.cyan("[Epithets] Saving Epithets"));
+	await fs.writeFile(`${PATHS.epithets}/epithets.json`, JSON.stringify(epithetsData, null, 2));
+	console.log(chalk.cyan("[Epithets] Epithets Saved and file created"));
 }

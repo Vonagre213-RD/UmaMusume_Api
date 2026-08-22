@@ -12,33 +12,34 @@ import { optimizedGetRaceInformation } from "./optimizedRaceScrapper.js";
 
 export let racesContents: string[] = [];
 export const racesData: Race[] = [];
-const format = `Current Race: {current} | Progress: ${chalk.whiteBright("{bar}")} | {percentage}% | {value}/{total} urls`;
+const format = `Current Race: {current} | Progress: ${chalk.green("{bar}")} | {percentage}% | {value}/{total} urls`;
 
 export const raceInformationBar = new CentralizedMultiBar(cliProgres.Presets.shades_classic, format);
 const racesTaskProcessor = new TaskProcessor(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
 
 export default async function scrapeRaceInformation() {
-    racesTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
+	racesTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
 
-    console.log(chalk.cyan("[Races] Launching browser..."));
-    const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
-    const page = await browser.newPage();
+	console.log(chalk.cyan("[Races] Launching browser..."));
+	const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
+	const page = await browser.newPage();
 
-    racesContents = (await getRacesContents(page)) as string[];
-    console.log(chalk.cyan(`[Races] Found ${racesContents.length} races`));
+	racesContents = (await getRacesContents(page)) as string[];
 
+	await browser.close();
+	console.log(chalk.cyan(`[Races] Found ${racesContents.length} races`));
 
-    raceInformationBar.addBar("racesBar", racesContents.length, 0, { current: "none" });
-    while (racesTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.config.maxFranchiseScrapperTasks) {
-        racesTaskProcessor.addTask(() => optimizedGetRaceInformation());
-    }
-    await racesTaskProcessor.processTasks();
+	raceInformationBar.addBar("racesBar", racesContents.length, 0, { current: "none" });
+	while (racesTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.config.maxFranchiseScrapperTasks) {
+		racesTaskProcessor.addTask(() => optimizedGetRaceInformation());
+	}
+	await racesTaskProcessor.processTasks();
 
-    raceInformationBar.clearBars();
-    raceInformationBar.stopMultibar();
-    console.log(chalk.cyan(`[Races] ${racesData.length} races scraped`));
+	raceInformationBar.clearBars();
+	raceInformationBar.stopMultibar();
+	console.log(chalk.cyan(`[Races] ${racesData.length} races scraped`));
 
-    console.log(chalk.cyan("[Races] Saving Races"));
-    await fs.writeFile(`${PATHS.races}/races.json`, JSON.stringify(racesData, null, 2));
-    console.log(chalk.cyan("[Races] Races Saved and file created"));
+	console.log(chalk.cyan("[Races] Saving Races"));
+	await fs.writeFile(`${PATHS.races}/races.json`, JSON.stringify(racesData, null, 2));
+	console.log(chalk.cyan("[Races] Races Saved and file created"));
 }

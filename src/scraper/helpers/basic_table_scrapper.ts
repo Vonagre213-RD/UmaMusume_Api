@@ -6,7 +6,7 @@ export async function basicTableScrapper<T extends object>(tableElement: Locator
 	const thElementsText = await tableElement.locator("tr").first().locator("th").allInnerTexts();
 	let headers = thElementsText.map((header) => (header === "\n" || header === "" ? emptyHeaderReplacement : stringToCamelCase(header.replaceAll("\n", ""), " ").replace("JP", "")));
 
-	const tr_elements = tableElement.locator("//tr[position()>1]");
+	const tr_elements = tableElement.locator("//tr[not(parent::thead)]");
 
 	if (!customHeaders && headers.length === 0) {
 		const tdCount = await tr_elements.first().locator("tr").count();

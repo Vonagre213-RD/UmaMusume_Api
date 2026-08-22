@@ -1,16 +1,1 @@
-[
-  {
-    "message": "page.goto: Timeout 120000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://gametora.com/umamusume/nicknames\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "",
-    "module": "src/scraper/epithets/optimizedEpithetScrapper.ts",
-    "name": "TimeoutError"
-  },
-  {
-    "message": "TimeoutError: page.goto: Timeout 120000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://gametora.com/umamusume/nicknames\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "",
-    "module": "src/scraper/epithets/optimizedEpithetScrapper.ts",
-    "name": "Error"
-  }
-]
+[]

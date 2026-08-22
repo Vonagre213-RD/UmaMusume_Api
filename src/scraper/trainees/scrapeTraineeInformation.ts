@@ -12,32 +12,34 @@ import { optimizedGetTraineeInformation } from "./optimizedTraineeScrapper.js";
 
 export let traineesUrls: string[] = [];
 export const traineesData: Trainee[] = [];
-const format = `Current Traineer: {current} | Progress: ${chalk.whiteBright("{bar}")} | {percentage}% | {value}/{total} urls`;
+const format = `Current Traineer: {current} | Progress: ${chalk.rgb(255, 192, 203)("{bar}")} | {percentage}% | {value}/{total} urls`;
 
 export const traineeInformationBar = new CentralizedMultiBar(cliProgres.Presets.shades_classic, format);
 const traineesTaskProcessor = new TaskProcessor(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
 
 export default async function scrapeTraineeInformation() {
-    traineesTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
+	traineesTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
 
-    console.log(chalk.cyan("[Trainees] Launching browser..."));
-    const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
-    const page = await browser.newPage();
+	console.log(chalk.cyan("[Trainees] Launching browser..."));
+	const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
+	const page = await browser.newPage();
 
-    traineesUrls = (await getTraineesUrls(page)) as string[];
-    console.log(chalk.cyan(`[Trainees] Found ${traineesUrls.length} trainees`));
+	traineesUrls = (await getTraineesUrls(page)) as string[];
 
-    traineeInformationBar.addBar("traineesBar", traineesUrls.length, 0, { current: "none" });
-    while (traineesTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.config.maxFranchiseScrapperTasks) {
-        traineesTaskProcessor.addTask(() => optimizedGetTraineeInformation());
-    }
-    await traineesTaskProcessor.processTasks();
+	await browser.close();
+	console.log(chalk.cyan(`[Trainees] Found ${traineesUrls.length} trainees`));
 
-    traineeInformationBar.clearBars();
-    traineeInformationBar.stopMultibar();
-    console.log(chalk.cyan(`[Trainees] ${traineesData.length} trainees scraped`));
+	traineeInformationBar.addBar("traineesBar", traineesUrls.length, 0, { current: "none" });
+	while (traineesTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.config.maxFranchiseScrapperTasks) {
+		traineesTaskProcessor.addTask(() => optimizedGetTraineeInformation());
+	}
+	await traineesTaskProcessor.processTasks();
 
-    console.log(chalk.cyan("[Trainees] Saving Trainees"));
-    await fs.writeFile(`${PATHS.trainees}/trainees.json`, JSON.stringify(traineesData, null, 2));
-    console.log(chalk.cyan("[Trainees] Trainees Saved and file created"));
+	traineeInformationBar.clearBars();
+	traineeInformationBar.stopMultibar();
+	console.log(chalk.cyan(`[Trainees] ${traineesData.length} trainees scraped`));
+
+	console.log(chalk.cyan("[Trainees] Saving Trainees"));
+	await fs.writeFile(`${PATHS.trainees}/trainees.json`, JSON.stringify(traineesData, null, 2));
+	console.log(chalk.cyan("[Trainees] Trainees Saved and file created"));
 }

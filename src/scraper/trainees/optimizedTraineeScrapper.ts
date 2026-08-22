@@ -8,47 +8,47 @@ import getTraineeData from "./get_trainee_data.js";
 import { traineeInformationBar, traineesData, traineesUrls } from "./scrapeTraineeInformation.js";
 
 export async function optimizedGetTraineeInformation() {
-    let browser: Browser | null = null;
-    let page: Page | null = null;
+	let browser: Browser | null = null;
+	let page: Page | null = null;
 
-    try {
-        browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
-        page = await browser.newPage();
+	try {
+		browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
+		page = await browser.newPage();
 
-        await page.goto(`${GAMETORA_BASE_URL}/umamusume`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		await page.goto(`${GAMETORA_BASE_URL}/umamusume`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-        await changeGametoraServer(page, 0);
-        while (traineesUrls.length > 0) {
-            try {
-                const url = traineesUrls.pop();
+		await changeGametoraServer(page, 0);
+		while (traineesUrls.length > 0) {
+			try {
+				const url = traineesUrls.pop();
 
-                const urlForName = url!.replaceAll("/umamusume/characters", "");
+				const urlForName = url!.replaceAll("/umamusume/characters", "");
 
-                traineeInformationBar.updateBarPayload("traineesBar", { current: urlForName });
+				traineeInformationBar.updateBarPayload("traineesBar", { current: urlForName });
 
-                const trainee = await getTraineeData(page, url!);
+				const trainee = await getTraineeData(page, url!);
 
-                if (trainee) {
-                    traineesData.push(trainee);
-                }
-            } catch (err) {
-                addErrorToReport(Error(String(err)).message, "warning", "src/scraper/trainees/optimizedTraineeScrapper.ts", page!.url(), Error(String(err)));
-            } finally {
-                traineeInformationBar.incrementBar("traineesBar", 1);
-            }
-        }
-    } catch (err) {
-        if (err instanceof ReportError) {
-            printReportError(err);
-            addReportErrorToReport(err);
-        }
-        if (err instanceof Error) {
-            addErrorToReport(err.message, "warning", "src/scraper/trainees/optimizedTraineeScrapper.ts", "", err);
-        }
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/trainees/optimizedTraineeScrapper.ts", "", Error(String(err)));
-    } finally {
-        if (browser) {
-            await browser.close();
-        }
-    }
+				if (trainee) {
+					traineesData.push(trainee);
+				}
+			} catch (err) {
+				addErrorToReport(Error(String(err)).message, "warning", "src/scraper/trainees/optimizedTraineeScrapper.ts", page!.url(), Error(String(err)));
+			} finally {
+				traineeInformationBar.incrementBar("traineesBar", 1);
+			}
+		}
+	} catch (err) {
+		if (err instanceof ReportError) {
+			printReportError(err);
+			addReportErrorToReport(err);
+		}
+		if (err instanceof Error) {
+			addErrorToReport(err.message, "warning", "src/scraper/trainees/optimizedTraineeScrapper.ts", "", err);
+		}
+		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/trainees/optimizedTraineeScrapper.ts", "", Error(String(err)));
+	} finally {
+		if (browser) {
+			await browser.close();
+		}
+	}
 }

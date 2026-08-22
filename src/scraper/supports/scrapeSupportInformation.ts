@@ -6,7 +6,7 @@ import { CentralizedMultiBar } from "../../helpers/classes/centralized_multiBar.
 import { TaskProcessor } from "../../helpers/classes/task_processor.js";
 import type { Support } from "../../types/supports/support.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { PATHS, RESOURCESPATHS } from "../../variables/globals.js";
+import { PATHS } from "../../variables/globals.js";
 import getSupportsUrls from "./getSupportsUrls.js";
 import { optimizedGetSupportInformation } from "./optimizedSupportScrapper.js";
 
@@ -18,27 +18,29 @@ export const supportInformationBar = new CentralizedMultiBar(cliProgres.Presets.
 const supportsTaskProcessor = new TaskProcessor(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
 
 export default async function scrapeSupportInformation() {
-    supportsTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
+	supportsTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
 
-    console.log(chalk.cyan("[Supports] Launching browser..."));
-    const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
-    const page = await browser.newPage();
+	console.log(chalk.cyan("[Supports] Launching browser..."));
+	const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
+	const page = await browser.newPage();
 
-    supportsUrls = (await getSupportsUrls(page)) as string[];
-    console.log(chalk.cyan(`[Supports] Found ${supportsUrls.length} supports`));
+	supportsUrls = (await getSupportsUrls(page)) as string[];
 
-    supportInformationBar.addBar("supportsBar", supportsUrls.length, 0, { current: "none" });
-    while (supportsTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.config.maxFranchiseScrapperTasks) {
-        supportsTaskProcessor.addTask(() => optimizedGetSupportInformation());
-    }
-    console.log(chalk.cyan("[Supports] Processing tasks..."));
-    await supportsTaskProcessor.processTasks();
+	await browser.close();
+	console.log(chalk.cyan(`[Supports] Found ${supportsUrls.length} supports`));
 
-    supportInformationBar.clearBars();
-    supportInformationBar.stopMultibar();
-    console.log(chalk.cyan(`[Supports] ${supportsData.length} supports scraped`));
+	supportInformationBar.addBar("supportsBar", supportsUrls.length, 0, { current: "none" });
+	while (supportsTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.config.maxFranchiseScrapperTasks) {
+		supportsTaskProcessor.addTask(() => optimizedGetSupportInformation());
+	}
+	console.log(chalk.cyan("[Supports] Processing tasks..."));
+	await supportsTaskProcessor.processTasks();
 
-    console.log(chalk.cyan("[Supports] Saving Supports"));
-    await fs.writeFile(`${PATHS.supports}/supports.json`, JSON.stringify(supportsData, null, 2));
-    console.log(chalk.cyan("[Supports] Supports Saved and file created"));
+	supportInformationBar.clearBars();
+	supportInformationBar.stopMultibar();
+	console.log(chalk.cyan(`[Supports] ${supportsData.length} supports scraped`));
+
+	console.log(chalk.cyan("[Supports] Saving Supports"));
+	await fs.writeFile(`${PATHS.supports}/supports.json`, JSON.stringify(supportsData, null, 2));
+	console.log(chalk.cyan("[Supports] Supports Saved and file created"));
 }

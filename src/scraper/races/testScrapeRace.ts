@@ -3,11 +3,11 @@ import { getRaceData } from "./getRaceData.js";
 import { getRacesContents } from "./getRacesContents.js";
 
 export async function testScrapeRace() {
-  const browser = await chromium.launch({ headless: false });
-  const context = await browser.newContext();
-  const page = await context.newPage();
+	const browser = await chromium.launch({ headless: false });
+	const context = await browser.newContext();
+	const page = await context.newPage();
 
-  const contents = await getRacesContents(page)
+	const contents = await getRacesContents(page);
 
-  await getRaceData(page, contents![0]!);
+	await getRaceData(page, contents![0]!);
 }
