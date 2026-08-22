@@ -181,7 +181,8 @@ const PATHS = {
     skills: "./data/skills",
     supports: "./data/support",
     trainees: "./data/trainees",
-    items: "./data/items"
+    items: "./data/items",
+    races: "./data/races"
 };
 
 const BASERESOURCEPATH = "resources/media";
@@ -204,7 +205,8 @@ const RESOURCESPATHS = {
         characters: "/game/characters",
         rarities: "/games/rarities",
         supports: "/games/support",
-        items: "/games/items"
+        items: "/games/items",
+        races: "/games/races"
     }
 };
 

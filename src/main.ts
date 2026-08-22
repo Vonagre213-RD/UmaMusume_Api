@@ -13,6 +13,9 @@ import { errorsReport } from "./variables/report.js";
 import { testScrapeTrainee } from "./scraper/trainees/test_scrape_trainee.js";
 import { testScrapeItem } from "./scraper/items/testScrapeItem.js";
 import scrapeItemInformation from "./scraper/items/scrapeItemInformation.js";
+import { testScrapeRace } from "./scraper/races/testScrapeRace.js";
+import { optimizedGetRaceInformation } from "./scraper/races/optimizedRaceScrapper.js";
+import scrapeRaceInformation from "./scraper/races/scrapeRaceInformation.js";
 
 async function main(): Promise<void> {
     const test = true;
@@ -44,12 +47,16 @@ async function main(): Promise<void> {
         console.log(chalk.cyan("[Start] Scraping Trainees..."));
         await scrapeTraineeInformation();
         console.log(chalk.green("[Done] Trainees scraped..."));
+
+        console.log(chalk.cyan("[Start] Scraping items..."));
+        await scrapeItemInformation();
+        console.log(chalk.cyan("[Done] Items scraper..."));
     } else {
         //
         //        await testScrapeTrainee();
         //
         //        await testScrapeItem()
-        await scrapeItemInformation()
+        await scrapeRaceInformation()
     }
 
     await fs.writeFile(PATHS.errors, JSON.stringify(errorsReport, null, 2));

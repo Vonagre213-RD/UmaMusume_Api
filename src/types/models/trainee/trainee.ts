@@ -1,10 +1,12 @@
 import type { SupportEventsSection } from "../../supports/support.js";
+import type { BasicImageType } from "../party_dash/shared_types.js";
 
 export interface Trainee {
     basicInfo: {
         event: string | null;
         variantName: string;
         trainee: string;
+        portrait: BasicImageType,
         stars: number;
     };
     aptitudes: AptitudesTable;

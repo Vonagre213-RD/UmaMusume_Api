@@ -5,7 +5,7 @@
         "headless": true,
         "defaultTimeoutTime": 120000,
         "errorsPrintLevels": [],
-        "maxFranchiseScrapperTasks": 4
+        "maxFranchiseScrapperTasks": 5
     },
     "scrappingSection": {
         "franchiseMedia": [

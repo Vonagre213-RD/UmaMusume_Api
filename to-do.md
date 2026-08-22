@@ -19,13 +19,17 @@ Deprecated version xd, just noticed The wiki lacks lots of information of the sk
 
  - [ ] Music
 --
- - [ ] Support cards 
+ - [X] Support cards 
 
- - [ ] Trainees
+ - [X] Trainees
 
- - [ ] Races
+ - [X] Races
 
  - [ ] Scenarios
+
+ - [X] Items
+
+ - [ ] Epithets
 
     only after I finish
 
@@ -52,6 +56,9 @@ Deprecated version xd, just noticed The wiki lacks lots of information of the sk
 
 - [ ] make more reutilizable functions
     > I'm on it
+
+- [ ] make the bars of items, races and epithets have the names ot that item
+
 
 * ## not prioritary things:
 

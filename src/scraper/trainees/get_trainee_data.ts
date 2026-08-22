@@ -29,12 +29,14 @@ export default async function getTraineeData(page: Page, url: string) {
 
     const events = await getSupportEvents(page);
 
+    const portrait = await getTrainnerPortrait(page)
     const trainee: Trainee = {
         basicInfo: {
             event: event,
             variantName: variantName,
             trainee: traineeName,
-            stars: stars
+            stars: stars,
+            portrait: portrait!
         },
         inititalStats: baseStats,
         aptitudes: aptitudes,
@@ -53,6 +55,11 @@ export default async function getTraineeData(page: Page, url: string) {
     return trainee;
 }
 
+async function getTrainnerPortrait(page: Page) {
+    const element = page.locator(".characters_infobox_character_image__0XOd0");
+
+    return await getImage(page, element.nth(1).locator(":scope > div").first(), GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.races);
+}
 async function getTraineeNames(page: Page): Promise<[string, string, string | null, number]> {
     const namesInfoBoxDiv = page.locator(".characters_infobox_top__Czjlp > div");
 
@@ -280,9 +287,8 @@ async function getObjectives(page: Page) {
 
         const text = await element.locator(":scope > div").nth(1).locator(":scope > div").nth(0).textContent();
 
-        const goal = text!.replaceAll(/.*\./g, "").trim()
-        const order = Number(text!.match(/.*\./)![0]!.replaceAll(/\. /g, ""))
-
+        const goal = text!.replaceAll(/.*\./g, "").trim();
+        const order = Number(text!.match(/.*\./)![0]!.replaceAll(/\. /g, ""));
 
         objectives.push({
             type: type!.name,

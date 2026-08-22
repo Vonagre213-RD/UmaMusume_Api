@@ -16,6 +16,7 @@ export async function initialize(): Promise<void> {
     await fs.mkdir(PATHS.supports, { recursive: true });
     await fs.mkdir(PATHS.trainees, { recursive: true });
     await fs.mkdir(PATHS.items, { recursive: true });
+    await fs.mkdir(PATHS.races, { recursive: true });
 
     try {
         if (sf.existsSync("./config.json")) {
