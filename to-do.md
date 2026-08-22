@@ -29,7 +29,7 @@ Deprecated version xd, just noticed The wiki lacks lots of information of the sk
 
  - [X] Items
 
- - [ ] Epithets
+ - [X] Epithets
 
     only after I finish
 

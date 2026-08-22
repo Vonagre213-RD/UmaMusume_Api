@@ -16,6 +16,8 @@ import scrapeItemInformation from "./scraper/items/scrapeItemInformation.js";
 import { testScrapeRace } from "./scraper/races/testScrapeRace.js";
 import { optimizedGetRaceInformation } from "./scraper/races/optimizedRaceScrapper.js";
 import scrapeRaceInformation from "./scraper/races/scrapeRaceInformation.js";
+import { testScrapeEpithet } from "./scraper/epithets/testScrapeEpithet.js";
+import scrapeEpithetInformation from "./scraper/epithets/scrapeEpithetInformation.js";
 
 async function main(): Promise<void> {
     const test = true;
@@ -51,12 +53,17 @@ async function main(): Promise<void> {
         console.log(chalk.cyan("[Start] Scraping items..."));
         await scrapeItemInformation();
         console.log(chalk.cyan("[Done] Items scraper..."));
+
+        console.log(chalk.cyan("[Start] Scraping races..."));
+        await scrapeRaceInformation();
+        console.log(chalk.cyan("[Done] Races scraper..."));
     } else {
         //
         //        await testScrapeTrainee();
         //
         //        await testScrapeItem()
-        await scrapeRaceInformation()
+        await scrapeEpithetInformation();
+        //    await testScrapeEpithet()
     }
 
     await fs.writeFile(PATHS.errors, JSON.stringify(errorsReport, null, 2));

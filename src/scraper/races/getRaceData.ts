@@ -54,7 +54,7 @@ async function getRightElementInformation(page: Page, rightElement: Locator): Pr
 
     const [gradeImage, grade] = await getRaceGrade(page, rightElement);
 
-    return [year, turn, surface, direction ,track, type, distance, gradeImage!, grade!];
+    return [year, turn, surface, direction, track, type, distance, gradeImage!, grade!];
 }
 
 async function getRaceDates(divs: Locator): Promise<[string, string]> {
@@ -67,7 +67,7 @@ async function getRaceTrack(page: Page, divs: Locator): Promise<[string, string,
     const texts = await divs.nth(1).locator(":scope > div").allTextContents();
     const arrowImage = await getImage(page, divs.nth(1).locator(":scope > div").first(), GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.races);
 
-    const direction = arrowImage?.name.replaceAll("arrow_", "") as "right" | "left"
+    const direction = arrowImage?.name.replaceAll("arrow_", "").toLowerCase() as "right" | "left";
     return [texts[0]!, texts[1]!, direction!];
 }
 
