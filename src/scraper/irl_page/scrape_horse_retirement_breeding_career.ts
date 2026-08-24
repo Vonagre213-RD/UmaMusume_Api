@@ -31,10 +31,10 @@ export default async function scrapeHorseRetirementAndBreedingCareer(page: Page)
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseBreedingCareer.ts", page.url(), err);
+			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrape_horse_retirement_breeding_career.ts", page.url(), err);
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseBreedingCareer.ts", page.url(), Error(String(err)));
+		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrape_horse_retirement_breeding_career.ts", page.url(), Error(String(err)));
 		return error(parseError(err));
 	}
 }

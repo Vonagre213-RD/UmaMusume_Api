@@ -5,7 +5,7 @@ import { changeGametoraServer } from "../helpers/change_gametora_server.js";
 import { getItemData } from "./getItemData.js";
 import { getItemsTextsContent } from "./getItemsTextsContent.js";
 
-export async function testScrapeItem() {
+export async function testScrapeItem(): Promise<void> {
 	const browser = await chromium.launch({ headless: false });
 	const context = await browser.newContext();
 	const page = await context.newPage();
@@ -17,4 +17,6 @@ export async function testScrapeItem() {
 	const content = await getItemsTextsContent(page);
 
 	await getItemData(page, content[0]!);
+
+	await browser.close();
 }

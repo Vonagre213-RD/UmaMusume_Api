@@ -1,4 +1,4 @@
-export function stringToPascalCase(text: string, separator: string) {
+export function stringToPascalCase(text: string, separator: string): string {
 	const splittedText = text.split(separator);
 
 	return splittedText

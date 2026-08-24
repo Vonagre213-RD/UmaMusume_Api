@@ -1,4 +1,4 @@
-import { chromium } from "playwright";
+import { chromium, type Page } from "playwright";
 import type { FranchiseMedia } from "../types/misc_types.js";
 import type { Character } from "../types/models/character.js";
 import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
@@ -6,23 +6,29 @@ import getCharacterUrls from "./get_characters_urls.js";
 import { scrapeUmaInformation } from "./scrape_uma_information.js";
 
 export default async function bulkScrapeUmasData(franchiseMedia: FranchiseMedia): Promise<{ franchise: FranchiseMedia; characters: Character[] }> {
-	const urls = await getCharacterUrls([franchiseMedia]);
-	const browser = await chromium.launch({
-		headless: CONFIGURATION_DATA.config.headless
-	});
+    const browser = await chromium.launch({
+        headless: CONFIGURATION_DATA.config.headless
+    });
+    const urls = await getCharacterUrls(browser,[franchiseMedia]);
 
-	const page = await browser.newPage();
+    let mainPage: Page | null = null;
+    let galleryPage: Page | null = null;
+    let irlPage: Page | null = null;
 
-	const characters = [];
-	for (const url of urls[0]!.urls) {
-		const c = await scrapeUmaInformation(url!, page);
-		characters.push(c);
-	}
+    mainPage = await browser.newPage();
+    galleryPage = await browser.newPage();
+    irlPage = await browser.newPage();
 
-	await browser.close();
+    const characters = [];
+    for (const url of urls[0]!.urls) {
+        const c = await scrapeUmaInformation(url!, mainPage, galleryPage, irlPage);
+        characters.push(c);
+    }
 
-	return {
-		franchise: franchiseMedia,
-		characters
-	};
+    await browser.close();
+
+    return {
+        franchise: franchiseMedia,
+        characters
+    };
 }

@@ -9,7 +9,11 @@
           "dialogues": []
         },
         {
-          "prologueImage": {},
+          "prologueImage": {
+            "url": "https://umamusu.wiki/w/images/9/9b/Party_Dash_Prologue_1.png",
+            "name": "Party_Dash_Prologue_1.png",
+            "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_1.png.png"
+          },
           "dialogues": [
             {
               "dialogue": "Umamusume. They are born to run",
@@ -38,7 +42,11 @@
           ]
         },
         {
-          "prologueImage": {},
+          "prologueImage": {
+            "url": "https://umamusu.wiki/w/images/2/23/Party_Dash_Prologue_2.png",
+            "name": "Party_Dash_Prologue_2.png",
+            "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_2.png.png"
+          },
           "dialogues": [
             {
               "dialogue": "Give heed! I hereby officially commence the Spring Fan Fest!",
@@ -59,7 +67,11 @@
           ]
         },
         {
-          "prologueImage": {},
+          "prologueImage": {
+            "url": "https://umamusu.wiki/w/images/0/07/Party_Dash_Prologue_3.png",
+            "name": "Party_Dash_Prologue_3.png",
+            "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_3.png.png"
+          },
           "dialogues": [
             {
               "dialogue": "In Blazing Baskets, a representative from each team will compete in a four-person battle. Outmaneuver and outsmart your opponents in a frantic duel for dunks!",
@@ -68,7 +80,11 @@
           ]
         },
         {
-          "prologueImage": {},
+          "prologueImage": {
+            "url": "https://umamusu.wiki/w/images/d/de/Party_Dash_Prologue_4.png",
+            "name": "Party_Dash_Prologue_4.png",
+            "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_4.png.png"
+          },
           "dialogues": [
             {
               "dialogue": "Dodgeball Demolition will also see a member from each of the four teams engage in a four-person free-for-all. Turbocharge those tosses, but do please avoid aiming for the head.",
@@ -77,7 +93,11 @@
           ]
         },
         {
-          "prologueImage": {},
+          "prologueImage": {
+            "url": "https://umamusu.wiki/w/images/e/ef/Party_Dash_Prologue_5.png",
+            "name": "Party_Dash_Prologue_5.png",
+            "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_5.png.png"
+          },
           "dialogues": [
             {
               "dialogue": "Server and eater must work in tandem to see the most delicacies devoured in the Gourmet Gauntlet!",
@@ -86,7 +106,11 @@
           ]
         },
         {
-          "prologueImage": {},
+          "prologueImage": {
+            "url": "https://umamusu.wiki/w/images/8/85/Party_Dash_Prologue_6.png",
+            "name": "Party_Dash_Prologue_6.png",
+            "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_6.png.png"
+          },
           "dialogues": [
             {
               "dialogue": "Finally, hit the town, but not the obstacles, in Hurtling Hurdles! The course begins on the academy grounds, and winds its way throughout the city streets before looping back.",
@@ -103,7 +127,11 @@
           ]
         },
         {
-          "prologueImage": {},
+          "prologueImage": {
+            "url": "https://umamusu.wiki/w/images/3/32/Party_Dash_Prologue_7.png",
+            "name": "Party_Dash_Prologue_7.png",
+            "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_7.png.png"
+          },
           "dialogues": [
             {
               "dialogue": "Special Week leads Team Cosmos!",
@@ -120,7 +148,11 @@
           ]
         },
         {
-          "prologueImage": {},
+          "prologueImage": {
+            "url": "https://umamusu.wiki/w/images/b/b5/Party_Dash_Prologue_8.png",
+            "name": "Party_Dash_Prologue_8.png",
+            "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_8.png.png"
+          },
           "dialogues": [
             {
               "dialogue": "Team Freesia is led by Air Groove!",
@@ -137,7 +169,11 @@
           ]
         },
         {
-          "prologueImage": {},
+          "prologueImage": {
+            "url": "https://umamusu.wiki/w/images/e/e0/Party_Dash_Prologue_9.png",
+            "name": "Party_Dash_Prologue_9.png",
+            "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_9.png.png"
+          },
           "dialogues": [
             {
               "dialogue": "The next team is... What's this? A team name change application has been filed? Marked for rewied! But, for now!",
@@ -158,7 +194,11 @@
           ]
         },
         {
-          "prologueImage": {},
+          "prologueImage": {
+            "url": "https://umamusu.wiki/w/images/8/89/Party_Dash_Prologue_10.png",
+            "name": "Party_Dash_Prologue_10.png",
+            "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_10.png.png"
+          },
           "dialogues": [
             {
               "dialogue": "Daiwa Scarlet stands at the head of Team Lily!",
@@ -179,7 +219,11 @@
           ]
         },
         {
-          "prologueImage": {},
+          "prologueImage": {
+            "url": "https://umamusu.wiki/w/images/0/0a/Party_Dash_Prologue_11.png",
+            "name": "Party_Dash_Prologue_11.png",
+            "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_11.png.png"
+          },
           "dialogues": [
             {
               "dialogue": "Esteemed friends! This may not be the racing that you are used to, but that does not mean that glory is not on the line!",
@@ -218,7 +262,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/3/31/Beyond_Our_Dreams%21_Party_Dash_1-1.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_1-1.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-1.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Right now, we're all getting ready for the upcoming Fan Fest. That's when we show our gratitude to all the fans who support us!",
@@ -239,7 +287,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/d/d0/Beyond_Our_Dreams%21_Party_Dash_1-2.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_1-2.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-2.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "King Halo, Seiun Sky, Grass Wonder, and El Condor Pasa. And me--Special Week!",
@@ -292,7 +344,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/e/e8/Beyond_Our_Dreams%21_Party_Dash_1-3.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_1-3.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-3.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Hey. did you hear that they're broadcasting the Fan Fest internacionally?",
@@ -385,7 +441,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/1/1b/Beyond_Our_Dreams%21_Party_Dash_1-4.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_1-4.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-4.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "That remains me, the events were Huntling Hurdles, Gourmet Gauntlet, Dodgeball Demolition, and Blazing Baskets, right?",
@@ -438,7 +498,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/1/13/Beyond_Our_Dreams%21_Party_Dash_1-5.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_1-5.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-5.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Pant, pant...",
@@ -505,7 +569,11 @@
             "dialogues": []
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/f/f6/Beyond_Our_Dreams%21_Party_Dash_2-1.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-1.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-1.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Special Week and her friends are hard at work training so they can win the Grand Prix. Today, they're training for the Gourmet Gauntlet.",
@@ -546,7 +614,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/0/0f/Beyond_Our_Dreams%21_Party_Dash_2-2.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-2.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-2.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Munch munch! Glug... ahhh. Oh, time's up?",
@@ -579,7 +651,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/9/90/Beyond_Our_Dreams%21_Party_Dash_2-3.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-3.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-3.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Om-nom-nom-nom! Mmph!",
@@ -716,7 +792,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/6/65/Beyond_Our_Dreams%21_Party_Dash_2-4.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-4.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-4.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Burp. I won!",
@@ -733,7 +813,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/e/ee/Beyond_Our_Dreams%21_Party_Dash_2-5.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-5.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-5.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Oguri eats way too much! my belly's close to bursting!",
@@ -766,7 +850,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/1/14/Beyond_Our_Dreams%21_Party_Dash_2-6.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-6.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-6.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Back then,I beat you and ahead overseas. But as you know, I couldn't win against the best.",
@@ -803,7 +891,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/0/03/Beyond_Our_Dreams%21_Party_Dash_2-7.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-7.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-7.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "D-director! We've been holding practices for the Gourmet Gauntlet, but we're running out of ingredients at an alarming rate!",
@@ -826,7 +918,11 @@
             "dialogues": []
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/0/08/Beyond_Our_Dreams%21_Party_Dash_3-1.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-1.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-1.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "All righty! Let's win this thing! Goooo Team Cosmos!",
@@ -871,7 +967,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/5/56/Beyond_Our_Dreams%21_Party_Dash_3-2.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-2.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-2.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "The five of us raced together tons of times, and we learned more about each other every time.",
@@ -904,7 +1004,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/e/e3/Beyond_Our_Dreams%21_Party_Dash_3-3.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-3.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-3.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "I recognize your resolve. Team Freesia will be your opponent.",
@@ -921,7 +1025,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/6/68/Beyond_Our_Dreams%21_Party_Dash_3-4.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-4.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-4.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Waaah! I got the ball! Ummm, wh-who should I am for?!",
@@ -982,7 +1090,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/0/07/Beyond_Our_Dreams%21_Party_Dash_3-5.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-5.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-5.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Hm, I totally thought they wouldn't mesh well as a team... Seems like I was off the mark.",
@@ -1043,7 +1155,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/7/78/Beyond_Our_Dreams%21_Party_Dash_3-6.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-6.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-6.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Haha! I see now. You aren't all talk, that's for sure.",
@@ -1064,7 +1180,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/a/ad/Beyond_Our_Dreams%21_Party_Dash_3-7.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-7.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-7.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Well, there's our first win.",
@@ -1097,7 +1217,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/e/e8/Beyond_Our_Dreams%21_Party_Dash_3-8.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-8.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-8.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Wow, what a scrimmage! Who would've thought it'd get this intense!",
@@ -1132,7 +1256,11 @@
             "dialogues": []
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/5/53/Beyond_Our_Dreams%21_Party_Dash_4-1.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-1.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-1.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Special Week and her friends are getting ready for their Gourmet Gauntlet scrimmage against Team Rose. Before the match, they decide to pay their opponents a visit.",
@@ -1177,7 +1305,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/3/31/Beyond_Our_Dreams%21_Party_Dash_4-2.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-2.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-2.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Whaaaaat?! El caught a cold?!",
@@ -1226,7 +1358,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/a/ac/Beyond_Our_Dreams%21_Party_Dash_4-3.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-3.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-3.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "I know you ate quickly, but this is far beyond my espectations! Wait right there, I'm on my w--",
@@ -1235,7 +1371,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/1/1b/Beyond_Our_Dreams%21_Party_Dash_4-4.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-4.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-4.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Aaah!",
@@ -1256,7 +1396,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/c/c6/Beyond_Our_Dreams%21_Party_Dash_4-5.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-5.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-5.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Thanks goodness... You've really picked up the pace, though! We're like a well-oiled machine!",
@@ -1289,7 +1433,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/3/3b/Beyond_Our_Dreams%21_Party_Dash_4-6.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-6.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-6.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Hey, are you sure you're okay? How're you feeling now? If you want, I can give you a back massage.",
@@ -1322,7 +1470,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/f/f1/Beyond_Our_Dreams%21_Party_Dash_4-7.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-7.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-7.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Pant, pant... Th-that was better, wasn't it?",
@@ -1351,7 +1503,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/6/63/Beyond_Our_Dreams%21_Party_Dash_4-8.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-8.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-8.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Ohhh yeah, I've been waitin' for this! Black hole versus black hole--a battle of galactic pro-portions!",
@@ -1376,7 +1532,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/5/55/Beyond_Our_Dreams%21_Party_Dash_4-9.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-9.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-9.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Ohohoho! How was that?! Bask in our perfect performance!",
@@ -1413,7 +1573,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/4/46/Beyond_Our_Dreams%21_Party_Dash_4-10.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-10.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-10.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Did you check your phone at lunch? There was photo posted from the scrimmage between Team Cosmos and Team Rose!",
@@ -1444,7 +1608,11 @@
             "dialogues": []
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/f/f9/Beyond_Our_Dreams%21_Party_Dash_5-1.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-1.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-1.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Sei, you there? It's time for...",
@@ -1457,7 +1625,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/4/48/Beyond_Our_Dreams%21_Party_Dash_5-2.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-2.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-2.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Hey, if it isn't Team Lily. How's it going?",
@@ -1518,7 +1690,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/6/63/Beyond_Our_Dreams%21_Party_Dash_5-3.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-3.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-3.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Wh-what the?! Sei's gone again?!",
@@ -1527,7 +1703,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/2/24/Beyond_Our_Dreams%21_Party_Dash_5-4.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-4.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-4.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "The ball's is all mine! The basket's wide--",
@@ -1564,7 +1744,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/b/bf/Beyond_Our_Dreams%21_Party_Dash_5-5.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-5.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-5.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "She's not here today, either... You think she's okay? Shouldn't we go look for her?",
@@ -1613,7 +1797,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/e/ef/Beyond_Our_Dreams%21_Party_Dash_5-6.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-6.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-6.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "So, you're finally here... Wait, where's Sky?",
@@ -1634,7 +1822,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/5/5c/Beyond_Our_Dreams%21_Party_Dash_5-7.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-7.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-7.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Heya, my bad, my bad. Did I keep you all waiting?",
@@ -1675,7 +1867,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/1/11/Beyond_Our_Dreams%21_Party_Dash_5-8.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-8.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-8.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "No way! What the hell was that?! We totally just lost in the lamest way possible!",
@@ -1708,7 +1904,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/a/a1/Beyond_Our_Dreams%21_Party_Dash_5-9.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-9.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-9.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Wait, whaaat?! That's top-secret info right there! So she wasn't slacking off the whole time?",
@@ -1757,7 +1957,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/4/4b/Beyond_Our_Dreams%21_Party_Dash_5-10.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-10.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-10.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Tazuna! The messages from the press keep coming in! Can we not expand the coverage of the event or what have you?!",
@@ -1780,7 +1984,11 @@
             "dialogues": []
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/f/f4/Beyond_Our_Dreams%21_Party_Dash_6-1.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-1.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-1.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Thanks to everyone's hard work, our dream of winning the Grand Prix might actually come true. Recently, others have been talking about our team as well.",
@@ -1789,7 +1997,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/c/c6/Beyond_Our_Dreams%21_Party_Dash_6-2.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-2.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-2.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Sí, We'll win, win some more, and then everyone'll know that I'm the best! Grass, soon I'll be able to race--and beat you--overseas!",
@@ -1846,7 +2058,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/b/b7/Beyond_Our_Dreams%21_Party_Dash_6-3.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-3.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-3.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "All righty, all that's left is to win it all! We've learned a ton from the others teams!",
@@ -1867,7 +2083,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/a/af/Beyond_Our_Dreams%21_Party_Dash_6-4.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-4.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-4.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "You mean Oguri.",
@@ -1920,7 +2140,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/b/b2/Beyond_Our_Dreams%21_Party_Dash_6-5.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-5.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-5.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Grass! Wait up, will ya!",
@@ -1977,7 +2201,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/6/65/Beyond_Our_Dreams%21_Party_Dash_6-6.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-6.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-6.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "I see you've come. I know you're serious, so I won't hold anything back.",
@@ -1998,7 +2226,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/9/9e/Beyond_Our_Dreams%21_Party_Dash_6-7.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-7.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-7.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Hm. So I lost. I was in tip-top shape, too...",
@@ -2051,7 +2283,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/a/a7/Beyond_Our_Dreams%21_Party_Dash_6-8.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-8.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-8.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Ha-ha-ha! It appears Team Cosmos is in high spirits! I would expect nothing less from the talk of the school!",
@@ -2087,7 +2323,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/d/d3/Beyond_Our_Dreams%21_Party_Dash_7-1.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-1.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-1.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Pant, pant, pant... Phew...",
@@ -2112,7 +2352,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/b/b5/Beyond_Our_Dreams%21_Party_Dash_7-2.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-2.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-2.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "I guess they aren't that many people here this early.",
@@ -2133,11 +2377,19 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/9/99/Beyond_Our_Dreams%21_Party_Dash_7-3.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-3.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-3.png.png"
+            },
             "dialogues": []
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/0/00/Beyond_Our_Dreams%21_Party_Dash_7-4.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-4.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-4.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Ohohoho! Why thank you, thank you. Now applaud for my magnificent jump!",
@@ -2182,7 +2434,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/d/d9/Beyond_Our_Dreams%21_Party_Dash_7-5.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-5.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-5.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Hey, Grass! Look! Over There! Aren't they from a foreign TV station?!",
@@ -2195,7 +2451,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/4/4f/Beyond_Our_Dreams%21_Party_Dash_7-6.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-6.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-6.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Hola, amigos! I'm the Phantom Bird--El Condor Pasa! And this here's the Pheonix--Grass Wonder!",
@@ -2216,7 +2476,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/1/1f/Beyond_Our_Dreams%21_Party_Dash_7-7.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-7.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-7.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Good grief...",
@@ -2229,7 +2493,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/6/6d/Beyond_Our_Dreams%21_Party_Dash_7-8.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-8.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-8.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Hehe, sorry to keep you all waiting! I ran into the director and brought her here to cheer us on!",
@@ -2270,7 +2538,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/d/d0/Beyond_Our_Dreams%21_Party_Dash_7-9.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-9.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-9.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "It's finally time!",
@@ -2311,7 +2583,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/e/e9/Beyond_Our_Dreams%21_Party_Dash_7-10.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-10.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-10.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "And then--the world!",
@@ -2324,7 +2600,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/d/db/Beyond_Our_Dreams%21_Party_Dash_7-11.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-11.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-11.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "We...",
@@ -2341,7 +2621,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/4/4f/Beyond_Our_Dreams%21_Party_Dash_7-12.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-12.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-12.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Bravo! A truly magnificent battle, indeed! The fans are beside themselves with exhilaration!",
@@ -2386,7 +2670,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/0/0a/Beyond_Our_Dreams%21_Party_Dash_7-13.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-13.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-13.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "No need to worry. One year's worth of carrots from my personal garden is prize enough, would you not agree?",
@@ -2403,7 +2691,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/1/1d/Beyond_Our_Dreams%21_Party_Dash_7-14.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-14.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-14.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Excuse me! Could I ask you about what you just said? Are you interested in racing outside of Japan?",
@@ -2440,7 +2732,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/b/b8/Beyond_Our_Dreams%21_Party_Dash_7-15.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-15.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-15.png.png"
+            },
             "dialogues": [
               {
                 "dialogue": "Let's go, everyone! There's a new race waiting for us!",
@@ -2453,7 +2749,11 @@
             ]
           },
           {
-            "prologueImage": {},
+            "prologueImage": {
+              "url": "https://umamusu.wiki/w/images/e/e1/Beyond_Our_Dreams%21_Party_Dash_Ending.png",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_Ending.png",
+              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_Ending.png.png"
+            },
             "dialogues": []
           }
         ]
@@ -2740,8 +3040,8 @@
     ],
     "storyImage": {
       "url": "https://umamusu.wiki/w/thumb.php?f=Beyond_Our_Dreams%21_Party_Dash_Ending.png&width=400",
-      "name": "thumb.php?f=Beyond_Our_Dreams%21_Party_Dash_Ending.png&width=400",
-      "path": "/party_dash/stories/thumb.php?f=Beyond_Our_Dreams%21_Party_Dash_Ending.png&width=400.png"
+      "name": "thumb.php?f=Beyond_Our_Dreams%21_Party_Dash_Ending&width=400",
+      "path": "/party_dash/stories/thumb.php?f=Beyond_Our_Dreams%21_Party_Dash_Ending&width=400.png"
     },
     "transcriptLines": []
   },
@@ -3263,8 +3563,8 @@
     ],
     "storyImage": {
       "url": "https://umamusu.wiki/w/thumb.php?f=A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending.png&width=400",
-      "name": "thumb.php?f=A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending.png&width=400",
-      "path": "/party_dash/stories/thumb.php?f=A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending.png&width=400.png"
+      "name": "thumb.php?f=A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending&width=400",
+      "path": "/party_dash/stories/thumb.php?f=A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending&width=400.png"
     },
     "transcriptLines": null
   },

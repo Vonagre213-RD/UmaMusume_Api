@@ -6,104 +6,131 @@ import { BASERESOURCEPATH } from "../../variables/globals.js";
 import getImageUrlInBestQuality from "./get_img_url_in_best_quality.js";
 
 export async function getImage(page: Page, element: Locator, baseUrl: string, customName?: string, customPath?: string): Promise<BasicImageType | null> {
-	const hasHrefLink = await element.locator("a").first().isVisible();
-	let hrefLink: string | null = null;
+    const hasHrefLink = await element.locator("a").first().isVisible();
+    let hrefLink: string | null = null;
 
-	if (hasHrefLink) {
-		hrefLink = await element.locator("a").first().getAttribute("href");
-	}
+    if (hasHrefLink) {
+        hrefLink = await element.locator("a").first().getAttribute("href");
+    }
 
-	const hasImage = await element.locator("img").isVisible({ timeout: 5000 });
+    const hasImage = await element.locator("img").isVisible({ timeout: 5000 });
 
-	if (!hasImage) {
-		return null;
-	}
-	const imageElement = element.locator("img");
+    if (!hasImage) {
+        return null;
+    }
+    const imageElement = element.locator("img");
 
-	let imageUrl = await element.locator("img").getAttribute("src");
-	let name = customName;
-	let path = customPath;
+    let imageUrl = await element.locator("img").getAttribute("src");
+    let name = customName;
+    let path = customPath;
 
-	if (hrefLink) {
-		const result = await getImageUrlInBestQuality(page, hrefLink, CONFIGURATION_DATA.config.imageQuality);
+    if (hrefLink && imageUrl && !imageUrl.includes("gametora")) {
+        const result = await getImageUrlInBestQuality(page, hrefLink, CONFIGURATION_DATA.config.imageQuality);
 
-		if (isOk(result)) {
-			imageUrl = result.value;
-		}
-	}
+        if (isOk(result)) {
+            imageUrl = result.value;
+        }
+    }
 
-	if (!imageUrl) {
-		return null;
-	}
-	if (!name) {
-		const altText = await imageElement.getAttribute("alt");
+    if (!imageUrl) {
+        return null;
+    }
+    if (!name) {
+        const altText = await imageElement.getAttribute("alt");
 
-		if (!altText) {
-			name = imageUrl.match(/.*\/(.*)/)![1]!;
-		} else {
-			name = altText;
-		}
-	}
+        if (!altText) {
+            name = imageUrl.match(/.*\/(.*)/)![1]!;
+        } else {
+            name = altText;
+        }
+    }
 
-	if (!path) {
-		path = "resourses/media/defaultPath";
-	}
+    if (!path) {
+        path = "resources/media/defaultPath";
+    }
 
-	if (!imageUrl.includes(baseUrl) && !imageUrl.includes("https://media.gametora.com")) {
-		imageUrl = `${baseUrl}${imageUrl}`;
-	}
+    if (!imageUrl.includes(baseUrl) && !imageUrl.includes("https://media.gametora.com")) {
+        imageUrl = `${baseUrl}${imageUrl}`;
+    }
 
-	return {
-		url: imageUrl!,
-		name: name.replaceAll(/.png|.jpg/g, ""),
-		path: `${path}/${name.replaceAll(" ", "_").replaceAll(/.png|.jpg/g, "")}.png`
-	};
+    return {
+        url: imageUrl!,
+        name: name.replaceAll(/\.(png|jpg)/g, ""),
+        path: `${path}/${name.replaceAll(" ", "_").replaceAll(/\.(png|jpg)/g, "")}.png`
+    };
 }
 
-export function getDomImage(element: HTMLElement, baseUrl: string, customName?: string, customPath?: string): (BasicImageType & { href: string | null }) | null {
-	const hrefLink = element.querySelector("a")!.getAttribute("href");
+export type RawDomImgData = {
+    src: string | null;
+    alt: string | null;
+    href: string | null;
+    fileHeight: string | null;
+    customName: string | null;
+    customPath: string | null;
+    payload?: unknown;
+};
+export async function buildImageData(page: Page, data: RawDomImgData, baseUrl: string): Promise<BasicImageType | null> {
+    try {
+        let name = data.customName;
+        let href = data.href;
+        let path = data.customPath;
+        let src = data.src
 
-	const imageElement = element.querySelector("img");
+        if (!src) {
+            return null;
+        }
+        if (!name) {
+            if (!name) {
+                const altText = data.alt;
 
-	let imageUrl = element.querySelector("img")!.getAttribute("src");
-	let name = customName;
-	let path = customPath;
+                if (!altText) {
+                    name = src.match(/.*\/(.*)/)![1]!;
+                } else {
+                    name = altText;
+                }
+            }
+        }
 
-	if (!imageUrl) {
-		return null;
-	}
-	if (!name) {
-		const altText = imageElement!.getAttribute("alt");
+        if (href) {
+            const newUrl = await getImageUrlInBestQuality(page, href, CONFIGURATION_DATA.config.imageQuality);
 
-		if (!altText) {
-			name = imageUrl.match(/.*\/(.*)/)![1]!;
-		} else {
-			name = altText;
-		}
-	}
+            if (isOk(newUrl)) {
+                src = newUrl.value;
+            }
+        }
 
-	if (!path) {
-		path = `${BASERESOURCEPATH}/defaultPath`;
-	}
-	if (!path.startsWith("/")) {
-		path = `/${path}`;
-	}
+        const width = Number(data.fileHeight);
 
-	const width = Number(imageElement!.getAttribute("data-file-height"));
-	const currentWidth = Number(imageUrl.match(/&width=(.*)/)![1]) as 0;
+        let currentWidth = null;
 
-	if (width > currentWidth) {
-		imageUrl = imageUrl.replace(/width=.*/, `width=${width}`);
-	}
+        if(src!.match(/&width=(.*)/)){
 
-	if (!imageUrl.includes(baseUrl)) {
-		imageUrl = `${baseUrl}${imageUrl}`;
-	}
+            currentWidth = Number(src!.match(/&width=(.*)/)![1])
+        }
+        if (width && href && currentWidth && width > currentWidth) {
+            href = href.replace(/width=.*/, `width=${width}`);
+        }
 
-	const image = {
-		url: imageUrl!,
-		name: name,
-		path: `${BASERESOURCEPATH}${path}/${name.replaceAll(" ", "_")}.png`
-	};
-	return { ...image, href: hrefLink };
+        if (!src!.includes(baseUrl)) {
+            src = `${baseUrl}${src}`;
+        }
+        if (!path) {
+            path = `${BASERESOURCEPATH}/defaultPath`;
+        }
+        if (!path.startsWith("/")) {
+            path = `/${path}`;
+        }
+
+        const image = {
+            url: src!,
+            name: name,
+            path: `${BASERESOURCEPATH}${path}/${name.replaceAll(" ", "_")}.png`
+        };
+
+        return image;
+    } catch (err) {
+        return null;
+    }
 }
+
+export function getDomImage() { }

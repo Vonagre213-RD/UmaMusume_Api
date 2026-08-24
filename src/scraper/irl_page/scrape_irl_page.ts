@@ -31,92 +31,93 @@ export default async function scrapeIrlPage(page: Page): Promise<IrlPage | null>
 
 	const irlData: IrlPage = {};
 
-	const horseQuote = await scrapeHorseQuote(page);
+	const [horseQuote, horseIntroduction, horseNameOrigin, horseRacingCareer, horseDeathAndRetirement, horseHonors, relationships, raceRecords, pedigree, trivia, references, pageCategories, notes, infobox, background, breedingCareer, breeding_record, retirement_and_breedingCareerParagraphs] = await Promise.all([
+		scrapeHorseQuote(page),
+		scrapeHorseIntroduction(page),
+		scrapeHorseNameOrigin(page),
+		scrapeHorseRacingCareer(page),
+		scrapeHorseRetirementAndDeath(page),
+		scrapeHorseHonors(page),
+		scrapeHorseRelationships(page),
+		scrapeHorseRaceRecords(page),
+		scrapeHorsePedigree(page),
+		scrapeTrivia(page),
+		scrapeExternalLinks(page),
+		scrapeCategories(page),
+		scrapeHorseNotes(page),
+		scrapeHorseInfobox(page),
+		scrapeHorseBackground(page),
+		scrapeHorseBreedingCareer(page),
+		scrapeHorseBreedingRecord(page),
+		scrapeHorseRetirementAndBreedingCareer(page)
+	]);
 	if (isOk(horseQuote)) {
 		irlData.irlHorseQuote = horseQuote.value;
 	}
 
-	const horseIntroduction = await scrapeHorseIntroduction(page);
 	if (isOk(horseIntroduction)) {
 		irlData.introduction = horseIntroduction.value;
 	}
 
-	const horseNameOrigin = await scrapeHorseNameOrigin(page);
 	if (isOk(horseNameOrigin)) {
 		irlData.nameOrigin = horseNameOrigin.value;
 	}
 
-	const horseRacingCareer = await scrapeHorseRacingCareer(page);
 	if (isOk(horseRacingCareer)) {
 		irlData.racingCareer = horseRacingCareer.value;
 	}
 
-	const horseDeathAndRetirement = await scrapeHorseRetirementAndDeath(page);
 	if (isOk(horseDeathAndRetirement)) {
 		irlData.deathAndRetirement = horseDeathAndRetirement.value;
 	}
 
-	const horseHonors = await scrapeHorseHonors(page);
 	if (isOk(horseHonors)) {
 		irlData.honors = horseHonors.value;
 	}
 
-	const relationships = await scrapeHorseRelationships(page);
 	if (isOk(relationships)) {
 		irlData.relationships = relationships.value;
 	}
 
-	const raceRecords = await scrapeHorseRaceRecords(page);
 	if (isOk(raceRecords)) {
 		irlData.raceRecord = raceRecords.value;
 	}
 
-	const pedigree = await scrapeHorsePedigree(page);
 	if (isOk(pedigree)) {
 		irlData.pedigree = pedigree.value;
 	}
 
-	const trivia = await scrapeTrivia(page);
 	if (isOk(trivia)) {
 		irlData.trivia = trivia.value;
 	}
 
-	const references = await scrapeExternalLinks(page);
 	if (isOk(references)) {
 		irlData.externalReferences = references.value;
 	}
 
-	const pageCategories = await scrapeCategories(page);
 	if (isOk(pageCategories)) {
 		irlData.categories = pageCategories.value;
 	}
 
-	const notes = await scrapeHorseNotes(page);
 	if (isOk(notes)) {
 		irlData.notes = notes.value;
 	}
 
-	const infobox = await scrapeHorseInfobox(page);
 	if (isOk(infobox)) {
 		irlData.infobox = infobox.value;
 	}
 
-	const background = await scrapeHorseBackground(page);
 	if (isOk(background)) {
 		irlData.background = background.value;
 	}
 
-	const breedingCareer = await scrapeHorseBreedingCareer(page);
 	if (isOk(breedingCareer)) {
 		irlData.breedingCareer = breedingCareer.value;
 	}
 
-	const breeding_record = await scrapeHorseBreedingRecord(page);
 	if (isOk(breeding_record)) {
 		irlData.breedingRecord = breeding_record.value;
 	}
-
-	const retirement_and_breedingCareerParagraphs = await scrapeHorseRetirementAndBreedingCareer(page);
 
 	if (isOk(retirement_and_breedingCareerParagraphs)) {
 		irlData.retirementAndBreedingCareer = retirement_and_breedingCareerParagraphs.value;

@@ -1,11 +1,11 @@
 import { chromium } from "playwright";
+import type { Skill } from "../../types/models/skills/skill.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { GAMETORA_BASE_URL } from "../../variables/globals.js";
-
 import { changeGametoraServer } from "../helpers/change_gametora_server.js";
 import getSkillData from "./get_skill_data.js";
 
-export async function testScrapeSkill() {
+export async function testScrapeSkill(): Promise<Skill> {
 	const browser = await chromium.launch({ headless: false });
 	const page = await browser.newPage();
 
@@ -28,5 +28,6 @@ export async function testScrapeSkill() {
 
 	//    await browser.close();
 
+	await browser.close();
 	return skillData;
 }

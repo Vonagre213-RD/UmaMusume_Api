@@ -1,6 +1,11 @@
 import type { ErrorLevel } from "../variables/report.js";
 import type { ImageQualities } from "./image_qualities.js";
-import type { FranchiseMedia } from "./misc_types.js";
+
+export type WebInformationScrapperSectionConfig = {
+	scrape: boolean;
+	asyncronously: boolean;
+	maxPages: number;
+};
 
 export type Config = {
 	config: {
@@ -9,11 +14,18 @@ export type Config = {
 		headless: boolean;
 		defaultTimeoutTime: number;
 		errorsPrintLevels: ErrorLevel[] | "All";
-		maxFranchiseScrapperTasks: number;
 	};
-	scrappingSection: {
-		franchiseMedia: FranchiseMedia[];
-		partyDash: boolean;
-		skills: boolean;
+	webInformationScraper: {
+		enabled: boolean;
+		maxTasks: number;
+		franchiseMedia: WebInformationScrapperSectionConfig;
+		partyDash: WebInformationScrapperSectionConfig;
+		supports: WebInformationScrapperSectionConfig;
+		trainees: WebInformationScrapperSectionConfig;
+		items: WebInformationScrapperSectionConfig;
+		races: WebInformationScrapperSectionConfig;
+		scenarios: WebInformationScrapperSectionConfig;
+		epithets: WebInformationScrapperSectionConfig;
+		skills: WebInformationScrapperSectionConfig;
 	};
 };

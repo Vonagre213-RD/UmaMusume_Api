@@ -32,10 +32,10 @@ export default async function scrapeExternalLinks(page: Page): Promise<Result<st
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeExternalLinks.ts", page.url(), err);
+			addErrorToReport(err.message, "warning", "src/scraper/main_page/scrape_external_links.ts", page.url(), err);
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeExternalLinks.ts", page.url(), Error(String(err)));
+		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/main_page/scrape_external_links.ts", page.url(), Error(String(err)));
 		return error(parseError(err));
 	}
 }

@@ -1,6 +1,5 @@
 import * as sf from "node:fs";
 import * as fs from "node:fs/promises";
-import { defineConfig } from "playwright/test";
 import type { Config } from "../../types/config.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { PATHS } from "../../variables/globals.js";
@@ -24,7 +23,7 @@ export async function initialize(): Promise<void> {
 		if (sf.existsSync("./config.json")) {
 			const raw = await fs.readFile("./config.json", { encoding: "utf-8" });
 
-			const parsedData: Config = await JSON.parse(raw);
+			const parsedData: Config = JSON.parse(raw);
 
 			if (!parsedData) {
 				return;
@@ -32,18 +31,11 @@ export async function initialize(): Promise<void> {
 
 			if (parsedData.config) {
 				CONFIGURATION_DATA.config = parsedData.config;
-				CONFIGURATION_DATA.config.maxFranchiseScrapperTasks = parsedData.config.maxFranchiseScrapperTasks;
 			}
-			if (parsedData.scrappingSection) {
-				CONFIGURATION_DATA.scrappingSection = parsedData.scrappingSection;
+			if (parsedData.webInformationScraper) {
+				CONFIGURATION_DATA.webInformationScraper = parsedData.webInformationScraper;
 			}
 		}
-
-		defineConfig({
-			expect: {
-				timeout: CONFIGURATION_DATA.config.defaultTimeoutTime
-			}
-		});
 	} catch (err) {
 		if (err instanceof ReportError) {
 			printReportError(err);

@@ -10,7 +10,7 @@ export interface Trainee {
 		stars: number;
 	};
 	aptitudes: AptitudesTable;
-	inititalStats: InitialStatsBoonsTable;
+	initialStats: InitialStatsBoonsTable;
 	epithet: string;
 	skills: {
 		awakeningsSkills: AwakeningSkill[];
@@ -47,7 +47,7 @@ export type AptitudesTable = {
 };
 
 export type InitialStatsBoonsTable = {
-	stats: { starLevel: number & InitialStatsBoonsEntry }[];
+	stats: { starLevel: number; stats: InitialStatsBoonsEntry }[];
 	bonuses: {
 		speed: number;
 		stamina: number;

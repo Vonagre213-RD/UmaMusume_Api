@@ -1,18 +1,15 @@
 import type { Locator, Page } from "playwright";
+import type { BasicImageType } from "../../types/models/party_dash/shared_types.js";
 import type { Scenario } from "../../types/scenarios/scenario.js";
 import { GAMETORA_BASE_URL, GAMETORIA_MEDIA_BASE_URL, RESOURCESPATHS } from "../../variables/globals.js";
 import { basicTableScrapper } from "../helpers/basic_table_scrapper.js";
 import { getImage } from "../helpers/get_image.js";
 
-export async function getScenarioData(page: Page, content: string) {
+export async function getScenarioData(page: Page, content: string): Promise<Scenario> {
 	await page.goto(`${GAMETORA_BASE_URL}/umamusume/scenarios`);
 	const element = page.getByText(content, { exact: true }).locator("../../..");
 
-	const logo = await getScenarioLogo(page, element);
-
-	const [releaseDate, hasSecretEvents, characters] = await getBasicData(element);
-
-	const statsCap = await getStatsCap(element);
+	const [logo, [releaseDate, hasSecretEvents, characters], statsCap] = await Promise.all([getScenarioLogo(page, element), getBasicData(element), getStatsCap(element)]);
 
 	const scenario: Scenario = {
 		logo: logo!,
@@ -25,7 +22,7 @@ export async function getScenarioData(page: Page, content: string) {
 	return scenario;
 }
 
-async function getScenarioLogo(page: Page, element: Locator) {
+async function getScenarioLogo(page: Page, element: Locator): Promise<BasicImageType | null> {
 	const logoElement = element.locator(":scope > div").nth(0);
 
 	return await getImage(page, logoElement, GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.scenarios);
@@ -44,7 +41,13 @@ async function getBasicData(element: Locator): Promise<[string, boolean, string[
 	return [releaseData, hasSecretEvents, characters];
 }
 
-async function getStatsCap(element: Locator) {
+async function getStatsCap(element: Locator): Promise<{
+	speed: number;
+	stamina: number;
+	power: number;
+	guts: number;
+	wit: number;
+}> {
 	const table = element.locator("table");
 
 	const tableData = await basicTableScrapper(table, "none");

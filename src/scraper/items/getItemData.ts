@@ -4,20 +4,10 @@ import type { BasicImageType } from "../../types/models/party_dash/shared_types.
 import { GAMETORIA_MEDIA_BASE_URL, RESOURCESPATHS } from "../../variables/globals.js";
 import { getImage } from "../helpers/get_image.js";
 
-export async function getItemData(page: Page, content: string) {
+export async function getItemData(page: Page, content: string): Promise<Item> {
 	const element = page.getByText(content, { exact: true });
 
-	const [icon, enName, jpName] = await getNamesAndIcons(page, element);
-
-	const description = await getDescription(element);
-
-	const id = await getId(element);
-
-	const cap = await getCap(element);
-
-	const uses = await getUses(element);
-
-	const howToGet = await getHowToGet(element);
+	const [[icon, enName, jpName], description, id, cap, uses, howToGet] = await Promise.all([getNamesAndIcons(page, element), getDescription(element), getId(element), getCap(element), getUses(element), getHowToGet(element)]);
 
 	const item: Item = {
 		icon: icon,
@@ -45,23 +35,23 @@ async function getNamesAndIcons(page: Page, element: Locator): Promise<[BasicIma
 	return [image!, enName!, jpName!];
 }
 
-async function getDescription(element: Locator) {
+async function getDescription(element: Locator): Promise<string | null> {
 	return await element.locator(":scope > div").nth(1).textContent();
 }
 
-async function getId(element: Locator) {
+async function getId(element: Locator): Promise<number> {
 	const text = await element.locator(":scope > div").nth(2).textContent();
 
 	return Number(text!.replaceAll(/[a-zA-Z :]/g, ""));
 }
 
-async function getCap(element: Locator) {
+async function getCap(element: Locator): Promise<number> {
 	const text = await element.locator(":scope > div").nth(3).textContent();
 
 	return Number(text!.replaceAll(/[a-zA-Z :{}_,]/g, ""));
 }
 
-async function getUses(element: Locator) {
+async function getUses(element: Locator): Promise<string[] | null> {
 	const text = element.locator(":scope > div").nth(4).locator(":scope li");
 
 	if (!(await element.locator(":scope > div").nth(4).isVisible())) {
@@ -71,7 +61,7 @@ async function getUses(element: Locator) {
 	return await text!.allTextContents();
 }
 
-async function getHowToGet(element: Locator) {
+async function getHowToGet(element: Locator): Promise<string[] | null> {
 	const text = element.locator(":scope > div").nth(5).locator(":scope li");
 
 	if (!(await element.locator(":scope > div").nth(5).isVisible())) {

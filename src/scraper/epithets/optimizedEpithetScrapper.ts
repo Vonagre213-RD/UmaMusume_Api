@@ -1,4 +1,4 @@
-import { type Browser, chromium, type Page } from "playwright";
+import { type Browser, type Page } from "playwright";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { GAMETORA_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
@@ -7,12 +7,10 @@ import printReportError from "../helpers/print_report_error.js";
 import { getEpithetData } from "./getEpithetData.js";
 import { epithetInformationBar, epithetsContents, epithetsData } from "./scrapeEpithetInformation.js";
 
-export async function optimizedGetEpithetInformation() {
-	let browser: Browser | null = null;
+export async function optimizedGetEpithetInformation(browser: Browser): Promise<void> {
 	let page: Page | null = null;
 
 	try {
-		browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
 		page = await browser.newPage();
 
 		await page.goto(`${GAMETORA_BASE_URL}/umamusume/nicknames`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
@@ -36,14 +34,16 @@ export async function optimizedGetEpithetInformation() {
 		if (err instanceof ReportError) {
 			printReportError(err);
 			addReportErrorToReport(err);
+			return;
 		}
 		if (err instanceof Error) {
 			addErrorToReport(err.message, "warning", "src/scraper/epithets/optimizedEpithetScrapper.ts", "", err);
+			return;
 		}
 		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/epithets/optimizedEpithetScrapper.ts", "", Error(String(err)));
 	} finally {
-		if (browser) {
-			await browser.close();
+		if (page) {
+			await page.close();
 		}
 	}
 }

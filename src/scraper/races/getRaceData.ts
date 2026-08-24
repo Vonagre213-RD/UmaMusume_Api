@@ -5,15 +5,13 @@ import type { Race } from "../../types/races/race.js";
 import { GAMETORIA_MEDIA_BASE_URL, RESOURCESPATHS } from "../../variables/globals.js";
 import { getImage } from "../helpers/get_image.js";
 
-export async function getRaceData(page: Page, content: string) {
+export async function getRaceData(page: Page, content: string): Promise<Race> {
 	const element = page.getByText(content, { exact: true }).first();
 
 	const leftElement = element.locator(":scope > div").first();
 	const rightElement = element.locator(":scope > div").last();
 
-	const [icon, enName, jpName] = await getLeftElementInformation(page, leftElement);
-
-	const [year, turn, surface, direction, track, type, distance, gradeImage, grade] = await getRightElementInformation(page, rightElement);
+	const [[icon, enName, jpName], [year, turn, surface, direction, track, type, distance, gradeImage, grade]] = await Promise.all([getLeftElementInformation(page, leftElement), getRightElementInformation(page, rightElement)]);
 
 	const race: Race = {
 		icon: icon,
@@ -46,13 +44,7 @@ async function getLeftElementInformation(page: Page, leftElement: Locator): Prom
 async function getRightElementInformation(page: Page, rightElement: Locator): Promise<[string, string, string, "right" | "left", string, string, number | "varies", BasicImageType, string]> {
 	const divs = rightElement.locator(":scope > div").first().locator(":scope > div");
 
-	const [year, turn] = await getRaceDates(divs);
-
-	const [surface, track, direction] = await getRaceTrack(page, divs);
-
-	const [type, distance] = await getRaceDistance(divs);
-
-	const [gradeImage, grade] = await getRaceGrade(page, rightElement);
+	const [[year, turn], [surface, track, direction], [type, distance], [gradeImage, grade]] = await Promise.all([getRaceDates(divs), getRaceTrack(page, divs), getRaceDistance(divs), getRaceGrade(page, rightElement)]);
 
 	return [year, turn, surface, direction, track, type, distance, gradeImage!, grade!];
 }

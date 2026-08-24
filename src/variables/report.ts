@@ -28,6 +28,6 @@ export function addErrorToReport(message: string, level: ErrorLevel, module: str
 	errorsReport.push(err);
 }
 
-export function addReportErrorToReport(report_error: ReportError) {
+export function addReportErrorToReport(report_error: ReportError): void {
 	errorsReport.push(report_error);
 }

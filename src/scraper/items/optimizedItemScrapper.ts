@@ -1,4 +1,4 @@
-import { type Browser, chromium, type Page } from "playwright";
+import { type Browser, type Page } from "playwright";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { GAMETORA_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
@@ -7,12 +7,10 @@ import printReportError from "../helpers/print_report_error.js";
 import { getItemData } from "./getItemData.js";
 import { itemInformationBar, itemsContents, itemsData } from "./scrapeItemInformation.js";
 
-export async function optimizedGetItemInformation() {
-	let browser: Browser | null = null;
+export async function optimizedGetItemInformation(browser: Browser): Promise<void> {
 	let page: Page | null = null;
 
 	try {
-		browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
 		page = await browser.newPage();
 
 		await page.goto(`${GAMETORA_BASE_URL}/umamusume/items`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
@@ -41,14 +39,16 @@ export async function optimizedGetItemInformation() {
 		if (err instanceof ReportError) {
 			printReportError(err);
 			addReportErrorToReport(err);
+			return;
 		}
 		if (err instanceof Error) {
 			addErrorToReport(err.message, "warning", "src/scraper/items/optimizedItemScrapper.ts", "", err);
+			return;
 		}
 		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/items/optimizedItemScrapper.ts", "", Error(String(err)));
 	} finally {
-		if (browser) {
-			await browser.close();
+		if (page) {
+			await page.close();
 		}
 	}
 }

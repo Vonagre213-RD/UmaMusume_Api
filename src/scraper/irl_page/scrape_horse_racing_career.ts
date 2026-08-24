@@ -2,7 +2,7 @@ import type { Page } from "playwright";
 import type { RacingCareer, RacingCareerMedia, RacingCareerParagraph, RacingCareerQuotes } from "../../types/models/irl_page/irl_page.js";
 import { error, isOk, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { REGEX, RESOURCESPATHS, SELECTORS } from "../../variables/globals.js";
+import { REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import { getImage } from "../helpers/get_image.js";
 import printReportError from "../helpers/print_report_error.js";
@@ -41,7 +41,7 @@ export default async function scrapeHorseRacingCareer(page: Page): Promise<Resul
 
 async function scrapeRacingCareerMedia(page: Page): Promise<Result<RacingCareerMedia[] | null, Error>> {
 	try {
-		const hasMedia = page.locator(SELECTORS.racing_careerMedia).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		const hasMedia = await page.locator(SELECTORS.racing_careerMedia).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasMedia) {
 			return error(Error("has no media in racing career"));
@@ -53,7 +53,7 @@ async function scrapeRacingCareerMedia(page: Page): Promise<Result<RacingCareerM
 			racing_careerQuoteElements.map(async (figure) => {
 				const imageCaption = await figure.locator("figcaption").textContent();
 				const imagePath = `${RESOURCESPATHS.real_life.racingCareer}/${imageCaption!.replaceAll(" ", "_")}.png`;
-				const imageData = await getImage(page, figure, imageCaption!, undefined, imagePath);
+				const imageData = await getImage(page, figure, UMAMUSUME_WIKI_BASE_URL, imageCaption!.replaceAll("_", ""), imagePath);
 
 				return {
 					caption: imageCaption as string,

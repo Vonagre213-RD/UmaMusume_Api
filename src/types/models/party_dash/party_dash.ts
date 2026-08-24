@@ -12,6 +12,7 @@ export type {
 	BasicMainEventEsqueleton,
 	BlazingBaskets,
 	ballTypeEntry,
+	ballTypeEntryRawExtractedData,
 	DodgeballDemolition,
 	Gamemodes,
 	GourmetGauntlet,
@@ -35,6 +36,7 @@ export type {
 	Episode,
 	PrologueStory,
 	Story,
-	TranscriptEntry
+	TranscriptEntry,
+	TranscriptEntryRawExtractedData
 } from "./story.js";
 export type { Team } from "./team.js";

@@ -1,6 +1,6 @@
 import type { Page } from "playwright";
 
-export async function getLines(page: Page) {
+export async function getLines(page: Page): Promise<{ characters: string[]; amountOfDialogues: number }[]> {
 	const table = page.locator("div:has(#lines) + table");
 
 	const tr_elements = (await table.locator("tr").all()).slice(1);

@@ -61,7 +61,7 @@ export class CentralizedMultiBar implements ICentralizedMultiBar {
 		}
 	}
 
-	public stopMultibar() {
+	public stopMultibar(): void {
 		this.multiBar.stop();
 	}
 
@@ -75,14 +75,14 @@ export class CentralizedMultiBar implements ICentralizedMultiBar {
 		return bar;
 	}
 
-	public deleteBar(barName: string) {
+	public deleteBar(barName: string): void {
 		const bar = this.getBar(barName);
 		if (bar) {
 			this.stopBar(barName);
 			this.bars.delete(bar);
 		}
 	}
-	public clearBars() {
+	public clearBars(): void {
 		this.bars.clear();
 	}
 	public updateBarPayload(barName: string, payload: object): void {

@@ -1,7 +1,7 @@
 import * as fs from "node:fs/promises";
 import chalk from "chalk";
 import cliProgres from "cli-progress";
-import { chromium } from "playwright";
+import type { Browser } from "playwright";
 import { CentralizedMultiBar } from "../../helpers/classes/centralized_multiBar.js";
 import { TaskProcessor } from "../../helpers/classes/task_processor.js";
 import type { Epithet } from "../../types/epithets/epithet.js";
@@ -15,30 +15,31 @@ export const epithetsData: Epithet[] = [];
 const format = `Current epithet: {current} | Progress: ${chalk.whiteBright("{bar}")} | {percentage}% | {value}/{total} urls`;
 
 export const epithetInformationBar = new CentralizedMultiBar(cliProgres.Presets.shades_classic, format);
-const epithetsTaskProcessor = new TaskProcessor(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
+const epithetsTaskProcessor = new TaskProcessor(CONFIGURATION_DATA.webInformationScraper.epithets.maxPages);
 
-export default async function scrapeEpithetInformation() {
-	epithetsTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.config.maxFranchiseScrapperTasks);
+export default async function scrapeEpithetInformation(browser: Browser) {
+    epithetsTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.epithets.maxPages);
 
-	console.log(chalk.cyan("[Epithets] Launching browser..."));
-	const browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
-	const page = await browser.newPage();
+    console.log(chalk.cyan("[Epithets] Opening page..."));
+    const page = await browser.newPage();
 
-	epithetsContents = (await getEpithetsContents(page)) as string[];
-	console.log(chalk.cyan(`[Epithets] Found ${epithetsContents.length} epithets`));
+    epithetsContents = (await getEpithetsContents(page)) as string[];
 
-	epithetInformationBar.addBar("epithetsBar", epithetsContents.length, 0, { current: "none" });
-	while (epithetsTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.config.maxFranchiseScrapperTasks) {
-		epithetsTaskProcessor.addTask(() => optimizedGetEpithetInformation());
-	}
+    await page.close();
+    console.log(chalk.cyan(`[Epithets] Found ${epithetsContents.length} epithets`));
 
-	await epithetsTaskProcessor.processTasks();
+    epithetInformationBar.addBar("epithetsBar", epithetsContents.length, 0, { current: "none" });
+    while (epithetsTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.webInformationScraper.epithets.maxPages) {
+        epithetsTaskProcessor.addTask(() => optimizedGetEpithetInformation(browser));
+    }
 
-	epithetInformationBar.clearBars();
-	epithetInformationBar.stopMultibar();
-	console.log(chalk.cyan(`[Epithets] ${epithetsData.length} epithets scraped`));
+    await epithetsTaskProcessor.processTasks();
 
-	console.log(chalk.cyan("[Epithets] Saving Epithets"));
-	await fs.writeFile(`${PATHS.epithets}/epithets.json`, JSON.stringify(epithetsData, null, 2));
-	console.log(chalk.cyan("[Epithets] Epithets Saved and file created"));
+    epithetInformationBar.clearBars();
+    epithetInformationBar.stopMultibar();
+    console.log(chalk.cyan(`[Epithets] ${epithetsData.length} epithets scraped`));
+
+    console.log(chalk.cyan("[Epithets] Saving Epithets"));
+    await fs.writeFile(`${PATHS.epithets}/epithets.json`, JSON.stringify(epithetsData, null, 2));
+    console.log(chalk.cyan("[Epithets] Epithets Saved and file created"));
 }

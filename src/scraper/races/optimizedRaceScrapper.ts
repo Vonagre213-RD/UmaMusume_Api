@@ -1,5 +1,5 @@
 import chalk from "chalk";
-import { type Browser, chromium, type Page } from "playwright";
+import { type Browser, type Page } from "playwright";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { GAMETORA_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
@@ -8,12 +8,10 @@ import printReportError from "../helpers/print_report_error.js";
 import { getRaceData } from "./getRaceData.js";
 import { raceInformationBar, racesContents, racesData } from "./scrapeRaceInformation.js";
 
-export async function optimizedGetRaceInformation() {
-	let browser: Browser | null = null;
+export async function optimizedGetRaceInformation(browser: Browser): Promise<void> {
 	let page: Page | null = null;
 
 	try {
-		browser = await chromium.launch({ headless: CONFIGURATION_DATA.config.headless });
 		page = await browser.newPage();
 
 		await page.goto(`${GAMETORA_BASE_URL}/umamusume/races`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
@@ -37,15 +35,17 @@ export async function optimizedGetRaceInformation() {
 		if (err instanceof ReportError) {
 			printReportError(err);
 			addReportErrorToReport(err);
+			return;
 		}
 		if (err instanceof Error) {
 			addErrorToReport(err.message, "warning", "src/scraper/races/optimizedRaceScrapper.ts", "", err);
+			return;
 		}
 		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/races/optimizedRaceScrapper.ts", "", Error(String(err)));
 	} finally {
-		if (browser) {
-			await browser.close();
+		if (page) {
+			await page.close();
 		}
-		console.log(chalk.cyan("[RacesWorker] Browser closed."));
+		console.log(chalk.cyan("[RacesWorker] Page closed."));
 	}
 }

@@ -1,359 +1,365 @@
 import type { Locator, Page } from "playwright";
+import type { BasicImageType } from "../../types/models/party_dash/shared_types.js";
 import type { PossibleEvolution, Skill, TriggerGroup } from "../../types/models/skills/skill.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { GAMETORIA_MEDIA_BASE_URL, RESOURCESPATHS } from "../../variables/globals.js";
 import { getImage } from "../helpers/get_image.js";
 
 export default async function getSkillData(skillLocator: Locator, page: Page): Promise<Skill> {
-	const moreButton = skillLocator.locator("div").last();
+    const moreButton = skillLocator.locator("div").last();
 
-	await moreButton.click({ button: "left" });
+    await moreButton.click({ button: "left" });
 
-	await page.locator(".skills_skill_tooltip__JIWMZ").first().waitFor({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+    await page.locator(".skills_skill_tooltip__JIWMZ").first().waitFor({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-	const skillTooltip = page.locator(".skills_skill_tooltip__JIWMZ").first();
+    const skillTooltip = page.locator(".skills_skill_tooltip__JIWMZ").first();
 
-	const { icon, jpName, enName } = await getSkillNameAndIcon(page, skillTooltip);
+    const [[icon, jpName, enName], [jpDescription, enDescription], rarity, otherVersions, triggerGroups, baseCost, activation, evolvesFrom, characters, charactersEvents] = await Promise.all([
+        getSkillNameAndIcon(page, skillTooltip),
+        getSkillDescriptions(skillTooltip),
+        getSkillRarity(skillTooltip),
+        getOtherVersions(skillTooltip),
+        getTriggerGroups(skillTooltip),
+        getBaseCost(skillTooltip),
+        getActivation(skillTooltip),
+        getEvolvesFrom(skillTooltip),
+        getCharactersObtentionData(page, skillTooltip, "Characters:"),
+        getCharactersObtentionData(page, skillTooltip, "Characters (event):")
+    ]);
 
-	const { jpDescription, enDescription } = await getSkillDescriptions(skillTooltip);
+    const supportHints = await getSupportInformation(page, skillTooltip, "Supports (hint):");
+    const supportEvents = await getSupportInformation(page, skillTooltip, "Supports (event):");
+    const possibleEvolutions = await getPossibleEvolutions(page, skillTooltip);
+    const scenarios = await getScenariosIds(page, skillLocator);
 
-	const rarity = await getSkillRarity(skillTooltip);
+    const data: Skill = {
+        icon: icon,
+        basicNamingInfo: {
+            enName: enName,
+            jpName: jpName,
+            jpDescription: jpDescription,
+            enDescription: enDescription
+        },
+        obtentionData: {
+            characters: characters,
+            charactersEvent: charactersEvents,
+            supportHints: supportHints,
+            supportEvents: supportEvents
+        },
+        variants: {
+            otherVersions: otherVersions,
+            possibleEvolutions: possibleEvolutions,
+            evolvedFrom: evolvesFrom
+        },
+        triggersGroup: triggerGroups,
+        scenarios: scenarios,
+        baseCost: baseCost,
+        activation: activation,
+        rarity: rarity
+    };
 
-	const otherVersions = await getOtherVersions(skillTooltip);
+    await skillTooltip.evaluate((element) => {
+        element.remove();
+    });
 
-	const triggerGroups = await getTriggerGroups(skillTooltip);
-
-	const baseCost = await getBaseCost(skillTooltip);
-
-	const characters = await getCharactersObtentionData(page, skillTooltip, "Characters:");
-	const charactersEvents = await getCharactersObtentionData(page, skillTooltip, "Characters (event):");
-
-	const supportHints = await getSupportInformation(page, skillTooltip, "Supports (hint):");
-	const supportEvents = await getSupportInformation(page, skillTooltip, "Supports (event):");
-
-	const activation = await getActivation(skillTooltip);
-
-	const possibleEvolutions = await getPossibleEvolutions(page, skillTooltip);
-
-	const evolvesFrom = await getEvolvesFrom(skillTooltip);
-
-	const scenarios = await getScenariosIds(page, skillTooltip);
-
-	const data: Skill = {
-		icon: icon,
-		basicNamingInfo: {
-			enName: enName,
-			jpName: jpName,
-			jpDescription: jpDescription,
-			enDescription: enDescription
-		},
-		obtentionData: {
-			characters: characters,
-			charactersEvent: charactersEvents,
-			supportHints: supportHints,
-			supportEvents: supportEvents
-		},
-		variants: {
-			otherVersions: otherVersions,
-			possibleEvolutions: possibleEvolutions,
-			evolvedFrom: evolvesFrom
-		},
-		triggersGroup: triggerGroups,
-		scenarios: scenarios,
-		baseCost: baseCost,
-		activation: activation,
-		rarity: rarity
-	};
-
-	await skillTooltip.evaluate((element) => {
-		element.remove();
-	});
-
-	return data;
+    return data;
 }
 
-async function getSkillNameAndIcon(page: Page, skillTooltip: Locator) {
-	const skillNamesAndIconElement = skillTooltip.locator(":scope > div").first();
+async function getSkillNameAndIcon(page: Page, skillTooltip: Locator): Promise<[BasicImageType, string, string]> {
+    const skillNamesAndIconElement = skillTooltip.locator(":scope > div").first();
 
-	const icon = await getImage(page, skillNamesAndIconElement, GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.skills);
+    const icon = await getImage(page, skillNamesAndIconElement, GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.skills);
 
-	const namesTexts = await skillNamesAndIconElement.locator("span > div").allTextContents();
+    const namesTexts = await skillNamesAndIconElement.locator("span > div").allTextContents();
 
-	const jpName = namesTexts[0]!;
-	const enName = namesTexts[1]!;
+    const jpName = namesTexts[0]!;
+    const enName = namesTexts[1]!;
 
-	return { icon, jpName, enName };
+    return [icon!, jpName, enName];
 }
 
-async function getEvolvesFrom(skillTooltip: Locator) {
-	const hasEvolvesFrom = await skillTooltip.locator("div", { hasText: "Evolved from:" }).first().isVisible();
-	let evolvesFrom: null | string = null;
+async function getEvolvesFrom(skillTooltip: Locator): Promise<string | null> {
+    const hasEvolvesFrom = await skillTooltip.locator("div", { hasText: "Evolved from:" }).first().isVisible();
+    let evolvesFrom: null | string = null;
 
-	if (hasEvolvesFrom) {
-		const evolvesFromElementText = await skillTooltip.locator("div", { hasText: "Evolved from:" }).textContent();
+    if (hasEvolvesFrom) {
+        const evolvesFromElementText = await skillTooltip.locator("div", { hasText: "Evolved from:" }).textContent();
 
-		evolvesFrom = evolvesFromElementText!.replaceAll("Evolved from:", "");
-	}
+        evolvesFrom = evolvesFromElementText!.replaceAll("Evolved from:", "");
+    }
 
-	return evolvesFrom;
+    return evolvesFrom;
 }
 
-async function getPossibleEvolutions(page: Page, skillTooltip: Locator) {
-	const hasPossibleEvolutionsSection = await skillTooltip.locator("div", { hasText: "Show possible evolutions" }).first().isVisible();
-	let possibleEvolutions: null | PossibleEvolution[] = null;
+async function getPossibleEvolutions(page: Page, skillTooltip: Locator): Promise<PossibleEvolution[] | null> {
+    const hasPossibleEvolutionsSection = await skillTooltip.locator("div", { hasText: "Show possible evolutions" }).first().isVisible();
+    let possibleEvolutions: null | PossibleEvolution[] = null;
 
-	if (hasPossibleEvolutionsSection) {
-		const possibleEvolutionsButton = skillTooltip.locator("div", { hasText: "Show possible evolutions" }).first();
+    if (hasPossibleEvolutionsSection) {
+        const possibleEvolutionsButton = skillTooltip.locator("div", { hasText: "Show possible evolutions" }).first();
 
-		await possibleEvolutionsButton.click();
+        await possibleEvolutionsButton.click();
 
-		const evolutionsWindows = page.locator(".tooltips_tooltip__NxFYo").nth(1);
+        const evolutionsWindows = page.locator(".tooltips_tooltip__NxFYo").nth(1);
 
-		const elements = await evolutionsWindows.locator(":scope > div").all();
+        const elements = await evolutionsWindows.locator(":scope > div").all();
 
-		possibleEvolutions = [];
+        possibleEvolutions = [];
 
-		for (const element of elements) {
-			const textsElements = element.locator("span:has(div) > div");
+        const tasks = [];
+        for (const element of elements) {
+            tasks.push(
+                (async () => {
+                    const textsElements = element.locator("span:has(div) > div");
 
-			const texts = await textsElements.allTextContents();
+                    const texts = await textsElements.allTextContents();
 
-			possibleEvolutions.push({
-				source: texts[0]!,
-				evolutionName: texts[1]!
-			});
-		}
-	}
+                    possibleEvolutions!.push({
+                        source: texts[0]!,
+                        evolutionName: texts[1]!
+                    });
+                })()
+            );
+        }
 
-	return possibleEvolutions;
+        await Promise.all(tasks);
+    }
+
+    return possibleEvolutions;
 }
 
-async function getScenariosIds(page: Page, skillTooltip: Locator) {
-	const hasScenariosSection = await skillTooltip.locator("div", { hasText: "Scenarios:" }).first().isVisible();
-	let scenarios: null | string[] = null;
+async function getScenariosIds(page: Page, skillTooltip: Locator): Promise<string[] | null> {
+    const hasScenariosSection = await skillTooltip.locator("div", { hasText: "Scenarios:" }).first().isVisible();
+    let scenarios: null | string[] = null;
 
-	if (hasScenariosSection) {
-		const scenariosSectionImgs = await skillTooltip.locator("div", { hasText: "Scenarios:" }).locator("span:has(> img)").all();
+    if (hasScenariosSection) {
+        const scenariosSectionImgs = await skillTooltip.locator("div", { hasText: "Scenarios:" }).locator("span:has(> img)").all();
 
-		scenarios = [];
-		for (const scenariosElement of scenariosSectionImgs) {
-			const scenariosImage = await getImage(page, scenariosElement, GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.scenarios);
+        scenarios = [];
+        const tasks = [];
+        for (const scenariosElement of scenariosSectionImgs) {
+            tasks.push(
+                (async () => {
+                    const scenariosImage = await getImage(page, scenariosElement, GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.scenarios);
 
-			scenarios.push(scenariosImage!.name!);
+                    scenarios!.push(scenariosImage!.name!);
+                })()
+            );
+        }
+        await Promise.all(tasks);
 
-			await scenariosElement.click({ button: "left" });
-		}
-		scenarios = scenarios.filter((text) => text);
-	}
+        scenarios = scenarios.filter((text) => text);
+    }
 
-	return scenarios;
+    return scenarios;
 }
 
-async function getSupportInformation(page: Page, skillTooltip: Locator, name: string) {
-	const hasSupportSection = await skillTooltip.locator("div", { hasText: name }).first().isVisible();
-	let supports: null | string[] = null;
+async function getSupportInformation(page: Page, skillTooltip: Locator, name: string): Promise<string[] | null> {
+    const hasSupportSection = await skillTooltip.locator("div", { hasText: name }).first().isVisible();
+    let supports: null | string[] = null;
 
-	if (hasSupportSection) {
-		const supportSectionImgs = await skillTooltip.locator("div", { hasText: name }).locator("span:has(> img)").all();
+    if (hasSupportSection) {
+        const supportSectionImgs = await skillTooltip.locator("div", { hasText: name }).locator("span:has(> img)").all();
 
-		supports = [];
-		for (const supportElement of supportSectionImgs) {
-			await supportElement.click({ button: "left" });
+        supports = [];
+        for (const supportElement of supportSectionImgs) {
+            await supportElement.click({ button: "left" });
 
-			const supportWindow = page.locator(".tooltips_tooltip__NxFYo").nth(1);
+            const supportWindow = page.locator(".tooltips_tooltip__NxFYo").nth(1);
 
-			const url = await supportWindow.locator("a").getAttribute("href");
+            const url = await supportWindow.locator("a").getAttribute("href");
 
-			const id = url!.match(/.*\/(.*)/)!;
+            const id = url!.match(/.*\/(.*)/)!;
 
-			supports.push(id[1]!);
+            supports.push(id[1]!);
 
-			await supportElement.click({ button: "left" });
-		}
-		supports = supports.filter((text) => text);
-	}
+            await supportElement.click({ button: "left" });
+        }
+        supports = supports.filter((text) => text);
+    }
 
-	return supports;
+    return supports;
 }
 
-async function getCharactersObtentionData(page: Page, skillTooltip: Locator, name: string) {
-	const hasCharactersSection = await skillTooltip.locator("div", { hasText: name }).first().isVisible();
-	let characters: null | string[] = null;
+async function getCharactersObtentionData(page: Page, skillTooltip: Locator, name: string): Promise<string[] | null> {
+    const hasCharactersSection = await skillTooltip.locator("div", { hasText: name }).first().isVisible();
+    let characters: null | string[] = null;
 
-	if (hasCharactersSection) {
-		const charactersSectionImgs = await skillTooltip.locator("div", { hasText: name }).locator("span:has(> img)").all();
+    if (hasCharactersSection) {
+        const charactersSectionImgs = await skillTooltip.locator("div", { hasText: name }).locator("span:has(> img)").all();
+        characters = [];
 
-		for (const imgElement of charactersSectionImgs) {
-			const character = await getImage(page, imgElement, GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.characters);
-			characters = [];
+        for (const imgElement of charactersSectionImgs) {
+            const character = await getImage(page, imgElement, GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.characters);
 
-			if (character) {
-				characters.push(character.name.replaceAll(" ", "_"));
-			}
-		}
-	}
+            if (character) {
+                characters.push(character.name.replaceAll(" ", "_"));
+            }
+        }
+    }
 
-	return characters;
+    return characters;
 }
 
-async function getSkillDescriptions(skillTooltip: Locator) {
-	const descriptionsTexts = await skillTooltip.locator("div").filter({ hasText: "Description:" }).allTextContents();
+async function getSkillDescriptions(skillTooltip: Locator): Promise<[string, string]> {
+    const descriptionsTexts = await skillTooltip.locator("div").filter({ hasText: "Description:" }).allTextContents();
 
-	const jpDescription = descriptionsTexts[0]!.replaceAll("Description: ", "");
-	const enDescription = descriptionsTexts[1]!.replaceAll("EN description:", "");
+    const jpDescription = descriptionsTexts[0]!.replaceAll("Description: ", "");
+    const enDescription = descriptionsTexts[1]!.replaceAll("EN description:", "");
 
-	return { jpDescription, enDescription };
+    return [jpDescription, enDescription];
 }
 
-async function getSkillRarity(skillTooltip: Locator) {
-	const rarityText = await skillTooltip.locator("div").filter({ hasText: "Rarity:" }).textContent();
-	return rarityText!.replaceAll("Rarity:", "").replaceAll("(⭐⭐⭐)", "(☆☆☆)");
+async function getSkillRarity(skillTooltip: Locator): Promise<string> {
+    const rarityText = await skillTooltip.locator("div").filter({ hasText: "Rarity:" }).textContent();
+    return rarityText!.replaceAll("Rarity:", "").replaceAll("(⭐⭐⭐)", "(☆☆☆)");
 }
 
 async function getOtherVersions(skillTooltip: Locator): Promise<string[] | null> {
-	const hasOtherVersions = await skillTooltip.locator("div", { hasText: "Other versions:" }).isVisible();
-	if (!hasOtherVersions) {
-		return null;
-	}
+    const hasOtherVersions = await skillTooltip.locator("div", { hasText: "Other versions:" }).isVisible();
+    if (!hasOtherVersions) {
+        return null;
+    }
 
-	const otherVersionsText = await skillTooltip.locator("div", { hasText: "Other versions:" }).locator(":scope + div > div").allTextContents();
+    const otherVersionsText = await skillTooltip.locator("div", { hasText: "Other versions:" }).locator(":scope + div > div").allTextContents();
 
-	return otherVersionsText;
+    return otherVersionsText;
 }
 
-async function getActivation(skillTooltip: Locator) {
-	const activation = await skillTooltip.locator("div", { hasText: "Activation:" }).textContent();
+async function getActivation(skillTooltip: Locator): Promise<string> {
+    const activation = await skillTooltip.locator("div", { hasText: "Activation:" }).textContent();
 
-	return activation!.replaceAll("Activation:", "").trim();
+    return activation!.replaceAll("Activation:", "").trim();
 }
 
 async function getTriggerGroups(skillTooltip: Locator): Promise<TriggerGroup[]> {
-	const hasTriggerGroups = await skillTooltip.locator("div", { hasText: "Trigger" }).first().isVisible();
+    const hasTriggerGroups = await skillTooltip.locator("div", { hasText: "Trigger" }).first().isVisible();
 
-	const triggerGroups: TriggerGroup[] = [];
+    const triggerGroups: TriggerGroup[] = [];
 
-	if (!hasTriggerGroups) {
-		const singleTriggerGroup = skillTooltip.locator(":scope > div", { hasText: /Conditions:/ });
+    if (!hasTriggerGroups) {
+        const singleTriggerGroup = skillTooltip.locator(":scope > div", { hasText: /Conditions:/ });
 
-		const triggerData = await getTriggerGroupsData(singleTriggerGroup);
+        const triggerData = await getTriggerGroupsData(singleTriggerGroup);
 
-		triggerGroups.push(triggerData);
+        triggerGroups.push(triggerData);
 
-		return triggerGroups;
-	}
+        return triggerGroups;
+    }
 
-	const triggerGroupsLocators = await skillTooltip.locator("div ", { hasText: /Trigger [0-9].+/ }).all();
-	for (const locator of triggerGroupsLocators) {
-		const group = await getTriggerGroupsData(locator);
+    const triggerGroupsLocators = await skillTooltip.locator("div ", { hasText: /Trigger [0-9].+/ }).all();
+    for (const locator of triggerGroupsLocators) {
+        const group = await getTriggerGroupsData(locator);
 
-		triggerGroups.push(group);
-	}
+        triggerGroups.push(group);
+    }
 
-	return triggerGroups;
+    return triggerGroups;
 }
 
-async function getBaseCost(skillTooltip: Locator) {
-	const hasBaseCostElement = await skillTooltip.locator("div").filter({ hasText: "Base cost:" }).isVisible();
+async function getBaseCost(skillTooltip: Locator): Promise<number> {
+    const hasBaseCostElement = await skillTooltip.locator("div").filter({ hasText: "Base cost:" }).isVisible();
 
-	let baseCost = 0;
+    let baseCost = 0;
 
-	if (hasBaseCostElement) {
-		const baseCostElementText = (await skillTooltip.locator("div").filter({ hasText: "Base cost:" }).textContent())!.replace("Base cost:", "").trim();
+    if (hasBaseCostElement) {
+        const baseCostElementText = (await skillTooltip.locator("div").filter({ hasText: "Base cost:" }).textContent())!.replace("Base cost:", "").trim();
 
-		baseCost = Number(baseCostElementText.replaceAll(/[a-zA-Z :]/g, ""));
-	}
+        baseCost = Number(baseCostElementText.replaceAll(/[a-zA-Z :]/g, ""));
+    }
 
-	return baseCost;
+    return baseCost;
 }
 async function getTriggerGroupsData(triggerGroupLocator: Locator): Promise<TriggerGroup> {
-	const conditionsText = (await triggerGroupLocator
-		.locator("div")
-		.filter({ hasText: /Conditions:/ })
-		.textContent())!
-		.replace("Conditions:", "")
-		.trim();
+    const [conditionsText, hasPreconditions, baseDurationText, hasBaseDuration, hasBaseCooldown] = await Promise.all([
+        triggerGroupLocator
+            .locator("div")
+            .filter({ hasText: /Conditions:/ })
+            .textContent(),
+        triggerGroupLocator.locator("div").filter({ hasText: "Preconditions:" }).isVisible(),
+        triggerGroupLocator.locator("div").filter({ hasText: "Base duration:" }).textContent(),
+        triggerGroupLocator.locator("div").filter({ hasText: "Base duration:" }).isVisible(),
+        triggerGroupLocator.locator("div", { hasText: "Base cooldown:" }).isVisible()
+    ]);
+    const conditions: string[][] | null = conditionsText!.split("@").map((row) => row.split("&").map((text) => text.replaceAll("\n", "")));
 
-	const conditions: string[][] | null = conditionsText.split("@").map((row) => row.split("&").map((text) => text.replaceAll("\n", "")));
+    let preconditions: string[][] | null = null;
 
-	let preconditions: string[][] | null = null;
+    if (hasPreconditions) {
+        const preconditionsText = (await triggerGroupLocator.locator("div").filter({ hasText: "Preconditions:" }).textContent())!.replace("Preconditions:", "").trim();
+        preconditions = preconditionsText.split("@").map((row) => row.split("&").map((text) => text.replaceAll("\n", "")));
+    }
 
-	const hasPreconditions = await triggerGroupLocator.locator("div").filter({ hasText: "Preconditions:" }).isVisible();
+    let baseDuration: "Infinite" | number = "Infinite";
 
-	if (hasPreconditions) {
-		const preconditionsText = (await triggerGroupLocator.locator("div").filter({ hasText: "Preconditions:" }).textContent())!.replace("Preconditions:", "").trim();
-		preconditions = preconditionsText.split("@").map((row) => row.split("&").map((text) => text.replaceAll("\n", "")));
-	}
+    if (baseDuration && baseDurationText !== "Infinite" && hasBaseDuration) {
+        const sanitizedText = baseDurationText!.replaceAll(/[a-zA-Z %]/g, "");
 
-	const baseDurationText = (await triggerGroupLocator.locator("div").filter({ hasText: "Base duration:" }).textContent())!.replace("Base duration:", "").trim();
+        baseDuration = Number(sanitizedText);
+    }
 
-	let baseDuration: "Infinite" | number = "Infinite";
+    let baseCooldown: null | number = null;
 
-	if (baseDuration && baseDurationText !== "Infinite") {
-		const sanitizedText = baseDurationText.replaceAll(/[a-zA-Z %]/g, "");
+    if (hasBaseCooldown) {
+        const cooldownText = await triggerGroupLocator.locator("div", { hasText: "Base cooldown:" }).textContent();
 
-		baseDuration = Number(sanitizedText);
-	}
+        baseCooldown = Number(cooldownText!.replaceAll(/[a-zA-Z :]/g, "").trim());
+    }
 
-	const hasBaseCooldown = await triggerGroupLocator.locator("div", { hasText: "Base cooldown:" }).isVisible();
-	let baseCooldown: null | number = null;
+    const effectsElements = await triggerGroupLocator
+        .locator(":scope > div > div")
+        .filter({ hasText: /Effect [0-9]|Effect:/, hasNotText: "Target" })
+        .all();
 
-	if (hasBaseCooldown) {
-		const cooldownText = await triggerGroupLocator.locator("div", { hasText: "Base cooldown:" }).textContent();
+    const effects: {
+        name: string;
+        amount: number;
+        target: string | null;
+    }[] = [];
 
-		baseCooldown = Number(cooldownText!.replaceAll(/[a-zA-Z :]/g, "").trim());
-	}
+    for (const effectElement of effectsElements) {
+        const text = await effectElement.textContent();
 
-	const effectsElements = await triggerGroupLocator
-		.locator(":scope > div > div")
-		.filter({ hasText: /Effect [0-9]|Effect:/, hasNotText: "Target" })
-		.all();
+        const hasSibling = await effectElement.locator(":scope + div").isVisible();
 
-	const effects: {
-		name: string;
-		amount: number;
-		target: string | null;
-	}[] = [];
+        let target = null;
 
-	for (const effectElement of effectsElements) {
-		const text = await effectElement.textContent();
+        if (hasSibling) {
+            const siblingText = await effectElement.locator(":scope + div").textContent();
 
-		const hasSibling = await effectElement.locator(":scope + div").isVisible();
+            if (siblingText!.includes("Target") || siblingText!.includes("target")) {
+                target = siblingText!.match(/.*: (.*)/)![1];
+            }
+        }
 
-		let target = null;
+        if (!text) {
+            continue;
+        }
+        let effectTexts: RegExpMatchArray | null = null;
 
-		if (hasSibling) {
-			const siblingText = await effectElement.locator(":scope + div").textContent();
+        if (!text.includes("target")) {
+            effectTexts = text!.match(/(.*)(\(.*\))/)!;
 
-			if (siblingText!.includes("Target") || siblingText!.includes("target")) {
-				target = siblingText!.match(/.*: (.*)/)![1];
-			}
-		}
+            if (!effectTexts) {
+                continue;
+            }
+        }
+        if (effectTexts === null) {
+            continue;
+        }
 
-		if (!text) {
-			continue;
-		}
-		let effectTexts: RegExpMatchArray | "" = "";
+        effects.push({
+            name: effectTexts[1]!.replaceAll(/Effect [0-9]:|Effect:/g, "").trim()!,
+            amount: Number(effectTexts[2]!.replaceAll(/[()]/g, "")),
+            target: target ?? null
+        });
+    }
 
-		if (!text.includes("target")) {
-			effectTexts = text!.match(/(.*)(\(.*\))/)!;
-
-			if (!effectTexts) {
-				continue;
-			}
-		}
-
-		effects.push({
-			name: effectTexts[1]!.replaceAll(/Effect [0-9]:|Effect:/g, "").trim()!,
-			amount: Number(effectTexts[2]!.replaceAll(/[()]/g, "")),
-			target: target ?? null
-		});
-	}
-
-	return {
-		conditions: conditions,
-		preconditions: preconditions,
-		effects: effects,
-		baseDuration: baseDuration,
-		baseCooldown: baseCooldown
-	};
+    return {
+        conditions: conditions,
+        preconditions: preconditions,
+        effects: effects,
+        baseDuration: baseDuration,
+        baseCooldown: baseCooldown
+    };
 }

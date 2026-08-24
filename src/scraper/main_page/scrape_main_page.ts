@@ -24,64 +24,64 @@ export async function scrapeMainPage(page: Page): Promise<CharacterMainPage | nu
 
 		character.briefIntroduction = briefIntroduction;
 	}
+	const [biographySection, appearance, relationships, mediaAppearances, eventAppearances, songDiscography, namesInOtherLanguages, trivia, externalLinks, categories] = await Promise.all([
+		scrapeBiography(page),
+		scrapeAppearance(page),
+		scrapeUmaRelationships(page),
+		scrapeMediaAppearances(page),
+		scrapeEventAppearances(page),
+		scrapeSongDiscography(page),
+		scrapeNameInOtherLanguages(page),
+		scrapeTrivia(page),
+		scrapeExternalLinks(page),
+		scrapeCategories(page)
+	]);
 
-	const biographySection = await scrapeBiography(page);
 	if (isOk(biographySection)) {
 		character.biography = biographySection.value;
 	}
 
-	const appearance = await scrapeAppearance(page);
 	if (isOk(appearance)) {
 		character.appearance = appearance.value;
 	}
 
-	const relationships = await scrapeUmaRelationships(page);
 	if (isOk(relationships)) {
 		character.relationships = relationships.value;
 	}
 
-	const mediaAppearances = await scrapeMediaAppearances(page);
 	if (isOk(mediaAppearances)) {
 		character.mediaAppearances = mediaAppearances.value;
 	}
 
-	const eventAppearances = await scrapeEventAppearances(page);
 	if (isOk(eventAppearances)) {
 		character.eventAppearances = eventAppearances.value;
 	}
 
-	const songDiscography = await scrapeSongDiscography(page);
 	if (isOk(songDiscography)) {
 		character.songDiscography = songDiscography.value;
 	}
 
-	const namesInOtherLanguages = await scrapeNameInOtherLanguages(page);
 	if (isOk(namesInOtherLanguages)) {
 		character.namesInOtherLanguages = namesInOtherLanguages.value;
 	}
-
-	const trivia = await scrapeTrivia(page);
 
 	if (isOk(trivia)) {
 		character.trivia = trivia.value;
 	}
 
-	const externalLinks = await scrapeExternalLinks(page);
 	if (isOk(externalLinks)) {
 		character.externalLinks = externalLinks.value;
 	}
 
-	const categories = await scrapeCategories(page);
 	if (isOk(categories)) {
 		character.pageCategories = categories.value;
 	}
-
 	const studentIntroduction = await scrapeStudentIntroduction(page);
+	const infobox = await scrapeCharacterInfobox(page);
 	if (isOk(studentIntroduction)) {
 		character.studentIntroduction = studentIntroduction.value;
 	}
 
-	const infobox = await scrapeCharacterInfobox(page);
 	if (isOk(infobox)) {
 		character.infobox = infobox.value;
 	}

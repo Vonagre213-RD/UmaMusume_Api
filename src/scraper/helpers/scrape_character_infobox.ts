@@ -12,97 +12,101 @@ import { createPageInfobox, getInfoboxTableInformation } from "./Infobox_helpers
 import printReportError from "./print_report_error.js";
 
 export async function scrapeCharacterInfobox(page: Page): Promise<Result<CharacterInfoBox, Error>> {
-	try {
-		const hasSection = await page.locator(SELECTORS.infoboxTableBody).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+    try {
+        const hasSection = await page.locator(SELECTORS.infoboxTableBody).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-		if (!hasSection) {
-			throw new ReportError("section not found", "src/scraper/helpers/scrape_character_infobox.ts", "warning", page.url(), "section not found");
-		}
+        if (!hasSection) {
+            throw new ReportError("section not found", "src/scraper/helpers/scrape_character_infobox.ts", "warning", page.url(), "section not found");
+        }
 
-		const infoboxElement = page.locator(SELECTORS.infoboxTableBody);
-		const trElements = infoboxElement.locator("tr");
+        const infoboxElement = page.locator(SELECTORS.infoboxTableBody);
+        const trElements = infoboxElement.locator("tr");
 
-		const characterInfoboxTable = await getInfoboxTableInformation(trElements);
+        const characterInfoboxTable = await getInfoboxTableInformation(trElements);
 
-		const infobox = await createPageInfobox(createCharacterInfoboxPlaceholder(), characterInfoboxTable, page, updateCharacterInfobox);
+        const infobox = await createPageInfobox(createCharacterInfoboxPlaceholder(), characterInfoboxTable, page, updateCharacterInfobox);
 
-		const infoboxImages = await scrapeCharacterInfoboxImages(page);
-		infobox.infoboxImages = infoboxImages;
-		return ok(infobox);
-	} catch (err) {
-		if (err instanceof ReportError) {
-			printReportError(err);
-			addReportErrorToReport(err);
-			return error(err);
-		}
-		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/helpers/scrape_character_infobox.ts", page.url(), err);
-			return error(err);
-		}
+        const infoboxImages = await scrapeCharacterInfoboxImages(page);
+        infobox.infoboxImages = infoboxImages;
+        return ok(infobox);
+    } catch (err) {
+        if (err instanceof ReportError) {
+            printReportError(err);
+            addReportErrorToReport(err);
+            return error(err);
+        }
+        if (err instanceof Error) {
+            addErrorToReport(err.message, "warning", "src/scraper/helpers/scrape_character_infobox.ts", page.url(), err);
+            return error(err);
+        }
 
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/helpers/scrape_character_infobox.ts", page.url(), Error(String(err)));
-		return error(parseError(err));
-	}
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/helpers/scrape_character_infobox.ts", page.url(), Error(String(err)));
+        return error(parseError(err));
+    }
 }
 
 export async function scrapeCharacterInfoboxImages(page: Page): Promise<BasicImageType[]> {
-	const infobox = await page.locator(".infobox").first().locator(SELECTORS.tabberPanel).all();
-	const characterInfoboxImages: BasicImageType[] = [];
+    const infobox = await page.locator(".infobox").first().locator(SELECTORS.tabberPanel).all();
+    const characterInfoboxImages: BasicImageType[] = [];
 
-	for (const article of infobox) {
-		const type = (await article.getAttribute("id"))!.match(REGEX.selectBeforeLastDash)![1];
+    for (const article of infobox) {
+        const type = (await article.getAttribute("id"))!.match(REGEX.selectBeforeLastDash)![1];
 
-		const image = await getImage(page, article, UMAMUSUME_WIKI_BASE_URL, type, RESOURCESPATHS.main_page.infobox);
-		characterInfoboxImages.push(image as BasicImageType);
-	}
+        const image = await getImage(page, article, UMAMUSUME_WIKI_BASE_URL, type, RESOURCESPATHS.main_page.infobox);
+        characterInfoboxImages.push(image as BasicImageType);
+    }
 
-	return characterInfoboxImages;
+    return characterInfoboxImages;
 }
 
 function updateCharacterInfobox(infobox: CharacterInfoBox, row: ColumnWithHeaderAndSection): void {
-	if (row === null || infobox.profile === null) {
-		return;
-	}
+    if (row === null || infobox.profile === null) {
+        return;
+    }
 
-	if (row.header === "threeSizes") {
-		const numericThreeSizes = row.columnData!.replaceAll(REGEX.selectLetters, "").split(" ");
+    if (row.header === "threeSizes") {
+        const numericThreeSizes = row.columnData!.replaceAll(REGEX.selectLetters, "").split(" ");
 
-		const bust = Number(numericThreeSizes[0]) ?? null;
-		const waist = Number(numericThreeSizes[1]) ?? null;
-		const hips = Number(numericThreeSizes[2]) ?? null;
+        const bust = Number(numericThreeSizes[0]);
+        const waist = Number(numericThreeSizes[1]);
+        const hips = Number(numericThreeSizes[2]);
 
-		infobox.profile.threeSizes = { bust, waist, hips };
-		return;
-	}
-	if (row.header === "height") {
-		const numericHeight = row.columnData!.replaceAll(REGEX.selectLetters, "");
-		infobox.profile.height = Number(numericHeight) ?? null;
+        infobox.profile.threeSizes = {
+            bust: Number.isNaN(bust) ? null : bust,
+            waist: Number.isNaN(waist) ? null : waist,
+            hips: Number.isNaN(hips) ? null : hips
+        };
+        return;
+    }
+    if (row.header === "height") {
+        const numericHeight = row.columnData!.replaceAll(REGEX.selectLetters, "");
+        infobox.profile.height = Number(numericHeight) ?? null;
 
-		return;
-	}
+        return;
+    }
 
-	if (row.header === "imageColors") {
-		const separatedHex = row
-			.columnData!.split(" ")
-			.map((c) => c.trim())
-			.filter((c) => c !== "");
-		infobox.profile.imageColors = separatedHex;
+    if (row.header === "imageColors") {
+        const separatedHex = row
+            .columnData!.split(" ")
+            .map((c) => c.trim())
+            .filter((c) => c !== "");
+        infobox.profile.imageColors = separatedHex;
 
-		return;
-	}
+        return;
+    }
 
-	if (row.header === "shoeSize") {
-		const shoeSizes = row.columnData!.replaceAll(REGEX.selectLetters, "").split(",").map(Number);
-		infobox.profile.shoeSize = shoeSizes ?? null;
+    if (row.header === "shoeSize") {
+        const shoeSizes = row.columnData!.replaceAll(REGEX.selectLetters, "").split(",").map(Number);
+        infobox.profile.shoeSize = shoeSizes ?? null;
 
-		return;
-	}
-	if (row.header === "soloSong") {
-		infobox.profile.soloSong = row.columnData!.split(",");
+        return;
+    }
+    if (row.header === "soloSong") {
+        infobox.profile.soloSong = row.columnData!.split(",");
 
-		return;
-	}
+        return;
+    }
 
-	type availableSections = Exclude<"names" | "profile" | "voice", "">;
-	infobox[row.section as availableSections]![row.header as string] = row.columnData;
+    type availableSections = Exclude<"names" | "profile" | "voice", "">;
+    infobox[row.section as availableSections]![row.header as string] = row.columnData;
 }

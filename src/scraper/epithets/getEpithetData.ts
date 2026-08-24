@@ -5,7 +5,7 @@ import type { BasicImageType } from "../../types/models/party_dash/shared_types.
 import { GAMETORIA_MEDIA_BASE_URL, RESOURCESPATHS } from "../../variables/globals.js";
 import { getImage } from "../helpers/get_image.js";
 
-export async function getEpithetData(page: Page, content: string) {
+export async function getEpithetData(page: Page, content: string): Promise<Epithet> {
 	let element = page.getByText(content, { exact: true });
 
 	let rightElement = element.locator(":scope > div").last();

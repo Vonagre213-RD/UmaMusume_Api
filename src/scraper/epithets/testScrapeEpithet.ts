@@ -2,7 +2,7 @@ import { chromium } from "playwright";
 import { getEpithetData } from "./getEpithetData.js";
 import { getEpithetsContents } from "./getEpithetsContents.js";
 
-export async function testScrapeEpithet() {
+export async function testScrapeEpithet(): Promise<void> {
 	const browser = await chromium.launch({ headless: false });
 	const context = await browser.newContext();
 	const page = await context.newPage();

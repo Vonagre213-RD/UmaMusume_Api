@@ -5,19 +5,34 @@ import { scrapeGalleryPage } from "./gallery_page/scrape_gallery_page.js";
 import { createCharacterPlaceholderObject } from "./helpers/create_character_placeholder.js";
 import scrapeIrlPage from "./irl_page/scrape_irl_page.js";
 import { scrapeMainPage } from "./main_page/scrape_main_page.js";
+import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
 
-export async function scrapeUmaInformation(uma_page_url: string, page: Page): Promise<Character> {
-	await page.goto(`${UMAMUSUME_WIKI_BASE_URL}${uma_page_url}`);
+export async function scrapeUmaInformation(uma_page_url: string, mainSite: Page, gallerySite: Page, realLifeSite: Page): Promise<Character> {
+    const character: Character = createCharacterPlaceholderObject();
 
-	const character: Character = createCharacterPlaceholderObject();
+    await mainSite.goto(`${UMAMUSUME_WIKI_BASE_URL}${uma_page_url}`, {timeout: CONFIGURATION_DATA.config.defaultTimeoutTime, waitUntil:"load"});
+    await gallerySite.goto(`${UMAMUSUME_WIKI_BASE_URL}${uma_page_url}/Gallery`, {timeout: CONFIGURATION_DATA.config.defaultTimeoutTime, waitUntil:"load"});
+    await realLifeSite.goto(`${UMAMUSUME_WIKI_BASE_URL}/IRL:${uma_page_url.replace("/", "")}`, {timeout: CONFIGURATION_DATA.config.defaultTimeoutTime, waitUntil:"load"});
 
-	character.name = uma_page_url.replace("/", "").replaceAll("_", " ");
-	character.main_page = await scrapeMainPage(page);
+    const tasks = [];
 
-	await page.goto(`${UMAMUSUME_WIKI_BASE_URL}${uma_page_url}/Gallery`);
-	character.gallery_page = await scrapeGalleryPage(page);
+    const getMainPage = (async () => {
+        character.name = uma_page_url.replace("/", "").replaceAll("_", " ");
+        character.main_page = await scrapeMainPage(mainSite);
+    })();
 
-	await page.goto(`${UMAMUSUME_WIKI_BASE_URL}/IRL:${uma_page_url.replace("/", "")}`);
-	character.irl_page = await scrapeIrlPage(page);
-	return character;
+    const getGalleryPage = (async () => {
+        character.gallery_page = await scrapeGalleryPage(gallerySite);
+    })();
+
+    const getIrlPage = (async () => {
+        character.irl_page = await scrapeIrlPage(realLifeSite);
+    })();
+
+    tasks.push(getMainPage);
+    tasks.push(getGalleryPage);
+    tasks.push(getIrlPage);
+
+    await Promise.all(tasks);
+    return character;
 }
