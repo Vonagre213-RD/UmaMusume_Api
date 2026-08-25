@@ -2,7 +2,7 @@ import type { Locator, Page } from "playwright";
 import type { BasicImageType } from "../../types/models/party_dash/shared_types.js";
 import type { PossibleEvolution, Skill, TriggerGroup } from "../../types/models/skills/skill.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { GAMETORIA_MEDIA_BASE_URL, RESOURCESPATHS } from "../../variables/globals.js";
+import { GAMETORIA_MEDIA_BASE_URL, REGEX, RESOURCESPATHS, SELECTORS } from "../../variables/globals.js";
 import { getImage } from "../helpers/get_image.js";
 
 export default async function getSkillData(skillLocator: Locator, page: Page): Promise<Skill> {
@@ -10,9 +10,9 @@ export default async function getSkillData(skillLocator: Locator, page: Page): P
 
     await moreButton.click({ button: "left" });
 
-    await page.locator(".skills_skill_tooltip__JIWMZ").first().waitFor({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+    await page.locator(SELECTORS.skillTooltip).first().waitFor({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-    const skillTooltip = page.locator(".skills_skill_tooltip__JIWMZ").first();
+    const skillTooltip = page.locator(SELECTORS.skillTooltip).first();
 
     const [[icon, jpName, enName], [jpDescription, enDescription], rarity, otherVersions, triggerGroups, baseCost, activation, evolvesFrom, characters, charactersEvents] = await Promise.all([
         getSkillNameAndIcon(page, skillTooltip),
@@ -100,7 +100,7 @@ async function getPossibleEvolutions(page: Page, skillTooltip: Locator): Promise
 
         await possibleEvolutionsButton.click();
 
-        const evolutionsWindows = page.locator(".tooltips_tooltip__NxFYo").nth(1);
+        const evolutionsWindows = page.locator(SELECTORS.tooltipWindow).nth(1);
 
         const elements = await evolutionsWindows.locator(":scope > div").all();
 
@@ -110,7 +110,7 @@ async function getPossibleEvolutions(page: Page, skillTooltip: Locator): Promise
         for (const element of elements) {
             tasks.push(
                 (async () => {
-                    const textsElements = element.locator("span:has(div) > div");
+                    const textsElements = element.locator(SELECTORS.evolutionNameElement);
 
                     const texts = await textsElements.allTextContents();
 
@@ -133,7 +133,7 @@ async function getScenariosIds(page: Page, skillTooltip: Locator): Promise<strin
     let scenarios: null | string[] = null;
 
     if (hasScenariosSection) {
-        const scenariosSectionImgs = await skillTooltip.locator("div", { hasText: "Scenarios:" }).locator("span:has(> img)").all();
+        const scenariosSectionImgs = await skillTooltip.locator("div", { hasText: "Scenarios:" }).locator(SELECTORS.spanWithImage).all();
 
         scenarios = [];
         const tasks = [];
@@ -159,17 +159,17 @@ async function getSupportInformation(page: Page, skillTooltip: Locator, name: st
     let supports: null | string[] = null;
 
     if (hasSupportSection) {
-        const supportSectionImgs = await skillTooltip.locator("div", { hasText: name }).locator("span:has(> img)").all();
+        const supportSectionImgs = await skillTooltip.locator("div", { hasText: name }).locator(SELECTORS.spanWithImage).all();
 
         supports = [];
         for (const supportElement of supportSectionImgs) {
             await supportElement.click({ button: "left" });
 
-            const supportWindow = page.locator(".tooltips_tooltip__NxFYo").nth(1);
+            const supportWindow = page.locator(SELECTORS.tooltipWindow).nth(1);
 
             const url = await supportWindow.locator("a").getAttribute("href");
 
-            const id = url!.match(/.*\/(.*)/)!;
+            const id = url!.match(REGEX.selectNameAfterLastSlash)!;
 
             supports.push(id[1]!);
 
@@ -186,7 +186,7 @@ async function getCharactersObtentionData(page: Page, skillTooltip: Locator, nam
     let characters: null | string[] = null;
 
     if (hasCharactersSection) {
-        const charactersSectionImgs = await skillTooltip.locator("div", { hasText: name }).locator("span:has(> img)").all();
+        const charactersSectionImgs = await skillTooltip.locator("div", { hasText: name }).locator(SELECTORS.spanWithImage).all();
         characters = [];
 
         for (const imgElement of charactersSectionImgs) {
@@ -238,7 +238,7 @@ async function getTriggerGroups(skillTooltip: Locator): Promise<TriggerGroup[]> 
     const triggerGroups: TriggerGroup[] = [];
 
     if (!hasTriggerGroups) {
-        const singleTriggerGroup = skillTooltip.locator(":scope > div", { hasText: /Conditions:/ });
+        const singleTriggerGroup = skillTooltip.locator(":scope > div", { hasText: REGEX.selectConditionsLabel });
 
         const triggerData = await getTriggerGroupsData(singleTriggerGroup);
 
@@ -247,7 +247,7 @@ async function getTriggerGroups(skillTooltip: Locator): Promise<TriggerGroup[]> 
         return triggerGroups;
     }
 
-    const triggerGroupsLocators = await skillTooltip.locator("div ", { hasText: /Trigger [0-9].+/ }).all();
+    const triggerGroupsLocators = await skillTooltip.locator("div ", { hasText: REGEX.selectNumberedTriggerLabel }).all();
     for (const locator of triggerGroupsLocators) {
         const group = await getTriggerGroupsData(locator);
 
@@ -265,7 +265,7 @@ async function getBaseCost(skillTooltip: Locator): Promise<number> {
     if (hasBaseCostElement) {
         const baseCostElementText = (await skillTooltip.locator("div").filter({ hasText: "Base cost:" }).textContent())!.replace("Base cost:", "").trim();
 
-        baseCost = Number(baseCostElementText.replaceAll(/[a-zA-Z :]/g, ""));
+        baseCost = Number(baseCostElementText.replaceAll(REGEX.selectLettersSpacesAndColons, ""));
     }
 
     return baseCost;
@@ -274,7 +274,7 @@ async function getTriggerGroupsData(triggerGroupLocator: Locator): Promise<Trigg
     const [conditionsText, hasPreconditions, baseDurationText, hasBaseDuration, hasBaseCooldown] = await Promise.all([
         triggerGroupLocator
             .locator("div")
-            .filter({ hasText: /Conditions:/ })
+            .filter({ hasText: REGEX.selectConditionsLabel })
             .textContent(),
         triggerGroupLocator.locator("div").filter({ hasText: "Preconditions:" }).isVisible(),
         triggerGroupLocator.locator("div").filter({ hasText: "Base duration:" }).textContent(),
@@ -293,7 +293,7 @@ async function getTriggerGroupsData(triggerGroupLocator: Locator): Promise<Trigg
     let baseDuration: "Infinite" | number = "Infinite";
 
     if (baseDuration && baseDurationText !== "Infinite" && hasBaseDuration) {
-        const sanitizedText = baseDurationText!.replaceAll(/[a-zA-Z %]/g, "");
+        const sanitizedText = baseDurationText!.replaceAll(REGEX.selectLettersSpacesAndPercents, "");
 
         baseDuration = Number(sanitizedText);
     }
@@ -303,12 +303,12 @@ async function getTriggerGroupsData(triggerGroupLocator: Locator): Promise<Trigg
     if (hasBaseCooldown) {
         const cooldownText = await triggerGroupLocator.locator("div", { hasText: "Base cooldown:" }).textContent();
 
-        baseCooldown = Number(cooldownText!.replaceAll(/[a-zA-Z :]/g, "").trim());
+        baseCooldown = Number(cooldownText!.replaceAll(REGEX.selectLettersSpacesAndColons, "").trim());
     }
 
     const effectsElements = await triggerGroupLocator
         .locator(":scope > div > div")
-        .filter({ hasText: /Effect [0-9]|Effect:/, hasNotText: "Target" })
+        .filter({ hasText: REGEX.selectEffectLabel, hasNotText: "Target" })
         .all();
 
     const effects: {
@@ -328,7 +328,7 @@ async function getTriggerGroupsData(triggerGroupLocator: Locator): Promise<Trigg
             const siblingText = await effectElement.locator(":scope + div").textContent();
 
             if (siblingText!.includes("Target") || siblingText!.includes("target")) {
-                target = siblingText!.match(/.*: (.*)/)![1];
+                target = siblingText!.match(REGEX.selectTargetAfterColon)![1];
             }
         }
 
@@ -338,7 +338,7 @@ async function getTriggerGroupsData(triggerGroupLocator: Locator): Promise<Trigg
         let effectTexts: RegExpMatchArray | null = null;
 
         if (!text.includes("target")) {
-            effectTexts = text!.match(/(.*)(\(.*\))/)!;
+            effectTexts = text!.match(REGEX.selectEffectNameAndAmount)!;
 
             if (!effectTexts) {
                 continue;
@@ -349,8 +349,8 @@ async function getTriggerGroupsData(triggerGroupLocator: Locator): Promise<Trigg
         }
 
         effects.push({
-            name: effectTexts[1]!.replaceAll(/Effect [0-9]:|Effect:/g, "").trim()!,
-            amount: Number(effectTexts[2]!.replaceAll(/[()]/g, "")),
+            name: effectTexts[1]!.replaceAll(REGEX.selectEffectNumberedPrefix, "").trim()!,
+            amount: Number(effectTexts[2]!.replaceAll(REGEX.selectParentheses, "")),
             target: target ?? null
         });
     }

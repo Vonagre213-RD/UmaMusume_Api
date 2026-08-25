@@ -13,14 +13,14 @@ export const CONFIGURATION_DATA: Config = {
 	webInformationScraper: {
 		enabled: true,
 		maxTasks: 4,
-		franchiseMedia: { scrape: true, asyncronously: true, maxPages: 3 },
-		partyDash: { scrape: true, asyncronously: true, maxPages: 3 },
-		supports: { scrape: true, asyncronously: true, maxPages: 3 },
-		trainees: { scrape: true, asyncronously: true, maxPages: 3 },
-		items: { scrape: true, asyncronously: true, maxPages: 3 },
-		races: { scrape: true, asyncronously: true, maxPages: 3 },
-		scenarios: { scrape: true, asyncronously: true, maxPages: 3 },
-		epithets: { scrape: true, asyncronously: true, maxPages: 3 },
-		skills: { scrape: true, asyncronously: true, maxPages: 3 }
+		franchiseMedia: { scrape: true, maxPages: 3 },
+		partyDash: { scrape: true, maxPages: 3 },
+		supports: { scrape: true, maxPages: 3 },
+		trainees: { scrape: true, maxPages: 3 },
+		items: { scrape: true, maxPages: 3 },
+		races: { scrape: true, maxPages: 3 },
+		scenarios: { scrape: true, maxPages: 3 },
+		epithets: { scrape: true, maxPages: 3 },
+		skills: { scrape: true, maxPages: 3 }
 	}
 };

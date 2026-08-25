@@ -1,1 +1,3563 @@
-[]
+[
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Straight Liner",
+      "jp": "直線番長"
+    },
+    "conditions": [
+      "Win the Ibis Summer Dash",
+      "Win the Lumiere Autumn Dash",
+      "Win the Idaten Stakes"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Reminiscent",
+      "jp": "名バを訪ねて"
+    },
+    "conditions": [
+      "Win the Shinzan Kinen",
+      "Win the Kyodo News Hai",
+      "Win the Yayoi Sho",
+      "Win the St. Lite Kinen"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "National Star",
+      "jp": "全国区"
+    },
+    "conditions": [
+      "Win a graded race once in each of the 10 central race courses"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Gold Hunter",
+      "jp": "ゴールドハンター"
+    },
+    "conditions": [
+      "Win any two of the following: Kyoto Kimpai, Nakayama Kimpai, and Kinko Sho"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Jinx Breaker",
+      "jp": "ジンクスブレイカー"
+    },
+    "conditions": [
+      "Win the Aoba Sho",
+      "Win the Tokyo Yushun (Japanese Derby)"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Unconventional Girl",
+      "jp": "型破りウマ娘"
+    },
+    "conditions": [
+      "Win the Junior Make Debut without having done any training"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Miss Dolphin",
+      "jp": "ミス・ドルフィン"
+    },
+    "conditions": [
+      "Train stamina 35 times"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Body of Steel",
+      "jp": "鋼のフィジカル"
+    },
+    "conditions": [
+      "Reach guts training level 5"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Hard Work Genius",
+      "jp": "努力の天才"
+    },
+    "conditions": [
+      "Reach power training level 5"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Quiz King",
+      "jp": "クイズ王"
+    },
+    "conditions": [
+      "Reach wisdom training level 4"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Comical Inheritance",
+      "jp": "お笑い継承"
+    },
+    "conditions": [
+      "Inherit memories from a parent with 1200 or more wisdom",
+      "Inherit memories from a parent with 400 or less wisdom"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Compatible Inheritance",
+      "jp": "お似合い継承"
+    },
+    "conditions": [
+      "Inherit memories from parents with 600 or more wisdom",
+      "Reach 600 or more wisdom"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Strong-Legged Girl",
+      "jp": "豪脚ウマ娘"
+    },
+    "conditions": [
+      "Reach 600 or more power",
+      "Reach 600 or more guts",
+      "Win a G1 race as a Betweener or Chaser"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Snow Queen",
+      "jp": "雪の女王"
+    },
+    "conditions": [
+      "Participate in at least 3 races with snowfall and win 2 of them"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Rainy Girl",
+      "jp": "レイニーウマ娘"
+    },
+    "conditions": [
+      "Participate in at least 4 races with rainy weather and win 3 of them"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Miss Cloudy",
+      "jp": "ミス・クラウディ"
+    },
+    "conditions": [
+      "Participate in at least 4 races with cloudy weather and win 3 of them"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Victory Persistence",
+      "jp": "勝利への執念"
+    },
+    "conditions": [
+      "Win a race after having lost 5 consecutive races"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Dirt Expert",
+      "jp": "ダート巧者"
+    },
+    "conditions": [
+      "Win 10 dirt races"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "No Questions Asked",
+      "jp": "問答無用"
+    },
+    "conditions": [
+      "Win at least two graded races by a large distance"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Bronze Collector",
+      "jp": "ブロンズコレクター"
+    },
+    "conditions": [
+      "Finish at 3rd place in 3 G1 races"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Unpredictable",
+      "jp": "意外性"
+    },
+    "conditions": [
+      "Inherit memories from a parent with short-distance aptitude of A or higher",
+      "Win a G1 race with a length of 3000m or more once"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Uncrowned King",
+      "jp": "無冠の帝王"
+    },
+    "conditions": [
+      "Participate in at least one G1 race, but don't win any of them",
+      "Complete the Career with at least C rank"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Hyoutan Girl",
+      "jp": "瓢箪からウマ娘"
+    },
+    "conditions": [
+      "Inherit memories from parents that did not win any graded races",
+      "Win at least one G1 race"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Kikka Sho Memories",
+      "jp": "菊花賞への想い"
+    },
+    "conditions": [
+      "Inherit memories from a parent that won the Kikuka Sho",
+      "Win the Kikuka Sho"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Derby Memories",
+      "jp": "ダービーへの想い"
+    },
+    "conditions": [
+      "Inherit memories from a parent that won the Tokyo Yushun (Japanese Derby)",
+      "Win the Tokyo Yushun (Japanese Derby)"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Satsuki Sho Memories",
+      "jp": "皐月賞への想い"
+    },
+    "conditions": [
+      "Inherit memories from a parent that won the Satsuki Sho",
+      "Win the Satsuki Sho"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Oaks Memories",
+      "jp": "オークスへの想い"
+    },
+    "conditions": [
+      "Inherit memories from a parent that won the Japanese Oaks",
+      "Win the Japanese Oaks"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Oka Sho Memories",
+      "jp": "桜花賞への想い"
+    },
+    "conditions": [
+      "Inherit memories from a parent that won the Oka Sho",
+      "Win the Oka Sho"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Start of a Legend",
+      "jp": "伝説の始まり"
+    },
+    "conditions": [
+      "Win the Junior Make Debut with a difference of at least 7 lengths"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Seasoned Girl",
+      "jp": "仕上がりウマ娘"
+    },
+    "conditions": [
+      "Participate in at least 10 races",
+      "Have a Mood level of Perfect for all races",
+      "Complete the Career"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Rampaging Girl",
+      "jp": "暴れん坊ウマ娘"
+    },
+    "conditions": [
+      "Win three races in which you were rushing"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Late Start Genius",
+      "jp": "出遅れの大器"
+    },
+    "conditions": [
+      "Win your first G1 race in the third year of training (Senior class)"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Swift Front Runner",
+      "jp": "韋駄天走り"
+    },
+    "conditions": [
+      "Reach 600 or more speed",
+      "Win 6 races as a Runner"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Derby Girl",
+      "jp": "ダービーウマ娘"
+    },
+    "conditions": [
+      "Win the Tokyo Yushun (Japanese Derby)"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Oaks Girl",
+      "jp": "オークスウマ娘"
+    },
+    "conditions": [
+      "Win the Japanese Oaks"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Ambusher",
+      "jp": "伏兵"
+    },
+    "conditions": [
+      "Win a graded race being the 6th to 9th most popular"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Wide Girl",
+      "jp": "ワイドなウマ娘"
+    },
+    "conditions": [
+      "Participate in at least 10 races",
+      "Always get 3rd place or better in races",
+      "Complete the Career"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Win Streak Girl",
+      "jp": "連勝ウマ娘"
+    },
+    "conditions": [
+      "Don't lose any race lower than Open (OP)",
+      "Win 5 graded races in a row"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Sense of Stability",
+      "jp": "安定感"
+    },
+    "conditions": [
+      "Participate in at least 10 races",
+      "Have a win rate of 80%"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Sixth Sense",
+      "jp": "第六感の持ち主"
+    },
+    "conditions": [
+      "Enter at least 10 races",
+      "Don't fail a single training",
+      "Complete the Career"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Miss All Dirt",
+      "jp": "ミス・オールダート"
+    },
+    "conditions": [
+      "Enter at least 10 races",
+      "Only enter Dirt races",
+      "Complete the Career"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Miss All Turf",
+      "jp": "ミス・オールターフ"
+    },
+    "conditions": [
+      "Enter at least 10 races",
+      "Only enter Turf races",
+      "Complete the Career"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Typhoon Eyes",
+      "jp": "台風の目"
+    },
+    "conditions": [
+      "Win a G1 race without having won any other graded races before"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "G2 Girl",
+      "jp": "GⅡウマ娘"
+    },
+    "conditions": [
+      "Win a G2 race"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Big Prize Girl",
+      "jp": "重賞ウマ娘"
+    },
+    "conditions": [
+      "Win a graded race"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Make Debut",
+      "jp": "メイクデビュー"
+    },
+    "conditions": [
+      "Participate in the Make Debut"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Veteran Horsegirl",
+      "jp": "ベテランウマ娘"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win 10 races of grade Open or higher",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Hokkaido Master",
+      "jp": "北海道マスター"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win three graded races that are held in either Sapporo or Hakodate",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Tohoku Master",
+      "jp": "東北マスター"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win three graded races that are held in either Fukushima or Niigata",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Kanto Master",
+      "jp": "関東マスター"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win three graded races that are held in either Tokyo, Nakayama or Ooi",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "West Japan Master",
+      "jp": "西日本マスター"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win three graded races that are held in either Chukyo, Hanshin or Kyoto",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Kokura Master",
+      "jp": "小倉マスター"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win two graded races that are held in Kokura",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Regional Journey",
+      "jp": "地方巡りの旅"
+    },
+    "conditions": [
+      "Win at least one graded race at 4 or more local racegrounds each"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Regional Tourist",
+      "jp": "地方観光"
+    },
+    "conditions": [
+      "Win 3 races at local racegrounds"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Late-Night Show",
+      "jp": "レイトショー"
+    },
+    "conditions": [
+      "Participate in at least 4 races at night and win 3 of them"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Sunset Horsegirl",
+      "jp": "夕焼けウマ娘"
+    },
+    "conditions": [
+      "Participate in at least 4 races in the evening and win 3 of them"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Regional Reminiscence",
+      "jp": "地方で名バを訪ねて"
+    },
+    "conditions": [
+      "Win the Diolite Kinen",
+      "Win the Empress Hai",
+      "Win the Sparking Lady Cup",
+      "Win the Mercury Cup"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
+      "name": "nickname_1",
+      "path": "/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "自主トレウマ娘",
+      "jp": "自主トレウマ娘"
+    },
+    "conditions": [
+      "Complete a Career with Independent Training"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Team Connection",
+      "jp": "チームの繋がり"
+    },
+    "conditions": [
+      "Aoharu Hai scenario only",
+      "Trigger at least 50 Aoharu Special Trainings",
+      "Complete the Career"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Mutual Improvement",
+      "jp": "切磋琢磨"
+    },
+    "conditions": [
+      "Aoharu Hai scenario only",
+      "Trigger at least three Aoharu Special Trainings in the same turn",
+      "Complete the Career"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Breadwinner",
+      "jp": "稼ぎ頭"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Get a total of 1000 Special Shop coins",
+      "Complete the Career"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "First Step to Glory",
+      "jp": "栄光への第一歩"
+    },
+    "conditions": [
+      "Win at least 15 G1 races",
+      "Complete the Career"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Skillful Singer",
+      "jp": "歌唱上手"
+    },
+    "conditions": [
+      "Grand Live scenario only",
+      "Practice 10 or more different songs",
+      "Complete the Career"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Heavenly Performer",
+      "jp": "天性のパフォーマー"
+    },
+    "conditions": [
+      "Grand Live scenario only",
+      "Gather a total of 1500 or more Performance tokens",
+      "Complete the Career"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Descendant",
+      "jp": "受け継ぎし者"
+    },
+    "conditions": [
+      "Grand Masters scenario only",
+      "Obtain one of each Goddess' Wisdom"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Compiler of Knowledge",
+      "jp": "知識の収集者"
+    },
+    "conditions": [
+      "Grand Masters scenario only",
+      "Obtain 60 Knowledge Fragments"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "StarS",
+      "jp": "StarS"
+    },
+    "conditions": [
+      "Project L'Arc scenario only",
+      "Carry out an SS Match with five other horsegirls"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Overseas Race Specialist",
+      "jp": "海外レース博士"
+    },
+    "conditions": [
+      "Project L'Arc scenario only",
+      "Obtain a total of 9 Overseas Aptitudes"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Good Counselor",
+      "jp": "相談上手"
+    },
+    "conditions": [
+      "U.A.F. Ready GO! scenario only",
+      "Use the counseling feature a total of 15 times",
+      "Complete the Career"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Link Master",
+      "jp": "リンクマスター"
+    },
+    "conditions": [
+      "U.A.F. Ready GO! scenario only",
+      "Perform a Link Training with 5 disciplines at the same time"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Rebellious Phase",
+      "jp": "反抗期"
+    },
+    "conditions": [
+      "Inherit memories from parents with 1200 or more wisdom",
+      "Reach 400 or less wisdom",
+      "Complete the Career"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Mutations",
+      "jp": "突然変異"
+    },
+    "conditions": [
+      "Inherit memories from a parent with a rank of C or lower",
+      "Complete the Career with a rank of A or higher"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Unbeatable Lineage",
+      "jp": "無敗の系譜"
+    },
+    "conditions": [
+      "Inherit memories from a parent that was undefeated",
+      "Participate in at least 10 races",
+      "Be undefeated",
+      "Complete the Career"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Elite Girl",
+      "jp": "エリートウマ娘"
+    },
+    "conditions": [
+      "Inherit memories from a parent that won the Classic Triple Crown medal",
+      "Inherit memories from a parent that won the Triple Tiara medal",
+      "Complete the Career"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Powerful Girl",
+      "jp": "パワフルウマ娘"
+    },
+    "conditions": [
+      "Reach 1000 or more power",
+      "Reach 1000 or more guts"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Superhuman Girl",
+      "jp": "超人ウマ娘"
+    },
+    "conditions": [
+      "Win a short-distance G1 race",
+      "Win a mile-distance G1 race",
+      "Win a medium-distance G1 race",
+      "Win a long-distance G1 race",
+      "Win a dirt G1 race"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Free Girl",
+      "jp": "自在ウマ娘"
+    },
+    "conditions": [
+      "Win at least one graded race as a Runner",
+      "Win at least one graded race as a Leader",
+      "Win at least one graded race as a Betweener",
+      "Win at least one graded race as a Chaser"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Good at Both Long and Short",
+      "jp": "長短併せ呑む"
+    },
+    "conditions": [
+      "Win a short-distance G1 race",
+      "Win a long-distance G1 race"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "All-Rounder",
+      "jp": "オールラウンダー"
+    },
+    "conditions": [
+      "Win 3 turf G1 races",
+      "Win 3 dirt G1 races"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Nitouryuu",
+      "jp": "二刀流"
+    },
+    "conditions": [
+      "Win at least one G1 turf race",
+      "Win at least one G1 dirt race"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Strict Habit",
+      "jp": "堅実派"
+    },
+    "conditions": [
+      "Raise all trainings to level 3 or higher",
+      "Complete the Career"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Skill Collector",
+      "jp": "スキルコレクター"
+    },
+    "conditions": [
+      "Learn at least 15 skills"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Fighting Spirit",
+      "jp": "闘魂"
+    },
+    "conditions": [
+      "Win a G1 race at a Mood level of Terrible"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "King of Ooi",
+      "jp": "大井の帝王"
+    },
+    "conditions": [
+      "Win 4 G1 races held at the Ooi racecourse"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Speed Star",
+      "jp": "スピードスター"
+    },
+    "conditions": [
+      "Win the Takamatsunomiya Kinen",
+      "Win the Sprinters Stakes",
+      "Win the Yasuda Kinen",
+      "Win the Mile Championship"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Naniwabushi",
+      "jp": "浪花節"
+    },
+    "conditions": [
+      "Win the Hanshin Juvenile Fillies or the Asahi Hai Futurity Stakes",
+      "Win the Osaka Hai",
+      "Win the Oka Sho",
+      "Win the Takarazuka Kinen"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Irregular Double Crown",
+      "jp": "変則二冠ウマ娘"
+    },
+    "conditions": [
+      "Win the NHK Mile Cup",
+      "Win the Tokyo Yushun (Japanese Derby)"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Unrefined Mile King",
+      "jp": "粗削りのマイル王"
+    },
+    "conditions": [
+      "Win the Yasuda Kinen (Classic)"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Speed Queen",
+      "jp": "スピードクイーン"
+    },
+    "conditions": [
+      "Reach 1200 or more Speed"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Young Top Star",
+      "jp": "若きトップスタァ"
+    },
+    "conditions": [
+      "Win the Takarazuka Kinen (Classic)"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Iron Girl",
+      "jp": "アイアンウマ娘"
+    },
+    "conditions": [
+      "Participate in 20 races"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Flawless",
+      "jp": "完全無欠"
+    },
+    "conditions": [
+      "Clear all training objectives",
+      "Be undefeated",
+      "Complete the Career"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Spring Senior Triple Crown",
+      "jp": "春シニア三冠ウマ娘"
+    },
+    "conditions": [
+      "Win the Osaka Hai",
+      "Win the Tenno Sho (Spring)",
+      "Win the Takarazuka Kinen"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Autumn Senior Triple Crown",
+      "jp": "秋シニア三冠ウマ娘"
+    },
+    "conditions": [
+      "Win the Tenno Sho (Autumn)",
+      "Win the Japan Cup",
+      "Win the Arima Kinen"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Triple Crown Girl",
+      "jp": "三冠ウマ娘"
+    },
+    "conditions": [
+      "Win the Satsuki Sho",
+      "Win the Tokyo Yushun (Japanese Derby)",
+      "Win the Kikuka Sho"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Double Crown",
+      "jp": "二冠ウマ娘"
+    },
+    "conditions": [
+      "Win any two of the following: Satsuki Sho, Tokyo Yushun (Japanese Derby), Kikuka Sho"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Triple Tiara",
+      "jp": "トリプルティアラ"
+    },
+    "conditions": [
+      "Win the Oka Sho",
+      "Win the Japanese Oaks",
+      "Win the Shuka Sho"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Double Tiara",
+      "jp": "ダブルティアラ"
+    },
+    "conditions": [
+      "Win any two of the following: Oka Sho, Japanese Oaks, Shuka Sho"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Tenno Sho Series",
+      "jp": "天皇賞春秋連覇"
+    },
+    "conditions": [
+      "Win the Tenno Sho (Spring)",
+      "Win the Tenno Sho (Autumn)"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Year-End Champion",
+      "jp": "年末の覇者"
+    },
+    "conditions": [
+      "Win the Hopeful Stakes",
+      "Win the Arima Kinen twice"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Grand Prix II",
+      "jp": "グランプリ2世"
+    },
+    "conditions": [
+      "Inherit memories from a parent that won the Arima Kinen and Takarazuka Kinen",
+      "Win the Arima Kinen",
+      "Win the Takarazuka Kinen"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Silver Collector",
+      "jp": "シルバーコレクター"
+    },
+    "conditions": [
+      "Finish at 2nd place in 3 G1 races"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Turf Demon",
+      "jp": "芝の鬼"
+    },
+    "conditions": [
+      "Win 15 turf races"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Turf Magician",
+      "jp": "ターフの魔術師"
+    },
+    "conditions": [
+      "Reach 800 or more speed",
+      "Participate in at least 15 turf races"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Yokozuna Wrestler",
+      "jp": "横綱相撲"
+    },
+    "conditions": [
+      "Win a total of 6 G1 or G2 races with a difference of at least 3 lengths as a Runner or Leader"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Thoroughbred Stayer",
+      "jp": "生粋のステイヤー"
+    },
+    "conditions": [
+      "Win 4 G1 races with a length of 2400m or higher"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Monster of the New Era",
+      "jp": "新世代の怪物"
+    },
+    "conditions": [
+      "Be undefeated since your Debut and win 5 races in a row, including 3 G1 races"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "G1 Girl",
+      "jp": "GⅠウマ娘"
+    },
+    "conditions": [
+      "Win a G1 race"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Charismatic Horsegirl",
+      "jp": "カリスマウマ娘"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win the Satsuki Sho",
+      "Win the Tokyo Yushun (Japanese Derby)",
+      "Win the Kikuka Sho",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Virtuoso Sprinter",
+      "jp": "凄腕スプリンター"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win the Takamatsunomiya Kinen",
+      "Win the Sprinters Stakes",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Dirt G1 Sovereign",
+      "jp": "ダートGⅠ帝王"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win 5 dirt G1 races",
+      "Reward: 2 random stats +15"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Dirt G1 Monster",
+      "jp": "ダートGⅠ怪物"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win 4 dirt G1 races",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Dirt G1 Braver",
+      "jp": "ダートGⅠ強者"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win 3 dirt G1 races",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Heroine",
+      "jp": "ヒロインウマ娘"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win the Oka Sho",
+      "Win the Japanese Oaks",
+      "Win the Shuka Sho",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Lightspeed Sprinter",
+      "jp": "光速スプリンター"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win the Takamatsunomiya Kinen",
+      "Win the Sprinters Stakes",
+      "Win the Yasuda Kinen",
+      "Win the Mile Championship",
+      "Reward: 2 random stats +15"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Shield Champion",
+      "jp": "盾の覇者"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win the Tenno Sho (Spring)",
+      "Win the Tenno Sho (Autumn)",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Spring Champion",
+      "jp": "春の覇者"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win the Osaka Hai",
+      "Win the Tenno Sho (Spring)",
+      "Win the Takarazuka Kinen",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Autumn Champion",
+      "jp": "秋の覇者"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win the Tenno Sho (Autumn)",
+      "Win the Japan Cup",
+      "Win the Arima Kinen",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Dirt Connoisseur",
+      "jp": "ダート玄人"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win 10 Dirt races",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Dirt Adept",
+      "jp": "ダート上手"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win 5 dirt races",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Core Distance Champion",
+      "jp": "根幹距離の覇者"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win 10 core distance races",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Non-Core Distance Champion",
+      "jp": "非根幹距離の覇者"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win 10 non-core distance races",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Dirt Sprinter",
+      "jp": "ダートスプリンター"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win the JBC Sprint twice",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Delicate Horsegirl",
+      "jp": "可憐なウマ娘"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win three races with 'Uma Musume Stakes' in their name",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Dirt Rising Star",
+      "jp": "ダートの新星"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win the Unicorn Stakes",
+      "Win the Leopard Stakes",
+      "Win the Japan Dirt Derby",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Ms. Worldwide",
+      "jp": "ワールドウマ娘"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win three races which include a country's name in their name",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Junior Horsegirl",
+      "jp": "ジュニアウマ娘"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win three races with 'Junior Stakes' in their name",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Famous Horsegirl",
+      "jp": "名人ウマ娘"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win one turf short-distance, mile, medium-distance and long-distance race",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Expert Horsegirl",
+      "jp": "達人ウマ娘"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win one dirt short-distance, mile and medium-distance race",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Sand Specialist",
+      "jp": "砂のスペシャリスト"
+    },
+    "conditions": [
+      "Learn at least 5 skills that will only activate on dirt tracks"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Kawasaki Iron Man",
+      "jp": "川崎の鉄人"
+    },
+    "conditions": [
+      "Win 5 graded races in Kawasaki"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Night Parade",
+      "jp": "ナイトパレード"
+    },
+    "conditions": [
+      "Win 5 races carried out at night"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Nostalgic Horsegirl",
+      "jp": "ノスタルジーウマ娘"
+    },
+    "conditions": [
+      "Win 5 races carried out in the evening"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Dirt Demon",
+      "jp": "ダートの鬼"
+    },
+    "conditions": [
+      "Win 15 dirt races"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Sand Speed Star",
+      "jp": "砂のスピードスター"
+    },
+    "conditions": [
+      "Win the Procyon Stakes",
+      "Win the Cluster Cup",
+      "Win the Capella Stakes",
+      "Win the JBC Sprint"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Queen of Both Terrains",
+      "jp": "二つのバ場の女王"
+    },
+    "conditions": [
+      "Win the Japanese Oaks",
+      "Win the Kanto Oaks"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Hero of the Dirt Mile",
+      "jp": "ダートマイルの勇者"
+    },
+    "conditions": [
+      "Win the Zen-Nippon Junior Yushun",
+      "Win the M.C. Nambu Hai",
+      "Win the February Stakes"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_2",
+      "path": "/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Perfect Heroine of the Regionals",
+      "jp": "地方の完全女傑"
+    },
+    "conditions": [
+      "Win the Marine Cup",
+      "Win the Kanto Oaks",
+      "Win the Sparking Lady Cup",
+      "Win the Ladies' Prelude",
+      "Win the JBC Ladies’ Classic",
+      "Win the TCK Jo-o Hai",
+      "Win the Empress Hai"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Supreme Commander of Japan",
+      "jp": "日本の総大将"
+    },
+    "conditions": [
+      "Special Week only",
+      "Win the Tokyo Yushun (Japanese Derby) with a difference of at least 5 lengths while also being the most popular",
+      "Win the Tenno Sho (Spring)",
+      "Win the Tenno Sho (Autumn)",
+      "Win the Japan Cup"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Dimensional Runaway",
+      "jp": "異次元の逃亡者"
+    },
+    "conditions": [
+      "Silence Suzuka only",
+      "Without losing any races inbetween, win at least 6 graded races while using the Runner strategy and being the most popular, with one of them being the Takarazuka Kinen",
+      "Win the Takarazuka Kinen while staying in the lead from the 200m mark to the goal line"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Sovereign",
+      "jp": "帝王"
+    },
+    "conditions": [
+      "Tokai Teio only",
+      "Inherit memories from a parent that won at least 7 G1 races",
+      "Be the most popular in at least 4 G1 races",
+      "Win the Satsuki Sho and Tokyo Yushun (Japanese Derby) while being undefeated",
+      "Win the Arima Kinen (Senior)"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Supercar",
+      "jp": "スーパーカー"
+    },
+    "conditions": [
+      "Maruzensky only",
+      "Win 8 consecutive races while being undefeated",
+      "Have an average win length difference of at least 7 lengths"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Beautiful Triple Crown Girl",
+      "jp": "麗しの三冠ウマ娘"
+    },
+    "conditions": [
+      "Fuji Kiseki only",
+      "Win the Make Debut with a difference of at least 8 lengths",
+      "Win the Asahi Hai Futurity Stakes as the most popular",
+      "Win the Satsuki Sho as the most popular",
+      "Win the Tokyo Yushun (Japanese Derby) as the most popular",
+      "Win the Kikuka Sho as the most popular"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Unpredencented",
+      "jp": "破天荒"
+    },
+    "conditions": [
+      "Gold Ship only",
+      "Win at least 6 G1 races, including the Satsuki Sho, Kikuka Sho, and Takarazuka Kinen",
+      "Earn a total of at least 480000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Empress of Breaking Common Sense",
+      "jp": "常識破りの女帝"
+    },
+    "conditions": [
+      "Vodka only",
+      "Win 7 G1 races, including the Tokyo Yushun (Japanese Derby), Yasuda Kinen, Japan Cup, Tenno Sho (Autumn), and Victoria Mile"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Miss Perfect",
+      "jp": "ミスパーフェクト"
+    },
+    "conditions": [
+      "Daiwa Scarlet only",
+      "Inherit memories from a parent that won the Satsuki Sho",
+      "Finish 2nd or better in every race you participate in",
+      "Win 10 graded races, including the Oka Sho, Shuka Sho and Queen Elizabeth II Cup"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "The Strongest Miler",
+      "jp": "最強マイラー"
+    },
+    "conditions": [
+      "Taiki Shuttle only",
+      "Win 5 graded races, including the Unicorn Stakes and Yasuda Kinen, with one of them being in rainy weather",
+      "Win the Mile Championship with a difference of at least 5 lengths"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Phoenix",
+      "jp": "不死鳥"
+    },
+    "conditions": [
+      "Grass Wonder only",
+      "Win the Asahi Hai Futurity Stakes with a Mood level of Good or lower",
+      "Win the Arima Kinen (Classic) with a Mood level of Good or lower",
+      "Win the Takarazuka Kinen (Senior) with a Mood level of Good or lower",
+      "Win the Arima Kinen (Senior) with a Mood level of Good or lower"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Amazoness",
+      "jp": "女傑"
+    },
+    "conditions": [
+      "Hishi Amazon only",
+      "Without losing any races inbetween, win at least 6 graded races in which you are the most popular as a Chaser, and overtake 5 others on the last straight in at least 2 of them"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Great Actor",
+      "jp": "名優"
+    },
+    "conditions": [
+      "Mejiro McQueen only",
+      "Win the Kikuka Sho",
+      "Win the Tenno Sho (Spring)",
+      "Reach 1200 or more Stamina",
+      "Earn a total of at least 320000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Strange Bird",
+      "jp": "怪鳥"
+    },
+    "conditions": [
+      "El Condor Pasa only",
+      "Finish 2nd or better in every race",
+      "Win the Japan Cup (Classic) as a Leader",
+      "Earn a total of at least 320000 fans",
+      "Complete the Career"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Centurial Overlord",
+      "jp": "世紀末覇王"
+    },
+    "conditions": [
+      "TM Opera O only",
+      "Without losing any races inbetween, win at least 8 races including the Tenno Sho (Spring), Takarazuka Kinen, Tenno Sho (Autumn), Japan Cup, and Arima Kinen"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Idol Girl",
+      "jp": "アイドルウマ娘"
+    },
+    "conditions": [
+      "Oguri Cap only",
+      "Participate in at least 6 G1 races while being the 1st popular",
+      "Win the Mile Championship",
+      "Win the Yasuda Kinen",
+      "Win the Arima Kinen",
+      "Earn a total of at least 240000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Monster Who Fears No Shadow",
+      "jp": "影をも恐れぬ怪物"
+    },
+    "conditions": [
+      "Narita Brian only",
+      "Win the Satsuki Sho with a difference of at least 3 1/2 lengths",
+      "Win the Tokyo Yushun (Japanese Derby) with a difference of at least 5 lengths",
+      "Win the Kikuka Sho with a difference of at least 7 lengths",
+      "Win the Arima Kinen twice"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Emperor",
+      "jp": "皇帝"
+    },
+    "conditions": [
+      "Symboli Rudolf only",
+      "Win the Satsuki Sho, Tokyo Yushun (Japanese Derby) and Kikuka Sho while being undefeated",
+      "Win the Japan Cup",
+      "Win the Tenno Sho (Spring)",
+      "Win the Arima Kinen twice"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Almighty Otaku Musume",
+      "jp": "万能オタク娘"
+    },
+    "conditions": [
+      "Agnes Digital only",
+      "Win the Japan Dirt Derby",
+      "Win the Mile Championship",
+      "Win the February Stakes",
+      "Win the Yasuda Kinen",
+      "Win the Tenno Sho (Autumn)",
+      "Win the Arima Kinen (Senior)"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Trickster",
+      "jp": "トリックスター"
+    },
+    "conditions": [
+      "Seiun Sky only",
+      "Win the Satsuki Sho as a Runner",
+      "Win the Kikuka Sho as a Runner while staying in the lead from the 200m mark to the goal line",
+      "Win the Arima Kinen (Classic) as a Runner",
+      "Win the Tenno Sho (Spring) as a Runner"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Empress",
+      "jp": "女帝"
+    },
+    "conditions": [
+      "Air Groove only",
+      "Inherit memories from a parent that won the Japanese Oaks",
+      "Earn a total of at least 320000 fans",
+      "Win the Japanese Oaks",
+      "Win the Tenno Sho (Autumn)"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "White Lightning",
+      "jp": "白い稲妻"
+    },
+    "conditions": [
+      "Tamamo Cross only",
+      "Win at least 8 graded races, including the Tenno Sho (Spring), Takarazuka Kinen (Senior), Tenno Sho (Autumn) (Senior)",
+      "Earn a total of at least 240000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Carefree Princess",
+      "jp": "気ままなお姫様"
+    },
+    "conditions": [
+      "Fine Motion only",
+      "Win the Shuka Sho, Queen Elizabeth II Cup, and Arima Kinen (Classic) while being undefeated and most popular",
+      "Win the Shuka Sho with a difference of at least 3 1/2 lengths"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Victory Seeker",
+      "jp": "勝利の探究者"
+    },
+    "conditions": [
+      "Biwa Hayahide only",
+      "Finish 2nd or better in every race you participate in",
+      "Win the Kikuka Sho",
+      "Win the Tenno Sho (Spring)",
+      "Win the Takarazuka Kinen",
+      "Clear all training objectives",
+      "Complete the Career"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Shapeshifter",
+      "jp": "変幻自在"
+    },
+    "conditions": [
+      "Mayano Top Gun only",
+      "Win a G1 race as a Runner",
+      "Win a G1 race as a Leader",
+      "Win a G1 race as a Betweener",
+      "Win a G1 race as a Chaser"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Jet-Black Phantom",
+      "jp": "漆黒の幻影"
+    },
+    "conditions": [
+      "Manhattan Cafe only",
+      "Win the Kikuka Sho as a Betweener",
+      "Win the Arima Kinen twice as a Betweener",
+      "Win the Tenno Sho (Spring) as a Betweener",
+      "Reach 1200 or more Stamina"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Beautiful and Powerful",
+      "jp": "麗しき実力者"
+    },
+    "conditions": [
+      "Mejiro Ryan only",
+      "Win a G1 race against a Mejiro at least once",
+      "Win the Kikuka Sho",
+      "Win the Takarazuka Kinen",
+      "Win the Arima Kinen",
+      "Earn a total of at least 240000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Child of the Hills",
+      "jp": "坂路の申し子"
+    },
+    "conditions": [
+      "Mihono Bourbon only",
+      "Win the Asahi Hai Futurity Stakes, Satsuki Sho, and Tokyo Yushun (Japanese Derby) while being undefeated and the most popular as a Runner",
+      "Reach 1200 or more Stamina"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Colossal Horsegirl",
+      "jp": "超大型ウマ娘"
+    },
+    "conditions": [
+      "Hishi Akebono only",
+      "Win the Yasuda Kinen",
+      "Win the Mile Championship",
+      "Win the Sprinters Stakes twice",
+      "Reach 1200 or more Power"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Bonny Lass From Iwate",
+      "jp": "岩手の純朴美人"
+    },
+    "conditions": [
+      "Yukino Bijin only",
+      "Win a graded race held in Morioka",
+      "Win the Oka Sho, Japanese Oaks and Shuka Sho",
+      "Earn a total of at least 320000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Black Assassin",
+      "jp": "黒い刺客"
+    },
+    "conditions": [
+      "Rice Shower only",
+      "Participate in at least 23 graded races",
+      "Win the Kikuka Sho as the 2nd most or most popular",
+      "Win the Tenno Sho (Spring) as the 2nd most or most popular",
+      "Earn a total of at least 320000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Wind God",
+      "jp": "風神"
+    },
+    "conditions": [
+      "Ines Fujin only",
+      "Win the Asahi Hai Futurity Stakes, Satsuki Sho, Tokyo Yushun (Japanese Derby) and Japan Cup (Senior) as a Runner",
+      "Reach 1200 or more Speed",
+      "Reach 1200 or more Guts"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "FTL Princess",
+      "jp": "超光速のプリンセス"
+    },
+    "conditions": [
+      "Agnes Tachyon only",
+      "Inherit memories from a parent with at least S rank",
+      "Win the Hopeful Stakes, Yayoi Sho, and Satsuki Sho without losing any other races",
+      "Reach 1200 or more Speed"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Sparkling First-Magnitude Star",
+      "jp": "煌めく一等星"
+    },
+    "conditions": [
+      "Admire Vega only",
+      "Win the Satsuki Sho, Tokyo Yushun (Japanese Derby) and Takarazuka Kinen as most popular",
+      "Place higher than TM Opera O at least 3 times",
+      "Place higher than Narita Top Road at least 3 times",
+      "Place higher than Meisho Doto at least 3 times"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Ruler From Ooi",
+      "jp": "大井から来た天下人"
+    },
+    "conditions": [
+      "Inari One only",
+      "Win 4 G1 races on both turf and dirt terrain, including winning the Tokyo Daishoten, Takarazuka Kinen (Senior) as a Leader and winning the Tenno Sho (Spring), Arima Kinen as a Betweener or Chaser"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Bearer of the New Era",
+      "jp": "新時代の旗手"
+    },
+    "conditions": [
+      "Winning Ticket only",
+      "Win the Yayoi Sho as the most popular",
+      "Win the Satsuki Sho as the most popular",
+      "Win the Tokyo Yushun (Japanese Derby) as the most popular",
+      "Win the Kikuka Sho as the most popular",
+      "Win the Arima Kinen (Classic)",
+      "Earn a total of at least 240000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Wall-Surmounting Genius",
+      "jp": "壁を超えた天才"
+    },
+    "conditions": [
+      "Air Shakur only",
+      "Win the Satsuki Sho, Tokyo Yushun (Japanese Derby), and Kikuka Sho",
+      "Win the Tenno Sho (Spring), Takarazuka Kinen (Senior), Tenno Sho (Autumn) (Senior) and Arima Kinen (Senior)",
+      "Reach 1200 or more Wisdom"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Cutting Edge",
+      "jp": "閃光の切れ味"
+    },
+    "conditions": [
+      "Eishin Flash only",
+      "Win the Tokyo Yushun (Japanese Derby) as a Betweener",
+      "Win the Tenno Sho (Autumn) as a Betweener",
+      "Complete the Career with the Fast Learner condition"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Glittering Maiden",
+      "jp": "閃光乙女"
+    },
+    "conditions": [
+      "Curren Chan only",
+      "Win at least 9 races with a length of of 1200m, including the Sprinters Stakes and Takamatsunomiya Kinen",
+      "Earn a total of at least 240000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Precocious Princess",
+      "jp": "おませな姫君"
+    },
+    "conditions": [
+      "Kawakami Princess only",
+      "Inherit the memories of a parent who won the Takamatsunomiya Kinen",
+      "Win the Japanese Oaks, Shuka Sho and Queen Elizabeth II Cup while being undefeated"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Beauty of a Century",
+      "jp": "百年に一人の美少女"
+    },
+    "conditions": [
+      "Gold City only",
+      "Win the Hanshin Juvenile Fillies",
+      "Be at a Mood level of Perfect and don't have either the Slow Metabolism, Skin Outbreak or Slacker condition for all races",
+      "Raise the level of all trainings to at least 3",
+      "Complete the Career"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "King of Dashing",
+      "jp": "驀進王"
+    },
+    "conditions": [
+      "Sakura Bakushin O only",
+      "Win 11 races with a length of 1400m or lower",
+      "Win the Sprinters Stakes (Senior) with a difference of at least 4 lengths while being the most popular"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Shining Like a Pearl",
+      "jp": "真珠の煌めき"
+    },
+    "conditions": [
+      "Seeking the Pearl only",
+      "Win the Oka Sho",
+      "Win the NHK Mile Cup",
+      "Win the Japanese Oaks",
+      "Win the Shuka Sho",
+      "Win the Takamatsunomiya Kinen",
+      "Win the Sprinters Stakes (Senior)"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Bitey Prankster Girl",
+      "jp": "噛みつきイタズラ娘"
+    },
+    "conditions": [
+      "Shinko Windy only",
+      "Win the February Stakes",
+      "Win two or more races in which you were rushing",
+      "Reach 1200 or more Power"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Selfish Magical Girl",
+      "jp": "ワガママ魔法少女"
+    },
+    "conditions": [
+      "Sweep Tosho only",
+      "Win the Tulip Sho and Shuka Sho as a Chaser",
+      "Win the Takarazuka Kinen (Senior), Queen Elizabeth II Cup (Senior) and Arima Kinen (Senior) as a Betweener or Chaser"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "High-Speed Stayer",
+      "jp": "高速ステイヤー"
+    },
+    "conditions": [
+      "Super Creek only",
+      "Win the Kikuka Sho with difference of at least 5 lengths",
+      "Win 6 graded races with a length of 2400m or higher, including the Tenno Sho (Spring)"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Falcon of Sand",
+      "jp": "砂のハヤブサ"
+    },
+    "conditions": [
+      "Smart Falcon only",
+      "Without losing any races inbetween, win at least 9 dirt graded races as a Runner, including the JBC Classic, Teio Sho, and Tokyo Daishoten"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Grand Hero",
+      "jp": "大器の英雄"
+    },
+    "conditions": [
+      "Zenno Rob Roy only",
+      "Win the Tenno Sho (Autumn) (Senior), Japan Cup (Senior) and Arima Kinen (Senior), all while being the most popular",
+      "Earn a total of at least 320000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Competitive Gyaru",
+      "jp": "負けず嫌いのギャル"
+    },
+    "conditions": [
+      "Tosen Jordan only",
+      "Win the Japan Cup",
+      "Win the Tenno Sho (Spring)",
+      "Win the Tenno Sho (Autumn) with a Mood level of Perfect twice",
+      "Win against Gold Ship at least 3 times"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Thoroughbred Gambler",
+      "jp": "生粋のギャンブラー"
+    },
+    "conditions": [
+      "Nakayama Festa only",
+      "Win both the Takarazuka Kinen and the Japan Cup (Senior)",
+      "Succeed a training that has a failure rate of at least 30%",
+      "Never fail a training during the entire run",
+      "Complete the Career"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Reversal Girl",
+      "jp": "逆転のウマ娘"
+    },
+    "conditions": [
+      "Narita Taishin only",
+      "Win the Satsuki Sho as a Chaser, overtaking at least 4 people in the last straight",
+      "Win the Tenno Sho (Spring) as a Chaser",
+      "Reach 1200 or more Guts"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Little Genius",
+      "jp": "小さな天才少女"
+    },
+    "conditions": [
+      "Nishino Flower only",
+      "Inherit memories from a parent that did not win any G1 races",
+      "Win the Hanshin Juvenile Fillies, Oka Sho and Sprinters Stakes twice",
+      "Earn a total of 100000 fans within the Classic class"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Haru Urara, Keep Fighting",
+      "jp": "ハルウララがんばる"
+    },
+    "conditions": [
+      "Haru Urara only",
+      "Earn a total of at least 550000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Embodiment of Dreams",
+      "jp": "夢の体現者"
+    },
+    "conditions": [
+      "Bamboo Memory only",
+      "Participate in at least 23 graded races",
+      "Win the Yasuda Kinen (Senior)",
+      "Win the Takarazuka Kinen",
+      "Win the Sprinters Stakes",
+      "Win the Mile Championship"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Justice Biko",
+      "jp": "ジャスティスビコー"
+    },
+    "conditions": [
+      "Biko Pegasus only",
+      "Win the Sprinters Stakes twice",
+      "Win the Mile Championship (Senior) while being the most popular",
+      "Win against Hishi Amazon at least 2 times",
+      "Win against Hishi Akebono at least 2 times"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Preacher of Marvelous",
+      "jp": "マーベラスの伝道師"
+    },
+    "conditions": [
+      "Marvelous Sunday only",
+      "Win the Osaka Hai",
+      "Win the Takarazuka Kinen (Senior)",
+      "Have a Mood level of Perfect for all races",
+      "Earn a total of at least 240000 fans",
+      "Complete the Career"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Fortune Smiles on Those Who Smile",
+      "jp": "笑門来福"
+    },
+    "conditions": [
+      "Matikanefukukitaru only",
+      "Participate in at least 15 G1 or G2 races with a Mood level of Perfect",
+      "Win at least 3 G2 or higher races in a row, including the Kikuka Sho"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Director of the Turf",
+      "jp": "ターフの演出家"
+    },
+    "conditions": [
+      "Mr. C.B. only",
+      "Win the Satsuki Sho and Tokyo Yushun (Japanese Derby) as a Chaser",
+      "Win the Kikuka Sho as a Chaser with a lead of at least 3 horse lengths",
+      "Earn a total of at least 320000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Indomitable Challenger",
+      "jp": "不屈の挑戦者"
+    },
+    "conditions": [
+      "Meisho Doto only",
+      "Without losing any races inbetween, win 9 or more graded races including the Tenno Sho (Spring), Takarazuka Kinen and Arima Kinen"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Cool Beauty",
+      "jp": "クールビューティー"
+    },
+    "conditions": [
+      "Mejiro Dober only",
+      "Win the Hanshin Juvenile Fillies as a Betweener while being most popular",
+      "Win the Oka Sho as a Betweener while being most popular",
+      "Win the Japanese Oaks as a Betweener while being most popular",
+      "Win the Shuka Sho as a Betweener while being most popular",
+      "Win the Queen Elizabeth II Cup twice",
+      "Earn a total of at least 240000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Beloved Supporting Actor",
+      "jp": "愛しき名脇役"
+    },
+    "conditions": [
+      "Nice Nature only",
+      "Finish 3rd in at least 3 G1 races",
+      "Earn a total of at least 320000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "King of the Era",
+      "jp": "世代のキング"
+    },
+    "conditions": [
+      "King Halo only",
+      "Inherit memories from a parent whose parents won a total of at least 11 G1 races",
+      "Place higher than Special Week 3 times",
+      "Place higher than Seiun Sky 3 times",
+      "Place higher than Grass Wonder 3 times",
+      "Place higher than El Condor Pasa 3 times"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Great Talents Mature Late",
+      "jp": "大器晩成"
+    },
+    "conditions": [
+      "Matikanetannhauser only",
+      "Participate in 12 or more G1 races",
+      "Win at least 4 graded races of 2500m or longer, including the Kikuka Sho and Arima Kinen (Senior)"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Tumultuous Front Runner Horsegirl",
+      "jp": "波乱の逃げウマ娘"
+    },
+    "conditions": [
+      "Mejiro Palmer only",
+      "Raise your Runner aptitude to S",
+      "Win a G1 as a Runner while being 4th most popular or worse",
+      "Win the Tenno Sho (Spring), Takarazuka Kinen (Senior), Arima Kinen (Senior) as a Runner"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Iron Woman",
+      "jp": "鉄の女"
+    },
+    "conditions": [
+      "Ikuno Dictus only",
+      "Participate in at least 30 graded races",
+      "Win the Yasuda Kinen (Senior)",
+      "Win the Takarazuka Kinen (Senior)",
+      "Reach 1200 or more Guts"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Major Vibes Party Girl",
+      "jp": "爆アゲパリピウマ娘"
+    },
+    "conditions": [
+      "Daitaku Helios only",
+      "Win the Milers Cup",
+      "Win the Mile Championship twice",
+      "Have a Mood level of Perfect in all races",
+      "Reach 1200 or more Power",
+      "Complete the Career"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Wish-Fulfilling Gemstone",
+      "jp": "願い叶える宝石"
+    },
+    "conditions": [
+      "Satono Diamond only",
+      "Inherit memories of a parent with training rank S or higher",
+      "Win the Kikuka Sho",
+      "Win the Tenno Sho (Spring)",
+      "Win the Japan Cup (Senior)",
+      "Win the Arima Kinen twice"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Turbo Escape Girl",
+      "jp": "全力大逃げ娘"
+    },
+    "conditions": [
+      "Twin Turbo only",
+      "Use the \"Great Escape\" strategy in the Arima Kinen (Senior) and stay in first place from 200m since the start until the end and win the race",
+      "Reach 1200 or more Speed"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Festival Horsegirl",
+      "jp": "お祭り娘"
+    },
+    "conditions": [
+      "Kitasan Black only",
+      "Win 7 or more G1 races, including the Kikuka Sho, Tenno Sho (Spring), Takarazuka Kinen, Tenno Sho (Autumn) (Senior) and Arima Kinen (Senior)",
+      "Earn a total of at least 480000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Flowering Sakura",
+      "jp": "花開くサクラ"
+    },
+    "conditions": [
+      "Sakura Chiyono O only",
+      "Inherit the memories of a parent who won the Asahi Hai Futurity Stakes and reached 1200 or more speed",
+      "Win the Asahi Hai Futurity Stakes, Satsuki Sho, Tokyo Yushun (Japanese Derby), and Japan Cup."
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Alpha Canis Majoris",
+      "jp": "赫々たる天狼"
+    },
+    "conditions": [
+      "Sirius Symboli only",
+      "Win the Tokyo Yushun (Japanese Derby) with a lead of at least 3 horse lengths",
+      "Win against Symboli Rudolf at least twice",
+      "Earn a total of at least 320000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Unbreakable Glass",
+      "jp": "割れないガラス"
+    },
+    "conditions": [
+      "Mejiro Ardan only",
+      "Win the Tokyo Yushun (Japanese Derby), and the Tenno Sho (Autumn) twice",
+      "Enter every race with a Mood level of Perfect",
+      "Don't fail a single training"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
+      "name": "nickname_3",
+      "path": "/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Full-Power Optimistic Tsuyoshi",
+      "jp": "全力前向きツヨシ"
+    },
+    "conditions": [
+      "Tsurumaru Tsuyoshi only",
+      "Inherit memories from a parent that won at least 7 G1 races",
+      "Win at least once against Special Week",
+      "Win at least once against Grass Wonder",
+      "Win at least once against El Condor Pasa",
+      "Win at least once against Seiun Sky",
+      "Win at least once against King Halo"
+    ],
+    "rank": "gold"
+  }
+]

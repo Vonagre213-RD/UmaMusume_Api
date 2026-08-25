@@ -2,7 +2,7 @@ import type { Page } from "playwright";
 import type { SkillsPage, SkillTableEntry, SkillTableEntryRawExtractedData, SkillTypeSection } from "../types/models/skills/skill_types.js";
 import { error, ok, parseError, type Result } from "../types/result.js";
 import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
-import { UMAMUSUME_WIKI_BASE_URL } from "../variables/globals.js";
+import { SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../variables/report.js";
 import { basicTableScrapper } from "./helpers/basic_table_scrapper.js";
 import printReportError from "./helpers/print_report_error.js";
@@ -13,7 +13,7 @@ export async function scrapeSkillsTypes(page: Page): Promise<Result<SkillsPage, 
     try {
         await page.goto(`${UMAMUSUME_WIKI_BASE_URL}/Game:Skills`);
 
-        const typesTitles = await page.locator("//div[h2[@id='Skill_Types']]/following-sibling::div[h3][preceding::h2[1]]").allInnerTexts();
+        const typesTitles = await page.locator(SELECTORS.skillTypesSections).allInnerTexts();
 
         const skillTypes: SkillTypeSection[] = [];
 
@@ -58,7 +58,7 @@ export async function scrapeSkillsTypes(page: Page): Promise<Result<SkillsPage, 
             });
         }
 
-        const howToObtain = await page.locator("div:has(h3#How_to_Obtain) + p").innerText();
+        const howToObtain = await page.locator(SELECTORS.howToObtainParagraph).innerText();
         const introduction = await page.locator("p").first().innerText();
 
         const result = {

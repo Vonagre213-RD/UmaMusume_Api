@@ -1,7 +1,7 @@
 import { chromium } from "playwright";
 import type { Skill } from "../../types/models/skills/skill.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { GAMETORA_BASE_URL } from "../../variables/globals.js";
+import { GAMETORA_BASE_URL, SELECTORS } from "../../variables/globals.js";
 import { changeGametoraServer } from "../helpers/change_gametora_server.js";
 import getSkillData from "./get_skill_data.js";
 
@@ -22,7 +22,7 @@ export async function testScrapeSkill(): Promise<Skill> {
 	//    const skillsLocators = await getSkillsTextContents(page);
 
 	//Devil's Laplace
-	const firstSkillLocator = page.locator("div.skills_skill_table__ZoEHP > div", { hasText: "Slow-Crafted Bowl" }).nth(0);
+	const firstSkillLocator = page.locator(SELECTORS.skillTableRow, { hasText: "Slow-Crafted Bowl" }).nth(0);
 
 	const skillData = await getSkillData(firstSkillLocator, page);
 

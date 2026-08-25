@@ -2,7 +2,7 @@ import type { Locator, Page } from "playwright";
 import { clamp } from "../../helpers/math_clamp.js";
 import type { Epithet } from "../../types/epithets/epithet.js";
 import type { BasicImageType } from "../../types/models/party_dash/shared_types.js";
-import { GAMETORIA_MEDIA_BASE_URL, RESOURCESPATHS } from "../../variables/globals.js";
+import { GAMETORIA_MEDIA_BASE_URL, REGEX, RESOURCESPATHS, SELECTORS } from "../../variables/globals.js";
 import { getImage } from "../helpers/get_image.js";
 
 export async function getEpithetData(page: Page, content: string): Promise<Epithet> {
@@ -15,7 +15,7 @@ export async function getEpithetData(page: Page, content: string): Promise<Epith
 	const rightInnerHtml = await rightElement.innerHTML();
 
 	if (!rightInnerHtml.includes("<\\")) {
-		element = page.locator("div[class*='titles_nickname_row__ryZIA']").filter({ has: page.getByText(content, { exact: true }) });
+		element = page.locator(SELECTORS.nicknameRow).filter({ has: page.getByText(content, { exact: true }) });
 	}
 
 	rightElement = element.locator(":scope > div").last();
@@ -45,7 +45,7 @@ async function getLeftElementData(page: Page, leftElement: Locator): Promise<[st
 	const ranks: ("bronze" | "silver" | "gold")[] = ["bronze", "silver", "gold"];
 	const image = await getImage(page, leftElement, GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.epithets);
 
-	const id = Number(image?.name.replaceAll(/[a-zA-Z_ ]/g, "")) - 1;
+	const id = Number(image?.name.replaceAll(REGEX.selectLettersUnderscoresAndSpaces, "")) - 1;
 
 	const rank = ranks[clamp(0, 2, id)];
 

@@ -35,7 +35,7 @@ export async function scrapeHorseInfobox(page: Page): Promise<Result<RacehorseIn
         const hasInfoboxExternalLinks = await infoboxElement.locator("th").getByText("External Links").isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
         if (hasMayorWins) {
-            infobox.mayorWins = (await infoboxElement.locator(SELECTORS.infoboxMayorWins).innerHTML()).split(/<br>|<\/br>/);
+            infobox.mayorWins = (await infoboxElement.locator(SELECTORS.infoboxMayorWins).innerHTML()).split(REGEX.selectBreakTags);
         }
 
         if (hasInfoboxExternalLinks) {

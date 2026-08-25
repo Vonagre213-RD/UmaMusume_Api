@@ -28,7 +28,7 @@ export async function scrapeSlapdashGrandPrix(page: Page): Promise<Result<Slapda
             pointsGained: number;
         }>(page.locator(".wikitable").nth(0), "empty");
 
-        const endingRewards = await page.locator("//table[contains(@class,'wikitable')][1]/following-sibling::p[1]").innerText();
+        const endingRewards = await page.locator(SELECTORS.endingRewardsParagraph).innerText();
 
         const individualAwards = await basicTableScrapper<{
             award: string;

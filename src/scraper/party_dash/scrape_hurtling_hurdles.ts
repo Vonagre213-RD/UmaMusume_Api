@@ -48,12 +48,12 @@ async function getIcon(page: Page): Promise<BasicImageType | null> {
 }
 
 async function getStatsInfo(page: Page): Promise<MainEventsStats[]> {
-    const statsTableElement = page.locator("//div[h2[@id='Stats']]/following-sibling::table[1]");
+    const statsTableElement = page.locator(SELECTORS.mainEventsStatsTable);
 
     return await basicTableScrapper<MainEventsStats>(statsTableElement, "empty");
 }
 async function getItems(page: Page): Promise<Items[]> {
-    const itemsTableElement = page.locator("//div[h2[@id='Items']]/following-sibling::table[1]");
+    const itemsTableElement = page.locator(SELECTORS.mainEventsItemsTable);
 
     const rawList = await basicTableScrapper<{ icon: RawDomImgData; itemName: string; effect: string }>(itemsTableElement, "empty", undefined, undefined, undefined, RESOURCESPATHS.party_dash.gamemodes);
 

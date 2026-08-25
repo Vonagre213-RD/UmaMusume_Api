@@ -1,4 +1,5 @@
 import type { Locator } from "playwright";
+import { SELECTORS } from "../../variables/globals.js";
 import type { BasicImageType } from "../../types/models/party_dash/party_dash.js";
 import type { RawDomImgData } from "./get_image.js";
 import { stringToCamelCase } from "./string_to_camel_case.js";
@@ -7,7 +8,7 @@ export async function basicTableScrapper<T extends object>(tableElement: Locator
     const thElementsText = await tableElement.locator("tr").first().locator("th").allInnerTexts();
     let headers = thElementsText.map((header) => (header === "\n" || header === "" ? emptyHeaderReplacement : stringToCamelCase(header.replaceAll("\n", ""), " ").replace("JP", "")));
 
-    const tr_elements = tableElement.locator("xpath=.//tr[not(parent::thead)]");
+    const tr_elements = tableElement.locator(SELECTORS.tableRowsExcludingHeader);
 
     if (!customHeaders && headers.length === 0) {
         const tdCount = await tr_elements.first().locator("td").count();

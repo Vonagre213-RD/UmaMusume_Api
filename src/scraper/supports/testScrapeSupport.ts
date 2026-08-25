@@ -12,9 +12,7 @@ export async function testScrapeSupport(): Promise<void> {
     await page.goto(`${GAMETORA_BASE_URL}/umamusume`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
     await changeGametoraServer(page, 0);
 
-    const a = await getSupportData(page, "/umamusume/supports/30098-haru-urara");
-
-    console.log(a)
+    await getSupportData(page, "/umamusume/supports/30098-haru-urara");
 
     await browser.close();
 }

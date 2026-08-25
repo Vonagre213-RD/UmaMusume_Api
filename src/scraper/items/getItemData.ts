@@ -1,7 +1,7 @@
 import type { Locator, Page } from "playwright";
 import type { Item } from "../../types/items/item.js";
 import type { BasicImageType } from "../../types/models/party_dash/shared_types.js";
-import { GAMETORIA_MEDIA_BASE_URL, RESOURCESPATHS } from "../../variables/globals.js";
+import { GAMETORIA_MEDIA_BASE_URL, REGEX, RESOURCESPATHS, SELECTORS } from "../../variables/globals.js";
 import { getImage } from "../helpers/get_image.js";
 
 export async function getItemData(page: Page, content: string): Promise<Item> {
@@ -30,7 +30,7 @@ async function getNamesAndIcons(page: Page, element: Locator): Promise<[BasicIma
 
 	const image = await getImage(page, firstDiv, GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.items);
 
-	const [enName, jpName] = (await firstDiv.locator(":scope > div > div:nth-child(2) div").allTextContents()) as string[];
+	const [enName, jpName] = (await firstDiv.locator(SELECTORS.itemNamesContainer).allTextContents()) as string[];
 
 	return [image!, enName!, jpName!];
 }
@@ -42,13 +42,13 @@ async function getDescription(element: Locator): Promise<string | null> {
 async function getId(element: Locator): Promise<number> {
 	const text = await element.locator(":scope > div").nth(2).textContent();
 
-	return Number(text!.replaceAll(/[a-zA-Z :]/g, ""));
+	return Number(text!.replaceAll(REGEX.selectLettersSpacesAndColons, ""));
 }
 
 async function getCap(element: Locator): Promise<number> {
 	const text = await element.locator(":scope > div").nth(3).textContent();
 
-	return Number(text!.replaceAll(/[a-zA-Z :{}_,]/g, ""));
+	return Number(text!.replaceAll(REGEX.selectLettersSpacesColonsBracesUnderscoresAndCommas, ""));
 }
 
 async function getUses(element: Locator): Promise<string[] | null> {

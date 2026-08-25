@@ -2,7 +2,7 @@ import type { Locator, Page } from "playwright";
 import type { BasicImageType } from "../../types/models/party_dash/shared_types.js";
 import { type AptitudesTable, type AwakeningSkill, createAptitudesTablePlaceholder, type EvolutionSkill, type InitialStatsBoonsEntry, type InitialStatsBoonsTable, type Objective, type Trainee } from "../../types/models/trainee/trainee.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { GAMETORA_BASE_URL, GAMETORIA_MEDIA_BASE_URL, RESOURCESPATHS } from "../../variables/globals.js";
+import { GAMETORA_BASE_URL, GAMETORIA_MEDIA_BASE_URL, REGEX, RESOURCESPATHS, SELECTORS } from "../../variables/globals.js";
 import { getImage } from "../helpers/get_image.js";
 import useGlobalNames from "../helpers/useGlobalNames.js";
 import { getSupportEvents } from "../supports/getSupportData.js";
@@ -53,12 +53,12 @@ export default async function getTraineeData(page: Page, url: string): Promise<T
 }
 
 async function getTrainnerPortrait(page: Page): Promise<BasicImageType | null> {
-    const element = page.locator(".characters_infobox_character_image__0XOd0");
+    const element = page.locator(SELECTORS.traineeInfoboxImage);
 
     return await getImage(page, element.nth(1).locator(":scope > div").first(), GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.races);
 }
 async function getTraineeNames(page: Page): Promise<[string, string, string | null, number]> {
-    const namesInfoBoxDiv = page.locator(".characters_infobox_top__Czjlp > div");
+    const namesInfoBoxDiv = page.locator(SELECTORS.traineeNamesInfoboxRows);
 
     const variantName = await namesInfoBoxDiv.first().textContent();
     const traineeName = await namesInfoBoxDiv.nth(1).textContent();
@@ -69,7 +69,7 @@ async function getTraineeNames(page: Page): Promise<[string, string, string | nu
         event = await namesInfoBoxDiv.nth(2).textContent();
     }
 
-    const stars = (await namesInfoBoxDiv.last().textContent())!.replaceAll(/()]/g, "").length;
+    const stars = (await namesInfoBoxDiv.last().textContent())!.replaceAll(REGEX.selectClosingBracket, "").length;
 
     return [variantName!, traineeName!, event, stars];
 }
@@ -98,7 +98,7 @@ async function getBaseStats(page: Page): Promise<InitialStatsBoonsTable> {
         initialStatsTable.stats!.push(stat);
     }
 
-    const bonusesDivs = await page.getByText("Stat bonuses", { exact: true }).locator(":scope + div > div > div").all();
+    const bonusesDivs = await page.getByText("Stat bonuses", { exact: true }).locator(SELECTORS.statBonusEntries).all();
     const bonusArr = await Promise.all(bonusesDivs.map(async (div) => await getBonusData(page, div)));
 
     const bonuses = Object.fromEntries(bonusArr) as InitialStatsBoonsEntry;
@@ -168,10 +168,10 @@ async function getEpithet(page: Page): Promise<string | null> {
 }
 
 async function getSkills(page: Page): Promise<[string, string[], string[]]> {
-    const innateSkillsDivs = await page.locator('//div[text()="Innate skills"]/following-sibling::div[not(preceding::div[text()="Awakening skills"])]').all();
+    const innateSkillsDivs = await page.locator(SELECTORS.innateSkillsSections).all();
     innateSkillsDivs.pop();
     const uniqueSkillsDivs = await page.getByText("Unique skills", { exact: true }).locator(":scope ~ div").all();
-    const eventSkillsDivs = await page.locator('//div[text()="Skills from events"]/following-sibling::div[not(preceding::div[text()="Objectives"])]').all();
+    const eventSkillsDivs = await page.locator(SELECTORS.eventSkillsSections).all();
 
     const uniqueSkill = await Promise.all(uniqueSkillsDivs.map(async (div) => await getSkillData(div)));
     const innateSkills = await Promise.all(innateSkillsDivs.map(async (div) => await getSkillData(div)));
@@ -193,7 +193,7 @@ async function getSkillData(element: Locator): Promise<string> {
 }
 
 async function getAwakeningSkills(page: Page): Promise<AwakeningSkill[]> {
-    const awakeningSkillsDivs = await page.locator('//div[text()="Awakening skills"]/following-sibling::div[not(preceding::div[text()="Evolved skills"])]').all();
+    const awakeningSkillsDivs = await page.locator(SELECTORS.awakeningSkillsSections).all();
 
     const skills: AwakeningSkill[] = [];
 
@@ -206,7 +206,7 @@ async function getAwakeningSkills(page: Page): Promise<AwakeningSkill[]> {
         const items = itemsImages.filter((image) => image !== null).flatMap((text) => text.name);
 
         const skill = {
-            level: Number(level!.replaceAll(/[a-zA-Z ]/g, "")!),
+            level: Number(level!.replaceAll(REGEX.selectLettersAndSpaces, "")!),
             name: name!,
             items: items
         };
@@ -294,8 +294,8 @@ async function getObjectives(page: Page): Promise<Objective[]> {
 
         const text = await element.locator(":scope > div").nth(1).locator(":scope > div").nth(0).textContent();
 
-        const goal = text!.replaceAll(/.*\./g, "").trim();
-        const order = Number(text!.match(/.*\./)![0]!.replaceAll(/\. /g, ""));
+        const goal = text!.replaceAll(REGEX.selectUpToLastDot, "").trim();
+        const order = Number(text!.match(REGEX.selectUpToLastDot)![0]!.replaceAll(REGEX.selectDotSpace, ""));
 
         objectives.push({
             type: type!.name,

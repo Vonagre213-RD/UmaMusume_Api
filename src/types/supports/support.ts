@@ -17,7 +17,7 @@ export interface Support {
         events: string[];
     };
     supportEffects: SupportEffectLevel[];
-    stats: StatGain[] | null;
+    stats: StatGainBlock[] | null;
     events: SupportEventsSection[];
 }
 
@@ -62,7 +62,11 @@ export type EventChoice = {
     }[];
 };
 
+export type StatGainBlock = {
+    unlocksAt: number;
+    stats: StatGain[];
+};
 export type StatGain = {
     name: string;
-    value: number[];
+    values: number[];
 };

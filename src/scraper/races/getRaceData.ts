@@ -2,7 +2,7 @@ import type { Locator, Page } from "playwright";
 import { clamp } from "../../helpers/math_clamp.js";
 import type { BasicImageType } from "../../types/models/party_dash/shared_types.js";
 import type { Race } from "../../types/races/race.js";
-import { GAMETORIA_MEDIA_BASE_URL, RESOURCESPATHS } from "../../variables/globals.js";
+import { GAMETORIA_MEDIA_BASE_URL, REGEX, RESOURCESPATHS, SELECTORS } from "../../variables/globals.js";
 import { getImage } from "../helpers/get_image.js";
 
 export async function getRaceData(page: Page, content: string): Promise<Race> {
@@ -70,15 +70,15 @@ async function getRaceDistance(divs: Locator): Promise<[string, number | "varies
 		return [texts[0]!, texts[1]];
 	}
 
-	return [texts[0]!, Number(texts[1]!.replaceAll(/[a-zA-Z ]/g, ""))];
+	return [texts[0]!, Number(texts[1]!.replaceAll(REGEX.selectLettersAndSpaces, ""))];
 }
 
 async function getRaceGrade(page: Page, rightElement: Locator): Promise<[BasicImageType, string]> {
 	const grades = ["make debut", "maiden", "OP", "G3", "G2", "G1", "Pre-Op"];
 
-	const image = await getImage(page, rightElement.locator("*:has(img)").last(), GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.races);
+	const image = await getImage(page, rightElement.locator(SELECTORS.elementContainingImage).last(), GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.races);
 
-	const index = Number(image!.name.replaceAll(/[a-zA-Z _:]/g, ""));
+	const index = Number(image!.name.replaceAll(REGEX.selectLettersUnderscoresAndColons, ""));
 
 	const grade = grades[clamp(0, 6, index)];
 	return [image!, grade!];

@@ -3,7 +3,6 @@ import type { ImageQualities } from "./image_qualities.js";
 
 export type WebInformationScrapperSectionConfig = {
 	scrape: boolean;
-	asyncronously: boolean;
 	maxPages: number;
 };
 

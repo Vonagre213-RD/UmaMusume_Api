@@ -1,6 +1,6 @@
 import type { Page } from "playwright";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { GAMETORA_BASE_URL } from "../../variables/globals.js";
+import { GAMETORA_BASE_URL, SELECTORS } from "../../variables/globals.js";
 import { changeGametoraServer } from "../helpers/change_gametora_server.js";
 
 export async function getRacesContents(page: Page): Promise<string[]> {
@@ -8,7 +8,7 @@ export async function getRacesContents(page: Page): Promise<string[]> {
 
 	await changeGametoraServer(page, 0);
 
-	const divsContainer = page.getByText("Race List").locator(":scope + div + div > div > div");
+	const divsContainer = page.getByText("Race List").locator(SELECTORS.raceListContainer);
 
 	const contents = await divsContainer.allTextContents();
 

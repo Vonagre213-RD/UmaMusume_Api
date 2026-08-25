@@ -48,7 +48,7 @@ export default async function scrapeStory(page: Page, url: string): Promise<Resu
 			})
 		);
 
-		const character_elements = await page.locator("//div[h2[@id='Characters']]/following-sibling::p[preceding::h2[@id='Characters']]").all();
+		const character_elements = await page.locator(SELECTORS.storyCharactersParagraphs).all();
 
 		const characters: Chapter[] = await Promise.all(
 			character_elements.map(async (element) => {

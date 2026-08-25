@@ -19,7 +19,7 @@ import { testScrapeUma } from "./scraper/helpers/test_scrape_uma.js";
 import { testScrapeSupport } from "./scraper/supports/testScrapeSupport.js";
 
 async function main(): Promise<void> {
-    const test = true;
+    const test = false;
 
     await initialize();
 

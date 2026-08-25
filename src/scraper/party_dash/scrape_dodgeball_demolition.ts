@@ -46,7 +46,7 @@ async function getIcon(page: Page): Promise<BasicImageType | null> {
 }
 
 async function getBallTypes(page: Page): Promise<ballTypeEntry[]> {
-    const ballTypesTableElement = page.locator("//div[h2[@id='Ball_Types']]/following-sibling::table[1]");
+    const ballTypesTableElement = page.locator(SELECTORS.ballTypesTable);
     const rawBallTypes = await basicTableScrapper<ballTypeEntryRawExtractedData>(ballTypesTableElement, "empty", undefined, undefined, undefined, RESOURCESPATHS.party_dash.gamemodes);
 
     const ballTypes: ballTypeEntry[] = [];
@@ -61,6 +61,6 @@ async function getBallTypes(page: Page): Promise<ballTypeEntry[]> {
 }
 
 async function getStats(page: Page): Promise<MainEventsStats[]> {
-    const statsTableElement = page.locator("//div[h2[@id='Stats']]/following-sibling::table[1]");
+    const statsTableElement = page.locator(SELECTORS.mainEventsStatsTable);
     return await basicTableScrapper<MainEventsStats>(statsTableElement, "empty");
 }

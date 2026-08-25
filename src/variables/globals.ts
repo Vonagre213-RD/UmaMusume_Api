@@ -26,7 +26,36 @@ const REGEX = {
     selectAfterDash: /- (.*)/,
     selectDigitBeforeColon: /([0-9]):/,
     selectRankImageName: /Rank_((.*)\.)/,
-    selectFParameterValue: /f=([^&]+)/
+    selectFParameterValue: /f=([^&]+)/,
+    selectLettersAndSpaces: /[a-zA-Z ]/g,
+    selectLettersSpacesAndColons: /[a-zA-Z :]/g,
+    selectLettersSpacesColonsUnderscoresAndDots: /[a-zA-Z :_.]/g,
+    selectLettersSpacesDotsAndPercents: /[a-zA-Z .%]/g,
+    selectLettersSpacesAndPercents: /[a-zA-Z %]/g,
+    selectLettersUnderscoresAndSpaces: /[a-zA-Z_ ]/g,
+    selectLettersUnderscoresAndColons: /[a-zA-Z _:]/g,
+    selectLettersSpacesAndParentheses: /[a-zA-Z ()]/g,
+    selectLettersSpacesColonsBracesUnderscoresAndCommas: /[a-zA-Z :{}_,]/g,
+    selectSquareBrackets: /[[\]]/g,
+    selectClosingBracket: /()]/g,
+    selectStatGainNumbers: /^[0-9][^0-9\+\-\/]+|[^0-9\+\-\/]+/g,
+    selectWordCharactersAndSpaces: /[\w ]+/,
+    selectChevronsParenthesesAndSpaces: /[❯() ]+/g,
+    selectChevrons: /[❯]+/,
+    selectStatNameAndValues: /([0-9 a-zA-Z]+)(.*)/,
+    selectEffectNumberedPrefix: /Effect [0-9]:|Effect:/g,
+    selectEffectLabel: /Effect [0-9]|Effect:/,
+    selectEffectNameAndAmount: /(.*)(\(.*\))/,
+    selectConditionsLabel: /Conditions:/,
+    selectNumberedTriggerLabel: /Trigger [0-9].+/,
+    selectTargetAfterColon: /.*: (.*)/,
+    selectNameAfterLastSlash: /.*\/(.*)/,
+    selectImageExtensions: /\.(png|jpg)/g,
+    selectWidthParameterValue: /&width=(.*)/,
+    selectWidthParameterSuffix: /width=.*/,
+    selectBreakTags: /<br>|<\/br>/,
+    selectUpToLastDot: /.*\./g,
+    selectDotSpace: /\. /g
 };
 
 const SELECTORS = {
@@ -169,7 +198,73 @@ const SELECTORS = {
     relationshipsSectionDiv: "div:has(h2#Relationships)",
     mediaAppearancesSectionDiv: "div:has(h2#Media_Appearances)",
     studentIntroductionSectionDiv: "div:has(h2#Student_Introduction)",
-    categoriesSection: "div:has(#catlinks)"
+    categoriesSection: "div:has(#catlinks)",
+
+    linesTable: "div:has(#lines) + table",
+    infoboxTitleRow: "tr:has(th.infobox-title)",
+    tableRowsExcludingHeader: "xpath=.//tr[not(parent::thead)]",
+
+    skillTableRow: "div.skills_skill_table__ZoEHP > div",
+    skillTooltip: ".skills_skill_tooltip__JIWMZ",
+    tooltipWindow: ".tooltips_tooltip__NxFYo",
+    evolutionNameElement: "span:has(div) > div",
+    spanWithImage: "span:has(> img)",
+
+    supportInfoboxTopInfo: "div.supports_infobox_top_info__0qnxE",
+    supportInfoboxEffect: ".supports_infobox_effect__qEhCR",
+    supportRowLevel: ".supports_row_level__jTnhB",
+    supportHintStatText: ".supports_infobox_hint_stat_text__bN0yT",
+    supportHintsContainer: ":scope + div + div > div",
+    supportHintsLoadingSpinner: ":scope + div + div:has(span[style*='react-spinners-PropagateLoader-propogate-0'])",
+    supportHintsStatGainBlocks: ":scope + div + div ~ div",
+    statGainBlockSection: ":scope > div:nth-child(2) > div",
+    eventSkillNamePath: ":scope > div:nth-child(2) > div:nth-child(1) > div:nth-child(2)",
+    eventChoiceElements: ":scope > div > div:nth-child(2) > div",
+    chainEventTooltipContent: "[data-tippy-root] .tippy-content > div",
+    chainEventTooltipRoot: "[data-tippy-root]",
+    normalFontWeightDiv: "div[style='font-weight: normal']",
+    scenarioLinkCell: ".eventhelper_ecell__B48KX",
+    choiceDataDivs: ":scope > div:not(.eventhelper_random_text__bpcCx)",
+    choiceRandomNoteDiv: ":scope > div.eventhelper_random_text__bpcCx",
+
+    supportCardListLinks: ":scope + div + div a",
+
+    traineeInfoboxImage: ".characters_infobox_character_image__0XOd0",
+    traineeNamesInfoboxRows: ".characters_infobox_top__Czjlp > div",
+    playableCharacterListLinks: ":scope + div + div + div a",
+    statBonusEntries: ":scope + div > div > div",
+    innateSkillsSections: '//div[text()="Innate skills"]/following-sibling::div[not(preceding::div[text()="Awakening skills"])]',
+    eventSkillsSections: '//div[text()="Skills from events"]/following-sibling::div[not(preceding::div[text()="Objectives"])]',
+    awakeningSkillsSections: '//div[text()="Awakening skills"]/following-sibling::div[not(preceding::div[text()="Evolved skills"])]',
+
+    itemsGridItems: ".items_item_grid__ePskG > div",
+    itemNamesContainer: ":scope > div > div:nth-child(2) div",
+
+    raceListContainer: ":scope + div + div > div > div",
+    elementContainingImage: "*:has(img)",
+
+    scenarioListContainer: ":scope + p + p + div > div",
+    scenarioItemNameColumn: ":scope > div > div:nth-child(1)",
+
+    epithetListContainer: ":scope + p + p + div + div > div > div",
+    nicknameRow: "div[class*='titles_nickname_row__ryZIA']",
+
+    skillTypesSections: "//div[h2[@id='Skill_Types']]/following-sibling::div[h3][preceding::h2[1]]",
+    howToObtainParagraph: "div:has(h3#How_to_Obtain) + p",
+
+    storyCharactersParagraphs: "//div[h2[@id='Characters']]/following-sibling::p[preceding::h2[@id='Characters']]",
+    gamemodeGallerySection: "div:has(> h3#Gallery)",
+    gamemodeGalleryItems: "div:has(> h3#Gallery) + ul > li",
+    gamemodeCameosSection: "div:has(> h2#Cameos)",
+    gamemodeCameosItems: "div:has(> h2#Cameos) + ul > li",
+    gamemodeHowToPlaySections: '//div[h2[@id="How_to_Play"]]/following-sibling::div[h3][preceding::h2[1][@id="How_to_Play"]]',
+    gamemodeHowToPlayParagraph: "div:has(h2#How_to_Play) + p",
+    fieldEffectsTable: "//div[h2[@id='Field_Effects']]/following-sibling::table[1]",
+    ballTypesTable: "//div[h2[@id='Ball_Types']]/following-sibling::table[1]",
+    mainEventsStatsTable: "//div[h2[@id='Stats']]/following-sibling::table[1]",
+    mainEventsItemsTable: "//div[h2[@id='Items']]/following-sibling::table[1]",
+    endingRewardsParagraph: "//table[contains(@class,'wikitable')][1]/following-sibling::p[1]",
+    partyDashInfoboxRows: ".infobox > tbody tr"
 };
 
 const PATHS = {

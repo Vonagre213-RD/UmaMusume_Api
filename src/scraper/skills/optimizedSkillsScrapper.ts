@@ -3,7 +3,7 @@ import type { Context } from "node:vm";
 import chalk from "chalk";
 import { type Browser, chromium, type Locator, type Page, type Route } from "playwright";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { GAMETORA_BASE_URL, PATHS } from "../../variables/globals.js";
+import { GAMETORA_BASE_URL, PATHS, SELECTORS } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, errorsReport, ReportError } from "../../variables/report.js";
 import { changeGametoraServer } from "../helpers/change_gametora_server.js";
 import printReportError from "../helpers/print_report_error.js";
@@ -44,7 +44,7 @@ export async function optimizedSkillsScrapper(context: Context): Promise<void> {
                 const skillText = skillsTexts.pop();
 
                 const skillLocator: Locator = page!
-                    .locator("div.skills_skill_table__ZoEHP > div", {
+                    .locator(SELECTORS.skillTableRow, {
                         hasText: skillText!
                     })
                     .first();

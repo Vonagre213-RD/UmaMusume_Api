@@ -2,7 +2,7 @@ import type { Page } from "playwright";
 import type { BasicImageType, BasicMainEventEsqueleton, HowToPlaySection, Instruction } from "../../types/models/party_dash/party_dash.js";
 import { error, isOk, ok, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { RESOURCESPATHS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
+import { RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 import { getImage } from "../helpers/get_image.js";
 
 export async function scrapeGamemodeBasicEsqueleton(page: Page, url: string): Promise<BasicMainEventEsqueleton> {
@@ -32,32 +32,32 @@ export async function scrapeGamemodeBasicEsqueleton(page: Page, url: string): Pr
 }
 
 async function getGallery(page: Page): Promise<Result<BasicImageType[], Error>> {
-	const hasGallery = await page.locator("div:has( > h3#Gallery)").isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+	const hasGallery = await page.locator(SELECTORS.gamemodeGallerySection).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 	if (!hasGallery) {
 		return error(Error(""));
 	}
 
-	const galleryElements = await page.locator("div:has(> h3#Gallery) + ul > li").all();
+	const galleryElements = await page.locator(SELECTORS.gamemodeGalleryItems).all();
 
 	const images = await Promise.all(galleryElements.map((element) => getImage(page, element, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.stories)));
 	return ok(images.filter((image) => image !== null));
 }
 
 async function getCameos(page: Page): Promise<Result<string[], Error>> {
-	const hasCameos = await page.locator("div:has(> h2#Cameos)").isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+	const hasCameos = await page.locator(SELECTORS.gamemodeCameosSection).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 	if (!hasCameos) {
 		return error(Error(""));
 	}
 
-	const cameos = await page.locator("div:has(> h2#Cameos) + ul > li").allInnerTexts();
+	const cameos = await page.locator(SELECTORS.gamemodeCameosItems).allInnerTexts();
 
 	return ok(cameos);
 }
 
 async function getHowToPlay(page: Page): Promise<HowToPlaySection> {
-	const title_elements = await page.locator('//div[h2[@id="How_to_Play"]]/following-sibling::div[h3][preceding::h2[1][@id="How_to_Play"]]').all();
+	const title_elements = await page.locator(SELECTORS.gamemodeHowToPlaySections).all();
 
 	const instructions: Instruction[] = await Promise.all(
 		title_elements.map(async (title_element) => {
@@ -72,7 +72,7 @@ async function getHowToPlay(page: Page): Promise<HowToPlaySection> {
 	);
 
 	return {
-		description: await page.locator("div:has(h2#How_to_Play) + p").innerText(),
+		description: await page.locator(SELECTORS.gamemodeHowToPlayParagraph).innerText(),
 		instructions
 	};
 }

@@ -21,31 +21,25 @@ export async function webInformationScrapper(): Promise<void> {
         headless: CONFIGURATION_DATA.config.headless
     });
 
-    //    await bulkScrapeMainFranchises(browser);
+    await addScraperToTasks(browser, (browser) => bulkScrapeMainFranchises(browser), CONFIGURATION_DATA.webInformationScraper.franchiseMedia);
 
-    //await scrapeTraineeInformation(browser);
+    await addScraperToTasks(browser, (browser) => scrapePartyDashInformation(browser), CONFIGURATION_DATA.webInformationScraper.partyDash);
 
-    await scrapePartyDashInformation(browser);
+    await addScraperToTasks(browser, (browser) => scrapeSupportInformation(browser), CONFIGURATION_DATA.webInformationScraper.supports);
 
-    //await scrapeSupportInformation(browser);
+    await addScraperToTasks(browser, (browser) => scrapeItemInformation(browser), CONFIGURATION_DATA.webInformationScraper.items);
 
-    //await scrapeItemInformation(browser);
+    await addScraperToTasks(browser, (browser) => scrapeRaceInformation(browser), CONFIGURATION_DATA.webInformationScraper.races);
 
-    //await scrapeRaceInformation(browser);
+    await addScraperToTasks(browser, (browser) => scrapeScenarioInformation(browser), CONFIGURATION_DATA.webInformationScraper.scenarios);
 
-    //await scrapeScenarioInformation(browser);
+    await addScraperToTasks(browser, (browser) => scrapeEpithetInformation(browser), CONFIGURATION_DATA.webInformationScraper.epithets);
 
-    //await scrapeEpithetInformation(browser);
-
-    //await scrapeSkillsInformation(browser);
-
-    //await webInformationScrapperTasks.processTasks();
+    await addScraperToTasks(browser, (browser) => scrapeSkillsInformation(browser), CONFIGURATION_DATA.webInformationScraper.skills);
+    console.log(webInformationScrapperTasks.getActiveTasks())
 }
 
 async function addScraperToTasks(browser: Browser, scraperFunction: (browser: Browser) => Promise<void>, configData: WebInformationScrapperSectionConfig) {
-    if (!configData.asyncronously) {
-        return scraperFunction(browser);
-    }
     if (!configData.scrape) {
         return;
     }

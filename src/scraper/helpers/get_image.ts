@@ -2,7 +2,7 @@ import type { Locator, Page } from "playwright";
 import type { BasicImageType } from "../../types/models/party_dash/party_dash.js";
 import { isOk } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { BASERESOURCEPATH } from "../../variables/globals.js";
+import { BASERESOURCEPATH, REGEX } from "../../variables/globals.js";
 import getImageUrlInBestQuality from "./get_img_url_in_best_quality.js";
 
 export async function getImage(page: Page, element: Locator, baseUrl: string, customName?: string, customPath?: string): Promise<BasicImageType | null> {
@@ -39,7 +39,7 @@ export async function getImage(page: Page, element: Locator, baseUrl: string, cu
         const altText = await imageElement.getAttribute("alt");
 
         if (!altText) {
-            name = imageUrl.match(/.*\/(.*)/)![1]!;
+            name = imageUrl.match(REGEX.selectNameAfterLastSlash)![1]!;
         } else {
             name = altText;
         }
@@ -55,8 +55,8 @@ export async function getImage(page: Page, element: Locator, baseUrl: string, cu
 
     return {
         url: imageUrl!,
-        name: name.replaceAll(/\.(png|jpg)/g, ""),
-        path: `${path}/${name.replaceAll(" ", "_").replaceAll(/\.(png|jpg)/g, "")}.png`
+        name: name.replaceAll(REGEX.selectImageExtensions, ""),
+        path: `${path}/${name.replaceAll(" ", "_").replaceAll(REGEX.selectImageExtensions, "")}.png`
     };
 }
 
@@ -84,7 +84,7 @@ export async function buildImageData(page: Page, data: RawDomImgData, baseUrl: s
                 const altText = data.alt;
 
                 if (!altText) {
-                    name = src.match(/.*\/(.*)/)![1]!;
+                    name = src.match(REGEX.selectNameAfterLastSlash)![1]!;
                 } else {
                     name = altText;
                 }
@@ -103,12 +103,12 @@ export async function buildImageData(page: Page, data: RawDomImgData, baseUrl: s
 
         let currentWidth = null;
 
-        if(src!.match(/&width=(.*)/)){
+        if(src!.match(REGEX.selectWidthParameterValue)){
 
-            currentWidth = Number(src!.match(/&width=(.*)/)![1])
+            currentWidth = Number(src!.match(REGEX.selectWidthParameterValue)![1])
         }
         if (width && href && currentWidth && width > currentWidth) {
-            href = href.replace(/width=.*/, `width=${width}`);
+            href = href.replace(REGEX.selectWidthParameterSuffix, `width=${width}`);
         }
 
         if (!src!.includes(baseUrl)) {
