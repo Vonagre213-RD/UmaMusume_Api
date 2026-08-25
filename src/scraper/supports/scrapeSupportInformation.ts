@@ -18,28 +18,28 @@ export const supportInformationBar = new CentralizedMultiBar(cliProgres.Presets.
 const supportsTaskProcessor = new TaskProcessor(CONFIGURATION_DATA.webInformationScraper.supports.maxPages);
 
 export default async function scrapeSupportInformation(browser: Browser) {
-    supportsTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.supports.maxPages);
+	supportsTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.supports.maxPages);
 
-    console.log(chalk.cyan("[Supports] Opening page..."));
-    const page = await browser.newPage();
+	console.log(chalk.cyan("[Supports] Opening page..."));
+	const page = await browser.newPage();
 
-    supportsUrls = (await getSupportsUrls(page)) as string[];
+	supportsUrls = (await getSupportsUrls(page)) as string[];
 
-    await page.close();
-    console.log(chalk.cyan(`[Supports] Found ${supportsUrls.length} supports`));
+	await page.close();
+	console.log(chalk.cyan(`[Supports] Found ${supportsUrls.length} supports`));
 
-    supportInformationBar.addBar("supportsBar", supportsUrls.length, 0, { current: "none" });
-    while (supportsTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.webInformationScraper.supports.maxPages) {
-        supportsTaskProcessor.addTask(() => optimizedGetSupportInformation(browser));
-    }
-    console.log(chalk.cyan("[Supports] Processing tasks..."));
-    await supportsTaskProcessor.processTasks();
+	supportInformationBar.addBar("supportsBar", supportsUrls.length, 0, { current: "none" });
+	while (supportsTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.webInformationScraper.supports.maxPages) {
+		supportsTaskProcessor.addTask(() => optimizedGetSupportInformation(browser));
+	}
+	console.log(chalk.cyan("[Supports] Processing tasks..."));
+	await supportsTaskProcessor.processTasks();
 
-    supportInformationBar.clearBars();
-    supportInformationBar.stopMultibar();
-    console.log(chalk.cyan(`[Supports] ${supportsData.length} supports scraped`));
+	supportInformationBar.clearBars();
+	supportInformationBar.stopMultibar();
+	console.log(chalk.cyan(`[Supports] ${supportsData.length} supports scraped`));
 
-    console.log(chalk.cyan("[Supports] Saving Supports"));
-    await fs.writeFile(`${PATHS.supports}/supports.json`, JSON.stringify(supportsData, null, 2));
-    console.log(chalk.cyan("[Supports] Supports Saved and file created"));
+	console.log(chalk.cyan("[Supports] Saving Supports"));
+	await fs.writeFile(`${PATHS.supports}/supports.json`, JSON.stringify(supportsData, null, 2));
+	console.log(chalk.cyan("[Supports] Supports Saved and file created"));
 }

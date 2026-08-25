@@ -1,38 +1,38 @@
+import type { RawDomImgData } from "../../../scraper/helpers/get_image.js";
 import type { EventsInEveryChapterEntry, RewardsEntry } from "./events.js";
 import type { BasicImageType } from "./shared_types.js";
-import type { RawDomImgData } from "../../../scraper/helpers/get_image.js";
 
 export type Story = {
-    storyImage: BasicImageType | null;
-    transcript:
-        | null
-        | {
-                title: string;
-                chapter: number;
-                transcript: TranscriptEntry[];
-          }[];
-    transcriptLines:
-        | {
-                characters: string[];
-                amountOfDialogues: number;
-          }[]
-        | null;
-    sypnosis: string;
-    episodes: Episode[];
-    chapters: Chapter[];
-    eventsInEveryChapter: EventsInEveryChapterEntry[];
-    rewards: RewardsEntry[];
+	storyImage: BasicImageType | null;
+	transcript:
+		| null
+		| {
+				title: string;
+				chapter: number;
+				transcript: TranscriptEntry[];
+		  }[];
+	transcriptLines:
+		| {
+				characters: string[];
+				amountOfDialogues: number;
+		  }[]
+		| null;
+	sypnosis: string;
+	episodes: Episode[];
+	chapters: Chapter[];
+	eventsInEveryChapter: EventsInEveryChapterEntry[];
+	rewards: RewardsEntry[];
 };
 
 export type PrologueStory = {
-    sypnosis: string;
-    transcript: TranscriptEntry[];
-    characters: { characterName: string; profileImage: BasicImageType }[];
-    lines: {
-        characters: string[];
-        amountOfDialogues: number;
-    }[];
-    categories: string[];
+	sypnosis: string;
+	transcript: TranscriptEntry[];
+	characters: { characterName: string; profileImage: BasicImageType }[];
+	lines: {
+		characters: string[];
+		amountOfDialogues: number;
+	}[];
+	categories: string[];
 };
 
 export type TranscriptEntry = {
@@ -52,12 +52,12 @@ export type TranscriptEntryRawExtractedData = {
 };
 
 export type Episode = {
-    episode: number;
-    name: string;
-    text: string | null;
+	episode: number;
+	name: string;
+	text: string | null;
 };
 
 export type Chapter = {
-    chapter: number;
-    characters: string[];
+	chapter: number;
+	characters: string[];
 };

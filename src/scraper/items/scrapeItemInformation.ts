@@ -19,31 +19,31 @@ export const itemInformationBar = new CentralizedMultiBar(cliProgres.Presets.sha
 const itemsTaskProcessor = new TaskProcessor(CONFIGURATION_DATA.webInformationScraper.items.maxPages);
 
 export default async function scrapeItemInformation(browser: Browser) {
-    itemsTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.items.maxPages);
+	itemsTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.items.maxPages);
 
-    console.log(chalk.cyan("[Items] Opening page..."));
-    const page = await browser.newPage();
+	console.log(chalk.cyan("[Items] Opening page..."));
+	const page = await browser.newPage();
 
-    await page.goto(`${GAMETORA_BASE_URL}/umamusume`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime, waitUntil: "load" });
+	await page.goto(`${GAMETORA_BASE_URL}/umamusume`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime, waitUntil: "load" });
 
-    await changeGametoraServer(page, 0);
+	await changeGametoraServer(page, 0);
 
-    itemsContents = (await getItemsTextsContent(page)) as string[];
+	itemsContents = (await getItemsTextsContent(page)) as string[];
 
-    await page.close();
-    console.log(chalk.cyan(`[Items] Found ${itemsContents.length} items`));
+	await page.close();
+	console.log(chalk.cyan(`[Items] Found ${itemsContents.length} items`));
 
-    itemInformationBar.addBar("itemsBar", itemsContents.length, 0, { current: "none" });
-    while (itemsTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.webInformationScraper.items.maxPages) {
-        itemsTaskProcessor.addTask(() => optimizedGetItemInformation(browser));
-    }
-    await itemsTaskProcessor.processTasks();
+	itemInformationBar.addBar("itemsBar", itemsContents.length, 0, { current: "none" });
+	while (itemsTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.webInformationScraper.items.maxPages) {
+		itemsTaskProcessor.addTask(() => optimizedGetItemInformation(browser));
+	}
+	await itemsTaskProcessor.processTasks();
 
-    itemInformationBar.clearBars();
-    itemInformationBar.stopMultibar();
-    console.log(chalk.cyan(`[Items] ${itemsData.length} items scraped`));
+	itemInformationBar.clearBars();
+	itemInformationBar.stopMultibar();
+	console.log(chalk.cyan(`[Items] ${itemsData.length} items scraped`));
 
-    console.log(chalk.cyan("[Items] Saving Items"));
-    await fs.writeFile(`${PATHS.items}/items.json`, JSON.stringify(itemsData, null, 2));
-    console.log(chalk.cyan("[Items] Items Saved and file created"));
+	console.log(chalk.cyan("[Items] Saving Items"));
+	await fs.writeFile(`${PATHS.items}/items.json`, JSON.stringify(itemsData, null, 2));
+	console.log(chalk.cyan("[Items] Items Saved and file created"));
 }

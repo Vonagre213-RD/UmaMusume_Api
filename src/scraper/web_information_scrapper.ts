@@ -1,48 +1,51 @@
-import chalk from "chalk";
+import { chromium } from "playwright";
+import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
+import scrapeEpithetInformation from "./epithets/scrapeEpithetInformation.js";
+import scrapeItemInformation from "./items/scrapeItemInformation.js";
 import bulkScrapeMainFranchises from "./main_page/Bulk_Scrape_Franchises.js";
 import scrapePartyDashInformation from "./party_dash/scrape_party_dash_information.js";
-import scrapeItemInformation from "./items/scrapeItemInformation.js";
 import scrapeRaceInformation from "./races/scrapeRaceInformation.js";
 import scrapeScenarioInformation from "./scenarios/scrapeScenarioInformation.js";
 import { scrapeSkillsInformation } from "./skills/scrape_skills_information.js";
 import scrapeSupportInformation from "./supports/scrapeSupportInformation.js";
-import scrapeTraineeInformation from "./trainees/scrapeTraineeInformation.js";
-import scrapeEpithetInformation from "./epithets/scrapeEpithetInformation.js";
-import { TaskProcessor } from "../helpers/classes/task_processor.js";
-import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
-import { chromium, type Browser } from "playwright";
-import type { WebInformationScrapperSectionConfig } from "../types/config.js";
 
-export const webInformationScrapperTasks = new TaskProcessor(CONFIGURATION_DATA.webInformationScraper.maxTasks);
+// no async functions, because they're pretty heavy and it would just destroy the pc, ot the internet making everything slower or directly not work, also it would destroy de console.log() and bar,to faster scrapping just add more pages to each if your internet it's good enough and pc can handle it
 
+//I should put this in the read me
 export async function webInformationScrapper(): Promise<void> {
-    webInformationScrapperTasks.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.maxTasks);
-    const browser = await chromium.launch({
-        headless: CONFIGURATION_DATA.config.headless
-    });
+	const browser = await chromium.launch({
+		headless: CONFIGURATION_DATA.config.headless
+	});
 
-    await addScraperToTasks(browser, (browser) => bulkScrapeMainFranchises(browser), CONFIGURATION_DATA.webInformationScraper.franchiseMedia);
+	if (CONFIGURATION_DATA.webInformationScraper.franchiseMedia.scrape) {
+		await bulkScrapeMainFranchises(browser);
+	}
 
-    await addScraperToTasks(browser, (browser) => scrapePartyDashInformation(browser), CONFIGURATION_DATA.webInformationScraper.partyDash);
+	if (CONFIGURATION_DATA.webInformationScraper.partyDash.scrape) {
+		await scrapePartyDashInformation(browser);
+	}
 
-    await addScraperToTasks(browser, (browser) => scrapeSupportInformation(browser), CONFIGURATION_DATA.webInformationScraper.supports);
+	if (CONFIGURATION_DATA.webInformationScraper.supports.scrape) {
+		await scrapeSupportInformation(browser);
+	}
 
-    await addScraperToTasks(browser, (browser) => scrapeItemInformation(browser), CONFIGURATION_DATA.webInformationScraper.items);
+	if (CONFIGURATION_DATA.webInformationScraper.items.scrape) {
+		await scrapeItemInformation(browser);
+	}
 
-    await addScraperToTasks(browser, (browser) => scrapeRaceInformation(browser), CONFIGURATION_DATA.webInformationScraper.races);
+	if (CONFIGURATION_DATA.webInformationScraper.races.scrape) {
+		await scrapeRaceInformation(browser);
+	}
 
-    await addScraperToTasks(browser, (browser) => scrapeScenarioInformation(browser), CONFIGURATION_DATA.webInformationScraper.scenarios);
+	if (CONFIGURATION_DATA.webInformationScraper.scenarios.scrape) {
+		await scrapeScenarioInformation(browser);
+	}
 
-    await addScraperToTasks(browser, (browser) => scrapeEpithetInformation(browser), CONFIGURATION_DATA.webInformationScraper.epithets);
+	if (CONFIGURATION_DATA.webInformationScraper.epithets.scrape) {
+		await scrapeEpithetInformation(browser);
+	}
 
-    await addScraperToTasks(browser, (browser) => scrapeSkillsInformation(browser), CONFIGURATION_DATA.webInformationScraper.skills);
-    console.log(webInformationScrapperTasks.getActiveTasks())
-}
-
-async function addScraperToTasks(browser: Browser, scraperFunction: (browser: Browser) => Promise<void>, configData: WebInformationScrapperSectionConfig) {
-    if (!configData.scrape) {
-        return;
-    }
-
-    webInformationScrapperTasks.addTask(() => scraperFunction(browser));
+	if (CONFIGURATION_DATA.webInformationScraper.skills.scrape) {
+		await scrapeSkillsInformation(browser);
+	}
 }

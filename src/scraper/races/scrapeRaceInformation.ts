@@ -18,27 +18,27 @@ export const raceInformationBar = new CentralizedMultiBar(cliProgres.Presets.sha
 const racesTaskProcessor = new TaskProcessor(CONFIGURATION_DATA.webInformationScraper.races.maxPages);
 
 export default async function scrapeRaceInformation(browser: Browser) {
-    racesTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.races.maxPages);
+	racesTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.races.maxPages);
 
-    console.log(chalk.cyan("[Races] Opening page..."));
-    const page = await browser.newPage();
+	console.log(chalk.cyan("[Races] Opening page..."));
+	const page = await browser.newPage();
 
-    racesContents = (await getRacesContents(page)) as string[];
+	racesContents = (await getRacesContents(page)) as string[];
 
-    await page.close();
-    console.log(chalk.cyan(`[Races] Found ${racesContents.length} races`));
+	await page.close();
+	console.log(chalk.cyan(`[Races] Found ${racesContents.length} races`));
 
-    raceInformationBar.addBar("racesBar", racesContents.length, 0, { current: "none" });
-    while (racesTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.webInformationScraper.races.maxPages) {
-        racesTaskProcessor.addTask(() => optimizedGetRaceInformation(browser));
-    }
-    await racesTaskProcessor.processTasks();
+	raceInformationBar.addBar("racesBar", racesContents.length, 0, { current: "none" });
+	while (racesTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.webInformationScraper.races.maxPages) {
+		racesTaskProcessor.addTask(() => optimizedGetRaceInformation(browser));
+	}
+	await racesTaskProcessor.processTasks();
 
-    raceInformationBar.clearBars();
-    raceInformationBar.stopMultibar();
-    console.log(chalk.cyan(`[Races] ${racesData.length} races scraped`));
+	raceInformationBar.clearBars();
+	raceInformationBar.stopMultibar();
+	console.log(chalk.cyan(`[Races] ${racesData.length} races scraped`));
 
-    console.log(chalk.cyan("[Races] Saving Races"));
-    await fs.writeFile(`${PATHS.races}/races.json`, JSON.stringify(racesData, null, 2));
-    console.log(chalk.cyan("[Races] Races Saved and file created"));
+	console.log(chalk.cyan("[Races] Saving Races"));
+	await fs.writeFile(`${PATHS.races}/races.json`, JSON.stringify(racesData, null, 2));
+	console.log(chalk.cyan("[Races] Races Saved and file created"));
 }

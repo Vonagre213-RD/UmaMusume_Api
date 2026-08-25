@@ -18,27 +18,27 @@ export const scenarioInformationBar = new CentralizedMultiBar(cliProgres.Presets
 const scenariosTaskProcessor = new TaskProcessor(CONFIGURATION_DATA.webInformationScraper.scenarios.maxPages);
 
 export default async function scrapeScenarioInformation(browser: Browser) {
-    scenariosTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.scenarios.maxPages);
+	scenariosTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.scenarios.maxPages);
 
-    console.log(chalk.cyan("[Scenarios] Opening page..."));
-    const page = await browser.newPage();
+	console.log(chalk.cyan("[Scenarios] Opening page..."));
+	const page = await browser.newPage();
 
-    scenariosContents = (await getScenariosContents(page)) as string[];
-    console.log(chalk.cyan(`[Scenarios] Found ${scenariosContents.length} scenarios`));
+	scenariosContents = (await getScenariosContents(page)) as string[];
+	console.log(chalk.cyan(`[Scenarios] Found ${scenariosContents.length} scenarios`));
 
-    scenarioInformationBar.addBar("scenariosBar", scenariosContents.length, 0, { current: "none" });
+	scenarioInformationBar.addBar("scenariosBar", scenariosContents.length, 0, { current: "none" });
 
-    await page.close();
-    while (scenariosTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.webInformationScraper.scenarios.maxPages) {
-        scenariosTaskProcessor.addTask(() => optimizedGetScenarioInformation(browser));
-    }
-    await scenariosTaskProcessor.processTasks();
+	await page.close();
+	while (scenariosTaskProcessor.getActiveTasks() < CONFIGURATION_DATA.webInformationScraper.scenarios.maxPages) {
+		scenariosTaskProcessor.addTask(() => optimizedGetScenarioInformation(browser));
+	}
+	await scenariosTaskProcessor.processTasks();
 
-    scenarioInformationBar.clearBars();
-    scenarioInformationBar.stopMultibar();
-    console.log(chalk.cyan(`[Scenarios] ${scenariosData.length} scenarios scraped`));
+	scenarioInformationBar.clearBars();
+	scenarioInformationBar.stopMultibar();
+	console.log(chalk.cyan(`[Scenarios] ${scenariosData.length} scenarios scraped`));
 
-    console.log(chalk.cyan("[Scenarios] Saving Scenarios"));
-    await fs.writeFile(`${PATHS.scenarios}/scenarios.json`, JSON.stringify(scenariosData, null, 2));
-    console.log(chalk.cyan("[Scenarios] Scenarios Saved and file created"));
+	console.log(chalk.cyan("[Scenarios] Saving Scenarios"));
+	await fs.writeFile(`${PATHS.scenarios}/scenarios.json`, JSON.stringify(scenariosData, null, 2));
+	console.log(chalk.cyan("[Scenarios] Scenarios Saved and file created"));
 }

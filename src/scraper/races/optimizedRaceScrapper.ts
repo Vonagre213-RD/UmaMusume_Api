@@ -1,5 +1,5 @@
 import chalk from "chalk";
-import { type Browser, type Page } from "playwright";
+import type { Browser, Page } from "playwright";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { GAMETORA_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
