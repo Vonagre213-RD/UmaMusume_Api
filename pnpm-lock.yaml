@@ -14,6 +14,9 @@ importers:
       cli-progress:
         specifier: ^3.12.0
         version: 3.12.0
+      he:
+        specifier: ^1.2.0
+        version: 1.2.0
       playwright:
         specifier: ^1.61.1
         version: 1.61.1
@@ -30,6 +33,9 @@ importers:
       '@types/cli-progress':
         specifier: ^3.11.6
         version: 3.11.6
+      '@types/he':
+        specifier: ^1.2.3
+        version: 1.2.3
       '@types/node':
         specifier: ^26.1.1
         version: 26.1.1
@@ -98,6 +104,9 @@ packages:
 
   '@types/cli-progress@3.11.6':
     resolution: {integrity: sha512-cE3+jb9WRlu+uOSAugewNpITJDt1VF8dHOopPO4IABFc3SXYL5WE/+PTz/FCdZRRfIujiWW3n3aMbv1eIGVRWA==}
+
+  '@types/he@1.2.3':
+    resolution: {integrity: sha512-q67/qwlxblDzEDvzHhVkwc1gzVWxaNxeyHUBF4xElrvjL11O+Ytze+1fGpBHlr/H9myiBUaUXNnNPmBHxxfAcA==}
 
   '@types/node@26.1.1':
     resolution: {integrity: sha512-nxAkRSVkN1Y0JC1W8ky/fTfkGsMmcrRsbx+3XoZE+rMOX71kLYTV7fLXpqud1GpbpP5TuffXFqfX7fH2GgZREw==}
@@ -245,6 +254,10 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
+  he@1.2.0:
+    resolution: {integrity: sha512-F/1DnUGPopORZi0ni+CvrCgHQ5FyEAHRLSApuYWMmrbSwoN2Mn/7k+Gl38gJnR7yyDZk6WLXwiGod1JOWNDKGw==}
+    hasBin: true
+
   is-fullwidth-code-point@3.0.0:
     resolution: {integrity: sha512-zymm5+u+sCsSWyD9qNaejV3DFvhCKclKdizYaJUuHA83RLjb7nSuGnddCHGv0hk+KY7BMAlsWeK4Ueg6EV6XQg==}
     engines: {node: '>=8'}
@@ -320,6 +333,8 @@ snapshots:
   '@types/cli-progress@3.11.6':
     dependencies:
       '@types/node': 26.1.1
+
+  '@types/he@1.2.3': {}
 
   '@types/node@26.1.1':
     dependencies:
@@ -399,6 +414,8 @@ snapshots:
 
   fsevents@2.3.2:
     optional: true
+
+  he@1.2.0: {}
 
   is-fullwidth-code-point@3.0.0: {}
 

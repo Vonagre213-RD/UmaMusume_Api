@@ -15,36 +15,49 @@ export const franchisesBars = [];
 export const franchisesScrapperTasks = new TaskProcessor(CONFIGURATION_DATA.webInformationScraper.franchiseMedia.maxPages);
 
 export default async function bulkScrapeMainFranchises(browser: Browser) {
-	console.log(chalk.cyan("[Start] Scraping franchise data..."));
+    console.log(chalk.cyan("[Start] Scraping franchise data..."));
 
-	const urls = await getCharacterUrls(browser, [...FRANCHISE_MEDIA]);
-	FRANCHISES_URLS.push(...urls);
+    const urls = await getCharacterUrls(browser, [...FRANCHISE_MEDIA]);
+    FRANCHISES_URLS.push(...urls);
 
-	franchisesScrapperTasks.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.franchiseMedia.maxPages);
+    franchisesScrapperTasks.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.franchiseMedia.maxPages);
 
-	const onCompleteCallback = () => {
-		const franchiseWithMostUrls = FRANCHISES_URLS.reduce((max, current) => {
-			return max.urls.length > current.urls.length ? max : current;
-		});
+    for (const media of FRANCHISE_MEDIA) {
+        FRANCHISES_DATA.push({
+            franchise: media,
+            characters: []
+        });
+    }
 
-		while (franchisesScrapperTasks.getActiveTasks() < franchisesScrapperTasks.maxTasks && franchiseWithMostUrls.urls.length > 0) {
-			franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(browser, franchiseWithMostUrls.franchise, franchiseWithMostUrls.urls, franchiseWithMostUrls.original_length), onCompleteCallback);
-		}
-	};
+    const onCompleteCallback = () => {
+        const franchiseWithMostUrls = FRANCHISES_URLS.reduce((max, current) => {
+            return max.urls.length > current.urls.length ? max : current;
+        });
 
-	for (const franchise of FRANCHISES_URLS) {
-		mainFranchisesMultiBar.addBar(franchise.franchise, franchise.original_length, 0, { franchise: franchise.franchise, current: "none" });
+        while (franchisesScrapperTasks.getActiveTasks() < franchisesScrapperTasks.maxTasks && franchiseWithMostUrls.urls.length > 0) {
+            franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(browser, franchiseWithMostUrls.franchise, franchiseWithMostUrls.urls, franchiseWithMostUrls.original_length), onCompleteCallback);
+        }
+    };
 
-		franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(browser, franchise.franchise, franchise.urls, franchise.original_length), onCompleteCallback);
-	}
+    for (const franchise of FRANCHISES_URLS) {
+        mainFranchisesMultiBar.addBar(franchise.franchise, franchise.original_length, 0, { franchise: franchise.franchise, current: "none" });
 
-	await franchisesScrapperTasks.processTasks();
+        franchisesScrapperTasks.addTask(() => optimized_bulkScrapeUmasData(browser, franchise.franchise, franchise.urls, franchise.original_length), onCompleteCallback);
+    }
 
-	mainFranchisesMultiBar.clearBars();
-	mainFranchisesMultiBar.stopMultibar();
+    await franchisesScrapperTasks.processTasks();
 
-	for (const franchiseData of FRANCHISES_DATA) {
-		await fs.writeFile(`${PATHS.umasData}/${franchiseData.franchise}.json`, JSON.stringify(franchiseData.characters));
-	}
-	console.log(chalk.green("[Done] All franchises scraped."));
+    FRANCHISES_DATA.find((f) => f.franchise === "Anime-exclusive")?.characters.push({
+        name: "Narita Top Road's Father",
+        main_page: null,
+        gallery_page: null,
+        irl_page: null
+    });
+    mainFranchisesMultiBar.clearBars();
+    mainFranchisesMultiBar.stopMultibar();
+
+    for (const franchiseData of FRANCHISES_DATA) {
+        await fs.writeFile(`${PATHS.umasData}/${franchiseData.franchise}.json`, JSON.stringify(franchiseData.characters));
+    }
+    console.log(chalk.green("[Done] All franchises scraped."));
 }

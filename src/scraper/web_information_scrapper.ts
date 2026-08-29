@@ -13,39 +13,39 @@ import scrapeSupportInformation from "./supports/scrapeSupportInformation.js";
 
 //I should put this in the read me
 export async function webInformationScrapper(): Promise<void> {
-	const browser = await chromium.launch({
-		headless: CONFIGURATION_DATA.config.headless
-	});
+    const browser = await chromium.launch({
+        headless: CONFIGURATION_DATA.config.headless
+    });
 
-	if (CONFIGURATION_DATA.webInformationScraper.franchiseMedia.scrape) {
-		await bulkScrapeMainFranchises(browser);
-	}
+    if (CONFIGURATION_DATA.webInformationScraper.franchiseMedia.scrape) {
+        await bulkScrapeMainFranchises(browser);
+    }
 
-	if (CONFIGURATION_DATA.webInformationScraper.partyDash.scrape) {
-		await scrapePartyDashInformation(browser);
-	}
+    if (CONFIGURATION_DATA.webInformationScraper.partyDash.scrape) {
+        await scrapePartyDashInformation(browser);
+    }
 
-	if (CONFIGURATION_DATA.webInformationScraper.supports.scrape) {
-		await scrapeSupportInformation(browser);
-	}
+    if (CONFIGURATION_DATA.webInformationScraper.supports.scrape) {
+        await scrapeSupportInformation(browser);
+    }
 
-	if (CONFIGURATION_DATA.webInformationScraper.items.scrape) {
-		await scrapeItemInformation(browser);
-	}
+    if (CONFIGURATION_DATA.webInformationScraper.items.scrape) {
+        await scrapeItemInformation(browser);
+    }
 
-	if (CONFIGURATION_DATA.webInformationScraper.races.scrape) {
-		await scrapeRaceInformation(browser);
-	}
+    if (CONFIGURATION_DATA.webInformationScraper.races.scrape) {
+        await scrapeRaceInformation(browser);
+    }
 
-	if (CONFIGURATION_DATA.webInformationScraper.scenarios.scrape) {
-		await scrapeScenarioInformation(browser);
-	}
+    if (CONFIGURATION_DATA.webInformationScraper.scenarios.scrape) {
+        await scrapeScenarioInformation(browser);
+    }
 
-	if (CONFIGURATION_DATA.webInformationScraper.epithets.scrape) {
-		await scrapeEpithetInformation(browser);
-	}
+    if (CONFIGURATION_DATA.webInformationScraper.epithets.scrape) {
+        await scrapeEpithetInformation(browser);
+    }
 
-	if (CONFIGURATION_DATA.webInformationScraper.skills.scrape) {
-		await scrapeSkillsInformation(browser);
-	}
+    if (CONFIGURATION_DATA.webInformationScraper.skills.scrape) {
+        await scrapeSkillsInformation(browser);
+    }
 }

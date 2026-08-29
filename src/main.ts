@@ -5,26 +5,32 @@ import { testScrapeSupport } from "./scraper/supports/testScrapeSupport.js";
 import { webInformationScrapper } from "./scraper/web_information_scrapper.js";
 import { PATHS } from "./variables/globals.js";
 import { errorsReport } from "./variables/report.js";
+import { CONFIGURATION_DATA } from "./variables/configuration_data.js";
+import { webDataParser } from "./dataParser/webDataParser.js";
 
 async function main(): Promise<void> {
-	const test = false;
+    const test = false;
 
-	await initialize();
+    await initialize();
 
-	if (!test) {
-		console.log(chalk.cyan("[Start] Scraping web information data..."));
-		await webInformationScrapper();
-		console.log(chalk.cyan("[Done] Scraping web information data..."));
-	} else {
-		//        await scrapeScenarioInformation();
-		//        await testScrapeScenario()
-		//        await testScrapeTrainee()
-		await testScrapeSupport();
-	}
+    if (!test) {
+        if (CONFIGURATION_DATA.webInformationScraper.enabled) {
+            console.log(chalk.cyan("[Start] Scraping web information data..."));
+            await webInformationScrapper();
+            console.log(chalk.cyan("[Done] Scraping web information data..."));
+        }
 
-	await fs.writeFile(PATHS.errors, JSON.stringify(errorsReport, null, 2));
-	console.log(chalk.green("[Done] Error report saved."));
-	console.log(chalk.green.bold("\n[Finished] All done."));
+        webDataParser();
+    } else {
+        //        await scrapeScenarioInformation();
+        //        await testScrapeScenario()
+        //        await testScrapeTrainee()
+        await testScrapeSupport();
+    }
+
+    await fs.writeFile(PATHS.errors, JSON.stringify(errorsReport, null, 2));
+    console.log(chalk.green("[Done] Error report saved."));
+    console.log(chalk.green.bold("\n[Finished] All done."));
 }
 
 await main();

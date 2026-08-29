@@ -7,45 +7,44 @@ import { addErrorToReport, addReportErrorToReport, ReportError } from "../../var
 import printReportError from "./print_report_error.js";
 
 export async function initialize(): Promise<void> {
-	await fs.mkdir(PATHS.data, { recursive: true });
-	await fs.mkdir(PATHS.reports, { recursive: true });
-	await fs.mkdir(PATHS.umasData, { recursive: true });
-	await fs.mkdir(PATHS.partyDashData, { recursive: true });
-	await fs.mkdir(PATHS.skills, { recursive: true });
-	await fs.mkdir(PATHS.supports, { recursive: true });
-	await fs.mkdir(PATHS.trainees, { recursive: true });
-	await fs.mkdir(PATHS.items, { recursive: true });
-	await fs.mkdir(PATHS.races, { recursive: true });
-	await fs.mkdir(PATHS.epithets, { recursive: true });
-	await fs.mkdir(PATHS.scenarios, { recursive: true });
+    const objectEntries = Object.entries(PATHS);
 
-	try {
-		if (sf.existsSync("./config.json")) {
-			const raw = await fs.readFile("./config.json", { encoding: "utf-8" });
+    await Promise.all(
+        objectEntries.map(async ([key, value]) => {
+            const exists = sf.existsSync(value)
+            if (!exists) {
+                return await fs.mkdir(value, { recursive: true });
+            }
+        })
+    );
 
-			const parsedData: Config = JSON.parse(raw);
+    try {
+        if (sf.existsSync("./config.json")) {
+            const raw = await fs.readFile("./config.json", { encoding: "utf-8" });
 
-			if (!parsedData) {
-				return;
-			}
+            const parsedData: Config = JSON.parse(raw);
 
-			if (parsedData.config) {
-				CONFIGURATION_DATA.config = parsedData.config;
-			}
-			if (parsedData.webInformationScraper) {
-				CONFIGURATION_DATA.webInformationScraper = parsedData.webInformationScraper;
-			}
-		}
-	} catch (err) {
-		if (err instanceof ReportError) {
-			printReportError(err);
-			addReportErrorToReport(err);
-			return;
-		}
-		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/Initialize.ts", "", err);
-			return;
-		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/Initialize.ts", "", Error(String(err)));
-	}
+            if (!parsedData) {
+                return;
+            }
+
+            if (parsedData.config) {
+                CONFIGURATION_DATA.config = parsedData.config;
+            }
+            if (parsedData.webInformationScraper) {
+                CONFIGURATION_DATA.webInformationScraper = parsedData.webInformationScraper;
+            }
+        }
+    } catch (err) {
+        if (err instanceof ReportError) {
+            printReportError(err);
+            addReportErrorToReport(err);
+            return;
+        }
+        if (err instanceof Error) {
+            addErrorToReport(err.message, "warning", "src/Initialize.ts", "", err);
+            return;
+        }
+        addErrorToReport(Error(String(err)).message, "warning", "src/Initialize.ts", "", Error(String(err)));
+    }
 }

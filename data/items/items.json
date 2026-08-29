@@ -1,6 +1,26 @@
 [
   {
-    "icon": null,
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_05601.png",
+      "name": "item_icon_05601",
+      "path": "/game/items/item_icon_05601.png"
+    },
+    "names": {
+      "en": "因子強化レポート(無期限)",
+      "jp": "因子強化レポート(無期限)"
+    },
+    "description": "ウマ娘の因子についてまとめられたレポート。因子強化で使用できる。",
+    "id": 5601,
+    "cap": 9999,
+    "uses": null,
+    "howToGet": null
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_05001.png",
+      "name": "item_icon_05001",
+      "path": "/game/items/item_icon_05001.png"
+    },
     "names": {
       "en": "Spark Strenghtening Report",
       "jp": "因子強化レポート"
@@ -8,8 +28,12 @@
     "description": "A paper on the spark of horsegirls.",
     "id": 5001,
     "cap": 9999,
-    "uses": null,
-    "howToGet": null
+    "uses": [
+      "Raising the number of stars for a Stat, Aptitude or Unique Skill spark by one (maximum 3)"
+    ],
+    "howToGet": [
+      "Limited purchase"
+    ]
   },
   {
     "icon": {
@@ -75,6 +99,38 @@
   },
   {
     "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00348.png",
+      "name": "item_icon_00348",
+      "path": "/game/items/item_icon_00348.png"
+    },
+    "names": {
+      "en": "特別SSR引換券 第7R",
+      "jp": "特別SSR引換券 第7R"
+    },
+    "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
+    "id": 348,
+    "cap": 9999,
+    "uses": null,
+    "howToGet": null
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00349.png",
+      "name": "item_icon_00349",
+      "path": "/game/items/item_icon_00349.png"
+    },
+    "names": {
+      "en": "思い出写真",
+      "jp": "思い出写真"
+    },
+    "description": "",
+    "id": 349,
+    "cap": 999999999,
+    "uses": null,
+    "howToGet": null
+  },
+  {
+    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00347.png",
       "name": "item_icon_00347",
       "path": "/game/items/item_icon_00347.png"
@@ -107,16 +163,32 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00341.png",
-      "name": "item_icon_00341",
-      "path": "/game/items/item_icon_00341.png"
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00345.png",
+      "name": "item_icon_00345",
+      "path": "/game/items/item_icon_00345.png"
     },
     "names": {
-      "en": "覚醒Lv6/7追加ウマ娘引換券 第2R",
-      "jp": "覚醒Lv6/7追加ウマ娘引換券 第2R"
+      "en": "5.5th Anniversary SSR引換券",
+      "jp": "5.5th Anniversary SSR引換券"
+    },
+    "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
+    "id": 345,
+    "cap": 9999,
+    "uses": null,
+    "howToGet": null
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00344.png",
+      "name": "item_icon_00344",
+      "path": "/game/items/item_icon_00344.png"
+    },
+    "names": {
+      "en": "5.5th Anniversary ★3引換券",
+      "jp": "5.5th Anniversary ★3引換券"
     },
     "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
-    "id": 341,
+    "id": 344,
     "cap": 9999,
     "uses": null,
     "howToGet": null
@@ -139,17 +211,33 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00336.png",
-      "name": "item_icon_00336",
-      "path": "/game/items/item_icon_00336.png"
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00341.png",
+      "name": "item_icon_00341",
+      "path": "/game/items/item_icon_00341.png"
     },
     "names": {
-      "en": "覚醒Lv6/7追加ウマ娘引換券 第1R",
-      "jp": "覚醒Lv6/7追加ウマ娘引換券 第1R"
+      "en": "覚醒Lv6/7追加ウマ娘引換券 第2R",
+      "jp": "覚醒Lv6/7追加ウマ娘引換券 第2R"
     },
     "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
-    "id": 336,
+    "id": 341,
     "cap": 9999,
+    "uses": null,
+    "howToGet": null
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00333.png",
+      "name": "item_icon_00333",
+      "path": "/game/items/item_icon_00333.png"
+    },
+    "names": {
+      "en": "アビリティPt",
+      "jp": "アビリティPt"
+    },
+    "description": "育成などに役立つトレーナーの能力を引き出す不思議な力。トレーナーアビリティの発動で使用できる。",
+    "id": 333,
+    "cap": 999999999,
     "uses": null,
     "howToGet": null
   },
@@ -165,6 +253,22 @@
     },
     "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
     "id": 330,
+    "cap": 9999,
+    "uses": null,
+    "howToGet": null
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00336.png",
+      "name": "item_icon_00336",
+      "path": "/game/items/item_icon_00336.png"
+    },
+    "names": {
+      "en": "覚醒Lv6/7追加ウマ娘引換券 第1R",
+      "jp": "覚醒Lv6/7追加ウマ娘引換券 第1R"
+    },
+    "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
+    "id": 336,
     "cap": 9999,
     "uses": null,
     "howToGet": null
@@ -251,22 +355,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00321.png",
-      "name": "item_icon_00321",
-      "path": "/game/items/item_icon_00321.png"
-    },
-    "names": {
-      "en": "ファミチキ ",
-      "jp": "ファミチキ "
-    },
-    "description": "サクサクッとした衣の食感と、柔らかくてジューシーな鶏肉の旨味が楽しめるフライドチキン！使用するとTPが100回復する。",
-    "id": 321,
-    "cap": 9999,
-    "uses": null,
-    "howToGet": null
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00322.png",
       "name": "item_icon_00322",
       "path": "/game/items/item_icon_00322.png"
@@ -277,6 +365,22 @@
     },
     "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
     "id": 322,
+    "cap": 9999,
+    "uses": null,
+    "howToGet": null
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00321.png",
+      "name": "item_icon_00321",
+      "path": "/game/items/item_icon_00321.png"
+    },
+    "names": {
+      "en": "ファミチキ ",
+      "jp": "ファミチキ "
+    },
+    "description": "サクサクッとした衣の食感と、柔らかくてジューシーな鶏肉の旨味が楽しめるフライドチキン！使用するとTPが100回復する。",
+    "id": 321,
     "cap": 9999,
     "uses": null,
     "howToGet": null
@@ -347,16 +451,16 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00311.png",
-      "name": "item_icon_00311",
-      "path": "/game/items/item_icon_00311.png"
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00310.png",
+      "name": "item_icon_00310",
+      "path": "/game/items/item_icon_00310.png"
     },
     "names": {
-      "en": "GOLDコイン/オルフェーヴル",
-      "jp": "GOLDコイン/オルフェーヴル"
+      "en": "GOLDコイン/ナカヤマフェスタ",
+      "jp": "GOLDコイン/ナカヤマフェスタ"
     },
-    "description": "オルフェーヴルのGOLDコイン。1枚10万マニーに変換できる。",
-    "id": 311,
+    "description": "ナカヤマフェスタのGOLDコイン。1枚10万マニーに変換できる。",
+    "id": 310,
     "cap": 9999,
     "uses": null,
     "howToGet": null
@@ -379,16 +483,16 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00310.png",
-      "name": "item_icon_00310",
-      "path": "/game/items/item_icon_00310.png"
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00311.png",
+      "name": "item_icon_00311",
+      "path": "/game/items/item_icon_00311.png"
     },
     "names": {
-      "en": "GOLDコイン/ナカヤマフェスタ",
-      "jp": "GOLDコイン/ナカヤマフェスタ"
+      "en": "GOLDコイン/オルフェーヴル",
+      "jp": "GOLDコイン/オルフェーヴル"
     },
-    "description": "ナカヤマフェスタのGOLDコイン。1枚10万マニーに変換できる。",
-    "id": 310,
+    "description": "オルフェーヴルのGOLDコイン。1枚10万マニーに変換できる。",
+    "id": 311,
     "cap": 9999,
     "uses": null,
     "howToGet": null
@@ -459,22 +563,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00298.png",
-      "name": "item_icon_00298",
-      "path": "/game/items/item_icon_00298.png"
-    },
-    "names": {
-      "en": "アニメ『シングレ』★3引換券 第2R",
-      "jp": "アニメ『シングレ』★3引換券 第2R"
-    },
-    "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
-    "id": 298,
-    "cap": 9999,
-    "uses": null,
-    "howToGet": null
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00296.png",
       "name": "item_icon_00296",
       "path": "/game/items/item_icon_00296.png"
@@ -486,6 +574,22 @@
     "description": "限定セールの1日の最大オープン数を永続的に増やすことができる。",
     "id": 296,
     "cap": 3,
+    "uses": null,
+    "howToGet": null
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00298.png",
+      "name": "item_icon_00298",
+      "path": "/game/items/item_icon_00298.png"
+    },
+    "names": {
+      "en": "アニメ『シングレ』★3引換券 第2R",
+      "jp": "アニメ『シングレ』★3引換券 第2R"
+    },
+    "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
+    "id": 298,
+    "cap": 9999,
     "uses": null,
     "howToGet": null
   },
@@ -507,22 +611,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00290.png",
-      "name": "item_icon_00290",
-      "path": "/game/items/item_icon_00290.png"
-    },
-    "names": {
-      "en": "4.5th Anniversary SSR引換券",
-      "jp": "4.5th Anniversary SSR引換券"
-    },
-    "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
-    "id": 290,
-    "cap": 9999,
-    "uses": null,
-    "howToGet": null
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00289.png",
       "name": "item_icon_00289",
       "path": "/game/items/item_icon_00289.png"
@@ -533,6 +621,22 @@
     },
     "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
     "id": 289,
+    "cap": 9999,
+    "uses": null,
+    "howToGet": null
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00290.png",
+      "name": "item_icon_00290",
+      "path": "/game/items/item_icon_00290.png"
+    },
+    "names": {
+      "en": "4.5th Anniversary SSR引換券",
+      "jp": "4.5th Anniversary SSR引換券"
+    },
+    "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
+    "id": 290,
     "cap": 9999,
     "uses": null,
     "howToGet": null
@@ -679,22 +783,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00272.png",
-      "name": "item_icon_00272",
-      "path": "/game/items/item_icon_00272.png"
-    },
-    "names": {
-      "en": "Special SSR Exchange Ticket",
-      "jp": "特別SSR引換券 第1R"
-    },
-    "description": "A voucher that can be exchanged for an SSR support card of your liking from a list.",
-    "id": 272,
-    "cap": 9999,
-    "uses": null,
-    "howToGet": null
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00271.png",
       "name": "item_icon_00271",
       "path": "/game/items/item_icon_00271.png"
@@ -712,6 +800,22 @@
     "howToGet": [
       "Limited purchase during the 4th anniversary"
     ]
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00272.png",
+      "name": "item_icon_00272",
+      "path": "/game/items/item_icon_00272.png"
+    },
+    "names": {
+      "en": "Special SSR Exchange Ticket",
+      "jp": "特別SSR引換券 第1R"
+    },
+    "description": "A voucher that can be exchanged for an SSR support card of your liking from a list.",
+    "id": 272,
+    "cap": 9999,
+    "uses": null,
+    "howToGet": null
   },
   {
     "icon": {
@@ -907,22 +1011,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00241.png",
-      "name": "item_icon_00241",
-      "path": "/game/items/item_icon_00241.png"
-    },
-    "names": {
-      "en": "SR以上メイクデビューガチャ第６R",
-      "jp": "SR以上メイクデビューガチャ第６R"
-    },
-    "description": "2026/1/31までにガチャで登場したサポートカードが引けるチケット。ガチャの一覧から使用できる。",
-    "id": 241,
-    "cap": 9999,
-    "uses": null,
-    "howToGet": null
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00254.png",
       "name": "item_icon_00254",
       "path": "/game/items/item_icon_00254.png"
@@ -953,6 +1041,22 @@
     },
     "description": "2026/1/31までにガチャで登場した育成ウマ娘が引けるチケット。ガチャの一覧から使用できる。",
     "id": 240,
+    "cap": 9999,
+    "uses": null,
+    "howToGet": null
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00241.png",
+      "name": "item_icon_00241",
+      "path": "/game/items/item_icon_00241.png"
+    },
+    "names": {
+      "en": "SR以上メイクデビューガチャ第６R",
+      "jp": "SR以上メイクデビューガチャ第６R"
+    },
+    "description": "2026/1/31までにガチャで登場したサポートカードが引けるチケット。ガチャの一覧から使用できる。",
+    "id": 241,
     "cap": 9999,
     "uses": null,
     "howToGet": null
@@ -1093,6 +1197,28 @@
   },
   {
     "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00231.png",
+      "name": "item_icon_00231",
+      "path": "/game/items/item_icon_00231.png"
+    },
+    "names": {
+      "en": "Circle Points",
+      "jp": "サークルPt"
+    },
+    "description": "Proof of the unity of your circle.",
+    "id": 231,
+    "cap": 999999999,
+    "uses": [
+      "Circle point shop exchange"
+    ],
+    "howToGet": [
+      "Contributing to item requests within Circles",
+      "Have other trainers borrow your representative horsegirl",
+      "Completing daily missions"
+    ]
+  },
+  {
+    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00230.png",
       "name": "item_icon_00230",
       "path": "/game/items/item_icon_00230.png"
@@ -1133,28 +1259,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00231.png",
-      "name": "item_icon_00231",
-      "path": "/game/items/item_icon_00231.png"
-    },
-    "names": {
-      "en": "Circle Points",
-      "jp": "サークルPt"
-    },
-    "description": "Proof of the unity of your circle.",
-    "id": 231,
-    "cap": 999999999,
-    "uses": [
-      "Circle point shop exchange"
-    ],
-    "howToGet": [
-      "Contributing to item requests within Circles",
-      "Have other trainers borrow your representative horsegirl",
-      "Completing daily missions"
-    ]
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00222.png",
       "name": "item_icon_00222",
       "path": "/game/items/item_icon_00222.png"
@@ -1175,27 +1279,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00220.png",
-      "name": "item_icon_00220",
-      "path": "/game/items/item_icon_00220.png"
-    },
-    "names": {
-      "en": "★2 Make Debut Gacha 4R",
-      "jp": "★2以上メイクデビューガチャ第４R"
-    },
-    "description": "A ticket to pull from the ★2 or above guaranteed \"Make Debut 4R\" character gacha with. Usable at the gacha menu.",
-    "id": 220,
-    "cap": 9999,
-    "uses": [
-      "One pull from the ★2 or above guaranteed \"Make Debut 4R\" character gacha"
-    ],
-    "howToGet": [
-      "Scenario record rewards",
-      "Limited events"
-    ]
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00221.png",
       "name": "item_icon_00221",
       "path": "/game/items/item_icon_00221.png"
@@ -1209,6 +1292,27 @@
     "cap": 9999,
     "uses": [
       "One pull from the SR or above guaranteed \"Make Debut 4R\" character gacha"
+    ],
+    "howToGet": [
+      "Scenario record rewards",
+      "Limited events"
+    ]
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00220.png",
+      "name": "item_icon_00220",
+      "path": "/game/items/item_icon_00220.png"
+    },
+    "names": {
+      "en": "★2 Make Debut Gacha 4R",
+      "jp": "★2以上メイクデビューガチャ第４R"
+    },
+    "description": "A ticket to pull from the ★2 or above guaranteed \"Make Debut 4R\" character gacha with. Usable at the gacha menu.",
+    "id": 220,
+    "cap": 9999,
+    "uses": [
+      "One pull from the ★2 or above guaranteed \"Make Debut 4R\" character gacha"
     ],
     "howToGet": [
       "Scenario record rewards",
@@ -1257,26 +1361,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00215.png",
-      "name": "item_icon_00215",
-      "path": "/game/items/item_icon_00215.png"
-    },
-    "names": {
-      "en": "★3 5th YELL&NEW GATE Gacha Ticket",
-      "jp": "★3 5th YELL&NEW GATEガチャ"
-    },
-    "description": "A ticket to pull from the \"★3 5th YELL&NEW GATE\" banner with, including the characters that appeared during the YELL and NEW GATE concerts and were released by 2024/3/21. Usable at the Gacha menu.",
-    "id": 215,
-    "cap": 9999,
-    "uses": [
-      "One pull from the ★3 guaranteed \"5th YELL&NEW GATE\" character gacha"
-    ],
-    "howToGet": [
-      "Promo codes"
-    ]
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00216.png",
       "name": "item_icon_00216",
       "path": "/game/items/item_icon_00216.png"
@@ -1293,6 +1377,26 @@
     ],
     "howToGet": [
       "Redeeming promo codes of all 4 blu-rays of the Uma Musume anime (season 3)"
+    ]
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00215.png",
+      "name": "item_icon_00215",
+      "path": "/game/items/item_icon_00215.png"
+    },
+    "names": {
+      "en": "★3 5th YELL&NEW GATE Gacha Ticket",
+      "jp": "★3 5th YELL&NEW GATEガチャ"
+    },
+    "description": "A ticket to pull from the \"★3 5th YELL&NEW GATE\" banner with, including the characters that appeared during the YELL and NEW GATE concerts and were released by 2024/3/21. Usable at the Gacha menu.",
+    "id": 215,
+    "cap": 9999,
+    "uses": [
+      "One pull from the ★3 guaranteed \"5th YELL&NEW GATE\" character gacha"
+    ],
+    "howToGet": [
+      "Promo codes"
     ]
   },
   {
@@ -1377,6 +1481,26 @@
   },
   {
     "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00207.png",
+      "name": "item_icon_00207",
+      "path": "/game/items/item_icon_00207.png"
+    },
+    "names": {
+      "en": "Novice Trainer Support SSR Exchange Ticket",
+      "jp": "新人トレーナー応援 SSR引換券"
+    },
+    "description": "A voucher that can be exchanged for an SSR support card of your liking from a list.",
+    "id": 207,
+    "cap": 1,
+    "uses": [
+      "Obtaining an SSR support card of your choice"
+    ],
+    "howToGet": [
+      "Limited purchase"
+    ]
+  },
+  {
+    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00209.png",
       "name": "item_icon_00209",
       "path": "/game/items/item_icon_00209.png"
@@ -1397,22 +1521,22 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00207.png",
-      "name": "item_icon_00207",
-      "path": "/game/items/item_icon_00207.png"
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00205.png",
+      "name": "item_icon_00205",
+      "path": "/game/items/item_icon_00205.png"
     },
     "names": {
-      "en": "Novice Trainer Support SSR Exchange Ticket",
-      "jp": "新人トレーナー応援 SSR引換券"
+      "en": "2.5th Anniversary SSR Exchange Ticket",
+      "jp": "2.5th Anniversary SSR引換券"
     },
-    "description": "A voucher that can be exchanged for an SSR support card of your liking from a list.",
-    "id": 207,
-    "cap": 1,
+    "description": "A voucher that can be exchanged for a SSR support card of your liking from a list.",
+    "id": 205,
+    "cap": 9999,
     "uses": [
-      "Obtaining an SSR support card of your choice"
+      "Obtaining an SSR Support card of your choice from the 2.5th Anniversary support card pool"
     ],
     "howToGet": [
-      "Limited purchase"
+      "Limited purchase during the 2.5th anniversary"
     ]
   },
   {
@@ -1457,26 +1581,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00205.png",
-      "name": "item_icon_00205",
-      "path": "/game/items/item_icon_00205.png"
-    },
-    "names": {
-      "en": "2.5th Anniversary SSR Exchange Ticket",
-      "jp": "2.5th Anniversary SSR引換券"
-    },
-    "description": "A voucher that can be exchanged for a SSR support card of your liking from a list.",
-    "id": 205,
-    "cap": 9999,
-    "uses": [
-      "Obtaining an SSR Support card of your choice from the 2.5th Anniversary support card pool"
-    ],
-    "howToGet": [
-      "Limited purchase during the 2.5th anniversary"
-    ]
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00198.png",
       "name": "item_icon_00198",
       "path": "/game/items/item_icon_00198.png"
@@ -1495,6 +1599,26 @@
       "Automatically obtained at noon (server time) when the Champions Meeting is underway",
       "Champions Meeting daily mission",
       "Bought with carats"
+    ]
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00196.png",
+      "name": "item_icon_00196",
+      "path": "/game/items/item_icon_00196.png"
+    },
+    "names": {
+      "en": "2nd Anniversary 3★ Voucher",
+      "jp": "2nd Anniversary ★3引換券"
+    },
+    "description": "Can be exchanged for a 3★ Trainee of your choice from the list.",
+    "id": 196,
+    "cap": 9999,
+    "uses": [
+      "Obtaining a ★3 character of your choice from the 2nd Anniversary character pool (all up to Dec 31 2022)"
+    ],
+    "howToGet": [
+      "Limited purchase during the 2nd anniversary"
     ]
   },
   {
@@ -1535,26 +1659,6 @@
     ],
     "howToGet": [
       "Playing during \"Agnes Tachyon's Spark Research\" events"
-    ]
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00196.png",
-      "name": "item_icon_00196",
-      "path": "/game/items/item_icon_00196.png"
-    },
-    "names": {
-      "en": "2nd Anniversary 3★ Voucher",
-      "jp": "2nd Anniversary ★3引換券"
-    },
-    "description": "Can be exchanged for a 3★ Trainee of your choice from the list.",
-    "id": 196,
-    "cap": 9999,
-    "uses": [
-      "Obtaining a ★3 character of your choice from the 2nd Anniversary character pool (all up to Dec 31 2022)"
-    ],
-    "howToGet": [
-      "Limited purchase during the 2nd anniversary"
     ]
   },
   {
@@ -2013,26 +2117,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00154.png",
-      "name": "item_icon_00154",
-      "path": "/game/items/item_icon_00154.png"
-    },
-    "names": {
-      "en": "2★+ Make Debut Scout Race 2",
-      "jp": "★2以上メイクデビューガチャ第２R"
-    },
-    "description": "A ticket that can be used for scouting Trainees released before Oct 31, 2025. Can be used from the scout list.",
-    "id": 154,
-    "cap": 9999,
-    "uses": [
-      "One pull from the ★2 or above guaranteed \"Make Debut 2R\" character gacha"
-    ],
-    "howToGet": [
-      "Limited events"
-    ]
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00155.png",
       "name": "item_icon_00155",
       "path": "/game/items/item_icon_00155.png"
@@ -2046,6 +2130,26 @@
     "cap": 9999,
     "uses": [
       "One pull from the SR or above guaranteed \"Make Debut 2R\" support card gacha"
+    ],
+    "howToGet": [
+      "Limited events"
+    ]
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00154.png",
+      "name": "item_icon_00154",
+      "path": "/game/items/item_icon_00154.png"
+    },
+    "names": {
+      "en": "2★+ Make Debut Scout Race 2",
+      "jp": "★2以上メイクデビューガチャ第２R"
+    },
+    "description": "A ticket that can be used for scouting Trainees released before Oct 31, 2025. Can be used from the scout list.",
+    "id": 154,
+    "cap": 9999,
+    "uses": [
+      "One pull from the ★2 or above guaranteed \"Make Debut 2R\" character gacha"
     ],
     "howToGet": [
       "Limited events"
@@ -2096,26 +2200,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00149.png",
-      "name": "item_icon_00149",
-      "path": "/game/items/item_icon_00149.png"
-    },
-    "names": {
-      "en": "Rainbow Crystal Shard",
-      "jp": "虹の結晶片"
-    },
-    "description": "Fragments of a rainbow gem capable of tapping into hidden potential. Can be exchanged at the shop for a Rainbow Uncap Crystal.",
-    "id": 149,
-    "cap": 99999,
-    "uses": [
-      "Combining to create Rainbow Limit Break Crystals (20 fragments for 1 crystal)"
-    ],
-    "howToGet": [
-      "Limited events"
-    ]
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00150.png",
       "name": "item_icon_00150",
       "path": "/game/items/item_icon_00150.png"
@@ -2133,6 +2217,26 @@
     "howToGet": [
       "Limited events",
       "Limited missions"
+    ]
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00149.png",
+      "name": "item_icon_00149",
+      "path": "/game/items/item_icon_00149.png"
+    },
+    "names": {
+      "en": "Rainbow Crystal Shard",
+      "jp": "虹の結晶片"
+    },
+    "description": "Fragments of a rainbow gem capable of tapping into hidden potential. Can be exchanged at the shop for a Rainbow Uncap Crystal.",
+    "id": 149,
+    "cap": 99999,
+    "uses": [
+      "Combining to create Rainbow Limit Break Crystals (20 fragments for 1 crystal)"
+    ],
+    "howToGet": [
+      "Limited events"
     ]
   },
   {
@@ -2179,26 +2283,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00140.png",
-      "name": "item_icon_00140",
-      "path": "/game/items/item_icon_00140.png"
-    },
-    "names": {
-      "en": "Umabako 2 3★ Voucher",
-      "jp": "ウマ箱２ ★3引換券"
-    },
-    "description": "Can be exchanged for a 3★ trainee of your choice from the list.",
-    "id": 140,
-    "cap": 9999,
-    "uses": [
-      "Obtaining a ★3 character of your choice from the Umabako 2 character pool"
-    ],
-    "howToGet": [
-      "Redeeming promo codes of all 4 blu-rays of the Uma Musume anime (season 2)"
-    ]
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00141.png",
       "name": "item_icon_00141",
       "path": "/game/items/item_icon_00141.png"
@@ -2215,6 +2299,26 @@
     ],
     "howToGet": [
       "Half Anniversary limited missions"
+    ]
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00140.png",
+      "name": "item_icon_00140",
+      "path": "/game/items/item_icon_00140.png"
+    },
+    "names": {
+      "en": "Umabako 2 3★ Voucher",
+      "jp": "ウマ箱２ ★3引換券"
+    },
+    "description": "Can be exchanged for a 3★ trainee of your choice from the list.",
+    "id": 140,
+    "cap": 9999,
+    "uses": [
+      "Obtaining a ★3 character of your choice from the Umabako 2 character pool"
+    ],
+    "howToGet": [
+      "Redeeming promo codes of all 4 blu-rays of the Uma Musume anime (season 2)"
     ]
   },
   {
@@ -2446,28 +2550,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00116.png",
-      "name": "item_icon_00116",
-      "path": "/game/items/item_icon_00116.png"
-    },
-    "names": {
-      "en": "Pleasing Parfait",
-      "jp": "やる気UPスイーツ"
-    },
-    "description": "Raises a runner's mood to Great. Can be used in modes such as Team Trials.",
-    "id": 116,
-    "cap": 9999,
-    "uses": [
-      "Raising the mood of a character to perfect condition"
-    ],
-    "howToGet": [
-      "Bought in Tazuna's Daily Shop",
-      "Bought with Clovers",
-      "Limited missions"
-    ]
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00115.png",
       "name": "item_icon_00115",
       "path": "/game/items/item_icon_00115.png"
@@ -2487,6 +2569,28 @@
       "Rare drop from training races",
       "Limited events",
       "Promo codes"
+    ]
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00116.png",
+      "name": "item_icon_00116",
+      "path": "/game/items/item_icon_00116.png"
+    },
+    "names": {
+      "en": "Pleasing Parfait",
+      "jp": "やる気UPスイーツ"
+    },
+    "description": "Raises a runner's mood to Great. Can be used in modes such as Team Trials.",
+    "id": 116,
+    "cap": 9999,
+    "uses": [
+      "Raising the mood of a character to perfect condition"
+    ],
+    "howToGet": [
+      "Bought in Tazuna's Daily Shop",
+      "Bought with Clovers",
+      "Limited missions"
     ]
   },
   {
@@ -2557,29 +2661,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00106.png",
-      "name": "item_icon_00106",
-      "path": "/game/items/item_icon_00106.png"
-    },
-    "names": {
-      "en": "Tokyo Daishoten Winner's Sash",
-      "jp": "東京大賞典優勝レイ"
-    },
-    "description": "Proof of winning the dirt G1 Tokyo Daishoten. Can be used to raise Potential Level.",
-    "id": 106,
-    "cap": 99999,
-    "uses": [
-      "Raising the awakening level of a character"
-    ],
-    "howToGet": [
-      "Winning the Tokyo Daishoten race",
-      "Bought with Friend Points",
-      "Bought in Tazuna's Daily Shop",
-      "Mission reward"
-    ]
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00110.png",
       "name": "item_icon_00110",
       "path": "/game/items/item_icon_00110.png"
@@ -2605,6 +2686,29 @@
       "Bought with Gold Horseshoes",
       "Bought with Silver Horseshoes",
       "Bought in Tazuna's Daily Shop"
+    ]
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00106.png",
+      "name": "item_icon_00106",
+      "path": "/game/items/item_icon_00106.png"
+    },
+    "names": {
+      "en": "Tokyo Daishoten Winner's Sash",
+      "jp": "東京大賞典優勝レイ"
+    },
+    "description": "Proof of winning the dirt G1 Tokyo Daishoten. Can be used to raise Potential Level.",
+    "id": 106,
+    "cap": 99999,
+    "uses": [
+      "Raising the awakening level of a character"
+    ],
+    "howToGet": [
+      "Winning the Tokyo Daishoten race",
+      "Bought with Friend Points",
+      "Bought in Tazuna's Daily Shop",
+      "Mission reward"
     ]
   },
   {
@@ -2678,29 +2782,6 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00102.png",
-      "name": "item_icon_00102",
-      "path": "/game/items/item_icon_00102.png"
-    },
-    "names": {
-      "en": "JBC Sprint Winner's Sash",
-      "jp": "JBCスプリント優勝レイ"
-    },
-    "description": "Proof of winning the dirt G1 JBC Sprint. Can be used to raise Potential Level.",
-    "id": 102,
-    "cap": 99999,
-    "uses": [
-      "Raising the awakening level of a character"
-    ],
-    "howToGet": [
-      "Winning the JBC Sprint race",
-      "Bought with Circle Points",
-      "Bought in Tazuna's Daily Shop",
-      "Mission reward"
-    ]
-  },
-  {
-    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00101.png",
       "name": "item_icon_00101",
       "path": "/game/items/item_icon_00101.png"
@@ -2718,6 +2799,29 @@
     "howToGet": [
       "Winning the Japan Dirt Derby race",
       "Bought with Silver Horseshoes",
+      "Bought in Tazuna's Daily Shop",
+      "Mission reward"
+    ]
+  },
+  {
+    "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00102.png",
+      "name": "item_icon_00102",
+      "path": "/game/items/item_icon_00102.png"
+    },
+    "names": {
+      "en": "JBC Sprint Winner's Sash",
+      "jp": "JBCスプリント優勝レイ"
+    },
+    "description": "Proof of winning the dirt G1 JBC Sprint. Can be used to raise Potential Level.",
+    "id": 102,
+    "cap": 99999,
+    "uses": [
+      "Raising the awakening level of a character"
+    ],
+    "howToGet": [
+      "Winning the JBC Sprint race",
+      "Bought with Circle Points",
       "Bought in Tazuna's Daily Shop",
       "Mission reward"
     ]
@@ -3016,6 +3120,29 @@
   },
   {
     "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00082.png",
+      "name": "item_icon_00082",
+      "path": "/game/items/item_icon_00082.png"
+    },
+    "names": {
+      "en": "Shuka Sho Winner's Sash",
+      "jp": "秋華賞優勝レイ"
+    },
+    "description": "Proof of winning the classic-year G1 Shuka Sho. Can be used to raise Potential Level.",
+    "id": 82,
+    "cap": 99999,
+    "uses": [
+      "Raising the awakening level of a character"
+    ],
+    "howToGet": [
+      "Winning the Shuuka Sho race",
+      "Bought with Clovers",
+      "Bought in Tazuna's Daily Shop",
+      "Mission reward"
+    ]
+  },
+  {
+    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00083.png",
       "name": "item_icon_00083",
       "path": "/game/items/item_icon_00083.png"
@@ -3034,29 +3161,6 @@
       "Winning the Kikka Sho race",
       "Bought with Rainbow Horseshoes",
       "Bought with Gold Horseshoes",
-      "Bought in Tazuna's Daily Shop",
-      "Mission reward"
-    ]
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00082.png",
-      "name": "item_icon_00082",
-      "path": "/game/items/item_icon_00082.png"
-    },
-    "names": {
-      "en": "Shuka Sho Winner's Sash",
-      "jp": "秋華賞優勝レイ"
-    },
-    "description": "Proof of winning the classic-year G1 Shuka Sho. Can be used to raise Potential Level.",
-    "id": 82,
-    "cap": 99999,
-    "uses": [
-      "Raising the awakening level of a character"
-    ],
-    "howToGet": [
-      "Winning the Shuuka Sho race",
-      "Bought with Clovers",
       "Bought in Tazuna's Daily Shop",
       "Mission reward"
     ]
@@ -3412,6 +3516,26 @@
   },
   {
     "icon": {
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00050.png",
+      "name": "item_icon_00050",
+      "path": "/game/items/item_icon_00050.png"
+    },
+    "names": {
+      "en": "Rainbow Cleat",
+      "jp": "虹の蹄鉄"
+    },
+    "description": "A rainbow amulet in the shape of a cleat. Can be exchanged at the shop for various items.",
+    "id": 50,
+    "cap": 999999,
+    "uses": [
+      "Horseshoe shop exchange"
+    ],
+    "howToGet": [
+      "Converting SSR rarity support cards"
+    ]
+  },
+  {
+    "icon": {
       "url": "https://media.gametora.com/images/umamusume/items/item_icon_00057.png",
       "name": "item_icon_00057",
       "path": "/game/items/item_icon_00057.png"
@@ -3429,26 +3553,6 @@
     "howToGet": [
       "Character Pieces conversion",
       "Converted from unused Gacha Exchange Points after the end of a banner"
-    ]
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00050.png",
-      "name": "item_icon_00050",
-      "path": "/game/items/item_icon_00050.png"
-    },
-    "names": {
-      "en": "Rainbow Cleat",
-      "jp": "虹の蹄鉄"
-    },
-    "description": "A rainbow amulet in the shape of a cleat. Can be exchanged at the shop for various items.",
-    "id": 50,
-    "cap": 999999,
-    "uses": [
-      "Horseshoe shop exchange"
-    ],
-    "howToGet": [
-      "Converting SSR rarity support cards"
     ]
   },
   {
@@ -3708,22 +3812,22 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00007.png",
-      "name": "item_icon_00007",
-      "path": "/game/items/item_icon_00007.png"
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00001.png",
+      "name": "item_icon_00001",
+      "path": "/game/items/item_icon_00001.png"
     },
     "names": {
-      "en": "Medium Racing Shoes",
-      "jp": "中距離シューズ"
+      "en": "Sprint Racing Shoes",
+      "jp": "短距離シューズ"
     },
-    "description": "The medium-distance shoes you can always trust. Used to raise Potential Level.",
-    "id": 7,
+    "description": "The hottest new shoe from a popular sprinting brand. Used to raise Potential Level.",
+    "id": 1,
     "cap": 99999,
     "uses": [
       "Raising the awakening level of a character"
     ],
     "howToGet": [
-      "Winning medium-distance races",
+      "Winning short-distance races",
       "Bought in Tazuna's Daily Shop",
       "Circle Item Requests",
       "Limited missions",
@@ -3756,22 +3860,22 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00001.png",
-      "name": "item_icon_00001",
-      "path": "/game/items/item_icon_00001.png"
+      "url": "https://media.gametora.com/images/umamusume/items/item_icon_00007.png",
+      "name": "item_icon_00007",
+      "path": "/game/items/item_icon_00007.png"
     },
     "names": {
-      "en": "Sprint Racing Shoes",
-      "jp": "短距離シューズ"
+      "en": "Medium Racing Shoes",
+      "jp": "中距離シューズ"
     },
-    "description": "The hottest new shoe from a popular sprinting brand. Used to raise Potential Level.",
-    "id": 1,
+    "description": "The medium-distance shoes you can always trust. Used to raise Potential Level.",
+    "id": 7,
     "cap": 99999,
     "uses": [
       "Raising the awakening level of a character"
     ],
     "howToGet": [
-      "Winning short-distance races",
+      "Winning medium-distance races",
       "Bought in Tazuna's Daily Shop",
       "Circle Item Requests",
       "Limited missions",
