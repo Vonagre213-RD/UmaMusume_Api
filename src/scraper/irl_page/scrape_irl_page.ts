@@ -23,105 +23,105 @@ import scrapeHorseRetirementAndDeath from "./scrape_horse_retirement_and_death.j
 import scrapeHorseRetirementAndBreedingCareer from "./scrape_horse_retirement_breeding_career.js";
 
 export default async function scrapeIrlPage(page: Page): Promise<IrlPage | null> {
-	const isNotAPage = await page.locator(SELECTORS.noArticleText).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+    const isNotAPage = await page.locator(SELECTORS.noArticleText).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-	if (isNotAPage === true) {
-		return null;
-	}
+    if (isNotAPage === true) {
+        return null;
+    }
 
-	const irlData: IrlPage = {};
+    const irlData: IrlPage = {};
 
-	const [horseQuote, horseIntroduction, horseNameOrigin, horseRacingCareer, horseDeathAndRetirement, horseHonors, relationships, raceRecords, pedigree, trivia, references, pageCategories, notes, infobox, background, breedingCareer, breeding_record, retirement_and_breedingCareerParagraphs] = await Promise.all([
-		scrapeHorseQuote(page),
-		scrapeHorseIntroduction(page),
-		scrapeHorseNameOrigin(page),
-		scrapeHorseRacingCareer(page),
-		scrapeHorseRetirementAndDeath(page),
-		scrapeHorseHonors(page),
-		scrapeHorseRelationships(page),
-		scrapeHorseRaceRecords(page),
-		scrapeHorsePedigree(page),
-		scrapeTrivia(page),
-		scrapeExternalLinks(page),
-		scrapeCategories(page),
-		scrapeHorseNotes(page),
-		scrapeHorseInfobox(page),
-		scrapeHorseBackground(page),
-		scrapeHorseBreedingCareer(page),
-		scrapeHorseBreedingRecord(page),
-		scrapeHorseRetirementAndBreedingCareer(page)
-	]);
-	if (isOk(horseQuote)) {
-		irlData.irlHorseQuote = horseQuote.value;
-	}
+    const [horseQuote, horseIntroduction, horseNameOrigin, horseRacingCareer, horseDeathAndRetirement, horseHonors, relationships, raceRecords, pedigree, trivia, references, pageCategories, notes, infobox, background, breedingCareer, breeding_record, retirement_and_breedingCareerParagraphs] = await Promise.all([
+        scrapeHorseQuote(page),
+        scrapeHorseIntroduction(page),
+        scrapeHorseNameOrigin(page),
+        scrapeHorseRacingCareer(page),
+        scrapeHorseRetirementAndDeath(page),
+        scrapeHorseHonors(page),
+        scrapeHorseRelationships(page),
+        scrapeHorseRaceRecords(page),
+        scrapeHorsePedigree(page),
+        scrapeTrivia(page),
+        scrapeExternalLinks(page),
+        scrapeCategories(page),
+        scrapeHorseNotes(page),
+        scrapeHorseInfobox(page),
+        scrapeHorseBackground(page),
+        scrapeHorseBreedingCareer(page),
+        scrapeHorseBreedingRecord(page),
+        scrapeHorseRetirementAndBreedingCareer(page)
+    ]);
+    if (isOk(horseQuote)) {
+        irlData.irlHorseQuote = horseQuote.value;
+    }
 
-	if (isOk(horseIntroduction)) {
-		irlData.introduction = horseIntroduction.value;
-	}
+    if (isOk(horseIntroduction)) {
+        irlData.introduction = horseIntroduction.value;
+    }
 
-	if (isOk(horseNameOrigin)) {
-		irlData.nameOrigin = horseNameOrigin.value;
-	}
+    if (isOk(horseNameOrigin)) {
+        irlData.nameOrigin = horseNameOrigin.value;
+    }
 
-	if (isOk(horseRacingCareer)) {
-		irlData.racingCareer = horseRacingCareer.value;
-	}
+    if (isOk(horseRacingCareer)) {
+        irlData.racingCareer = horseRacingCareer.value;
+    }
 
-	if (isOk(horseDeathAndRetirement)) {
-		irlData.deathAndRetirement = horseDeathAndRetirement.value;
-	}
+    if (isOk(horseDeathAndRetirement)) {
+        irlData.deathAndRetirement = horseDeathAndRetirement.value;
+    }
 
-	if (isOk(horseHonors)) {
-		irlData.honors = horseHonors.value;
-	}
+    if (isOk(horseHonors)) {
+        irlData.honors = horseHonors.value;
+    }
 
-	if (isOk(relationships)) {
-		irlData.relationships = relationships.value;
-	}
+    if (isOk(relationships)) {
+        irlData.relationships = relationships.value;
+    }
 
-	if (isOk(raceRecords)) {
-		irlData.raceRecord = raceRecords.value;
-	}
+    if (isOk(raceRecords)) {
+        irlData.raceRecord = raceRecords.value;
+    }
 
-	if (isOk(pedigree)) {
-		irlData.pedigree = pedigree.value;
-	}
+    if (isOk(pedigree)) {
+        irlData.pedigree = pedigree.value;
+    }
 
-	if (isOk(trivia)) {
-		irlData.trivia = trivia.value;
-	}
+    if (isOk(trivia)) {
+        irlData.trivia = trivia.value;
+    }
 
-	if (isOk(references)) {
-		irlData.externalReferences = references.value;
-	}
+    if (isOk(references)) {
+        irlData.externalReferences = references.value;
+    }
 
-	if (isOk(pageCategories)) {
-		irlData.categories = pageCategories.value;
-	}
+    if (isOk(pageCategories)) {
+        irlData.categories = pageCategories.value;
+    }
 
-	if (isOk(notes)) {
-		irlData.notes = notes.value;
-	}
+    if (isOk(notes)) {
+        irlData.notes = notes.value;
+    }
 
-	if (isOk(infobox)) {
-		irlData.infobox = infobox.value;
-	}
+    if (isOk(infobox)) {
+        irlData.infobox = infobox.value;
+    }
 
-	if (isOk(background)) {
-		irlData.background = background.value;
-	}
+    if (isOk(background)) {
+        irlData.background = background.value;
+    }
 
-	if (isOk(breedingCareer)) {
-		irlData.breedingCareer = breedingCareer.value;
-	}
+    if (isOk(breedingCareer)) {
+        irlData.breedingCareer = breedingCareer.value;
+    }
 
-	if (isOk(breeding_record)) {
-		irlData.breedingRecord = breeding_record.value;
-	}
+    if (isOk(breeding_record)) {
+        irlData.breedingRecord = breeding_record.value;
+    }
 
-	if (isOk(retirement_and_breedingCareerParagraphs)) {
-		irlData.retirementAndBreedingCareer = retirement_and_breedingCareerParagraphs.value;
-	}
+    if (isOk(retirement_and_breedingCareerParagraphs)) {
+        irlData.retirementAndBreedingCareer = retirement_and_breedingCareerParagraphs.value;
+    }
 
-	return irlData;
+    return irlData;
 }

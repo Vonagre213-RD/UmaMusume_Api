@@ -7,7 +7,7 @@ import printReportError from "../helpers/print_report_error.js";
 
 export default async function scrapeHorseIntroduction(page: Page): Promise<Result<string, Error>> {
 	try {
-		const hasSection = await page.locator(SELECTORS.irlIntroductionParagraph).locator(`${SELECTORS.sectionHasContent}`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		const hasSection = await page.locator(SELECTORS.irlIntroductionParagraph).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
 			const hasUnEstilizedIntroduction = await page.locator("blockquote").first().locator(SELECTORS.blockquoteFollowingParagraph).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });

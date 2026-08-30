@@ -2,8 +2,9 @@ import type { CharacterMainPage, TriviaEntry } from "../../../types/models/chara
 import type { TTriviaEntry } from "../../../types/dataParser/character/mainPage/trivia.js";
 import { mainPageTables } from "./mainPageTables.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
+import type { IrlPage } from "../../../types/models/irl_page/irl_page.js";
 
-export function parseTrivia(mainPage: CharacterMainPage): void {
+export function parseTrivia(mainPage: CharacterMainPage | IrlPage): void {
     if (mainPage.trivia) {
         for (const triviaEntry of mainPage.trivia) {
             const trivia_entry: TTriviaEntry = {

@@ -59,10 +59,6 @@ const REGEX = {
 };
 
 const SELECTORS = {
-    //concat with the id of the section, (this must be following a locator of that for example locator('div:has(section)').locator(sectionHasContent+[@id='section_id'])   )
-    //Just noticed this thing doesn't work waaaa
-    sectionHasContent: "//*/following-sibling::*[not[h2]]/preceding::h2[1]",
-
     backgroundParagraphs: "//div[h2[@id='Biography']]/following::*[preceding::*[1][self::h2[@id='Biography'] or self::table]]",
     extraInfoParagraphs: ".wikitable + div:not(div:has(h2#Appearance)) ~ p:not(.wikitable + div ~ div ~ p)",
     appearanceParagraphs: "div:has(> #Appearance) ~ p:not(div:has(> #Appearance) ~ div ~ p)",
@@ -280,7 +276,8 @@ const PATHS = {
     races: "./data/races",
     epithets: "./data/epithets",
     scenarios: "./data/scenarios",
-    charactersTables:"./data/characters/"
+    charactersTables:"./data/characters",
+    imagesTable: "./data/imagesTable"
 };
 
 const BASERESOURCEPATH = "resources/media";

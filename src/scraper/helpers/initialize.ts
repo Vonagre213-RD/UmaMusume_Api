@@ -10,7 +10,7 @@ export async function initialize(): Promise<void> {
     const objectEntries = Object.entries(PATHS);
 
     await Promise.all(
-        objectEntries.map(async ([key, value]) => {
+        objectEntries.map(async ([_key, value]) => {
             const exists = sf.existsSync(value)
             if (!exists) {
                 return await fs.mkdir(value, { recursive: true });

@@ -11,7 +11,6 @@ import type { TExternalLinks } from "../../../types/dataParser/character/mainPag
 import type { TPageCategory } from "../../../types/dataParser/character/mainPage/categories.js";
 import type { TStudentIntroduction } from "../../../types/dataParser/character/mainPage/student.js";
 import type { TNameInOtherLanguage, TNameNote } from "../../../types/dataParser/character/mainPage/names.js";
-import type { TBasicImage } from "../../../types/dataParser/basicImage.js";
 import type { TCharacterInfoBox,
     TInfoboxNames,
     TInfoboxProfile, TInfoboxImage, TInfoboxVoice, TProfileImageColor,
@@ -45,7 +44,6 @@ export interface IMainPageTables {
     studentIntroductions: TTable<TStudentIntroduction>;
     namesInOtherLanguages: TTable<TNameInOtherLanguage>;
     nameNotes: TTable<TNameNote>;
-    basicImages: TTable<TBasicImage>;
     characterInfoBoxes: TTable<TCharacterInfoBox>;
     infoboxNames: TTable<TInfoboxNames>;
     infoboxProfiles: TTable<TInfoboxProfile>;
@@ -82,7 +80,6 @@ export const mainPageTables: IMainPageTables = {
     studentIntroductions: { rows: [], index: new Map() },
     namesInOtherLanguages: { rows: [], index: new Map() },
     nameNotes: { rows: [], index: new Map() },
-    basicImages: { rows: [], index: new Map() },
     characterInfoBoxes: { rows: [], index: new Map() },
     infoboxNames: { rows: [], index: new Map() },
     infoboxProfiles: { rows: [], index: new Map() },

@@ -8,7 +8,7 @@ import printReportError from "../helpers/print_report_error.js";
 
 export default async function scrapeHorseQuote(page: Page): Promise<Result<IrlHorseQuote, Error>> {
 	try {
-		const hasSection = await page.locator(SELECTORS.irlIntroductionParagraph).locator(`${SELECTORS.sectionHasContent}`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		const hasSection = await page.locator(SELECTORS.irlIntroductionParagraph).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
 			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseQuote.ts", "warning", page.url(), "section not found");

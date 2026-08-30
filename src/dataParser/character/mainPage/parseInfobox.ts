@@ -6,9 +6,9 @@ import { mainPageTables } from "./mainPageTables.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
 import InsertImage from "../../helpers/insertImage.js";
 
-export function parseInfobox(mainPage: CharacterMainPage): void {
+export function parseInfobox(characterName: string, mainPage: CharacterMainPage): void {
     if (mainPage.infobox) {
-        const characterId = charactersIdReference.get(mainPage.infobox.title!) ?? "character-0";
+        const characterId = charactersIdReference.get(characterName) ?? "character-0";
 
         const profileId = parseProfile(mainPage.infobox);
         const namesId = parseNames(mainPage.infobox.names);

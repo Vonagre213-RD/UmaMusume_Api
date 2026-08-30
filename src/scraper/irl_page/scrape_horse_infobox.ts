@@ -11,216 +11,216 @@ import { getPageInfoboxTitle } from "../helpers/Infobox_helpers.js";
 import printReportError from "../helpers/print_report_error.js";
 
 export async function scrapeHorseInfobox(page: Page): Promise<Result<RacehorseInfobox, Error>> {
-	try {
-		const hasSection = await page.locator(SELECTORS.infoboxTableBody).locator(`${SELECTORS.sectionHasContent}`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+    try {
+        const hasSection = await page.locator(SELECTORS.infoboxTableBody).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-		if (!hasSection) {
-			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseInfobox.ts", "warning", page.url(), "section not found");
-		}
+        if (!hasSection) {
+            throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseInfobox.ts", "warning", page.url(), "section not found");
+        }
 
-		const infoboxElement = page.locator(SELECTORS.infoboxTableBody);
-		const trElements = infoboxElement.locator("tr");
+        const infoboxElement = page.locator(SELECTORS.infoboxTableBody);
+        const trElements = infoboxElement.locator("tr");
 
-		const characterInfoboxTable = await getInfoboxTableInformation(trElements);
+        const characterInfoboxTable = await getInfoboxTableInformation(trElements);
 
-		const infobox: RacehorseInfobox = createRacehorseInfoboxPlaceholder();
+        const infobox: RacehorseInfobox = createRacehorseInfoboxPlaceholder();
 
-		characterInfoboxTable.forEach((row) => {
-			updateInfoboxProfileSectionInformation(infobox, row as [string, string]);
-		});
-		infobox.infoboxImages = await scrapeCharacterInfoboxImages(page);
-		infobox.profileInformation.silks = await getSilksData(page);
+        characterInfoboxTable.forEach((row) => {
+            updateInfoboxProfileSectionInformation(infobox, row as [string, string]);
+        });
+        infobox.infoboxImages = await scrapeCharacterInfoboxImages(page);
+        infobox.profileInformation.silks = await getSilksData(page);
 
-		const hasMayorWins = await infoboxElement.locator("b").getByText("Major wins").isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
-		const hasInfoboxExternalLinks = await infoboxElement.locator("th").getByText("External Links").isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+        const hasMayorWins = await infoboxElement.locator("b").getByText("Major wins").isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+        const hasInfoboxExternalLinks = await infoboxElement.locator("th").getByText("External Links").isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-		if (hasMayorWins) {
-			infobox.mayorWins = (await infoboxElement.locator(SELECTORS.infoboxMayorWins).innerHTML()).split(REGEX.selectBreakTags);
-		}
+        if (hasMayorWins) {
+            infobox.mayorWins = (await infoboxElement.locator(SELECTORS.infoboxMayorWins).innerHTML()).split(REGEX.selectBreakTags);
+        }
 
-		if (hasInfoboxExternalLinks) {
-			await getExternalLinks(infoboxElement, infobox);
-		}
+        if (hasInfoboxExternalLinks) {
+            await getExternalLinks(infoboxElement, infobox);
+        }
 
-		infobox.title = await getPageInfoboxTitle(page);
+        infobox.title = await getPageInfoboxTitle(page);
 
-		infobox.umaName = (await page.locator("#firstHeading").innerText()).replaceAll("IRL:", "").replaceAll("__", "_");
+        infobox.umaName = (await page.locator("#firstHeading").innerText()).replaceAll("IRL:", "").replaceAll("__", "_");
 
-		return ok(infobox);
-	} catch (err) {
-		if (err instanceof ReportError) {
-			printReportError(err);
-			addReportErrorToReport(err);
-			return error(err);
-		}
-		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseInfobox.ts", page.url(), err);
-			return error(err);
-		}
+        return ok(infobox);
+    } catch (err) {
+        if (err instanceof ReportError) {
+            printReportError(err);
+            addReportErrorToReport(err);
+            return error(err);
+        }
+        if (err instanceof Error) {
+            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseInfobox.ts", page.url(), err);
+            return error(err);
+        }
 
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseInfobox.ts", page.url(), Error(String(err)));
-		return error(parseError(err));
-	}
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseInfobox.ts", page.url(), Error(String(err)));
+        return error(parseError(err));
+    }
 }
 
 async function getExternalLinks(infoboxElement: Locator, infobox: RacehorseInfobox): Promise<void> {
-	const trElements = infoboxElement.locator(SELECTORS.infoboxExternalLinksRows);
+    const trElements = infoboxElement.locator(SELECTORS.infoboxExternalLinksRows);
 
-	const data = await trElements.evaluateAll((elements) => {
-		const rows: RowType[] = elements.map((element) => {
-			const td_elements = [...element.querySelectorAll("td")];
+    const data = await trElements.evaluateAll((elements) => {
+        const rows: RowType[] = elements.map((element) => {
+            const td_elements = [...element.querySelectorAll("td")];
 
-			const anchorElementUrl = element.querySelector("a");
-			let value = "";
+            const anchorElementUrl = element.querySelector("a");
+            let value = "";
 
-			if (anchorElementUrl) {
-				value = anchorElementUrl.getAttribute("href") as string;
-				if (td_elements.length === 2) {
-					return {
-						header: td_elements[0]!.textContent,
-						value
-					};
-				}
-			}
-			return {
-				header: "single",
-				value
-			};
-		});
+            if (anchorElementUrl) {
+                value = anchorElementUrl.getAttribute("href") as string;
+                if (td_elements.length === 2) {
+                    return {
+                        header: td_elements[0]!.textContent,
+                        value
+                    };
+                }
+            }
+            return {
+                header: "single",
+                value
+            };
+        });
 
-		type RowType = {
-			header: string;
-			value: string;
-		};
-		return rows;
-	});
+        type RowType = {
+            header: string;
+            value: string;
+        };
+        return rows;
+    });
 
-	infobox.externalLinks = { others: [] };
+    infobox.externalLinks = { others: [] };
 
-	data.forEach((row) => {
-		if (row.header === "single") {
-			infobox.externalLinks!.others!.push(row.value);
-			return;
-		}
+    data.forEach((row) => {
+        if (row.header === "single") {
+            infobox.externalLinks!.others!.push(row.value);
+            return;
+        }
 
-		infobox.externalLinks![row.header] = row.value;
-	});
+        infobox.externalLinks![row.header] = row.value;
+    });
 }
 
 async function getSilksData(page: Page): Promise<BasicImageType | null> {
-	const has_silk_element = await page.locator(SELECTORS.infoboxSilk).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+    const has_silk_element = await page.locator(SELECTORS.infoboxSilk).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-	if (!has_silk_element) {
-		return null;
-	}
+    if (!has_silk_element) {
+        return null;
+    }
 
-	const silksElement = page.locator(SELECTORS.infoboxSilk);
+    const silksElement = page.locator(SELECTORS.infoboxSilk);
 
-	return getImage(page, silksElement, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.real_life.silks);
+    return getImage(page, silksElement, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.real_life.silks);
 }
 
 async function scrapeCharacterInfoboxImages(page: Page): Promise<RacehorseInfoboxImageEntry[]> {
-	const infobox = await page.locator(".infobox").first().locator(SELECTORS.tabberPanel).all();
-	const characterInfoboxImages: RacehorseInfoboxImageEntry[] = [];
-	const tabs = await page.locator(SELECTORS.tabberTabs).all();
+    const infobox = await page.locator(".infobox").first().locator(SELECTORS.tabberPanel).all();
+    const characterInfoboxImages: RacehorseInfoboxImageEntry[] = [];
+    const tabs = await page.locator(SELECTORS.tabberTabs).all();
 
-	for (const [index, article] of infobox.entries()) {
-		await tabs[index]!.click({ button: "left" });
+    for (const [index, article] of infobox.entries()) {
+        await tabs[index]!.click({ button: "left" });
 
-		const type = (await article.getAttribute("id"))!.match(REGEX.selectBeforeLastDash)![1];
+        const type = (await article.getAttribute("id"))!.match(REGEX.selectBeforeLastDash)![1];
 
-		const hasDescription = await page.locator(SELECTORS.infoboxImageDescription).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+        const hasDescription = await page.locator(SELECTORS.infoboxImageDescription).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-		let description = null;
+        let description = null;
 
-		if (hasDescription) {
-			description = await page.locator(SELECTORS.infoboxImageDescription).textContent();
+        if (hasDescription) {
+            description = await page.locator(SELECTORS.infoboxImageDescription).textContent();
 
-			if (description === "") {
-				description = null;
-			}
-		}
+            if (description === "") {
+                description = null;
+            }
+        }
 
-		const image: BasicImageType = (await getImage(page, article, UMAMUSUME_WIKI_BASE_URL, type, RESOURCESPATHS.real_life.infobox)) as BasicImageType;
+        const image: BasicImageType = (await getImage(page, article, UMAMUSUME_WIKI_BASE_URL, type, RESOURCESPATHS.real_life.infobox)) as BasicImageType;
 
-		const infoboxImage: RacehorseInfoboxImageEntry = {
-			description: description,
-			...image
-		};
-		characterInfoboxImages.push(infoboxImage);
-	}
+        const infoboxImage: RacehorseInfoboxImageEntry = {
+            description: description,
+            ...image
+        };
+        characterInfoboxImages.push(infoboxImage);
+    }
 
-	return characterInfoboxImages;
+    return characterInfoboxImages;
 }
 
 async function updateInfoboxProfileSectionInformation(infobox: RacehorseInfobox, row: [string, string]): Promise<void> {
-	const profileInformationSections: Exclude<keyof IrlHorseProfileInformation, "silk">[] = ["birthday", "agency", "silks", "foaled", "sire", "dam", "damsire", "sex", "color", "owner", "trainer", "race_record", "earnings"];
+    const profileInformationSections: Exclude<keyof IrlHorseProfileInformation, "silk">[] = ["birthday", "agency", "silks", "foaled", "sire", "dam", "damsire", "sex", "color", "owner", "trainer", "race_record", "earnings"];
 
-	const _namesLanguages = ["kanji", "romanji"];
+    const _namesLanguages = ["kanji", "romanji"];
 
-	if (row[1] === "") {
-		return;
-	}
+    if (row[1] === "") {
+        return;
+    }
 
-	if (row[0] === "earnings") {
-		const splitData = row[1].split(" ") as [string, string];
+    if (row[0] === "earnings") {
+        const splitData = row[1].split(" ") as [string, string];
 
-		infobox.profileInformation.earnings = {
-			amount: Number(splitData[0].replaceAll(",", "")),
-			currency: splitData[1]
-		};
+        infobox.profileInformation.earnings = {
+            amount: Number(splitData[0].replaceAll(",", "")),
+            currency: splitData[1]
+        };
 
-		return;
-	}
+        return;
+    }
 
-	if (row[0] === "race_record") {
-		const starts = row[1].match(REGEX.selectTextBeforeColon)![1];
-		const raceData = row[1].replace(REGEX.selectTextBeforeColon, "").trim().split("-");
+    if (row[0] === "race_record") {
+        const starts = row[1].match(REGEX.selectTextBeforeColon)![1];
+        const raceData = row[1].replace(REGEX.selectTextBeforeColon, "").trim().split("-");
 
-		infobox.profileInformation.race_record = {
-			starts: Number(starts),
-			wins: Number(raceData[0]),
-			places: Number(raceData[1]),
-			shows: Number(raceData[2])
-		};
+        infobox.profileInformation.race_record = {
+            starts: Number(starts),
+            wins: Number(raceData[0]),
+            places: Number(raceData[1]),
+            shows: Number(raceData[2])
+        };
 
-		return;
-	}
+        return;
+    }
 
-	if (row[0] === "owner" || row[0] === "trainer") {
-		infobox.profileInformation[row[0]] = row[1].split(",").map((t) => t.trim());
-		return;
-	}
+    if (row[0] === "owner" || row[0] === "trainer") {
+        infobox.profileInformation[row[0]] = row[1].split(",").map((t) => t.trim());
+        return;
+    }
 
-	if (profileInformationSections.includes(row[0] as Exclude<keyof IrlHorseProfileInformation, "silk">) && row[0] !== "silks") {
-		infobox.profileInformation[row[0]] = row[1];
-		return;
-	}
+    if (profileInformationSections.includes(row[0] as Exclude<keyof IrlHorseProfileInformation, "silk">) && row[0] !== "silks") {
+        infobox.profileInformation[row[0]] = row[1];
+        return;
+    }
 }
 
 export async function getInfoboxTableInformation(trElements: Locator): Promise<string[][]> {
-	return await trElements.evaluateAll((elements) => {
-		return elements.map((e) => getElementColumns(e as HTMLElement)).filter((e) => e !== null);
+    return await trElements.evaluateAll((elements) => {
+        return elements.map((e) => getElementColumns(e as HTMLElement)).filter((e) => e !== null);
 
-		function getElementColumns(element: HTMLElement): [string, string] | null {
-			const columns = element.querySelectorAll("td");
-			if (columns[0] === undefined || columns[1] === undefined) {
-				return null;
-			}
+        function getElementColumns(element: HTMLElement): [string, string] | null {
+            const columns = element.querySelectorAll("td");
+            if (columns[0] === undefined || columns[1] === undefined) {
+                return null;
+            }
 
-			const firstColumn = columns[0].textContent.toLowerCase().replaceAll(" ", "_").replaceAll(/[()]/g, "");
+            const firstColumn = columns[0].textContent.toLowerCase().replaceAll(" ", "_").replaceAll(/[()]/g, "");
 
-			if (firstColumn === "trainer") {
-				const childNodes = [...columns[1].childNodes];
+            if (firstColumn === "trainer") {
+                const childNodes = [...columns[1].childNodes];
 
-				const text = childNodes
-					.filter((n) => n.nodeType === n.TEXT_NODE)
-					.map((n) => n.textContent)
-					.join(",");
+                const text = childNodes
+                    .filter((n) => n.nodeType === n.TEXT_NODE)
+                    .map((n) => n.textContent)
+                    .join(",");
 
-				return [firstColumn, text];
-			}
-			return [firstColumn, columns[1].textContent!];
-		}
-	});
+                return [firstColumn, text];
+            }
+            return [firstColumn, columns[1].textContent!];
+        }
+    });
 }

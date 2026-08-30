@@ -5,8 +5,18 @@ import { FRANCHISE_MEDIA } from "../../variables/configuration_data.js";
 import type { Character } from "../../types/models/character.js";
 import type { FranchiseMedia } from "../../types/misc_types.js";
 import { mainPageTables } from "./mainPage/mainPageTables.js";
+import { parseGallery } from "./galleryPage/parseGallery.js";
+import { basicImages } from "../basicImages.js";
+import { parseIrlPage } from "./irlPage/parseIrlPage.js";
+import type { Horse } from "../../types/models/irl_page/horse.js";
+import type { THorse } from "../../types/dataParser/character/irlPage/pedigree.js";
+import { irlPageTables } from "./irlPage/irlPageTables.js";
+import { insertToTable } from "../helpers/insertToTable.js";
+import { galleryPageTables } from "./galleryPage/galleryPageTables.js";
 
 export const charactersIdReference = new Map<string, string>();
+export const horsesIdIndexes = new Map<string, string>();
+
 const franchisesData: {
     franchise: FranchiseMedia;
     characters: Character[];
@@ -21,26 +31,76 @@ export default function parseCharacter() {
         franchisesData.push({ franchise: media, characters });
     }
 
-    franchisesData.forEach((franchise) => {
-        franchise.characters.sort((a, b) => (a.name > b.name ? 1 : -1));
-    });
-
-    let currIndex = 0;
-    franchisesData.forEach((franchise) => {
-        franchise.characters.forEach((character) => {
-            charactersIdReference.set(character.name, `character-${currIndex}`);
-        });
-
-        currIndex++;
-    });
+    initializePreParsingData();
 
     for (const franchise of franchisesData) {
         for (const character of franchise.characters) {
-            if (character.main_page) {
-                parseMainPage(character.main_page);
-            }
+            parseMainPage(character);
+            parseGallery(character);
+            parseIrlPage(character);
         }
     }
 
     fs.writeFileSync(`${PATHS.charactersTables}/mainPage.json`, JSON.stringify(mainPageTables, null, 2));
+    fs.writeFileSync(`${PATHS.imagesTable}/imagesTable.json`, JSON.stringify(basicImages, null, 2));
+    fs.writeFileSync(`${PATHS.charactersTables}/galleryPage.json`, JSON.stringify(galleryPageTables, null, 2));
+    fs.writeFileSync(`${PATHS.charactersTables}/irlPage.json`, JSON.stringify(irlPageTables, null, 2));
+}
+
+function initializePreParsingData() {
+    franchisesData.forEach((franchise) => {
+        franchise.characters.sort((a, b) => (a.name > b.name ? 1 : -1));
+    });
+
+    let currFranchiseDataIndex = 0;
+    franchisesData.forEach((franchise) => {
+        franchise.characters.forEach((character) => {
+            charactersIdReference.set(character.name, `character-${currFranchiseDataIndex}`);
+            currFranchiseDataIndex++;
+        });
+    });
+
+    indexHorses();
+}
+
+function indexHorses() {
+    const flattenedHorses: Horse[] = [];
+
+    franchisesData.forEach((franchise) => {
+        franchise.characters.forEach((characters) => {
+            if (characters.irl_page && characters.irl_page.pedigree) {
+                const flattenedHorse = flattenHorse(characters.irl_page.pedigree);
+
+                flattenedHorses.push(...flattenedHorse);
+            }
+        });
+    });
+
+    flattenedHorses.sort((a, b) => (a.name > b.name ? 1 : -1));
+
+    let currentHorseId = 0;
+    flattenedHorses.forEach((horse) => {
+        horsesIdIndexes.set(horse.name, `horse-${currentHorseId}`);
+        currentHorseId++;
+    });
+
+    flattenedHorses.forEach((horse) => {
+        const parsedHorse: THorse = {
+            id: horsesIdIndexes.get(horse.name)!,
+            name: horse.name,
+            country: horse.country,
+            sireId: horse.sire ? horsesIdIndexes.get(horse.sire.name) ?? null : null,
+            damId: horse.dam ? horsesIdIndexes.get(horse.dam.name) ?? null : null
+        };
+
+        insertToTable<THorse>(irlPageTables.horses, parsedHorse.name, parsedHorse);
+    });
+}
+
+function flattenHorse(horse: Horse | null): Horse[] {
+    if (!horse) {
+        return [];
+    }
+
+    return [horse, ...flattenHorse(horse.dam), ...flattenHorse(horse.sire)];
 }
