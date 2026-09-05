@@ -15,7 +15,7 @@ export async function testScrapeTrainee(): Promise<Trainee> {
 
 	const traineeData = await getTraineeData(page, "/umamusume/characters/109301-ksmiracle");
 
-	await fs.writeFile(`${PATHS.trainees}/test_Trainee.json`, JSON.stringify(traineeData, null, 2));
+	await fs.writeFile(`${PATHS.webScrapper.trainees}/test_Trainee.json`, JSON.stringify(traineeData, null, 2));
 
 	await browser.close();
 	return traineeData;

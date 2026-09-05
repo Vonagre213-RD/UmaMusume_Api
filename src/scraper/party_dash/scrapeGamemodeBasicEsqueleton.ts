@@ -6,73 +6,73 @@ import { RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variab
 import { getImage } from "../helpers/get_image.js";
 
 export async function scrapeGamemodeBasicEsqueleton(page: Page, url: string): Promise<BasicMainEventEsqueleton> {
-	await page.goto(`${UMAMUSUME_WIKI_BASE_URL}${url}`);
+    await page.goto(`${UMAMUSUME_WIKI_BASE_URL}${url}`);
 
-	const howToPlaySection = await getHowToPlay(page);
-	const cameos = await getCameos(page);
-	const images = await getGallery(page);
-	const portrait = await getImage(page, page.locator("figure"), UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.gamemodes);
-	const introduction = await page.locator("p").first().innerText();
+    const howToPlaySection = await getHowToPlay(page);
+    const cameos = await getCameos(page);
+    const images = await getGallery(page);
+    const portrait = await getImage(page, page.locator("figure"), UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.gamemodes);
+    const introduction = await page.locator("p").first().innerText();
 
-	const esqueleton: BasicMainEventEsqueleton = {
-		introduction: introduction!,
-		portrait: portrait!,
-		howToPlay: howToPlaySection,
-		icon: null,
-		description: ""
-	};
+    const esqueleton: BasicMainEventEsqueleton = {
+        introduction: introduction!,
+        portrait: portrait!,
+        howToPlay: howToPlaySection,
+        icon: null,
+        description: ""
+    };
 
-	if (isOk(cameos)) {
-		esqueleton.cameos = cameos.value;
-	}
-	if (isOk(images)) {
-		esqueleton.gallery = images.value;
-	}
-	return esqueleton;
+    if (isOk(cameos)) {
+        esqueleton.cameos = cameos.value;
+    }
+    if (isOk(images)) {
+        esqueleton.gallery = images.value;
+    }
+    return esqueleton;
 }
 
 async function getGallery(page: Page): Promise<Result<BasicImageType[], Error>> {
-	const hasGallery = await page.locator(SELECTORS.gamemodeGallerySection).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+    const hasGallery = await page.locator(SELECTORS.gamemodeGallerySection).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-	if (!hasGallery) {
-		return error(Error(""));
-	}
+    if (!hasGallery) {
+        return error(Error(""));
+    }
 
-	const galleryElements = await page.locator(SELECTORS.gamemodeGalleryItems).all();
+    const galleryElements = await page.locator(SELECTORS.gamemodeGalleryItems).all();
 
-	const images = await Promise.all(galleryElements.map((element) => getImage(page, element, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.stories)));
-	return ok(images.filter((image) => image !== null));
+    const images = await Promise.all(galleryElements.map((element) => getImage(page, element, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.stories)));
+    return ok(images.filter((image) => image !== null));
 }
 
 async function getCameos(page: Page): Promise<Result<string[], Error>> {
-	const hasCameos = await page.locator(SELECTORS.gamemodeCameosSection).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+    const hasCameos = await page.locator(SELECTORS.gamemodeCameosSection).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-	if (!hasCameos) {
-		return error(Error(""));
-	}
+    if (!hasCameos) {
+        return error(Error(""));
+    }
 
-	const cameos = await page.locator(SELECTORS.gamemodeCameosItems).allInnerTexts();
+    const cameos = await page.locator(SELECTORS.gamemodeCameosItems).allInnerTexts();
 
-	return ok(cameos);
+    return ok(cameos);
 }
 
 async function getHowToPlay(page: Page): Promise<HowToPlaySection> {
-	const title_elements = await page.locator(SELECTORS.gamemodeHowToPlaySections).all();
+    const title_elements = await page.locator(SELECTORS.gamemodeHowToPlaySections).all();
 
-	const instructions: Instruction[] = await Promise.all(
-		title_elements.map(async (title_element) => {
-			const title = await title_element.innerText()!;
-			const description = await title_element.locator("+ p").innerText()!;
+    const instructions: Instruction[] = await Promise.all(
+        title_elements.map(async (title_element) => {
+            const title = await title_element.innerText()!;
+            const description = await title_element.locator("+ p").innerText()!;
 
-			return {
-				title,
-				description
-			};
-		})
-	);
+            return {
+                title,
+                description
+            };
+        })
+    );
 
-	return {
-		description: await page.locator(SELECTORS.gamemodeHowToPlayParagraph).innerText(),
-		instructions
-	};
+    return {
+        description: await page.locator(SELECTORS.gamemodeHowToPlayParagraph).innerText(),
+        instructions
+    };
 }

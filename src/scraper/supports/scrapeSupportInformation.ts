@@ -40,6 +40,6 @@ export default async function scrapeSupportInformation(browser: Browser) {
 	console.log(chalk.cyan(`[Supports] ${supportsData.length} supports scraped`));
 
 	console.log(chalk.cyan("[Supports] Saving Supports"));
-	await fs.writeFile(`${PATHS.supports}/supports.json`, JSON.stringify(supportsData, null, 2));
+	await fs.writeFile(`${PATHS.webScrapper.supports}/supports.json`, JSON.stringify(supportsData, null, 2));
 	console.log(chalk.cyan("[Supports] Supports Saved and file created"));
 }

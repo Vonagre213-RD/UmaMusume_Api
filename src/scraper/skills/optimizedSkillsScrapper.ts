@@ -61,7 +61,7 @@ export async function optimizedSkillsScrapper(context: Context): Promise<void> {
 				}
 			} catch (err) {
 				addErrorToReport(Error(String(err)).message, "warning", "src/scraper/skills/optimizedSkillsScrapper.ts", skillName, Error(String(err)));
-				await fs.writeFile(PATHS.errors, JSON.stringify(errorsReport, null, 2));
+				await fs.writeFile(PATHS.webScrapper.errors, JSON.stringify(errorsReport, null, 2));
 			} finally {
 				centralizedSkillsMultiBar.incrementBar("skillsBar", 1);
 			}

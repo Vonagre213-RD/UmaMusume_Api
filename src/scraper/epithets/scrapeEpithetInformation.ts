@@ -40,6 +40,6 @@ export default async function scrapeEpithetInformation(browser: Browser) {
 	console.log(chalk.cyan(`[Epithets] ${epithetsData.length} epithets scraped`));
 
 	console.log(chalk.cyan("[Epithets] Saving Epithets"));
-	await fs.writeFile(`${PATHS.epithets}/epithets.json`, JSON.stringify(epithetsData, null, 2));
+	await fs.writeFile(`${PATHS.webScrapper.epithets}/epithets.json`, JSON.stringify(epithetsData, null, 2));
 	console.log(chalk.cyan("[Epithets] Epithets Saved and file created"));
 }

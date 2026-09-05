@@ -7,10 +7,14 @@ import { addErrorToReport, addReportErrorToReport, ReportError } from "../../var
 import printReportError from "./print_report_error.js";
 
 export async function initialize(): Promise<void> {
-    const objectEntries = Object.entries(PATHS);
+    const paths = [
+        ...Object.values(PATHS.webScrapper),
+        ...Object.values(PATHS.parsedPaths)
+    ];
 
+    sf.mkdirSync(`${PATHS.errors}/errors.json`)
     await Promise.all(
-        objectEntries.map(async ([_key, value]) => {
+        paths.map(async (value) => {
             const exists = sf.existsSync(value)
             if (!exists) {
                 return await fs.mkdir(value, { recursive: true });

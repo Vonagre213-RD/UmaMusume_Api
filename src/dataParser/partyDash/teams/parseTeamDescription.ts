@@ -1,0 +1,2 @@
+export function parseTeamDescription(): void {
+}

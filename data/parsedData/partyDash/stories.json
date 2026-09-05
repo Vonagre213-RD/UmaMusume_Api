@@ -1,0 +1,5693 @@
+{
+  "stories": {
+    "rows": [],
+    "index": {}
+  },
+  "storyTranscripts": {
+    "rows": [
+      {
+        "id": "story_transcript-0",
+        "storyId": "story-0",
+        "title": "prologue",
+        "chapter": 0
+      },
+      {
+        "id": "story_transcript-1",
+        "storyId": "story-0",
+        "title": "The Golden Cosmos",
+        "chapter": 1
+      },
+      {
+        "id": "story_transcript-2",
+        "storyId": "story-0",
+        "title": "Beast Versus Ruler",
+        "chapter": 2
+      },
+      {
+        "id": "story_transcript-3",
+        "storyId": "story-0",
+        "title": "This Ball, These Emotions",
+        "chapter": 3
+      },
+      {
+        "id": "story_transcript-4",
+        "storyId": "story-0",
+        "title": "To Those Who Serve",
+        "chapter": 4
+      },
+      {
+        "id": "story_transcript-5",
+        "storyId": "story-0",
+        "title": "Know Thine Enemy, Know Thyself",
+        "chapter": 5
+      },
+      {
+        "id": "story_transcript-6",
+        "storyId": "story-0",
+        "title": "Never Give Up, Never Falter",
+        "chapter": 6
+      },
+      {
+        "id": "story_transcript-7",
+        "storyId": "story-0",
+        "title": "Give Heed! It's the Slapdash Grand Prix!",
+        "chapter": 7
+      }
+    ],
+    "index": {}
+  },
+  "storyTranscriptEntries": {
+    "rows": [
+      {
+        "id": "story_transcript_entry-0",
+        "transcriptId": "story_transcript-0",
+        "prologueImageId": null
+      },
+      {
+        "id": "story_transcript_entry-1",
+        "transcriptId": "story_transcript-0",
+        "prologueImageId": "basic_image-15244"
+      },
+      {
+        "id": "story_transcript_entry-2",
+        "transcriptId": "story_transcript-0",
+        "prologueImageId": "basic_image-15245"
+      },
+      {
+        "id": "story_transcript_entry-3",
+        "transcriptId": "story_transcript-0",
+        "prologueImageId": "basic_image-15246"
+      },
+      {
+        "id": "story_transcript_entry-4",
+        "transcriptId": "story_transcript-0",
+        "prologueImageId": "basic_image-15247"
+      },
+      {
+        "id": "story_transcript_entry-5",
+        "transcriptId": "story_transcript-0",
+        "prologueImageId": "basic_image-15248"
+      },
+      {
+        "id": "story_transcript_entry-6",
+        "transcriptId": "story_transcript-0",
+        "prologueImageId": "basic_image-15249"
+      },
+      {
+        "id": "story_transcript_entry-7",
+        "transcriptId": "story_transcript-0",
+        "prologueImageId": "basic_image-15250"
+      },
+      {
+        "id": "story_transcript_entry-8",
+        "transcriptId": "story_transcript-0",
+        "prologueImageId": "basic_image-15251"
+      },
+      {
+        "id": "story_transcript_entry-9",
+        "transcriptId": "story_transcript-0",
+        "prologueImageId": "basic_image-15252"
+      },
+      {
+        "id": "story_transcript_entry-10",
+        "transcriptId": "story_transcript-0",
+        "prologueImageId": "basic_image-15253"
+      },
+      {
+        "id": "story_transcript_entry-11",
+        "transcriptId": "story_transcript-0",
+        "prologueImageId": "basic_image-15254"
+      },
+      {
+        "id": "story_transcript_entry-12",
+        "transcriptId": "story_transcript-1",
+        "prologueImageId": null
+      },
+      {
+        "id": "story_transcript_entry-13",
+        "transcriptId": "story_transcript-1",
+        "prologueImageId": "basic_image-15278"
+      },
+      {
+        "id": "story_transcript_entry-14",
+        "transcriptId": "story_transcript-1",
+        "prologueImageId": "basic_image-15279"
+      },
+      {
+        "id": "story_transcript_entry-15",
+        "transcriptId": "story_transcript-1",
+        "prologueImageId": "basic_image-15280"
+      },
+      {
+        "id": "story_transcript_entry-16",
+        "transcriptId": "story_transcript-1",
+        "prologueImageId": "basic_image-15281"
+      },
+      {
+        "id": "story_transcript_entry-17",
+        "transcriptId": "story_transcript-1",
+        "prologueImageId": "basic_image-15282"
+      },
+      {
+        "id": "story_transcript_entry-18",
+        "transcriptId": "story_transcript-2",
+        "prologueImageId": null
+      },
+      {
+        "id": "story_transcript_entry-19",
+        "transcriptId": "story_transcript-2",
+        "prologueImageId": "basic_image-15283"
+      },
+      {
+        "id": "story_transcript_entry-20",
+        "transcriptId": "story_transcript-2",
+        "prologueImageId": "basic_image-15284"
+      },
+      {
+        "id": "story_transcript_entry-21",
+        "transcriptId": "story_transcript-2",
+        "prologueImageId": "basic_image-15285"
+      },
+      {
+        "id": "story_transcript_entry-22",
+        "transcriptId": "story_transcript-2",
+        "prologueImageId": "basic_image-15286"
+      },
+      {
+        "id": "story_transcript_entry-23",
+        "transcriptId": "story_transcript-2",
+        "prologueImageId": "basic_image-15287"
+      },
+      {
+        "id": "story_transcript_entry-24",
+        "transcriptId": "story_transcript-2",
+        "prologueImageId": "basic_image-15288"
+      },
+      {
+        "id": "story_transcript_entry-25",
+        "transcriptId": "story_transcript-2",
+        "prologueImageId": "basic_image-15289"
+      },
+      {
+        "id": "story_transcript_entry-26",
+        "transcriptId": "story_transcript-3",
+        "prologueImageId": null
+      },
+      {
+        "id": "story_transcript_entry-27",
+        "transcriptId": "story_transcript-3",
+        "prologueImageId": "basic_image-15290"
+      },
+      {
+        "id": "story_transcript_entry-28",
+        "transcriptId": "story_transcript-3",
+        "prologueImageId": "basic_image-15291"
+      },
+      {
+        "id": "story_transcript_entry-29",
+        "transcriptId": "story_transcript-3",
+        "prologueImageId": "basic_image-15292"
+      },
+      {
+        "id": "story_transcript_entry-30",
+        "transcriptId": "story_transcript-3",
+        "prologueImageId": "basic_image-15293"
+      },
+      {
+        "id": "story_transcript_entry-31",
+        "transcriptId": "story_transcript-3",
+        "prologueImageId": "basic_image-15294"
+      },
+      {
+        "id": "story_transcript_entry-32",
+        "transcriptId": "story_transcript-3",
+        "prologueImageId": "basic_image-15295"
+      },
+      {
+        "id": "story_transcript_entry-33",
+        "transcriptId": "story_transcript-3",
+        "prologueImageId": "basic_image-15296"
+      },
+      {
+        "id": "story_transcript_entry-34",
+        "transcriptId": "story_transcript-3",
+        "prologueImageId": "basic_image-15297"
+      },
+      {
+        "id": "story_transcript_entry-35",
+        "transcriptId": "story_transcript-4",
+        "prologueImageId": null
+      },
+      {
+        "id": "story_transcript_entry-36",
+        "transcriptId": "story_transcript-4",
+        "prologueImageId": "basic_image-15298"
+      },
+      {
+        "id": "story_transcript_entry-37",
+        "transcriptId": "story_transcript-4",
+        "prologueImageId": "basic_image-15299"
+      },
+      {
+        "id": "story_transcript_entry-38",
+        "transcriptId": "story_transcript-4",
+        "prologueImageId": "basic_image-15300"
+      },
+      {
+        "id": "story_transcript_entry-39",
+        "transcriptId": "story_transcript-4",
+        "prologueImageId": "basic_image-15301"
+      },
+      {
+        "id": "story_transcript_entry-40",
+        "transcriptId": "story_transcript-4",
+        "prologueImageId": "basic_image-15302"
+      },
+      {
+        "id": "story_transcript_entry-41",
+        "transcriptId": "story_transcript-4",
+        "prologueImageId": "basic_image-15303"
+      },
+      {
+        "id": "story_transcript_entry-42",
+        "transcriptId": "story_transcript-4",
+        "prologueImageId": "basic_image-15304"
+      },
+      {
+        "id": "story_transcript_entry-43",
+        "transcriptId": "story_transcript-4",
+        "prologueImageId": "basic_image-15305"
+      },
+      {
+        "id": "story_transcript_entry-44",
+        "transcriptId": "story_transcript-4",
+        "prologueImageId": "basic_image-15306"
+      },
+      {
+        "id": "story_transcript_entry-45",
+        "transcriptId": "story_transcript-4",
+        "prologueImageId": "basic_image-15307"
+      },
+      {
+        "id": "story_transcript_entry-46",
+        "transcriptId": "story_transcript-5",
+        "prologueImageId": null
+      },
+      {
+        "id": "story_transcript_entry-47",
+        "transcriptId": "story_transcript-5",
+        "prologueImageId": "basic_image-15308"
+      },
+      {
+        "id": "story_transcript_entry-48",
+        "transcriptId": "story_transcript-5",
+        "prologueImageId": "basic_image-15309"
+      },
+      {
+        "id": "story_transcript_entry-49",
+        "transcriptId": "story_transcript-5",
+        "prologueImageId": "basic_image-15310"
+      },
+      {
+        "id": "story_transcript_entry-50",
+        "transcriptId": "story_transcript-5",
+        "prologueImageId": "basic_image-15311"
+      },
+      {
+        "id": "story_transcript_entry-51",
+        "transcriptId": "story_transcript-5",
+        "prologueImageId": "basic_image-15312"
+      },
+      {
+        "id": "story_transcript_entry-52",
+        "transcriptId": "story_transcript-5",
+        "prologueImageId": "basic_image-15313"
+      },
+      {
+        "id": "story_transcript_entry-53",
+        "transcriptId": "story_transcript-5",
+        "prologueImageId": "basic_image-15314"
+      },
+      {
+        "id": "story_transcript_entry-54",
+        "transcriptId": "story_transcript-5",
+        "prologueImageId": "basic_image-15315"
+      },
+      {
+        "id": "story_transcript_entry-55",
+        "transcriptId": "story_transcript-5",
+        "prologueImageId": "basic_image-15316"
+      },
+      {
+        "id": "story_transcript_entry-56",
+        "transcriptId": "story_transcript-5",
+        "prologueImageId": "basic_image-15317"
+      },
+      {
+        "id": "story_transcript_entry-57",
+        "transcriptId": "story_transcript-6",
+        "prologueImageId": null
+      },
+      {
+        "id": "story_transcript_entry-58",
+        "transcriptId": "story_transcript-6",
+        "prologueImageId": "basic_image-15318"
+      },
+      {
+        "id": "story_transcript_entry-59",
+        "transcriptId": "story_transcript-6",
+        "prologueImageId": "basic_image-15319"
+      },
+      {
+        "id": "story_transcript_entry-60",
+        "transcriptId": "story_transcript-6",
+        "prologueImageId": "basic_image-15320"
+      },
+      {
+        "id": "story_transcript_entry-61",
+        "transcriptId": "story_transcript-6",
+        "prologueImageId": "basic_image-15321"
+      },
+      {
+        "id": "story_transcript_entry-62",
+        "transcriptId": "story_transcript-6",
+        "prologueImageId": "basic_image-15322"
+      },
+      {
+        "id": "story_transcript_entry-63",
+        "transcriptId": "story_transcript-6",
+        "prologueImageId": "basic_image-15323"
+      },
+      {
+        "id": "story_transcript_entry-64",
+        "transcriptId": "story_transcript-6",
+        "prologueImageId": "basic_image-15324"
+      },
+      {
+        "id": "story_transcript_entry-65",
+        "transcriptId": "story_transcript-6",
+        "prologueImageId": "basic_image-15325"
+      },
+      {
+        "id": "story_transcript_entry-66",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": null
+      },
+      {
+        "id": "story_transcript_entry-67",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15326"
+      },
+      {
+        "id": "story_transcript_entry-68",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15327"
+      },
+      {
+        "id": "story_transcript_entry-69",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15328"
+      },
+      {
+        "id": "story_transcript_entry-70",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15329"
+      },
+      {
+        "id": "story_transcript_entry-71",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15330"
+      },
+      {
+        "id": "story_transcript_entry-72",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15331"
+      },
+      {
+        "id": "story_transcript_entry-73",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15332"
+      },
+      {
+        "id": "story_transcript_entry-74",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15333"
+      },
+      {
+        "id": "story_transcript_entry-75",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15334"
+      },
+      {
+        "id": "story_transcript_entry-76",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15335"
+      },
+      {
+        "id": "story_transcript_entry-77",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15336"
+      },
+      {
+        "id": "story_transcript_entry-78",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15337"
+      },
+      {
+        "id": "story_transcript_entry-79",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15338"
+      },
+      {
+        "id": "story_transcript_entry-80",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15339"
+      },
+      {
+        "id": "story_transcript_entry-81",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15340"
+      },
+      {
+        "id": "story_transcript_entry-82",
+        "transcriptId": "story_transcript-7",
+        "prologueImageId": "basic_image-15341"
+      }
+    ],
+    "index": {}
+  },
+  "storyDialogues": {
+    "rows": [
+      {
+        "id": "story_dialogue-0",
+        "transcriptEntryId": "story_transcript_entry-1",
+        "speaker": null,
+        "dialogue": "Umamusume. They are born to run"
+      },
+      {
+        "id": "story_dialogue-1",
+        "transcriptEntryId": "story_transcript_entry-1",
+        "speaker": null,
+        "dialogue": "They inherit otherworldly names, and are inspired by dreams most dramatic and wonderful"
+      },
+      {
+        "id": "story_dialogue-2",
+        "transcriptEntryId": "story_transcript_entry-1",
+        "speaker": null,
+        "dialogue": "Now, they run even forward. That, is their destiny"
+      },
+      {
+        "id": "story_dialogue-3",
+        "transcriptEntryId": "story_transcript_entry-1",
+        "speaker": null,
+        "dialogue": "No one knows how the races that lie in their futures will end."
+      },
+      {
+        "id": "story_dialogue-4",
+        "transcriptEntryId": "story_transcript_entry-1",
+        "speaker": null,
+        "dialogue": "Even so, they continue to run, aiming only toward the goal in front of them."
+      },
+      {
+        "id": "story_dialogue-5",
+        "transcriptEntryId": "story_transcript_entry-1",
+        "speaker": null,
+        "dialogue": "And now, a new chapter unfolds!."
+      },
+      {
+        "id": "story_dialogue-6",
+        "transcriptEntryId": "story_transcript_entry-2",
+        "speaker": "character-286",
+        "dialogue": "Give heed! I hereby officially commence the Spring Fan Fest!"
+      },
+      {
+        "id": "story_dialogue-7",
+        "transcriptEntryId": "story_transcript_entry-2",
+        "speaker": "character-283",
+        "dialogue": "Thank you all for gathering here today to hear about the Spring Fan Fest!. We have a very special event prepared for this year!"
+      },
+      {
+        "id": "story_dialogue-8",
+        "transcriptEntryId": "story_transcript_entry-2",
+        "speaker": "character-283",
+        "dialogue": "Steel yourselves for the Slapdash Grand Prix!"
+      },
+      {
+        "id": "story_dialogue-9",
+        "transcriptEntryId": "story_transcript_entry-2",
+        "speaker": "character-283",
+        "dialogue": "Teams will have the opportunity to compete in four exciting events, namely Blazing Baskets, Dodgeball Demolition, Gourmet Gauntlet, and Hurtling Hurdles"
+      },
+      {
+        "id": "story_dialogue-10",
+        "transcriptEntryId": "story_transcript_entry-3",
+        "speaker": "character-283",
+        "dialogue": "In Blazing Baskets, a representative from each team will compete in a four-person battle. Outmaneuver and outsmart your opponents in a frantic duel for dunks!"
+      },
+      {
+        "id": "story_dialogue-11",
+        "transcriptEntryId": "story_transcript_entry-4",
+        "speaker": "character-283",
+        "dialogue": "Dodgeball Demolition will also see a member from each of the four teams engage in a four-person free-for-all. Turbocharge those tosses, but do please avoid aiming for the head."
+      },
+      {
+        "id": "story_dialogue-12",
+        "transcriptEntryId": "story_transcript_entry-5",
+        "speaker": "character-283",
+        "dialogue": "Server and eater must work in tandem to see the most delicacies devoured in the Gourmet Gauntlet!"
+      },
+      {
+        "id": "story_dialogue-13",
+        "transcriptEntryId": "story_transcript_entry-6",
+        "speaker": "character-283",
+        "dialogue": "Finally, hit the town, but not the obstacles, in Hurtling Hurdles! The course begins on the academy grounds, and winds its way throughout the city streets before looping back."
+      },
+      {
+        "id": "story_dialogue-14",
+        "transcriptEntryId": "story_transcript_entry-6",
+        "speaker": "character-283",
+        "dialogue": "Once all of the events have concluded, the team with the highest conbined score will be crowned champions--an honor only achievable through team cooperation!"
+      },
+      {
+        "id": "story_dialogue-15",
+        "transcriptEntryId": "story_transcript_entry-6",
+        "speaker": "character-286",
+        "dialogue": "Fair and square! And as you all have been made aware, the teams have already been decided via lottery!"
+      },
+      {
+        "id": "story_dialogue-16",
+        "transcriptEntryId": "story_transcript_entry-7",
+        "speaker": "character-286",
+        "dialogue": "Special Week leads Team Cosmos!"
+      },
+      {
+        "id": "story_dialogue-17",
+        "transcriptEntryId": "story_transcript_entry-7",
+        "speaker": "character-228",
+        "dialogue": "That's me! I know that most of the time we run as rivals, but let's put all that aside to work together and win this thing!"
+      },
+      {
+        "id": "story_dialogue-18",
+        "transcriptEntryId": "story_transcript_entry-7",
+        "speaker": "character-160",
+        "dialogue": "Hehe, harmony over strife is certainly the way. Everyone here inspires an immerse amount of confidence."
+      },
+      {
+        "id": "story_dialogue-19",
+        "transcriptEntryId": "story_transcript_entry-8",
+        "speaker": "character-286",
+        "dialogue": "Team Freesia is led by Air Groove!"
+      },
+      {
+        "id": "story_dialogue-20",
+        "transcriptEntryId": "story_transcript_entry-8",
+        "speaker": "character-116",
+        "dialogue": "No matter what challenges--or any difficulties that may stand in our way--there is not a single member on Team Freesia too fainthearted to rise to the occasion. Victory will be ours!"
+      },
+      {
+        "id": "story_dialogue-21",
+        "transcriptEntryId": "story_transcript_entry-8",
+        "speaker": "character-224",
+        "dialogue": "Yes. I wish to never give up my position in the lead."
+      },
+      {
+        "id": "story_dialogue-22",
+        "transcriptEntryId": "story_transcript_entry-9",
+        "speaker": "character-286",
+        "dialogue": "The next team is... What's this? A team name change application has been filed? Marked for rewied! But, for now!"
+      },
+      {
+        "id": "story_dialogue-23",
+        "transcriptEntryId": "story_transcript_entry-9",
+        "speaker": "character-286",
+        "dialogue": "Symboli Rudolf presides over Team Rose!"
+      },
+      {
+        "id": "story_dialogue-24",
+        "transcriptEntryId": "story_transcript_entry-9",
+        "speaker": "character-234",
+        "dialogue": "As you have heard, we will need to stand in solidarity to succeed. As long as we proceed with dauntless spirit, all shall witness the majesty of Team Rose"
+      },
+      {
+        "id": "story_dialogue-25",
+        "transcriptEntryId": "story_transcript_entry-9",
+        "speaker": "character-190",
+        "dialogue": "As a member of the prestigious Mejiro family, you can count on me to act in way most becoming of my repute."
+      },
+      {
+        "id": "story_dialogue-26",
+        "transcriptEntryId": "story_transcript_entry-10",
+        "speaker": "character-286",
+        "dialogue": "Daiwa Scarlet stands at the head of Team Lily!"
+      },
+      {
+        "id": "story_dialogue-27",
+        "transcriptEntryId": "story_transcript_entry-10",
+        "speaker": "character-137",
+        "dialogue": "Feel free to bring it on! We'll show you what it means to be number one!"
+      },
+      {
+        "id": "story_dialogue-28",
+        "transcriptEntryId": "story_transcript_entry-10",
+        "speaker": "character-230",
+        "dialogue": "So hot... The fire in everyone's eyes... I can practically feel the singe of their passions raging forth..."
+      },
+      {
+        "id": "story_dialogue-29",
+        "transcriptEntryId": "story_transcript_entry-10",
+        "speaker": "character-230",
+        "dialogue": "Ahh, I mustn't! I can't led myself be taken by strife... Yet I must enter the fray to win... No, but..."
+      },
+      {
+        "id": "story_dialogue-30",
+        "transcriptEntryId": "story_transcript_entry-11",
+        "speaker": "character-286",
+        "dialogue": "Esteemed friends! This may not be the racing that you are used to, but that does not mean that glory is not on the line!"
+      },
+      {
+        "id": "story_dialogue-31",
+        "transcriptEntryId": "story_transcript_entry-11",
+        "speaker": "character-286",
+        "dialogue": "Be jubilant! Combine your strengths and revel in everything the Grand Prix has to offer! I look forward to seeing you all bask in splendor!"
+      },
+      {
+        "id": "story_dialogue-32",
+        "transcriptEntryId": "story_transcript_entry-11",
+        "speaker": "character-283",
+        "dialogue": "And with that said--everyone, please begin your preparations for the Spring Fan Fest Slapdash Grand Prix!"
+      },
+      {
+        "id": "story_dialogue-33",
+        "transcriptEntryId": "story_transcript_entry-12",
+        "speaker": "character-228",
+        "dialogue": "Dear Mom, How have you been? Recently, every day's been a blast for me!"
+      },
+      {
+        "id": "story_dialogue-34",
+        "transcriptEntryId": "story_transcript_entry-13",
+        "speaker": "character-228",
+        "dialogue": "Right now, we're all getting ready for the upcoming Fan Fest. That's when we show our gratitude to all the fans who support us!"
+      },
+      {
+        "id": "story_dialogue-35",
+        "transcriptEntryId": "story_transcript_entry-13",
+        "speaker": "character-228",
+        "dialogue": "It's like a super fun fair, but for all the fans!"
+      },
+      {
+        "id": "story_dialogue-36",
+        "transcriptEntryId": "story_transcript_entry-13",
+        "speaker": "character-228",
+        "dialogue": "But this fan fest is special because we're holding an event called the Slapdash Grand Prix. It's some kind of big team competition with four events"
+      },
+      {
+        "id": "story_dialogue-37",
+        "transcriptEntryId": "story_transcript_entry-13",
+        "speaker": "character-228",
+        "dialogue": "Oh, and everyone in my team is a familiar face! We have my good friends and fellow runners..."
+      },
+      {
+        "id": "story_dialogue-38",
+        "transcriptEntryId": "story_transcript_entry-14",
+        "speaker": "character-228",
+        "dialogue": "King Halo, Seiun Sky, Grass Wonder, and El Condor Pasa. And me--Special Week!"
+      },
+      {
+        "id": "story_dialogue-39",
+        "transcriptEntryId": "story_transcript_entry-14",
+        "speaker": "character-228",
+        "dialogue": "Looks like the five of us will be on Team Cosmos! Whem! I'm so happy we're all on the same team! Let's do this!"
+      },
+      {
+        "id": "story_dialogue-40",
+        "transcriptEntryId": "story_transcript_entry-14",
+        "speaker": "character-173",
+        "dialogue": "Goodness, what are you getting so excited about?! We see each other in the classroom every day."
+      },
+      {
+        "id": "story_dialogue-41",
+        "transcriptEntryId": "story_transcript_entry-14",
+        "speaker": "character-222",
+        "dialogue": "Nya-ha-ha! Glad there aren't any formalities to worry about. And with that said... you know what time it is. Duty calls..."
+      },
+      {
+        "id": "story_dialogue-42",
+        "transcriptEntryId": "story_transcript_entry-14",
+        "speaker": "character-173",
+        "dialogue": "Hey, wakey-wakey! What about our strategy for the festival?!"
+      },
+      {
+        "id": "story_dialogue-43",
+        "transcriptEntryId": "story_transcript_entry-14",
+        "speaker": "character-160",
+        "dialogue": "Hehe, things really are the same as they always are. I feel right at home."
+      },
+      {
+        "id": "story_dialogue-44",
+        "transcriptEntryId": "story_transcript_entry-14",
+        "speaker": "character-160",
+        "dialogue": "But I do think it's about time for us to put our heads together. How we start is crucial--and this strategy meeting will become the first step on our path to victory."
+      },
+      {
+        "id": "story_dialogue-45",
+        "transcriptEntryId": "story_transcript_entry-14",
+        "speaker": "character-228",
+        "dialogue": "That's right! Hmm, our first step..."
+      },
+      {
+        "id": "story_dialogue-46",
+        "transcriptEntryId": "story_transcript_entry-14",
+        "speaker": "character-228",
+        "dialogue": "Wait a second! Where's El?"
+      },
+      {
+        "id": "story_dialogue-47",
+        "transcriptEntryId": "story_transcript_entry-14",
+        "speaker": "character-146",
+        "dialogue": "Everyone! B-b-big news!"
+      },
+      {
+        "id": "story_dialogue-48",
+        "transcriptEntryId": "story_transcript_entry-14",
+        "speaker": "character-228",
+        "dialogue": "Woah! El, what's wrong?"
+      },
+      {
+        "id": "story_dialogue-49",
+        "transcriptEntryId": "story_transcript_entry-14",
+        "speaker": "character-146",
+        "dialogue": "J-just now! I was on my way here when I overheard--"
+      },
+      {
+        "id": "story_dialogue-50",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": null,
+        "dialogue": "Hey. did you hear that they're broadcasting the Fan Fest internacionally?"
+      },
+      {
+        "id": "story_dialogue-51",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": null,
+        "dialogue": "Yup! Apparently the most popular team is going to get invited to a race overseas!"
+      },
+      {
+        "id": "story_dialogue-52",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": null,
+        "dialogue": "No way, wasn't that only a rumor? But, well... I guess there's no harm in trying! I'm getting pumped up!"
+      },
+      {
+        "id": "story_dialogue-53",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-146",
+        "dialogue": "An invitation... to a race overseas!"
+      },
+      {
+        "id": "story_dialogue-54",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-222",
+        "dialogue": "Nya-ha-ha! No way! The Fan Fest's just a school event, you know."
+      },
+      {
+        "id": "story_dialogue-55",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-173",
+        "dialogue": "That may be true, but this is the Tracen Acamedy."
+      },
+      {
+        "id": "story_dialogue-56",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-173",
+        "dialogue": "We have Umamusume like El who compete around the world. The school openly encourages it, too"
+      },
+      {
+        "id": "story_dialogue-57",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-173",
+        "dialogue": "What I'm trying to say is--there might be some truth to that rumor!"
+      },
+      {
+        "id": "story_dialogue-58",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-228",
+        "dialogue": "Competing around the world... Wow!"
+      },
+      {
+        "id": "story_dialogue-59",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-228",
+        "dialogue": "I bet Mom would be surprised if I told her I'd be running with Umamusumes from all over the world again!"
+      },
+      {
+        "id": "story_dialogue-60",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-222",
+        "dialogue": "You're all so easily excited. Well, nothing wrong with dreaming, I guess."
+      },
+      {
+        "id": "story_dialogue-61",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-222",
+        "dialogue": "(But if that rumor really is true, i wouldn't mind racing against some overseas opponents myself.)"
+      },
+      {
+        "id": "story_dialogue-62",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-146",
+        "dialogue": "Sí, I can see the fire burning in your eyes!"
+      },
+      {
+        "id": "story_dialogue-63",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-146",
+        "dialogue": "I can't let this chance slip past me! Soon, the whole world will know my name!"
+      },
+      {
+        "id": "story_dialogue-64",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-146",
+        "dialogue": "First things first... how do we become popular? Spe you're up!"
+      },
+      {
+        "id": "story_dialogue-65",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-228",
+        "dialogue": "Huh?! Ummm... Hmm... Oh! What if we get all flashy-like?"
+      },
+      {
+        "id": "story_dialogue-66",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-160",
+        "dialogue": "I don't think you need to rack your brain too hard, Spe."
+      },
+      {
+        "id": "story_dialogue-67",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-160",
+        "dialogue": "Our ultimate goal remains the same--victory. If we're entering, we might as well not lose to anyone."
+      },
+      {
+        "id": "story_dialogue-68",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-160",
+        "dialogue": "And if we manage to place first in the Slapdash Grand Prix, popularity will naturally come to us."
+      },
+      {
+        "id": "story_dialogue-69",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-228",
+        "dialogue": "Gotcha! so if we win, we'll become popular--"
+      },
+      {
+        "id": "story_dialogue-70",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-146",
+        "dialogue": "--and get invited overseas!"
+      },
+      {
+        "id": "story_dialogue-71",
+        "transcriptEntryId": "story_transcript_entry-15",
+        "speaker": "character-228",
+        "dialogue": "Yeah! Nothing to it but training then! All righty, let's go for the win!"
+      },
+      {
+        "id": "story_dialogue-72",
+        "transcriptEntryId": "story_transcript_entry-16",
+        "speaker": "character-228",
+        "dialogue": "That remains me, the events were Huntling Hurdles, Gourmet Gauntlet, Dodgeball Demolition, and Blazing Baskets, right?"
+      },
+      {
+        "id": "story_dialogue-73",
+        "transcriptEntryId": "story_transcript_entry-16",
+        "speaker": "character-160",
+        "dialogue": "That's right. First up will be Huntling Hurdles. It's a sprawling obstacle course that winds through the city streets, and the first to cross the finish line wins."
+      },
+      {
+        "id": "story_dialogue-74",
+        "transcriptEntryId": "story_transcript_entry-16",
+        "speaker": "character-228",
+        "dialogue": "Wow, all the way into town? I wonder if everyone from the shopping district will come to watch"
+      },
+      {
+        "id": "story_dialogue-75",
+        "transcriptEntryId": "story_transcript_entry-16",
+        "speaker": "character-160",
+        "dialogue": "I'm sure they will. But while we'll be right in the public eye, it'll still be important for us to draw attention with exciting maneuvers."
+      },
+      {
+        "id": "story_dialogue-76",
+        "transcriptEntryId": "story_transcript_entry-16",
+        "speaker": "character-146",
+        "dialogue": "I see, I see!"
+      },
+      {
+        "id": "story_dialogue-77",
+        "transcriptEntryId": "story_transcript_entry-16",
+        "speaker": "character-146",
+        "dialogue": "Spe, let's have a race! Last one at the finish line is a rotten egg! Vamos!"
+      },
+      {
+        "id": "story_dialogue-78",
+        "transcriptEntryId": "story_transcript_entry-16",
+        "speaker": "character-228",
+        "dialogue": "Huh?! W-wait a second!"
+      },
+      {
+        "id": "story_dialogue-79",
+        "transcriptEntryId": "story_transcript_entry-16",
+        "speaker": "character-222",
+        "dialogue": "Welp, there she goes. Someone's energetic today."
+      },
+      {
+        "id": "story_dialogue-80",
+        "transcriptEntryId": "story_transcript_entry-16",
+        "speaker": "character-173",
+        "dialogue": "Don't just stand there and let her leave us behind! We're chasing her!"
+      },
+      {
+        "id": "story_dialogue-81",
+        "transcriptEntryId": "story_transcript_entry-16",
+        "speaker": "character-160",
+        "dialogue": "Oh my, our team synergy might leave something to be desired..."
+      },
+      {
+        "id": "story_dialogue-82",
+        "transcriptEntryId": "story_transcript_entry-16",
+        "speaker": "character-160",
+        "dialogue": "It'll probably be fine, through. Let's just be our normal selves, hehe."
+      },
+      {
+        "id": "story_dialogue-83",
+        "transcriptEntryId": "story_transcript_entry-16",
+        "speaker": null,
+        "dialogue": "After winning a Hurtling Hurdles Game"
+      },
+      {
+        "id": "story_dialogue-84",
+        "transcriptEntryId": "story_transcript_entry-17",
+        "speaker": "character-228",
+        "dialogue": "Pant, pant..."
+      },
+      {
+        "id": "story_dialogue-85",
+        "transcriptEntryId": "story_transcript_entry-17",
+        "speaker": "character-228",
+        "dialogue": "Woo! Victory!"
+      },
+      {
+        "id": "story_dialogue-86",
+        "transcriptEntryId": "story_transcript_entry-17",
+        "speaker": "character-146",
+        "dialogue": "Hargh?! Drat! I wouldn't have lost in a normal race!"
+      },
+      {
+        "id": "story_dialogue-87",
+        "transcriptEntryId": "story_transcript_entry-17",
+        "speaker": "character-160",
+        "dialogue": "Hehe, don't be a sore loser, El. Besides, you're the one who was so eager to start practicing in the first place."
+      },
+      {
+        "id": "story_dialogue-88",
+        "transcriptEntryId": "story_transcript_entry-17",
+        "speaker": "character-146",
+        "dialogue": "Fine, fine! You'll see--next time, I'll be número uno!"
+      },
+      {
+        "id": "story_dialogue-89",
+        "transcriptEntryId": "story_transcript_entry-17",
+        "speaker": "character-228",
+        "dialogue": "Hm? Aren't we on the same team, through? There's no point in competing with each other--"
+      },
+      {
+        "id": "story_dialogue-90",
+        "transcriptEntryId": "story_transcript_entry-17",
+        "speaker": "character-146",
+        "dialogue": "Nope! You're far to naive, Spe! You gotta always be aiming for first place!"
+      },
+      {
+        "id": "story_dialogue-91",
+        "transcriptEntryId": "story_transcript_entry-17",
+        "speaker": "character-173",
+        "dialogue": "El has a point. All the other teams are filled with star Umamusume, so we have to be ready to face them."
+      },
+      {
+        "id": "story_dialogue-92",
+        "transcriptEntryId": "story_transcript_entry-17",
+        "speaker": "character-222",
+        "dialogue": "We're still talking about the Fan Fest, right? It's sounding more like a free-for-all to me."
+      },
+      {
+        "id": "story_dialogue-93",
+        "transcriptEntryId": "story_transcript_entry-17",
+        "speaker": "character-173",
+        "dialogue": "Well, get used to it! That's just how serious everyone is! Now, Team Cosmos--what's our goal?"
+      },
+      {
+        "id": "story_dialogue-94",
+        "transcriptEntryId": "story_transcript_entry-17",
+        "speaker": "character-146",
+        "dialogue": "Sí! Victory! And then--the world!"
+      },
+      {
+        "id": "story_dialogue-95",
+        "transcriptEntryId": "story_transcript_entry-17",
+        "speaker": "character-146",
+        "dialogue": "Let's meet here again tomorrow! We still have three more events to practice!"
+      },
+      {
+        "id": "story_dialogue-96",
+        "transcriptEntryId": "story_transcript_entry-17",
+        "speaker": "character-228",
+        "dialogue": "G-gotcha! All righty! Let's take home the win!"
+      },
+      {
+        "id": "story_dialogue-97",
+        "transcriptEntryId": "story_transcript_entry-19",
+        "speaker": null,
+        "dialogue": "Special Week and her friends are hard at work training so they can win the Grand Prix. Today, they're training for the Gourmet Gauntlet."
+      },
+      {
+        "id": "story_dialogue-98",
+        "transcriptEntryId": "story_transcript_entry-19",
+        "speaker": "character-146",
+        "dialogue": "So, we're gonna be divided into two rolls--servers who carry the food, and the eaters who devour the food."
+      },
+      {
+        "id": "story_dialogue-99",
+        "transcriptEntryId": "story_transcript_entry-19",
+        "speaker": "character-146",
+        "dialogue": "It's on, Spe! Me as the server and you as the eater!"
+      },
+      {
+        "id": "story_dialogue-100",
+        "transcriptEntryId": "story_transcript_entry-19",
+        "speaker": "character-228",
+        "dialogue": "Wait, we're competing again? Why? Aren't we on the same team?!"
+      },
+      {
+        "id": "story_dialogue-101",
+        "transcriptEntryId": "story_transcript_entry-19",
+        "speaker": "character-146",
+        "dialogue": "Tsk, tsk, tsk. Of course we are, señorita. Let's see if you can actually finish eating everything before a manage to load you up with some more!"
+      },
+      {
+        "id": "story_dialogue-102",
+        "transcriptEntryId": "story_transcript_entry-19",
+        "speaker": "character-228",
+        "dialogue": "Oh, that's what you meant! This'll be a piece of cake, then. You all know I've got the space to put away the calories!"
+      },
+      {
+        "id": "story_dialogue-103",
+        "transcriptEntryId": "story_transcript_entry-19",
+        "speaker": "character-173",
+        "dialogue": "I appreciate the enthusiasm, but you're not the only big eater around here. Oguri is entering too, and her appetite is nothing to scoff at."
+      },
+      {
+        "id": "story_dialogue-104",
+        "transcriptEntryId": "story_transcript_entry-19",
+        "speaker": "character-228",
+        "dialogue": "Oguri is? She'll be a tough one, that's for sure. One time, the two of us emptied out that big rice cooker in the cafeteria!"
+      },
+      {
+        "id": "story_dialogue-105",
+        "transcriptEntryId": "story_transcript_entry-19",
+        "speaker": "character-228",
+        "dialogue": "But they my all-you-can-eat time in the shopping district, just like hers! My appetite's just as big, so I'm sure I can push through!"
+      },
+      {
+        "id": "story_dialogue-106",
+        "transcriptEntryId": "story_transcript_entry-20",
+        "speaker": "character-205",
+        "dialogue": "Munch munch! Glug... ahhh. Oh, time's up?"
+      },
+      {
+        "id": "story_dialogue-107",
+        "transcriptEntryId": "story_transcript_entry-20",
+        "speaker": "character-205",
+        "dialogue": "Scruptious. I'm glad I came today. If I had known it was going to be this good, I would've skipped lunch."
+      },
+      {
+        "id": "story_dialogue-108",
+        "transcriptEntryId": "story_transcript_entry-20",
+        "speaker": "character-146",
+        "dialogue": "Qué?! How in the world did Oguri finish all that?"
+      },
+      {
+        "id": "story_dialogue-109",
+        "transcriptEntryId": "story_transcript_entry-20",
+        "speaker": "character-228",
+        "dialogue": "Wh-whoa... she's a literal food vacuum! I can't help but watch!"
+      },
+      {
+        "id": "story_dialogue-110",
+        "transcriptEntryId": "story_transcript_entry-20",
+        "speaker": "character-228",
+        "dialogue": "(She's leveled up since I last saw her! Could she have been hiding her true power this whole time?!)"
+      },
+      {
+        "id": "story_dialogue-111",
+        "transcriptEntryId": "story_transcript_entry-20",
+        "speaker": "character-146",
+        "dialogue": "Hahaha! I'd expect nothin' less from the Beast. Can't wait 'til we face her in the ring!"
+      },
+      {
+        "id": "story_dialogue-112",
+        "transcriptEntryId": "story_transcript_entry-20",
+        "speaker": "character-146",
+        "dialogue": "Hey, Spe! 'Bout time we got in some reps too, don'tcha think?"
+      },
+      {
+        "id": "story_dialogue-113",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-228",
+        "dialogue": "Om-nom-nom-nom! Mmph!"
+      },
+      {
+        "id": "story_dialogue-114",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "Spe, ándale! I got nowhere to place the dishes anymore!"
+      },
+      {
+        "id": "story_dialogue-115",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-228",
+        "dialogue": "Huh, time's up already?! I didn't score as many points as I thought I would."
+      },
+      {
+        "id": "story_dialogue-116",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "Don't sweat it, let's run it back! I'll be the best server you've ever seen!"
+      },
+      {
+        "id": "story_dialogue-117",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-228",
+        "dialogue": "Mm...ahh! Pant, pant... I... caught up... to... El!"
+      },
+      {
+        "id": "story_dialogue-118",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": null,
+        "dialogue": "Wow! Oguri beat her previous record! And this was practice, too! She's on a whole different level!"
+      },
+      {
+        "id": "story_dialogue-119",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-228",
+        "dialogue": "Oh."
+      },
+      {
+        "id": "story_dialogue-120",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "Grr... she's done it now! Let's go again! Spe, I've got your back!"
+      },
+      {
+        "id": "story_dialogue-121",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-228",
+        "dialogue": "Sorry, El!"
+      },
+      {
+        "id": "story_dialogue-122",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-228",
+        "dialogue": "I love eating, so I through that'd be enough."
+      },
+      {
+        "id": "story_dialogue-123",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-228",
+        "dialogue": "But the way things are looking... I might not be up to snuff."
+      },
+      {
+        "id": "story_dialogue-124",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "Ha, good one! Come on, look alive! Besides, you gotta let me take the lead on ya?"
+      },
+      {
+        "id": "story_dialogue-125",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-228",
+        "dialogue": "U-um, I'll... try my best, but..."
+      },
+      {
+        "id": "story_dialogue-126",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-228",
+        "dialogue": "I still might lose to Oguri!"
+      },
+      {
+        "id": "story_dialogue-127",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "Stop right there!"
+      },
+      {
+        "id": "story_dialogue-128",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-228",
+        "dialogue": "...?!"
+      },
+      {
+        "id": "story_dialogue-129",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "This isn't like you!"
+      },
+      {
+        "id": "story_dialogue-130",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "Giving up' cause you're up against strong competition? The Spe I know would never do that!"
+      },
+      {
+        "id": "story_dialogue-131",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "I might lose? I don't wanna hear my rival--and my friend--say somethin' like that!"
+      },
+      {
+        "id": "story_dialogue-132",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "Spe! Remember? You beat the world's best! You're the \"Ruler of Japan\"--el número uno!"
+      },
+      {
+        "id": "story_dialogue-133",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-228",
+        "dialogue": "...El?"
+      },
+      {
+        "id": "story_dialogue-134",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "Agh! Don'tcha get it? If not, then I'm throwing in the towel!"
+      },
+      {
+        "id": "story_dialogue-135",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "Hey, Oguri! Wanna train together?"
+      },
+      {
+        "id": "story_dialogue-136",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-205",
+        "dialogue": "Mmph?"
+      },
+      {
+        "id": "story_dialogue-137",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-205",
+        "dialogue": "Train... with me? Sorry, but I already have a server."
+      },
+      {
+        "id": "story_dialogue-138",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "Then we'll all be your servers! You focus on eating!"
+      },
+      {
+        "id": "story_dialogue-139",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-228",
+        "dialogue": "E-El? What're you--"
+      },
+      {
+        "id": "story_dialogue-140",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "I mean, y'know! You can't just back down now!"
+      },
+      {
+        "id": "story_dialogue-141",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "The person I wanna compete against--the person I want to beat..."
+      },
+      {
+        "id": "story_dialogue-142",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-146",
+        "dialogue": "Don't you remember? It's you, Spe! So, mano a mano, right here, right now!"
+      },
+      {
+        "id": "story_dialogue-143",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-228",
+        "dialogue": "Wh-whaaaat?!"
+      },
+      {
+        "id": "story_dialogue-144",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": "character-205",
+        "dialogue": "This looks like it'll be interesting."
+      },
+      {
+        "id": "story_dialogue-145",
+        "transcriptEntryId": "story_transcript_entry-21",
+        "speaker": null,
+        "dialogue": "After winning a Gourmet Gauntlet Game"
+      },
+      {
+        "id": "story_dialogue-146",
+        "transcriptEntryId": "story_transcript_entry-22",
+        "speaker": "character-228",
+        "dialogue": "Burp. I won!"
+      },
+      {
+        "id": "story_dialogue-147",
+        "transcriptEntryId": "story_transcript_entry-22",
+        "speaker": "character-205",
+        "dialogue": "Aw, I wasn't done eating yet. I wonder if they'll let me order dessert?"
+      },
+      {
+        "id": "story_dialogue-148",
+        "transcriptEntryId": "story_transcript_entry-22",
+        "speaker": "character-228",
+        "dialogue": "No way..."
+      },
+      {
+        "id": "story_dialogue-149",
+        "transcriptEntryId": "story_transcript_entry-23",
+        "speaker": "character-228",
+        "dialogue": "Oguri eats way too much! my belly's close to bursting!"
+      },
+      {
+        "id": "story_dialogue-150",
+        "transcriptEntryId": "story_transcript_entry-23",
+        "speaker": "character-146",
+        "dialogue": "What're you talkin' about? You got a world-class belly, and soon the world'll know that too!"
+      },
+      {
+        "id": "story_dialogue-151",
+        "transcriptEntryId": "story_transcript_entry-23",
+        "speaker": "character-228",
+        "dialogue": "The world, huh? You really love talking about that, don't you?"
+      },
+      {
+        "id": "story_dialogue-152",
+        "transcriptEntryId": "story_transcript_entry-23",
+        "speaker": "character-228",
+        "dialogue": "I know you're interested in competing overseas, and so I am but we don't even know if that invitation is real--"
+      },
+      {
+        "id": "story_dialogue-153",
+        "transcriptEntryId": "story_transcript_entry-23",
+        "speaker": "character-146",
+        "dialogue": "Sí, i know that. After all it's just a school event. Not really the place to compete for best in the world, is it?"
+      },
+      {
+        "id": "story_dialogue-154",
+        "transcriptEntryId": "story_transcript_entry-23",
+        "speaker": "character-228",
+        "dialogue": "Huh? Then why go so far?"
+      },
+      {
+        "id": "story_dialogue-155",
+        "transcriptEntryId": "story_transcript_entry-23",
+        "speaker": "character-146",
+        "dialogue": "What I really want, Spe, is another chance. I wanna run with you one more time--on the world stage!"
+      },
+      {
+        "id": "story_dialogue-156",
+        "transcriptEntryId": "story_transcript_entry-24",
+        "speaker": "character-146",
+        "dialogue": "Back then,I beat you and ahead overseas. But as you know, I couldn't win against the best."
+      },
+      {
+        "id": "story_dialogue-157",
+        "transcriptEntryId": "story_transcript_entry-24",
+        "speaker": "character-146",
+        "dialogue": "You did what I couldn't. You became the best in the world, right here in Japan."
+      },
+      {
+        "id": "story_dialogue-158",
+        "transcriptEntryId": "story_transcript_entry-24",
+        "speaker": "character-146",
+        "dialogue": "I lost, and you won. That's why I wanna know..."
+      },
+      {
+        "id": "story_dialogue-159",
+        "transcriptEntryId": "story_transcript_entry-24",
+        "speaker": "character-146",
+        "dialogue": "If we were to race together one more time, on the world's biggest stage, who would be crowned \"best in the world\"?"
+      },
+      {
+        "id": "story_dialogue-160",
+        "transcriptEntryId": "story_transcript_entry-24",
+        "speaker": "character-228",
+        "dialogue": "El... I didn't know you felt that way..."
+      },
+      {
+        "id": "story_dialogue-161",
+        "transcriptEntryId": "story_transcript_entry-24",
+        "speaker": "character-228",
+        "dialogue": "Ahaha! You're right, El. I can't stay down in the dumps forever. Ours is a race to be the best of the best..."
+      },
+      {
+        "id": "story_dialogue-162",
+        "transcriptEntryId": "story_transcript_entry-24",
+        "speaker": "character-228",
+        "dialogue": "All righty! Honestly, I feel the same way you do! I won't doubt myself any longer. Let's work together and win this thing!"
+      },
+      {
+        "id": "story_dialogue-163",
+        "transcriptEntryId": "story_transcript_entry-24",
+        "speaker": "character-146",
+        "dialogue": "...Muchas Gracias, Spe!"
+      },
+      {
+        "id": "story_dialogue-164",
+        "transcriptEntryId": "story_transcript_entry-25",
+        "speaker": null,
+        "dialogue": "D-director! We've been holding practices for the Gourmet Gauntlet, but we're running out of ingredients at an alarming rate!"
+      },
+      {
+        "id": "story_dialogue-165",
+        "transcriptEntryId": "story_transcript_entry-25",
+        "speaker": "character-286",
+        "dialogue": "Shocking news! A-allow me to contact our supplier! We must ensure our stock of ingredients stays topped up!"
+      },
+      {
+        "id": "story_dialogue-166",
+        "transcriptEntryId": "story_transcript_entry-27",
+        "speaker": "character-228",
+        "dialogue": "All righty! Let's win this thing! Goooo Team Cosmos!"
+      },
+      {
+        "id": "story_dialogue-167",
+        "transcriptEntryId": "story_transcript_entry-27",
+        "speaker": "character-222",
+        "dialogue": "Y-yeah... What's gotten into you, Spe?"
+      },
+      {
+        "id": "story_dialogue-168",
+        "transcriptEntryId": "story_transcript_entry-27",
+        "speaker": "character-173",
+        "dialogue": "I, for one, like her energy! There's no harm in getting excited, after all."
+      },
+      {
+        "id": "story_dialogue-169",
+        "transcriptEntryId": "story_transcript_entry-27",
+        "speaker": "character-173",
+        "dialogue": "How! Ever! Passion won't be enough to carry us through. We've got tough opponents in the others events too, so stay on your guard."
+      },
+      {
+        "id": "story_dialogue-170",
+        "transcriptEntryId": "story_transcript_entry-27",
+        "speaker": "character-228",
+        "dialogue": "Roger dodger! We've gotta win all the events! Also, I've been doing some thinking and..."
+      },
+      {
+        "id": "story_dialogue-171",
+        "transcriptEntryId": "story_transcript_entry-27",
+        "speaker": "character-228",
+        "dialogue": "What if we held scrimmages with the others teams?"
+      },
+      {
+        "id": "story_dialogue-172",
+        "transcriptEntryId": "story_transcript_entry-27",
+        "speaker": "character-173",
+        "dialogue": "Scrimmages?"
+      },
+      {
+        "id": "story_dialogue-173",
+        "transcriptEntryId": "story_transcript_entry-27",
+        "speaker": "character-160",
+        "dialogue": "Not a bad idea. We could keep tabs on the other teams, and draft up strategies against them."
+      },
+      {
+        "id": "story_dialogue-174",
+        "transcriptEntryId": "story_transcript_entry-27",
+        "speaker": "character-160",
+        "dialogue": "Having said that, the same goes for us. We would be giving out information to the others teams as well."
+      },
+      {
+        "id": "story_dialogue-175",
+        "transcriptEntryId": "story_transcript_entry-27",
+        "speaker": "character-228",
+        "dialogue": "Yeah, but I still think it's worth a shot!"
+      },
+      {
+        "id": "story_dialogue-176",
+        "transcriptEntryId": "story_transcript_entry-28",
+        "speaker": "character-228",
+        "dialogue": "The five of us raced together tons of times, and we learned more about each other every time."
+      },
+      {
+        "id": "story_dialogue-177",
+        "transcriptEntryId": "story_transcript_entry-28",
+        "speaker": "character-228",
+        "dialogue": "This is how we've always done it! We clash against our rivals and we all get stronger! But when the big moment comes, we're ready to prove that we're on top!"
+      },
+      {
+        "id": "story_dialogue-178",
+        "transcriptEntryId": "story_transcript_entry-28",
+        "speaker": "character-228",
+        "dialogue": "So, what do you all think?"
+      },
+      {
+        "id": "story_dialogue-179",
+        "transcriptEntryId": "story_transcript_entry-28",
+        "speaker": "character-222",
+        "dialogue": "Nya-ha-ha! That's so on-board for you, Spe! You're always honest and forward-thinking."
+      },
+      {
+        "id": "story_dialogue-180",
+        "transcriptEntryId": "story_transcript_entry-28",
+        "speaker": "character-222",
+        "dialogue": "But you know, that's what makes you special. Count me in."
+      },
+      {
+        "id": "story_dialogue-181",
+        "transcriptEntryId": "story_transcript_entry-28",
+        "speaker": "character-228",
+        "dialogue": "Yay! Thanks!"
+      },
+      {
+        "id": "story_dialogue-182",
+        "transcriptEntryId": "story_transcript_entry-28",
+        "speaker": "character-228",
+        "dialogue": "All righty! Let's face off against all the others teams and power ourselves up!"
+      },
+      {
+        "id": "story_dialogue-183",
+        "transcriptEntryId": "story_transcript_entry-29",
+        "speaker": "character-116",
+        "dialogue": "I recognize your resolve. Team Freesia will be your opponent."
+      },
+      {
+        "id": "story_dialogue-184",
+        "transcriptEntryId": "story_transcript_entry-29",
+        "speaker": "character-228",
+        "dialogue": "I really appreciate it, Air Groove!"
+      },
+      {
+        "id": "story_dialogue-185",
+        "transcriptEntryId": "story_transcript_entry-29",
+        "speaker": "character-116",
+        "dialogue": "Those in the persuit of self-improvement are always welcome. Well then, why don't you join our practice?"
+      },
+      {
+        "id": "story_dialogue-186",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-183",
+        "dialogue": "Waaah! I got the ball! Ummm, wh-who should I am for?!"
+      },
+      {
+        "id": "story_dialogue-187",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-116",
+        "dialogue": "Compose yourself, and believe in your instincs. If you look within yourself, the answer should be waiting for you."
+      },
+      {
+        "id": "story_dialogue-188",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-183",
+        "dialogue": "Huh?! O-okay... O great Shiraoki, pave the path before me! Awe-awe aye-aye thanks a million!"
+      },
+      {
+        "id": "story_dialogue-189",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-116",
+        "dialogue": "Nicely done! Bright, get ready to catch!"
+      },
+      {
+        "id": "story_dialogue-190",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-188",
+        "dialogue": "Whew! I managed to receive the ball this time!"
+      },
+      {
+        "id": "story_dialogue-191",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-188",
+        "dialogue": "And now, I suppose I must return the favor. Hi..."
+      },
+      {
+        "id": "story_dialogue-192",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-188",
+        "dialogue": "Yah!"
+      },
+      {
+        "id": "story_dialogue-193",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-189",
+        "dialogue": "Tch! She threw it so slowly that it's hard to get a grasp on the ball's trajectory!"
+      },
+      {
+        "id": "story_dialogue-194",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-116",
+        "dialogue": "Neverthless, you managed to track the ball. Remember to stay calm. If you can do that, I'm sure you'll become much, much stronger."
+      },
+      {
+        "id": "story_dialogue-195",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-189",
+        "dialogue": "I-I'm honored!"
+      },
+      {
+        "id": "story_dialogue-196",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-224",
+        "dialogue": "...!"
+      },
+      {
+        "id": "story_dialogue-197",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-224",
+        "dialogue": "Um, Air Groove? What should I be doing?"
+      },
+      {
+        "id": "story_dialogue-198",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-116",
+        "dialogue": "Heh... there's nothing more I can teach you. Suzuka, I'm leaving this match in your capable hands."
+      },
+      {
+        "id": "story_dialogue-199",
+        "transcriptEntryId": "story_transcript_entry-30",
+        "speaker": "character-224",
+        "dialogue": "Is that so? Hehe, then I won't let you down. I'm glad we're on the same team, Air Groove."
+      },
+      {
+        "id": "story_dialogue-200",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": "character-222",
+        "dialogue": "Hm, I totally thought they wouldn't mesh well as a team... Seems like I was off the mark."
+      },
+      {
+        "id": "story_dialogue-201",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": "character-160",
+        "dialogue": "It's thanks to Air Groove. She's matching together each of their unique personalities like pieces in a puzzle."
+      },
+      {
+        "id": "story_dialogue-202",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": "character-228",
+        "dialogue": "I bet they'll be tough opponents!"
+      },
+      {
+        "id": "story_dialogue-203",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": "character-116",
+        "dialogue": "Hmph, do you see how serious we are now?"
+      },
+      {
+        "id": "story_dialogue-204",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": "character-116",
+        "dialogue": "If you wish to come out victorious, you must first overcome everyone else who stands in your way."
+      },
+      {
+        "id": "story_dialogue-205",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": "character-116",
+        "dialogue": "I suggest you take some time to think about the path that lies before you."
+      },
+      {
+        "id": "story_dialogue-206",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": "character-228",
+        "dialogue": "Air Groove, I admit that you and your team are strong."
+      },
+      {
+        "id": "story_dialogue-207",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": "character-228",
+        "dialogue": "But so is everyone on our team. We've always been together, so I know that better than anyone!"
+      },
+      {
+        "id": "story_dialogue-208",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": "character-228",
+        "dialogue": "That's why we'll surely, definitely, absolutely..."
+      },
+      {
+        "id": "story_dialogue-209",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": "character-228",
+        "dialogue": "Come out on top!"
+      },
+      {
+        "id": "story_dialogue-210",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": "character-224",
+        "dialogue": "Spe is in a good mood. Did something nice happen?"
+      },
+      {
+        "id": "story_dialogue-211",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": "character-160",
+        "dialogue": "You could say that."
+      },
+      {
+        "id": "story_dialogue-212",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": "character-160",
+        "dialogue": "She looks like she's ready to take on the world."
+      },
+      {
+        "id": "story_dialogue-213",
+        "transcriptEntryId": "story_transcript_entry-31",
+        "speaker": null,
+        "dialogue": "After winning a Blazing Baskets Game"
+      },
+      {
+        "id": "story_dialogue-214",
+        "transcriptEntryId": "story_transcript_entry-32",
+        "speaker": "character-116",
+        "dialogue": "Haha! I see now. You aren't all talk, that's for sure."
+      },
+      {
+        "id": "story_dialogue-215",
+        "transcriptEntryId": "story_transcript_entry-32",
+        "speaker": "character-146",
+        "dialogue": "Of course we aren't! Our team's gonna steal the show!"
+      },
+      {
+        "id": "story_dialogue-216",
+        "transcriptEntryId": "story_transcript_entry-32",
+        "speaker": "character-116",
+        "dialogue": "I respect your drive. Still, we won't back down this easily."
+      },
+      {
+        "id": "story_dialogue-217",
+        "transcriptEntryId": "story_transcript_entry-32",
+        "speaker": "character-116",
+        "dialogue": "Why don't we settle this at the Grand Prix? Fame and glory await the victor."
+      },
+      {
+        "id": "story_dialogue-218",
+        "transcriptEntryId": "story_transcript_entry-33",
+        "speaker": "character-160",
+        "dialogue": "Well, there's our first win."
+      },
+      {
+        "id": "story_dialogue-219",
+        "transcriptEntryId": "story_transcript_entry-33",
+        "speaker": "character-228",
+        "dialogue": "Grass! Hehe, it was thanks to everyone's help!"
+      },
+      {
+        "id": "story_dialogue-220",
+        "transcriptEntryId": "story_transcript_entry-33",
+        "speaker": "character-160",
+        "dialogue": "And to you, for suggesting that we hold this scrimmage in the first place."
+      },
+      {
+        "id": "story_dialogue-221",
+        "transcriptEntryId": "story_transcript_entry-33",
+        "speaker": "character-160",
+        "dialogue": "I said that If we're entering, we might as well not lose... but you had your sights set ahead and drew out the best in us."
+      },
+      {
+        "id": "story_dialogue-222",
+        "transcriptEntryId": "story_transcript_entry-33",
+        "speaker": "character-160",
+        "dialogue": "Now I see why they call you the \"Ruler of Japan.\""
+      },
+      {
+        "id": "story_dialogue-223",
+        "transcriptEntryId": "story_transcript_entry-33",
+        "speaker": "character-228",
+        "dialogue": "Aw shucks, you're making me blush!"
+      },
+      {
+        "id": "story_dialogue-224",
+        "transcriptEntryId": "story_transcript_entry-33",
+        "speaker": "character-228",
+        "dialogue": "But you're right! I'll try my hardest to live up to that title!"
+      },
+      {
+        "id": "story_dialogue-225",
+        "transcriptEntryId": "story_transcript_entry-34",
+        "speaker": null,
+        "dialogue": "Wow, what a scrimmage! Who would've thought it'd get this intense!"
+      },
+      {
+        "id": "story_dialogue-226",
+        "transcriptEntryId": "story_transcript_entry-34",
+        "speaker": null,
+        "dialogue": "You can really feel how seriously the students are taking this! I can't wait for the Grand Prix!"
+      },
+      {
+        "id": "story_dialogue-227",
+        "transcriptEntryId": "story_transcript_entry-34",
+        "speaker": null,
+        "dialogue": "Right, Maybe I should invite my friends and family too. Actually, let me ask them right now!"
+      },
+      {
+        "id": "story_dialogue-228",
+        "transcriptEntryId": "story_transcript_entry-34",
+        "speaker": "character-222",
+        "dialogue": "Mmm... so lively. Too crowded around here for my taste, though."
+      },
+      {
+        "id": "story_dialogue-229",
+        "transcriptEntryId": "story_transcript_entry-34",
+        "speaker": "character-222",
+        "dialogue": "Looks like I won't be napping anytime soon."
+      },
+      {
+        "id": "story_dialogue-230",
+        "transcriptEntryId": "story_transcript_entry-36",
+        "speaker": null,
+        "dialogue": "Special Week and her friends are getting ready for their Gourmet Gauntlet scrimmage against Team Rose. Before the match, they decide to pay their opponents a visit."
+      },
+      {
+        "id": "story_dialogue-231",
+        "transcriptEntryId": "story_transcript_entry-36",
+        "speaker": "character-158",
+        "dialogue": "Hey, hey, hey, hey! Mac's got a black hole for a stomach!"
+      },
+      {
+        "id": "story_dialogue-232",
+        "transcriptEntryId": "story_transcript_entry-36",
+        "speaker": "character-190",
+        "dialogue": "Om-nom-nom! Mmph! Munch munch!"
+      },
+      {
+        "id": "story_dialogue-233",
+        "transcriptEntryId": "story_transcript_entry-36",
+        "speaker": "character-158",
+        "dialogue": "No, wait! It's the Bermuda Triangle! Spirited away! It's the whirling tides of the Akashi Strait!"
+      },
+      {
+        "id": "story_dialogue-234",
+        "transcriptEntryId": "story_transcript_entry-36",
+        "speaker": "character-190",
+        "dialogue": "Good heavens! Could you please serve the dishes normally? This is quite embarrassing for me!"
+      },
+      {
+        "id": "story_dialogue-235",
+        "transcriptEntryId": "story_transcript_entry-36",
+        "speaker": "character-173",
+        "dialogue": "I haven't the faintest idea about what they're talking about, but we should watch out for that dynamic duo!"
+      },
+      {
+        "id": "story_dialogue-236",
+        "transcriptEntryId": "story_transcript_entry-36",
+        "speaker": "character-228",
+        "dialogue": "Everyone's watching them practice... And their score keeps on going up!"
+      },
+      {
+        "id": "story_dialogue-237",
+        "transcriptEntryId": "story_transcript_entry-36",
+        "speaker": "character-146",
+        "dialogue": "They're formidable foes, all right! Don't worry, I don't plan on losin' as a server!"
+      },
+      {
+        "id": "story_dialogue-238",
+        "transcriptEntryId": "story_transcript_entry-36",
+        "speaker": "character-228",
+        "dialogue": "Gotcha! I'm counting on you, El! We'll show them our stuff!"
+      },
+      {
+        "id": "story_dialogue-239",
+        "transcriptEntryId": "story_transcript_entry-36",
+        "speaker": null,
+        "dialogue": "The day before the scrimmage..."
+      },
+      {
+        "id": "story_dialogue-240",
+        "transcriptEntryId": "story_transcript_entry-37",
+        "speaker": "character-228",
+        "dialogue": "Whaaaaat?! El caught a cold?!"
+      },
+      {
+        "id": "story_dialogue-241",
+        "transcriptEntryId": "story_transcript_entry-37",
+        "speaker": "character-160",
+        "dialogue": "Unfortunately, yes. It seems like she overworked herself while training. In all likelihood, she won't be able to recover by tomorrow."
+      },
+      {
+        "id": "story_dialogue-242",
+        "transcriptEntryId": "story_transcript_entry-37",
+        "speaker": "character-228",
+        "dialogue": "Aaaah, what do we do?! I never through El would get sick!"
+      },
+      {
+        "id": "story_dialogue-243",
+        "transcriptEntryId": "story_transcript_entry-37",
+        "speaker": "character-228",
+        "dialogue": "Golshi's team seemed really tough, too... Um... Umm!"
+      },
+      {
+        "id": "story_dialogue-244",
+        "transcriptEntryId": "story_transcript_entry-37",
+        "speaker": "character-173",
+        "dialogue": "Call yourself. I shall be your server. The scrimmage isn't until tomorrow anyhow."
+      },
+      {
+        "id": "story_dialogue-245",
+        "transcriptEntryId": "story_transcript_entry-37",
+        "speaker": "character-228",
+        "dialogue": "Huh? B-but... can we really do that on the fly?"
+      },
+      {
+        "id": "story_dialogue-246",
+        "transcriptEntryId": "story_transcript_entry-37",
+        "speaker": "character-173",
+        "dialogue": "I don't see why not. Just so you know, on the day of an event, it's actually rarer to see competitors at their best."
+      },
+      {
+        "id": "story_dialogue-247",
+        "transcriptEntryId": "story_transcript_entry-37",
+        "speaker": "character-173",
+        "dialogue": "No matter how much work you put in, there's no guarantee that you'll be fortunate enough to show off the fruits of your efforts. Accidents happen."
+      },
+      {
+        "id": "story_dialogue-248",
+        "transcriptEntryId": "story_transcript_entry-37",
+        "speaker": "character-222",
+        "dialogue": "I get that, but still... Can't we ask the other team to let us postpone the match?"
+      },
+      {
+        "id": "story_dialogue-249",
+        "transcriptEntryId": "story_transcript_entry-37",
+        "speaker": "character-173",
+        "dialogue": "Would you still be able to do that if this was the Grand Prix? i think not. We can't let this chance slip through our fingers!"
+      },
+      {
+        "id": "story_dialogue-250",
+        "transcriptEntryId": "story_transcript_entry-37",
+        "speaker": "character-173",
+        "dialogue": "We'll have to make do with what we have! So let us begin! Behold my first-rate serving skills!"
+      },
+      {
+        "id": "story_dialogue-251",
+        "transcriptEntryId": "story_transcript_entry-38",
+        "speaker": "character-173",
+        "dialogue": "I know you ate quickly, but this is far beyond my espectations! Wait right there, I'm on my w--"
+      },
+      {
+        "id": "story_dialogue-252",
+        "transcriptEntryId": "story_transcript_entry-39",
+        "speaker": "character-173",
+        "dialogue": "Aaah!"
+      },
+      {
+        "id": "story_dialogue-253",
+        "transcriptEntryId": "story_transcript_entry-39",
+        "speaker": "character-228",
+        "dialogue": "King?! Are you okay?! Where does it hurt?"
+      },
+      {
+        "id": "story_dialogue-254",
+        "transcriptEntryId": "story_transcript_entry-39",
+        "speaker": "character-173",
+        "dialogue": "H-hardly a scratch! Don't mind me!"
+      },
+      {
+        "id": "story_dialogue-255",
+        "transcriptEntryId": "story_transcript_entry-39",
+        "speaker": "character-173",
+        "dialogue": "I just got a little too worked up! Let's keep going!"
+      },
+      {
+        "id": "story_dialogue-256",
+        "transcriptEntryId": "story_transcript_entry-40",
+        "speaker": "character-228",
+        "dialogue": "Thanks goodness... You've really picked up the pace, though! We're like a well-oiled machine!"
+      },
+      {
+        "id": "story_dialogue-257",
+        "transcriptEntryId": "story_transcript_entry-40",
+        "speaker": "character-173",
+        "dialogue": "Ohohoho! Of course we are! Who do you think I a--"
+      },
+      {
+        "id": "story_dialogue-258",
+        "transcriptEntryId": "story_transcript_entry-40",
+        "speaker": "character-173",
+        "dialogue": "..."
+      },
+      {
+        "id": "story_dialogue-259",
+        "transcriptEntryId": "story_transcript_entry-40",
+        "speaker": "character-228",
+        "dialogue": "H-hm? What's wrong? You don't look so good."
+      },
+      {
+        "id": "story_dialogue-260",
+        "transcriptEntryId": "story_transcript_entry-40",
+        "speaker": "character-173",
+        "dialogue": "It's nothing. Watching you eat gave me a mild stomachache, is all."
+      },
+      {
+        "id": "story_dialogue-261",
+        "transcriptEntryId": "story_transcript_entry-40",
+        "speaker": "character-173",
+        "dialogue": "On second thought, I'll be taking a small break! But fear not! Without a doubt, I shall re--"
+      },
+      {
+        "id": "story_dialogue-262",
+        "transcriptEntryId": "story_transcript_entry-40",
+        "speaker": "character-228",
+        "dialogue": "K-king?!"
+      },
+      {
+        "id": "story_dialogue-263",
+        "transcriptEntryId": "story_transcript_entry-41",
+        "speaker": "character-228",
+        "dialogue": "Hey, are you sure you're okay? How're you feeling now? If you want, I can give you a back massage."
+      },
+      {
+        "id": "story_dialogue-264",
+        "transcriptEntryId": "story_transcript_entry-41",
+        "speaker": "character-228",
+        "dialogue": "We were syncing up real well as server and eater back there. So how about we call it for today?"
+      },
+      {
+        "id": "story_dialogue-265",
+        "transcriptEntryId": "story_transcript_entry-41",
+        "speaker": "character-173",
+        "dialogue": "Absolutely not! Right now, time is my greatest enemy! I want to refine my movements as a server as much as I possibly can."
+      },
+      {
+        "id": "story_dialogue-266",
+        "transcriptEntryId": "story_transcript_entry-41",
+        "speaker": "character-173",
+        "dialogue": "A first-rate competitor never gives up. They never make excuses! They never admit defeat! They always aim for the top!"
+      },
+      {
+        "id": "story_dialogue-267",
+        "transcriptEntryId": "story_transcript_entry-41",
+        "speaker": "character-173",
+        "dialogue": "I wasn't feeling it this time? I hate excuses like that more than anything!"
+      },
+      {
+        "id": "story_dialogue-268",
+        "transcriptEntryId": "story_transcript_entry-41",
+        "speaker": "character-228",
+        "dialogue": "King..."
+      },
+      {
+        "id": "story_dialogue-269",
+        "transcriptEntryId": "story_transcript_entry-41",
+        "speaker": "character-228",
+        "dialogue": "Okay, then let's keep going! I'll be at your side, every step of the way!"
+      },
+      {
+        "id": "story_dialogue-270",
+        "transcriptEntryId": "story_transcript_entry-42",
+        "speaker": "character-173",
+        "dialogue": "Pant, pant... Th-that was better, wasn't it?"
+      },
+      {
+        "id": "story_dialogue-271",
+        "transcriptEntryId": "story_transcript_entry-42",
+        "speaker": "character-228",
+        "dialogue": "Yeah, you nailed it... But don't overdo it, okay?"
+      },
+      {
+        "id": "story_dialogue-272",
+        "transcriptEntryId": "story_transcript_entry-42",
+        "speaker": "character-173",
+        "dialogue": "There's no need for you to worry. Or what, did you truly think this was enough to faze me?"
+      },
+      {
+        "id": "story_dialogue-273",
+        "transcriptEntryId": "story_transcript_entry-42",
+        "speaker": "character-228",
+        "dialogue": "N-not at all! You're one of the hardest working Umamusume I know! I look up to you so much, King!"
+      },
+      {
+        "id": "story_dialogue-274",
+        "transcriptEntryId": "story_transcript_entry-42",
+        "speaker": "character-173",
+        "dialogue": "Y-you really mean that? I mean--Of course you do. Good grief, I'm glad you understand."
+      },
+      {
+        "id": "story_dialogue-275",
+        "transcriptEntryId": "story_transcript_entry-42",
+        "speaker": "character-173",
+        "dialogue": "Well then, this is a good stopping point, wouldn't you agree? Tomorrow, we'll show Team Rose the fruits of our labor!"
+      },
+      {
+        "id": "story_dialogue-276",
+        "transcriptEntryId": "story_transcript_entry-43",
+        "speaker": "character-158",
+        "dialogue": "Ohhh yeah, I've been waitin' for this! Black hole versus black hole--a battle of galactic pro-portions!"
+      },
+      {
+        "id": "story_dialogue-277",
+        "transcriptEntryId": "story_transcript_entry-43",
+        "speaker": "character-190",
+        "dialogue": "Um, please don't mind her... In any case, prepare yourselves--I shall bring honor and glory to the Mejiro name!"
+      },
+      {
+        "id": "story_dialogue-278",
+        "transcriptEntryId": "story_transcript_entry-43",
+        "speaker": "character-173",
+        "dialogue": "We have our own first-rate tactics, so I hope you're ready! Come, Special Week, let's get started!"
+      },
+      {
+        "id": "story_dialogue-279",
+        "transcriptEntryId": "story_transcript_entry-43",
+        "speaker": "character-228",
+        "dialogue": "I'm right behind you! We'll show them how hard we trained for this!"
+      },
+      {
+        "id": "story_dialogue-280",
+        "transcriptEntryId": "story_transcript_entry-43",
+        "speaker": null,
+        "dialogue": "After winning a Gourmet Gauntlet Game"
+      },
+      {
+        "id": "story_dialogue-281",
+        "transcriptEntryId": "story_transcript_entry-44",
+        "speaker": "character-173",
+        "dialogue": "Ohohoho! How was that?! Bask in our perfect performance!"
+      },
+      {
+        "id": "story_dialogue-282",
+        "transcriptEntryId": "story_transcript_entry-44",
+        "speaker": "character-228",
+        "dialogue": "That was even better than when we practiced! You're the best, King! Gimme a hug!"
+      },
+      {
+        "id": "story_dialogue-283",
+        "transcriptEntryId": "story_transcript_entry-44",
+        "speaker": "character-173",
+        "dialogue": "Hey, get off of me! Sheesh, I'm not on the menu, you know."
+      },
+      {
+        "id": "story_dialogue-284",
+        "transcriptEntryId": "story_transcript_entry-44",
+        "speaker": "character-158",
+        "dialogue": "The galaxy is yours... for now! But just you wait, we'll be the first ones to pull off the quintuple Salchow jump!"
+      },
+      {
+        "id": "story_dialogue-285",
+        "transcriptEntryId": "story_transcript_entry-44",
+        "speaker": "character-190",
+        "dialogue": "I believe that is a different sport altogether... At any rate..."
+      },
+      {
+        "id": "story_dialogue-286",
+        "transcriptEntryId": "story_transcript_entry-44",
+        "speaker": "character-190",
+        "dialogue": "I applaud the devotion and dedication you have shown us today. May both our teams find success on the day of the Grand Prix."
+      },
+      {
+        "id": "story_dialogue-287",
+        "transcriptEntryId": "story_transcript_entry-44",
+        "speaker": "character-173",
+        "dialogue": "Ohohoho! And the same to you! But remember this..."
+      },
+      {
+        "id": "story_dialogue-288",
+        "transcriptEntryId": "story_transcript_entry-44",
+        "speaker": "character-173",
+        "dialogue": "The ones taking home the win and earning the most fans will be us--Team Cosmos!"
+      },
+      {
+        "id": "story_dialogue-289",
+        "transcriptEntryId": "story_transcript_entry-45",
+        "speaker": null,
+        "dialogue": "Did you check your phone at lunch? There was photo posted from the scrimmage between Team Cosmos and Team Rose!"
+      },
+      {
+        "id": "story_dialogue-290",
+        "transcriptEntryId": "story_transcript_entry-45",
+        "speaker": null,
+        "dialogue": "Yeah, the post went viral and is still spreading. I bet tons of people are going to be watching those two teams duke it out on the day of."
+      },
+      {
+        "id": "story_dialogue-291",
+        "transcriptEntryId": "story_transcript_entry-45",
+        "speaker": null,
+        "dialogue": "Now that I think about it, how come everyone's already so excited?"
+      },
+      {
+        "id": "story_dialogue-292",
+        "transcriptEntryId": "story_transcript_entry-45",
+        "speaker": null,
+        "dialogue": "Isn't it because of Team Cosmos' round robin with all the other teams? They're really giving it their all! I can't wait for the Grand Prix!"
+      },
+      {
+        "id": "story_dialogue-293",
+        "transcriptEntryId": "story_transcript_entry-47",
+        "speaker": "character-228",
+        "dialogue": "Sei, you there? It's time for..."
+      },
+      {
+        "id": "story_dialogue-294",
+        "transcriptEntryId": "story_transcript_entry-47",
+        "speaker": "character-228",
+        "dialogue": "Huh? Where'd she go? I don't remember her saying she'd take the day off, through..."
+      },
+      {
+        "id": "story_dialogue-295",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-222",
+        "dialogue": "Hey, if it isn't Team Lily. How's it going?"
+      },
+      {
+        "id": "story_dialogue-296",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-137",
+        "dialogue": "Hey? What brings you to a place like this?"
+      },
+      {
+        "id": "story_dialogue-297",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-222",
+        "dialogue": "Nya-ha-ha! Actually, I was taking a big ol' nap on this bench here. Just woke up, in fact."
+      },
+      {
+        "id": "story_dialogue-298",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-222",
+        "dialogue": "Oh, don't tell King about this, mkay? It'll be our little secret. ☆"
+      },
+      {
+        "id": "story_dialogue-299",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-137",
+        "dialogue": "S-sure thing..."
+      },
+      {
+        "id": "story_dialogue-300",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-249",
+        "dialogue": "Yo, let's practice dunkin' the ball today! Dunks have to be the coolest move in basketball!"
+      },
+      {
+        "id": "story_dialogue-301",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-137",
+        "dialogue": "No way, we're working on fundamentals today! Besides, what's the point in practicing a move you'll barely ever use?"
+      },
+      {
+        "id": "story_dialogue-302",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-222",
+        "dialogue": "Ah, to be young again... Yawn... Still sleepy..."
+      },
+      {
+        "id": "story_dialogue-303",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-120",
+        "dialogue": "Hm, a dispute between rivals. Super grammable."
+      },
+      {
+        "id": "story_dialogue-304",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-222",
+        "dialogue": "What's up? You wanna go viral or something?"
+      },
+      {
+        "id": "story_dialogue-305",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-120",
+        "dialogue": "That's right. I want to be everyone's mascot."
+      },
+      {
+        "id": "story_dialogue-306",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-222",
+        "dialogue": "Hmmm, how about uploading a video of your practice then? Like one of those, \"Please cheer us on!\" kinda videos."
+      },
+      {
+        "id": "story_dialogue-307",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-120",
+        "dialogue": "Go on?"
+      },
+      {
+        "id": "story_dialogue-308",
+        "transcriptEntryId": "story_transcript_entry-48",
+        "speaker": "character-222",
+        "dialogue": "I'm on break, so I can take the video for you if you want. I'll send it to you later."
+      },
+      {
+        "id": "story_dialogue-309",
+        "transcriptEntryId": "story_transcript_entry-49",
+        "speaker": "character-228",
+        "dialogue": "Wh-what the?! Sei's gone again?!"
+      },
+      {
+        "id": "story_dialogue-310",
+        "transcriptEntryId": "story_transcript_entry-50",
+        "speaker": "character-137",
+        "dialogue": "The ball's is all mine! The basket's wide--"
+      },
+      {
+        "id": "story_dialogue-311",
+        "transcriptEntryId": "story_transcript_entry-50",
+        "speaker": "character-249",
+        "dialogue": "Not so fast! Heh-heh, it won't be that easy... Whoa!"
+      },
+      {
+        "id": "story_dialogue-312",
+        "transcriptEntryId": "story_transcript_entry-50",
+        "speaker": "character-137",
+        "dialogue": "Ah, the ball!"
+      },
+      {
+        "id": "story_dialogue-313",
+        "transcriptEntryId": "story_transcript_entry-50",
+        "speaker": "character-137",
+        "dialogue": "Sky?! Sorry for making you get the ball during your break!"
+      },
+      {
+        "id": "story_dialogue-314",
+        "transcriptEntryId": "story_transcript_entry-50",
+        "speaker": "character-222",
+        "dialogue": "Nah, don't sweak it. Here you go."
+      },
+      {
+        "id": "story_dialogue-315",
+        "transcriptEntryId": "story_transcript_entry-50",
+        "speaker": "character-137",
+        "dialogue": "Thank you so much!"
+      },
+      {
+        "id": "story_dialogue-316",
+        "transcriptEntryId": "story_transcript_entry-50",
+        "speaker": "character-249",
+        "dialogue": "Man, she's been slackin' off pretty much every day now, huh?"
+      },
+      {
+        "id": "story_dialogue-317",
+        "transcriptEntryId": "story_transcript_entry-50",
+        "speaker": "character-137",
+        "dialogue": "Shhh, she'll hear you! I get what you mean, but let's focus on our practice!"
+      },
+      {
+        "id": "story_dialogue-318",
+        "transcriptEntryId": "story_transcript_entry-51",
+        "speaker": "character-228",
+        "dialogue": "She's not here today, either... You think she's okay? Shouldn't we go look for her?"
+      },
+      {
+        "id": "story_dialogue-319",
+        "transcriptEntryId": "story_transcript_entry-51",
+        "speaker": "character-173",
+        "dialogue": "I swear, she's always like this..."
+      },
+      {
+        "id": "story_dialogue-320",
+        "transcriptEntryId": "story_transcript_entry-51",
+        "speaker": "character-173",
+        "dialogue": "For now, let's start the strategy meeting without her."
+      },
+      {
+        "id": "story_dialogue-321",
+        "transcriptEntryId": "story_transcript_entry-51",
+        "speaker": "character-228",
+        "dialogue": "Huh? But, she hasn't shown up in a while!"
+      },
+      {
+        "id": "story_dialogue-322",
+        "transcriptEntryId": "story_transcript_entry-51",
+        "speaker": "character-173",
+        "dialogue": "I know, but there's not much we can do."
+      },
+      {
+        "id": "story_dialogue-323",
+        "transcriptEntryId": "story_transcript_entry-51",
+        "speaker": "character-173",
+        "dialogue": "We don't know where to look for her, and while it's true she lacks motivation at times, you know as well as I do that she isn't the type to ditch practice for no good reason."
+      },
+      {
+        "id": "story_dialogue-324",
+        "transcriptEntryId": "story_transcript_entry-51",
+        "speaker": "character-228",
+        "dialogue": "Th-then, how come she's been missing practice?"
+      },
+      {
+        "id": "story_dialogue-325",
+        "transcriptEntryId": "story_transcript_entry-51",
+        "speaker": "character-173",
+        "dialogue": "Who knows? But if I had to guess..."
+      },
+      {
+        "id": "story_dialogue-326",
+        "transcriptEntryId": "story_transcript_entry-51",
+        "speaker": "character-173",
+        "dialogue": "She's probably up to no good. She likes to acts all nonchalant, so that by the time you realize her true intentions, you're already dancing in the palm of her head."
+      },
+      {
+        "id": "story_dialogue-327",
+        "transcriptEntryId": "story_transcript_entry-51",
+        "speaker": "character-173",
+        "dialogue": "In the end, she's always the one who gets the last laugh. It's shameless, but that's just how Sky is."
+      },
+      {
+        "id": "story_dialogue-328",
+        "transcriptEntryId": "story_transcript_entry-51",
+        "speaker": null,
+        "dialogue": "The day of the scrimmage..."
+      },
+      {
+        "id": "story_dialogue-329",
+        "transcriptEntryId": "story_transcript_entry-52",
+        "speaker": "character-137",
+        "dialogue": "So, you're finally here... Wait, where's Sky?"
+      },
+      {
+        "id": "story_dialogue-330",
+        "transcriptEntryId": "story_transcript_entry-52",
+        "speaker": "character-120",
+        "dialogue": "You choose to challenge us with a player down... Hoho, this will be interesting."
+      },
+      {
+        "id": "story_dialogue-331",
+        "transcriptEntryId": "story_transcript_entry-52",
+        "speaker": "character-249",
+        "dialogue": "Whaaat?! I would tell ya to not look down on us, but damn! Now that's cool!"
+      },
+      {
+        "id": "story_dialogue-332",
+        "transcriptEntryId": "story_transcript_entry-52",
+        "speaker": "character-228",
+        "dialogue": "Actually, that wasn't our intention at all. We just--Ah!"
+      },
+      {
+        "id": "story_dialogue-333",
+        "transcriptEntryId": "story_transcript_entry-53",
+        "speaker": "character-222",
+        "dialogue": "Heya, my bad, my bad. Did I keep you all waiting?"
+      },
+      {
+        "id": "story_dialogue-334",
+        "transcriptEntryId": "story_transcript_entry-53",
+        "speaker": "character-173",
+        "dialogue": "It's about time."
+      },
+      {
+        "id": "story_dialogue-335",
+        "transcriptEntryId": "story_transcript_entry-53",
+        "speaker": "character-228",
+        "dialogue": "Sei, are you okay?! How're you feeling? Are you well enough for today's match?!"
+      },
+      {
+        "id": "story_dialogue-336",
+        "transcriptEntryId": "story_transcript_entry-53",
+        "speaker": "character-222",
+        "dialogue": "I'm fit as a fiddle! Relax, everything's gonna be just fine."
+      },
+      {
+        "id": "story_dialogue-337",
+        "transcriptEntryId": "story_transcript_entry-53",
+        "speaker": "character-173",
+        "dialogue": "Well then, I'm expecting great things from you today. I've been covering for you all this time, after all."
+      },
+      {
+        "id": "story_dialogue-338",
+        "transcriptEntryId": "story_transcript_entry-53",
+        "speaker": "character-173",
+        "dialogue": "You will surprise us, won't you? Like you always do."
+      },
+      {
+        "id": "story_dialogue-339",
+        "transcriptEntryId": "story_transcript_entry-53",
+        "speaker": "character-222",
+        "dialogue": "(Uh oh... Looks like the cat's outta the bag...)"
+      },
+      {
+        "id": "story_dialogue-340",
+        "transcriptEntryId": "story_transcript_entry-53",
+        "speaker": "character-222",
+        "dialogue": "No worries on that front. Now huddle up, I've got something to tell everyone..."
+      },
+      {
+        "id": "story_dialogue-341",
+        "transcriptEntryId": "story_transcript_entry-53",
+        "speaker": null,
+        "dialogue": "After winning a Blazing Baskets Game"
+      },
+      {
+        "id": "story_dialogue-342",
+        "transcriptEntryId": "story_transcript_entry-54",
+        "speaker": "character-249",
+        "dialogue": "No way! What the hell was that?! We totally just lost in the lamest way possible!"
+      },
+      {
+        "id": "story_dialogue-343",
+        "transcriptEntryId": "story_transcript_entry-54",
+        "speaker": "character-137",
+        "dialogue": "It's almost as if they could read our every move, our every thought... Ughhh, how could this happen?!"
+      },
+      {
+        "id": "story_dialogue-344",
+        "transcriptEntryId": "story_transcript_entry-54",
+        "speaker": "character-228",
+        "dialogue": "Sei was right on the money... If we know how they're gonna move, then the rest'll be a cinch!"
+      },
+      {
+        "id": "story_dialogue-345",
+        "transcriptEntryId": "story_transcript_entry-54",
+        "speaker": "character-228",
+        "dialogue": "Wow! How'd you know all that, Sei?! What's your secret? I gotta know!"
+      },
+      {
+        "id": "story_dialogue-346",
+        "transcriptEntryId": "story_transcript_entry-54",
+        "speaker": "character-173",
+        "dialogue": "Or rather, weren't you spying on their team?"
+      },
+      {
+        "id": "story_dialogue-347",
+        "transcriptEntryId": "story_transcript_entry-54",
+        "speaker": "character-173",
+        "dialogue": "I bet you spent a good amount of time watching their practices so you could find their weaknesses."
+      },
+      {
+        "id": "story_dialogue-348",
+        "transcriptEntryId": "story_transcript_entry-54",
+        "speaker": "character-120",
+        "dialogue": "Ah. She did record our practices. But that was for the Gram."
+      },
+      {
+        "id": "story_dialogue-349",
+        "transcriptEntryId": "story_transcript_entry-55",
+        "speaker": "character-137",
+        "dialogue": "Wait, whaaat?! That's top-secret info right there! So she wasn't slacking off the whole time?"
+      },
+      {
+        "id": "story_dialogue-350",
+        "transcriptEntryId": "story_transcript_entry-55",
+        "speaker": "character-222",
+        "dialogue": "Guilty as charged. ☆"
+      },
+      {
+        "id": "story_dialogue-351",
+        "transcriptEntryId": "story_transcript_entry-55",
+        "speaker": "character-228",
+        "dialogue": "H-huuuuuh?! You know, if you told me, I would've helped out too!"
+      },
+      {
+        "id": "story_dialogue-352",
+        "transcriptEntryId": "story_transcript_entry-55",
+        "speaker": "character-222",
+        "dialogue": "Nah, you're not cut out for this kind of thing, Spe. It's not your style!"
+      },
+      {
+        "id": "story_dialogue-353",
+        "transcriptEntryId": "story_transcript_entry-55",
+        "speaker": "character-222",
+        "dialogue": "I love how much of an honest, goodie two-shoes you are. So stay just the way you are."
+      },
+      {
+        "id": "story_dialogue-354",
+        "transcriptEntryId": "story_transcript_entry-55",
+        "speaker": "character-222",
+        "dialogue": "No matter how fast our opponents run, or how many feints they try, I can count on you to keep up with them."
+      },
+      {
+        "id": "story_dialogue-355",
+        "transcriptEntryId": "story_transcript_entry-55",
+        "speaker": "character-228",
+        "dialogue": "Haha, you might be right about that. I can always count on my grit to get me through anything!"
+      },
+      {
+        "id": "story_dialogue-356",
+        "transcriptEntryId": "story_transcript_entry-55",
+        "speaker": "character-222",
+        "dialogue": "Couldn't have said it any better! Well then, let's stick to each our own styles and win this Grand Prix!"
+      },
+      {
+        "id": "story_dialogue-357",
+        "transcriptEntryId": "story_transcript_entry-55",
+        "speaker": "character-222",
+        "dialogue": "Oh yeah, I appreciate it, King. Sorry to make you worry."
+      },
+      {
+        "id": "story_dialogue-358",
+        "transcriptEntryId": "story_transcript_entry-55",
+        "speaker": "character-173",
+        "dialogue": "Hmph. if you were just another slacking, I wouldn't have needed to worry so much in the first place."
+      },
+      {
+        "id": "story_dialogue-359",
+        "transcriptEntryId": "story_transcript_entry-55",
+        "speaker": "character-173",
+        "dialogue": "Aghhh, you truly are the worse!"
+      },
+      {
+        "id": "story_dialogue-360",
+        "transcriptEntryId": "story_transcript_entry-56",
+        "speaker": "character-286",
+        "dialogue": "Tazuna! The messages from the press keep coming in! Can we not expand the coverage of the event or what have you?!"
+      },
+      {
+        "id": "story_dialogue-361",
+        "transcriptEntryId": "story_transcript_entry-56",
+        "speaker": "character-283",
+        "dialogue": "Director, there's no need to worry! The preparations are being made as we speak!"
+      },
+      {
+        "id": "story_dialogue-362",
+        "transcriptEntryId": "story_transcript_entry-58",
+        "speaker": "character-160",
+        "dialogue": "Thanks to everyone's hard work, our dream of winning the Grand Prix might actually come true. Recently, others have been talking about our team as well."
+      },
+      {
+        "id": "story_dialogue-363",
+        "transcriptEntryId": "story_transcript_entry-59",
+        "speaker": "character-146",
+        "dialogue": "Sí, We'll win, win some more, and then everyone'll know that I'm the best! Grass, soon I'll be able to race--and beat you--overseas!"
+      },
+      {
+        "id": "story_dialogue-364",
+        "transcriptEntryId": "story_transcript_entry-59",
+        "speaker": "character-160",
+        "dialogue": "I'm sure you would. I've never entered an internacional race, so you would definitely have the upper hand."
+      },
+      {
+        "id": "story_dialogue-365",
+        "transcriptEntryId": "story_transcript_entry-59",
+        "speaker": "character-146",
+        "dialogue": "Haha! You might've lived overseas back in the day, but a real race is on a whole'nother level from running on the playground!"
+      },
+      {
+        "id": "story_dialogue-366",
+        "transcriptEntryId": "story_transcript_entry-59",
+        "speaker": "character-160",
+        "dialogue": "I'm sure it is. I wonder what foreign turf is like?"
+      },
+      {
+        "id": "story_dialogue-367",
+        "transcriptEntryId": "story_transcript_entry-59",
+        "speaker": "character-146",
+        "dialogue": "Where's your energy, your hype? You're gonna trip face-first on the turf If you don't perk up! The grass is longer over there, y'know?"
+      },
+      {
+        "id": "story_dialogue-368",
+        "transcriptEntryId": "story_transcript_entry-59",
+        "speaker": "character-146",
+        "dialogue": "Just sayin', I'm gonna get my revenge on Spe for last time! Don't you want in, Grass? You gotta let us run without you?"
+      },
+      {
+        "id": "story_dialogue-369",
+        "transcriptEntryId": "story_transcript_entry-59",
+        "speaker": "character-160",
+        "dialogue": "My, my. What's gotten into you today? You're being awfully insistent."
+      },
+      {
+        "id": "story_dialogue-370",
+        "transcriptEntryId": "story_transcript_entry-59",
+        "speaker": "character-146",
+        "dialogue": "I mean, c'moooon!"
+      },
+      {
+        "id": "story_dialogue-371",
+        "transcriptEntryId": "story_transcript_entry-59",
+        "speaker": "character-146",
+        "dialogue": "You gotta get way more pumped up, Grass! Don't you wanna go overseas too? What's the long face for?!"
+      },
+      {
+        "id": "story_dialogue-372",
+        "transcriptEntryId": "story_transcript_entry-59",
+        "speaker": "character-160",
+        "dialogue": "Ah, I see now. That's what it was."
+      },
+      {
+        "id": "story_dialogue-373",
+        "transcriptEntryId": "story_transcript_entry-59",
+        "speaker": "character-160",
+        "dialogue": "It's fine to have goals, El, but we should take things one at a time. If you get tripped up now, forget winning the internacional race--we won't even win the Grand Prix."
+      },
+      {
+        "id": "story_dialogue-374",
+        "transcriptEntryId": "story_transcript_entry-59",
+        "speaker": "character-146",
+        "dialogue": "You're not wrong about that, but that's not what I was sayin', either."
+      },
+      {
+        "id": "story_dialogue-375",
+        "transcriptEntryId": "story_transcript_entry-59",
+        "speaker": "character-146",
+        "dialogue": "Hmph..."
+      },
+      {
+        "id": "story_dialogue-376",
+        "transcriptEntryId": "story_transcript_entry-60",
+        "speaker": "character-228",
+        "dialogue": "All righty, all that's left is to win it all! We've learned a ton from the others teams!"
+      },
+      {
+        "id": "story_dialogue-377",
+        "transcriptEntryId": "story_transcript_entry-60",
+        "speaker": "character-228",
+        "dialogue": "B-but, if it's okay with everyone... I mean, I get if you need to train still, but..."
+      },
+      {
+        "id": "story_dialogue-378",
+        "transcriptEntryId": "story_transcript_entry-60",
+        "speaker": "character-173",
+        "dialogue": "Would you stop fidgeting and tell us already? Is there something else you're worried about?"
+      },
+      {
+        "id": "story_dialogue-379",
+        "transcriptEntryId": "story_transcript_entry-60",
+        "speaker": "character-228",
+        "dialogue": "Well, um... there was an opponent who we barely beat even with a handicap..."
+      },
+      {
+        "id": "story_dialogue-380",
+        "transcriptEntryId": "story_transcript_entry-61",
+        "speaker": "character-160",
+        "dialogue": "You mean Oguri."
+      },
+      {
+        "id": "story_dialogue-381",
+        "transcriptEntryId": "story_transcript_entry-61",
+        "speaker": "character-228",
+        "dialogue": "...!"
+      },
+      {
+        "id": "story_dialogue-382",
+        "transcriptEntryId": "story_transcript_entry-61",
+        "speaker": "character-160",
+        "dialogue": "I understand your uneasiness. She's definitely a tough opponent. But if we beat her now, it'll surely prove to be a great confidence booster for our futures endeavors."
+      },
+      {
+        "id": "story_dialogue-383",
+        "transcriptEntryId": "story_transcript_entry-61",
+        "speaker": "character-160",
+        "dialogue": "I'm on board. Let's try asking her."
+      },
+      {
+        "id": "story_dialogue-384",
+        "transcriptEntryId": "story_transcript_entry-61",
+        "speaker": "character-228",
+        "dialogue": "Thanks! We're aiming to win. We're aiming to have all eyes on us."
+      },
+      {
+        "id": "story_dialogue-385",
+        "transcriptEntryId": "story_transcript_entry-61",
+        "speaker": "character-228",
+        "dialogue": "I wanna move forward without any doubts--to be sure of our strength. If we beat Oguri, nothing'll be able to stand in our way!"
+      },
+      {
+        "id": "story_dialogue-386",
+        "transcriptEntryId": "story_transcript_entry-61",
+        "speaker": "character-228",
+        "dialogue": "I'm definitely--absolutely--going overseas with this team!"
+      },
+      {
+        "id": "story_dialogue-387",
+        "transcriptEntryId": "story_transcript_entry-61",
+        "speaker": "character-160",
+        "dialogue": "Yes, we will triumph over all the others. And then..."
+      },
+      {
+        "id": "story_dialogue-388",
+        "transcriptEntryId": "story_transcript_entry-61",
+        "speaker": "character-160",
+        "dialogue": "We shall see who runs the fastest on international turf."
+      },
+      {
+        "id": "story_dialogue-389",
+        "transcriptEntryId": "story_transcript_entry-61",
+        "speaker": "character-228",
+        "dialogue": "Grass, you're the best! I mean really! Really!"
+      },
+      {
+        "id": "story_dialogue-390",
+        "transcriptEntryId": "story_transcript_entry-61",
+        "speaker": "character-160",
+        "dialogue": "Well then, I'll go ask Oguri. You all should head over to the venue first."
+      },
+      {
+        "id": "story_dialogue-391",
+        "transcriptEntryId": "story_transcript_entry-61",
+        "speaker": "character-146",
+        "dialogue": "Hey, wait!"
+      },
+      {
+        "id": "story_dialogue-392",
+        "transcriptEntryId": "story_transcript_entry-62",
+        "speaker": "character-146",
+        "dialogue": "Grass! Wait up, will ya!"
+      },
+      {
+        "id": "story_dialogue-393",
+        "transcriptEntryId": "story_transcript_entry-62",
+        "speaker": "character-160",
+        "dialogue": "Yes?"
+      },
+      {
+        "id": "story_dialogue-394",
+        "transcriptEntryId": "story_transcript_entry-62",
+        "speaker": "character-146",
+        "dialogue": "Grass, you wanted to go overseas too?"
+      },
+      {
+        "id": "story_dialogue-395",
+        "transcriptEntryId": "story_transcript_entry-62",
+        "speaker": "character-146",
+        "dialogue": "But up until now, you were so different about it! How come--"
+      },
+      {
+        "id": "story_dialogue-396",
+        "transcriptEntryId": "story_transcript_entry-62",
+        "speaker": "character-160",
+        "dialogue": "El. We may be good friends, but don't assume you know everything about me."
+      },
+      {
+        "id": "story_dialogue-397",
+        "transcriptEntryId": "story_transcript_entry-62",
+        "speaker": "character-160",
+        "dialogue": "Did you really think I wouldn't care if all of my closest friends wanted to challenge themselves on the world stage?"
+      },
+      {
+        "id": "story_dialogue-398",
+        "transcriptEntryId": "story_transcript_entry-62",
+        "speaker": "character-146",
+        "dialogue": "Qué?"
+      },
+      {
+        "id": "story_dialogue-399",
+        "transcriptEntryId": "story_transcript_entry-62",
+        "speaker": "character-160",
+        "dialogue": "An overseas race--an unknown frontier. Of course I'm excited."
+      },
+      {
+        "id": "story_dialogue-400",
+        "transcriptEntryId": "story_transcript_entry-62",
+        "speaker": "character-160",
+        "dialogue": "The four of you may race ahead, but I will pass each and every one of you with my own two legs. I will pull ahead--leaving no room for doubt."
+      },
+      {
+        "id": "story_dialogue-401",
+        "transcriptEntryId": "story_transcript_entry-62",
+        "speaker": "character-160",
+        "dialogue": "El, it seems you wish to light a fire in my heart... But know this--my heart's been blazing for as long as I can remember."
+      },
+      {
+        "id": "story_dialogue-402",
+        "transcriptEntryId": "story_transcript_entry-62",
+        "speaker": "character-160",
+        "dialogue": "It's precicely because I have this dream that I must cool, calm, and composed."
+      },
+      {
+        "id": "story_dialogue-403",
+        "transcriptEntryId": "story_transcript_entry-62",
+        "speaker": "character-160",
+        "dialogue": "This is our chance, so let's make our dreams come true together."
+      },
+      {
+        "id": "story_dialogue-404",
+        "transcriptEntryId": "story_transcript_entry-62",
+        "speaker": "character-146",
+        "dialogue": "Grass, I had you figured out all wrong! Awwww yeah! This is how it's meant to be!"
+      },
+      {
+        "id": "story_dialogue-405",
+        "transcriptEntryId": "story_transcript_entry-63",
+        "speaker": "character-205",
+        "dialogue": "I see you've come. I know you're serious, so I won't hold anything back."
+      },
+      {
+        "id": "story_dialogue-406",
+        "transcriptEntryId": "story_transcript_entry-63",
+        "speaker": "character-205",
+        "dialogue": "Don't worry. I haven't eaten anything since breakfast!"
+      },
+      {
+        "id": "story_dialogue-407",
+        "transcriptEntryId": "story_transcript_entry-63",
+        "speaker": "character-228",
+        "dialogue": "Appreciate it, Oguri. I wouldn't have it any other way!"
+      },
+      {
+        "id": "story_dialogue-408",
+        "transcriptEntryId": "story_transcript_entry-63",
+        "speaker": null,
+        "dialogue": "After winning a Gourmet Gauntlet Game"
+      },
+      {
+        "id": "story_dialogue-409",
+        "transcriptEntryId": "story_transcript_entry-64",
+        "speaker": "character-205",
+        "dialogue": "Hm. So I lost. I was in tip-top shape, too..."
+      },
+      {
+        "id": "story_dialogue-410",
+        "transcriptEntryId": "story_transcript_entry-64",
+        "speaker": "character-228",
+        "dialogue": "Hehehe! You're not the only one with a world-class stomach!"
+      },
+      {
+        "id": "story_dialogue-411",
+        "transcriptEntryId": "story_transcript_entry-64",
+        "speaker": "character-205",
+        "dialogue": "Aiming for the world, are you? Haha, you all are amazing."
+      },
+      {
+        "id": "story_dialogue-412",
+        "transcriptEntryId": "story_transcript_entry-64",
+        "speaker": "character-160",
+        "dialogue": "That means a lot coming from you, Oguri. Thanks again for humoring our request."
+      },
+      {
+        "id": "story_dialogue-413",
+        "transcriptEntryId": "story_transcript_entry-64",
+        "speaker": "character-160",
+        "dialogue": "Well then, Spe. Do you feel more confident now?"
+      },
+      {
+        "id": "story_dialogue-414",
+        "transcriptEntryId": "story_transcript_entry-64",
+        "speaker": "character-228",
+        "dialogue": "Definitely! Not only for tomorrow, but beyond that, too!"
+      },
+      {
+        "id": "story_dialogue-415",
+        "transcriptEntryId": "story_transcript_entry-64",
+        "speaker": "character-160",
+        "dialogue": "Beyond tomorrow... I'm glad to hear that."
+      },
+      {
+        "id": "story_dialogue-416",
+        "transcriptEntryId": "story_transcript_entry-64",
+        "speaker": "character-160",
+        "dialogue": "Spe, I can't wait for the day I'll be able to race you on the big stage."
+      },
+      {
+        "id": "story_dialogue-417",
+        "transcriptEntryId": "story_transcript_entry-64",
+        "speaker": "character-228",
+        "dialogue": "Then, I guess we gotta win tomorrow!"
+      },
+      {
+        "id": "story_dialogue-418",
+        "transcriptEntryId": "story_transcript_entry-64",
+        "speaker": "character-160",
+        "dialogue": "Hehe, I guess you're right!"
+      },
+      {
+        "id": "story_dialogue-419",
+        "transcriptEntryId": "story_transcript_entry-64",
+        "speaker": "character-146",
+        "dialogue": "Hey! No fair! Grass, what about me? Don'tcha wanna race me, too?"
+      },
+      {
+        "id": "story_dialogue-420",
+        "transcriptEntryId": "story_transcript_entry-64",
+        "speaker": "character-160",
+        "dialogue": "Yes, yes, settle down now."
+      },
+      {
+        "id": "story_dialogue-421",
+        "transcriptEntryId": "story_transcript_entry-65",
+        "speaker": "character-286",
+        "dialogue": "Ha-ha-ha! It appears Team Cosmos is in high spirits! I would expect nothing less from the talk of the school!"
+      },
+      {
+        "id": "story_dialogue-422",
+        "transcriptEntryId": "story_transcript_entry-65",
+        "speaker": "character-283",
+        "dialogue": "Thanks to their efforts, we've sold a record amount of spectator tickets this year! ♪"
+      },
+      {
+        "id": "story_dialogue-423",
+        "transcriptEntryId": "story_transcript_entry-65",
+        "speaker": "character-286",
+        "dialogue": "Verily! And with them bringing in the crowds, not responding in kind would be simply inconceivable"
+      },
+      {
+        "id": "story_dialogue-424",
+        "transcriptEntryId": "story_transcript_entry-65",
+        "speaker": "character-286",
+        "dialogue": "Make haste! The time for our final finishing touch has arrived! This Grand Prix shall be talked about for the years to come!"
+      },
+      {
+        "id": "story_dialogue-425",
+        "transcriptEntryId": "story_transcript_entry-66",
+        "speaker": null,
+        "dialogue": "The day of the Fan Fest..."
+      },
+      {
+        "id": "story_dialogue-426",
+        "transcriptEntryId": "story_transcript_entry-67",
+        "speaker": "character-228",
+        "dialogue": "Pant, pant, pant... Phew..."
+      },
+      {
+        "id": "story_dialogue-427",
+        "transcriptEntryId": "story_transcript_entry-67",
+        "speaker": null,
+        "dialogue": "Hey, it's Special Week! I heard you're pulling out all the stops? Can't wait to see you in action today!"
+      },
+      {
+        "id": "story_dialogue-428",
+        "transcriptEntryId": "story_transcript_entry-67",
+        "speaker": "character-228",
+        "dialogue": "Thanks, that means a lot! I'll do my best!"
+      },
+      {
+        "id": "story_dialogue-429",
+        "transcriptEntryId": "story_transcript_entry-67",
+        "speaker": "character-228",
+        "dialogue": "(Everyone already knows about us... Does that mean we're getting popular?)"
+      },
+      {
+        "id": "story_dialogue-430",
+        "transcriptEntryId": "story_transcript_entry-67",
+        "speaker": "character-228",
+        "dialogue": "(All righty, now we just gotta win this thing! Watch out, world, we're coming for you!)"
+      },
+      {
+        "id": "story_dialogue-431",
+        "transcriptEntryId": "story_transcript_entry-68",
+        "speaker": "character-228",
+        "dialogue": "I guess they aren't that many people here this early."
+      },
+      {
+        "id": "story_dialogue-432",
+        "transcriptEntryId": "story_transcript_entry-68",
+        "speaker": "character-228",
+        "dialogue": "(We've practiced a whole bunch. And we got a lot stronger by challenging the other teams, too.)"
+      },
+      {
+        "id": "story_dialogue-433",
+        "transcriptEntryId": "story_transcript_entry-68",
+        "speaker": "character-228",
+        "dialogue": "We've done all that we can. It'll be okay!"
+      },
+      {
+        "id": "story_dialogue-434",
+        "transcriptEntryId": "story_transcript_entry-68",
+        "speaker": "character-228",
+        "dialogue": "All righty, time for practice! Let's get in some final reps!"
+      },
+      {
+        "id": "story_dialogue-435",
+        "transcriptEntryId": "story_transcript_entry-70",
+        "speaker": "character-173",
+        "dialogue": "Ohohoho! Why thank you, thank you. Now applaud for my magnificent jump!"
+      },
+      {
+        "id": "story_dialogue-436",
+        "transcriptEntryId": "story_transcript_entry-70",
+        "speaker": "character-222",
+        "dialogue": "Uh, you good? You know this is practice, right?"
+      },
+      {
+        "id": "story_dialogue-437",
+        "transcriptEntryId": "story_transcript_entry-70",
+        "speaker": "character-173",
+        "dialogue": "Of course I know! But there's no harm in rehearsing some lines!"
+      },
+      {
+        "id": "story_dialogue-438",
+        "transcriptEntryId": "story_transcript_entry-70",
+        "speaker": "character-173",
+        "dialogue": "Isn't this the least we can do after gathering so many fans?"
+      },
+      {
+        "id": "story_dialogue-439",
+        "transcriptEntryId": "story_transcript_entry-70",
+        "speaker": "character-222",
+        "dialogue": "What do you mean?"
+      },
+      {
+        "id": "story_dialogue-440",
+        "transcriptEntryId": "story_transcript_entry-70",
+        "speaker": "character-173",
+        "dialogue": "They're talking about us all over the shopping district, the school, and social media. Don't tell me you didn't know?"
+      },
+      {
+        "id": "story_dialogue-441",
+        "transcriptEntryId": "story_transcript_entry-70",
+        "speaker": "character-222",
+        "dialogue": "Sounds pretty embarrassing, If you ask me."
+      },
+      {
+        "id": "story_dialogue-442",
+        "transcriptEntryId": "story_transcript_entry-70",
+        "speaker": "character-222",
+        "dialogue": "But, I guess I'll make an exception for today. I may not look it, but I can get serious when push comes to shove."
+      },
+      {
+        "id": "story_dialogue-443",
+        "transcriptEntryId": "story_transcript_entry-70",
+        "speaker": "character-173",
+        "dialogue": "Hmph. As long as you don't get any funny ideas halfway through."
+      },
+      {
+        "id": "story_dialogue-444",
+        "transcriptEntryId": "story_transcript_entry-70",
+        "speaker": "character-222",
+        "dialogue": "You betcha! ♪ I'll be on my best behavior for today."
+      },
+      {
+        "id": "story_dialogue-445",
+        "transcriptEntryId": "story_transcript_entry-71",
+        "speaker": "character-146",
+        "dialogue": "Hey, Grass! Look! Over There! Aren't they from a foreign TV station?!"
+      },
+      {
+        "id": "story_dialogue-446",
+        "transcriptEntryId": "story_transcript_entry-71",
+        "speaker": "character-160",
+        "dialogue": "El? Keep focused, okay? I do understand your exciment, though..."
+      },
+      {
+        "id": "story_dialogue-447",
+        "transcriptEntryId": "story_transcript_entry-72",
+        "speaker": "character-146",
+        "dialogue": "Hola, amigos! I'm the Phantom Bird--El Condor Pasa! And this here's the Pheonix--Grass Wonder!"
+      },
+      {
+        "id": "story_dialogue-448",
+        "transcriptEntryId": "story_transcript_entry-72",
+        "speaker": "character-160",
+        "dialogue": "El?"
+      },
+      {
+        "id": "story_dialogue-449",
+        "transcriptEntryId": "story_transcript_entry-72",
+        "speaker": "character-146",
+        "dialogue": "H-hey, I'm not hurtin'anyone! They'll all be thinkin' it eventually, anyways!"
+      },
+      {
+        "id": "story_dialogue-450",
+        "transcriptEntryId": "story_transcript_entry-72",
+        "speaker": "character-146",
+        "dialogue": "They'll be like, \"Hailing from Japan, these marvelous monsters are here to rumple!\""
+      },
+      {
+        "id": "story_dialogue-451",
+        "transcriptEntryId": "story_transcript_entry-73",
+        "speaker": "character-160",
+        "dialogue": "Good grief..."
+      },
+      {
+        "id": "story_dialogue-452",
+        "transcriptEntryId": "story_transcript_entry-73",
+        "speaker": "character-228",
+        "dialogue": "Everyone!"
+      },
+      {
+        "id": "story_dialogue-453",
+        "transcriptEntryId": "story_transcript_entry-74",
+        "speaker": "character-228",
+        "dialogue": "Hehe, sorry to keep you all waiting! I ran into the director and brought her here to cheer us on!"
+      },
+      {
+        "id": "story_dialogue-454",
+        "transcriptEntryId": "story_transcript_entry-74",
+        "speaker": "character-286",
+        "dialogue": "Haha! I have received news that the crowd is flocking to you all!"
+      },
+      {
+        "id": "story_dialogue-455",
+        "transcriptEntryId": "story_transcript_entry-74",
+        "speaker": "character-286",
+        "dialogue": "Rejoice! This is the fruit of your dedication and training!"
+      },
+      {
+        "id": "story_dialogue-456",
+        "transcriptEntryId": "story_transcript_entry-74",
+        "speaker": "character-286",
+        "dialogue": "The scrimmages you held attracted attention from far and wide! Thanks to you, the scale of the Grand Prix's coverage has increased tremendously!"
+      },
+      {
+        "id": "story_dialogue-457",
+        "transcriptEntryId": "story_transcript_entry-74",
+        "speaker": "character-286",
+        "dialogue": "The endless stream of correspondence has left the faculty with nary a moment of repose!"
+      },
+      {
+        "id": "story_dialogue-458",
+        "transcriptEntryId": "story_transcript_entry-74",
+        "speaker": "character-160",
+        "dialogue": "Oh dear..."
+      },
+      {
+        "id": "story_dialogue-459",
+        "transcriptEntryId": "story_transcript_entry-74",
+        "speaker": "character-286",
+        "dialogue": "However, I do not mind! This is how things ought to be! It is the duty of the school to support those like you who go above and beyond!"
+      },
+      {
+        "id": "story_dialogue-460",
+        "transcriptEntryId": "story_transcript_entry-74",
+        "speaker": "character-286",
+        "dialogue": "Go forth! Show all these spectators the full extent of your abilities!"
+      },
+      {
+        "id": "story_dialogue-461",
+        "transcriptEntryId": "story_transcript_entry-74",
+        "speaker": "character-228",
+        "dialogue": "Yes ma'am!"
+      },
+      {
+        "id": "story_dialogue-462",
+        "transcriptEntryId": "story_transcript_entry-75",
+        "speaker": "character-228",
+        "dialogue": "It's finally time!"
+      },
+      {
+        "id": "story_dialogue-463",
+        "transcriptEntryId": "story_transcript_entry-75",
+        "speaker": "character-160",
+        "dialogue": "Hehe, all the teams are getting fired up."
+      },
+      {
+        "id": "story_dialogue-464",
+        "transcriptEntryId": "story_transcript_entry-75",
+        "speaker": "character-146",
+        "dialogue": "Hey, we beat them once already! All we gotta do is run it back!"
+      },
+      {
+        "id": "story_dialogue-465",
+        "transcriptEntryId": "story_transcript_entry-75",
+        "speaker": "character-222",
+        "dialogue": "Watch out though, I bet they've improved since last time. I watched their practices, and all of them were serious about winning."
+      },
+      {
+        "id": "story_dialogue-466",
+        "transcriptEntryId": "story_transcript_entry-75",
+        "speaker": "character-173",
+        "dialogue": "That's perfect for us. If we beat a strong opponent convincingly, won't we look even better to the crowd?"
+      },
+      {
+        "id": "story_dialogue-467",
+        "transcriptEntryId": "story_transcript_entry-75",
+        "speaker": "character-228",
+        "dialogue": "We've trained our butts off, and nothing makes me happier than getting to compete with this team!"
+      },
+      {
+        "id": "story_dialogue-468",
+        "transcriptEntryId": "story_transcript_entry-75",
+        "speaker": "character-160",
+        "dialogue": "Hehe, that is true. Well then, it is about time..."
+      },
+      {
+        "id": "story_dialogue-469",
+        "transcriptEntryId": "story_transcript_entry-75",
+        "speaker": "character-228",
+        "dialogue": "Yup! Everyone, make a circle!"
+      },
+      {
+        "id": "story_dialogue-470",
+        "transcriptEntryId": "story_transcript_entry-75",
+        "speaker": "character-228",
+        "dialogue": "Victory!"
+      },
+      {
+        "id": "story_dialogue-471",
+        "transcriptEntryId": "story_transcript_entry-76",
+        "speaker": null,
+        "dialogue": "And then--the world!"
+      },
+      {
+        "id": "story_dialogue-472",
+        "transcriptEntryId": "story_transcript_entry-76",
+        "speaker": null,
+        "dialogue": "After winning the Slapdash Grand Prix"
+      },
+      {
+        "id": "story_dialogue-473",
+        "transcriptEntryId": "story_transcript_entry-77",
+        "speaker": "character-228",
+        "dialogue": "We..."
+      },
+      {
+        "id": "story_dialogue-474",
+        "transcriptEntryId": "story_transcript_entry-77",
+        "speaker": "character-228",
+        "dialogue": "We did it! We won! We're the winners!"
+      },
+      {
+        "id": "story_dialogue-475",
+        "transcriptEntryId": "story_transcript_entry-77",
+        "speaker": "character-146",
+        "dialogue": "Victoria! I'm the best, the greatest to ever do it! Look, everyone's watching us!"
+      },
+      {
+        "id": "story_dialogue-476",
+        "transcriptEntryId": "story_transcript_entry-78",
+        "speaker": "character-286",
+        "dialogue": "Bravo! A truly magnificent battle, indeed! The fans are beside themselves with exhilaration!"
+      },
+      {
+        "id": "story_dialogue-477",
+        "transcriptEntryId": "story_transcript_entry-78",
+        "speaker": "character-286",
+        "dialogue": "Now for what we've all been waiting for--the conferring of the victor's prize!"
+      },
+      {
+        "id": "story_dialogue-478",
+        "transcriptEntryId": "story_transcript_entry-78",
+        "speaker": "character-173",
+        "dialogue": "Th-thank you so much! We'll make you proud overseas!"
+      },
+      {
+        "id": "story_dialogue-479",
+        "transcriptEntryId": "story_transcript_entry-78",
+        "speaker": "character-286",
+        "dialogue": "...Hm? What might you be talking about?"
+      },
+      {
+        "id": "story_dialogue-480",
+        "transcriptEntryId": "story_transcript_entry-78",
+        "speaker": null,
+        "dialogue": "Huh?"
+      },
+      {
+        "id": "story_dialogue-481",
+        "transcriptEntryId": "story_transcript_entry-78",
+        "speaker": "character-173",
+        "dialogue": "U-um... We heard the most popular team would be invited overseas..."
+      },
+      {
+        "id": "story_dialogue-482",
+        "transcriptEntryId": "story_transcript_entry-78",
+        "speaker": "character-286",
+        "dialogue": "I have no recollection of arranging that..."
+      },
+      {
+        "id": "story_dialogue-483",
+        "transcriptEntryId": "story_transcript_entry-78",
+        "speaker": "character-228",
+        "dialogue": "Wh-whaaaaat?!"
+      },
+      {
+        "id": "story_dialogue-484",
+        "transcriptEntryId": "story_transcript_entry-78",
+        "speaker": "character-146",
+        "dialogue": "You're kiddin' me... Then what did I overhear those two talking about?!"
+      },
+      {
+        "id": "story_dialogue-485",
+        "transcriptEntryId": "story_transcript_entry-78",
+        "speaker": "character-160",
+        "dialogue": "Well, it's not as if this was completely unexpected."
+      },
+      {
+        "id": "story_dialogue-486",
+        "transcriptEntryId": "story_transcript_entry-79",
+        "speaker": "character-286",
+        "dialogue": "No need to worry. One year's worth of carrots from my personal garden is prize enough, would you not agree?"
+      },
+      {
+        "id": "story_dialogue-487",
+        "transcriptEntryId": "story_transcript_entry-79",
+        "speaker": "character-228",
+        "dialogue": "You're not wrong, and that's definitely great, but... Man, I really wanted to go!"
+      },
+      {
+        "id": "story_dialogue-488",
+        "transcriptEntryId": "story_transcript_entry-79",
+        "speaker": "character-222",
+        "dialogue": "Hm? One of those overseas reporters from the pressbox is coming this way."
+      },
+      {
+        "id": "story_dialogue-489",
+        "transcriptEntryId": "story_transcript_entry-80",
+        "speaker": null,
+        "dialogue": "Excuse me! Could I ask you about what you just said? Are you interested in racing outside of Japan?"
+      },
+      {
+        "id": "story_dialogue-490",
+        "transcriptEntryId": "story_transcript_entry-80",
+        "speaker": "character-146",
+        "dialogue": "Sí! We thought the most popular team would get invited overseas, but I guess not!"
+      },
+      {
+        "id": "story_dialogue-491",
+        "transcriptEntryId": "story_transcript_entry-80",
+        "speaker": null,
+        "dialogue": "Simply... superb! Actually, you all already have plenty of fans outside of Japan!"
+      },
+      {
+        "id": "story_dialogue-492",
+        "transcriptEntryId": "story_transcript_entry-80",
+        "speaker": null,
+        "dialogue": "We all really want to see you race in person! If you have the chance, we welcome you with open arms!"
+      },
+      {
+        "id": "story_dialogue-493",
+        "transcriptEntryId": "story_transcript_entry-80",
+        "speaker": "character-228",
+        "dialogue": "Does that mean--"
+      },
+      {
+        "id": "story_dialogue-494",
+        "transcriptEntryId": "story_transcript_entry-80",
+        "speaker": "character-286",
+        "dialogue": "My students, you have been rewarded for your efforts"
+      },
+      {
+        "id": "story_dialogue-495",
+        "transcriptEntryId": "story_transcript_entry-80",
+        "speaker": "character-286",
+        "dialogue": "Embark! Take this chance to step onto a new stage! It wouldn't do to keep your fans waiting!"
+      },
+      {
+        "id": "story_dialogue-496",
+        "transcriptEntryId": "story_transcript_entry-80",
+        "speaker": "character-228",
+        "dialogue": "...! Yes, ma'am!"
+      },
+      {
+        "id": "story_dialogue-497",
+        "transcriptEntryId": "story_transcript_entry-81",
+        "speaker": "character-228",
+        "dialogue": "Let's go, everyone! There's a new race waiting for us!"
+      },
+      {
+        "id": "story_dialogue-498",
+        "transcriptEntryId": "story_transcript_entry-81",
+        "speaker": null,
+        "dialogue": "After this the credits roll with Umapyoi Densetsu sounding in the background"
+      }
+    ],
+    "index": {}
+  },
+  "storyTranscriptLines": {
+    "rows": [
+      {
+        "id": "story_transcript_line-0",
+        "storyId": "story-0",
+        "amountOfDialogues": 9
+      },
+      {
+        "id": "story_transcript_line-1",
+        "storyId": "story-0",
+        "amountOfDialogues": 2
+      },
+      {
+        "id": "story_transcript_line-2",
+        "storyId": "story-0",
+        "amountOfDialogues": 1
+      },
+      {
+        "id": "story_transcript_line-3",
+        "storyId": "story-0",
+        "amountOfDialogues": 0
+      },
+      {
+        "id": "story_transcript_line-4",
+        "storyId": "story-0",
+        "amountOfDialogues": 134
+      },
+      {
+        "id": "story_transcript_line-5",
+        "storyId": "story-0",
+        "amountOfDialogues": 70
+      },
+      {
+        "id": "story_transcript_line-6",
+        "storyId": "story-0",
+        "amountOfDialogues": 64
+      },
+      {
+        "id": "story_transcript_line-7",
+        "storyId": "story-0",
+        "amountOfDialogues": 55
+      },
+      {
+        "id": "story_transcript_line-8",
+        "storyId": "story-0",
+        "amountOfDialogues": 40
+      },
+      {
+        "id": "story_transcript_line-9",
+        "storyId": "story-0",
+        "amountOfDialogues": 18
+      },
+      {
+        "id": "story_transcript_line-10",
+        "storyId": "story-0",
+        "amountOfDialogues": 12
+      },
+      {
+        "id": "story_transcript_line-11",
+        "storyId": "story-0",
+        "amountOfDialogues": 11
+      },
+      {
+        "id": "story_transcript_line-12",
+        "storyId": "story-0",
+        "amountOfDialogues": 10
+      },
+      {
+        "id": "story_transcript_line-13",
+        "storyId": "story-0",
+        "amountOfDialogues": 5
+      },
+      {
+        "id": "story_transcript_line-14",
+        "storyId": "story-0",
+        "amountOfDialogues": 4
+      },
+      {
+        "id": "story_transcript_line-15",
+        "storyId": "story-0",
+        "amountOfDialogues": 3
+      },
+      {
+        "id": "story_transcript_line-16",
+        "storyId": "story-0",
+        "amountOfDialogues": 2
+      },
+      {
+        "id": "story_transcript_line-17",
+        "storyId": "story-0",
+        "amountOfDialogues": 0
+      }
+    ],
+    "index": {}
+  },
+  "storyTranscriptLineCharacters": {
+    "rows": [
+      {
+        "id": "story_transcript_line_character-0",
+        "transcriptLineId": "story_transcript_line-0",
+        "name": "Yayoi Akikawa"
+      },
+      {
+        "id": "story_transcript_line_character-1",
+        "transcriptLineId": "story_transcript_line-0",
+        "name": " Tazuna Hayakawa"
+      },
+      {
+        "id": "story_transcript_line_character-2",
+        "transcriptLineId": "story_transcript_line-1",
+        "name": "Still in Love"
+      },
+      {
+        "id": "story_transcript_line_character-3",
+        "transcriptLineId": "story_transcript_line-2",
+        "name": "Grass Wonder"
+      },
+      {
+        "id": "story_transcript_line_character-4",
+        "transcriptLineId": "story_transcript_line-2",
+        "name": " Special Week"
+      },
+      {
+        "id": "story_transcript_line_character-5",
+        "transcriptLineId": "story_transcript_line-2",
+        "name": " Air Groove"
+      },
+      {
+        "id": "story_transcript_line_character-6",
+        "transcriptLineId": "story_transcript_line-2",
+        "name": " Silence Suzuka"
+      },
+      {
+        "id": "story_transcript_line_character-7",
+        "transcriptLineId": "story_transcript_line-2",
+        "name": " Symboli Rudolf"
+      },
+      {
+        "id": "story_transcript_line_character-8",
+        "transcriptLineId": "story_transcript_line-2",
+        "name": " Mejiro McQueen"
+      },
+      {
+        "id": "story_transcript_line_character-9",
+        "transcriptLineId": "story_transcript_line-2",
+        "name": " Daiwa Scarlet"
+      },
+      {
+        "id": "story_transcript_line_character-10",
+        "transcriptLineId": "story_transcript_line-3",
+        "name": "El Condor Pasa"
+      },
+      {
+        "id": "story_transcript_line_character-11",
+        "transcriptLineId": "story_transcript_line-3",
+        "name": " Seiun Sky"
+      },
+      {
+        "id": "story_transcript_line_character-12",
+        "transcriptLineId": "story_transcript_line-3",
+        "name": " King Halo"
+      },
+      {
+        "id": "story_transcript_line_character-13",
+        "transcriptLineId": "story_transcript_line-3",
+        "name": " Mejiro Dober"
+      },
+      {
+        "id": "story_transcript_line_character-14",
+        "transcriptLineId": "story_transcript_line-3",
+        "name": " Mejiro Bright"
+      },
+      {
+        "id": "story_transcript_line_character-15",
+        "transcriptLineId": "story_transcript_line-3",
+        "name": " Matikanefukukitaru"
+      },
+      {
+        "id": "story_transcript_line_character-16",
+        "transcriptLineId": "story_transcript_line-3",
+        "name": " Gold Ship"
+      },
+      {
+        "id": "story_transcript_line_character-17",
+        "transcriptLineId": "story_transcript_line-3",
+        "name": " Tsurumaru Tsuyoshi"
+      },
+      {
+        "id": "story_transcript_line_character-18",
+        "transcriptLineId": "story_transcript_line-3",
+        "name": " Tokai Teio"
+      },
+      {
+        "id": "story_transcript_line_character-19",
+        "transcriptLineId": "story_transcript_line-3",
+        "name": " Sweep Tosho"
+      },
+      {
+        "id": "story_transcript_line_character-20",
+        "transcriptLineId": "story_transcript_line-3",
+        "name": " Vodka"
+      },
+      {
+        "id": "story_transcript_line_character-21",
+        "transcriptLineId": "story_transcript_line-3",
+        "name": " Aston Machan"
+      },
+      {
+        "id": "story_transcript_line_character-22",
+        "transcriptLineId": "story_transcript_line-4",
+        "name": "Special Week"
+      },
+      {
+        "id": "story_transcript_line_character-23",
+        "transcriptLineId": "story_transcript_line-5",
+        "name": "El Condor Pasa"
+      },
+      {
+        "id": "story_transcript_line_character-24",
+        "transcriptLineId": "story_transcript_line-6",
+        "name": "King Halo"
+      },
+      {
+        "id": "story_transcript_line_character-25",
+        "transcriptLineId": "story_transcript_line-7",
+        "name": "Grass Wonder"
+      },
+      {
+        "id": "story_transcript_line_character-26",
+        "transcriptLineId": "story_transcript_line-8",
+        "name": "Seiun Sky"
+      },
+      {
+        "id": "story_transcript_line_character-27",
+        "transcriptLineId": "story_transcript_line-9",
+        "name": "Yayoi Akikawa"
+      },
+      {
+        "id": "story_transcript_line_character-28",
+        "transcriptLineId": "story_transcript_line-10",
+        "name": "Air Groove"
+      },
+      {
+        "id": "story_transcript_line_character-29",
+        "transcriptLineId": "story_transcript_line-11",
+        "name": "Daiwa Scarlet"
+      },
+      {
+        "id": "story_transcript_line_character-30",
+        "transcriptLineId": "story_transcript_line-12",
+        "name": "Oguri Cap"
+      },
+      {
+        "id": "story_transcript_line_character-31",
+        "transcriptLineId": "story_transcript_line-13",
+        "name": "Mejiro McQueen"
+      },
+      {
+        "id": "story_transcript_line_character-32",
+        "transcriptLineId": "story_transcript_line-13",
+        "name": " Aston Machan"
+      },
+      {
+        "id": "story_transcript_line_character-33",
+        "transcriptLineId": "story_transcript_line-13",
+        "name": " Vodka"
+      },
+      {
+        "id": "story_transcript_line_character-34",
+        "transcriptLineId": "story_transcript_line-14",
+        "name": "Silence Suzuka"
+      },
+      {
+        "id": "story_transcript_line_character-35",
+        "transcriptLineId": "story_transcript_line-14",
+        "name": " Gold Ship"
+      },
+      {
+        "id": "story_transcript_line_character-36",
+        "transcriptLineId": "story_transcript_line-15",
+        "name": "Mejiro Bright"
+      },
+      {
+        "id": "story_transcript_line_character-37",
+        "transcriptLineId": "story_transcript_line-16",
+        "name": "Mejiro Dober"
+      },
+      {
+        "id": "story_transcript_line_character-38",
+        "transcriptLineId": "story_transcript_line-16",
+        "name": " Matikanefukukitaru"
+      },
+      {
+        "id": "story_transcript_line_character-39",
+        "transcriptLineId": "story_transcript_line-16",
+        "name": " Tazuna Hayakawa"
+      },
+      {
+        "id": "story_transcript_line_character-40",
+        "transcriptLineId": "story_transcript_line-17",
+        "name": "Tokai Teio"
+      },
+      {
+        "id": "story_transcript_line_character-41",
+        "transcriptLineId": "story_transcript_line-17",
+        "name": " Tsurumaru Tsuyoshi"
+      },
+      {
+        "id": "story_transcript_line_character-42",
+        "transcriptLineId": "story_transcript_line-17",
+        "name": " Symboli Rudolf"
+      },
+      {
+        "id": "story_transcript_line_character-43",
+        "transcriptLineId": "story_transcript_line-17",
+        "name": " Still in Love"
+      },
+      {
+        "id": "story_transcript_line_character-44",
+        "transcriptLineId": "story_transcript_line-17",
+        "name": " Sweep Tosho"
+      }
+    ],
+    "index": {}
+  },
+  "storyEpisodes": {
+    "rows": [
+      {
+        "id": "story_episode-0",
+        "storyId": "story-0",
+        "episode": 1,
+        "name": "The Golden Cosmos",
+        "text": "Special Week writes a letter to her Mom to tell her that she is getting ready for a upcoming event of the Fan Fest called the Slapdash Grand Prix, where she will be participating as part of Team Cosmos alongside her friends King Halo, Seiun Sky, Grass Wonder, and El Condor Pasa."
+      },
+      {
+        "id": "story_episode-1",
+        "storyId": "story-0",
+        "episode": 2,
+        "name": "Beast Versus Ruler",
+        "text": "Team Cosmos decides to train for Gourmet Gauntlet."
+      },
+      {
+        "id": "story_episode-2",
+        "storyId": "story-0",
+        "episode": 3,
+        "name": "This Ball, These Emotions",
+        "text": null
+      },
+      {
+        "id": "story_episode-3",
+        "storyId": "story-0",
+        "episode": 4,
+        "name": "To Those Who Serve",
+        "text": null
+      },
+      {
+        "id": "story_episode-4",
+        "storyId": "story-0",
+        "episode": 5,
+        "name": "Know Thine Enemy, Know Thyself",
+        "text": null
+      },
+      {
+        "id": "story_episode-5",
+        "storyId": "story-0",
+        "episode": 6,
+        "name": "Never Give Up, Never Falter",
+        "text": null
+      },
+      {
+        "id": "story_episode-6",
+        "storyId": "story-0",
+        "episode": 7,
+        "name": "Give Heed! It's the Slapdash Grand Prix!",
+        "text": null
+      },
+      {
+        "id": "story_episode-7",
+        "storyId": "story-0",
+        "episode": 1,
+        "name": "Fretful Freesias",
+        "text": null
+      },
+      {
+        "id": "story_episode-8",
+        "storyId": "story-0",
+        "episode": 2,
+        "name": "Foggy Roads",
+        "text": null
+      },
+      {
+        "id": "story_episode-9",
+        "storyId": "story-0",
+        "episode": 3,
+        "name": "A Major Mejiro Maneuver",
+        "text": null
+      },
+      {
+        "id": "story_episode-10",
+        "storyId": "story-0",
+        "episode": 4,
+        "name": "The Empress Looms Tall",
+        "text": null
+      },
+      {
+        "id": "story_episode-11",
+        "storyId": "story-0",
+        "episode": 5,
+        "name": "Tailwinds",
+        "text": null
+      },
+      {
+        "id": "story_episode-12",
+        "storyId": "story-0",
+        "episode": 6,
+        "name": "Even Heaven has a Triple Points Day",
+        "text": null
+      },
+      {
+        "id": "story_episode-13",
+        "storyId": "story-0",
+        "episode": 7,
+        "name": "One for All, All for One",
+        "text": null
+      },
+      {
+        "id": "story_episode-14",
+        "storyId": "story-0",
+        "episode": 1,
+        "name": "The Gathering of the Four Generals",
+        "text": null
+      },
+      {
+        "id": "story_episode-15",
+        "storyId": "story-0",
+        "episode": 2,
+        "name": "There's No \"I\" in Basketball",
+        "text": null
+      },
+      {
+        "id": "story_episode-16",
+        "storyId": "story-0",
+        "episode": 3,
+        "name": "Always Looking Out for You",
+        "text": null
+      },
+      {
+        "id": "story_episode-17",
+        "storyId": "story-0",
+        "episode": 4,
+        "name": "Duel Demolition",
+        "text": null
+      },
+      {
+        "id": "story_episode-18",
+        "storyId": "story-0",
+        "episode": 5,
+        "name": "Show 'Em Those Guts!",
+        "text": null
+      },
+      {
+        "id": "story_episode-19",
+        "storyId": "story-0",
+        "episode": 6,
+        "name": "A Team in Top Form",
+        "text": null
+      },
+      {
+        "id": "story_episode-20",
+        "storyId": "story-0",
+        "episode": 7,
+        "name": "A Slapdash Jaunt",
+        "text": null
+      },
+      {
+        "id": "story_episode-21",
+        "storyId": "story-0",
+        "episode": 1,
+        "name": "(Un)balance in All Things",
+        "text": null
+      },
+      {
+        "id": "story_episode-22",
+        "storyId": "story-0",
+        "episode": 2,
+        "name": "It's Not Cool to Go Alone",
+        "text": null
+      },
+      {
+        "id": "story_episode-23",
+        "storyId": "story-0",
+        "episode": 3,
+        "name": "Magical Girl Meets Mascot ☆",
+        "text": null
+      },
+      {
+        "id": "story_episode-24",
+        "storyId": "story-0",
+        "episode": 4,
+        "name": "Still a Secret",
+        "text": null
+      },
+      {
+        "id": "story_episode-25",
+        "storyId": "story-0",
+        "episode": 5,
+        "name": "One, Two, Three - Team",
+        "text": null
+      },
+      {
+        "id": "story_episode-26",
+        "storyId": "story-0",
+        "episode": 6,
+        "name": "Those We Wish to Fight",
+        "text": null
+      },
+      {
+        "id": "story_episode-27",
+        "storyId": "story-0",
+        "episode": 7,
+        "name": "Blooming Dreams, Blossoming Lilies",
+        "text": null
+      }
+    ],
+    "index": {}
+  },
+  "storyChapters": {
+    "rows": [
+      {
+        "id": "story_chapter-0",
+        "storyId": "story-0",
+        "chapter": 1
+      },
+      {
+        "id": "story_chapter-1",
+        "storyId": "story-0",
+        "chapter": 2
+      },
+      {
+        "id": "story_chapter-2",
+        "storyId": "story-0",
+        "chapter": 3
+      },
+      {
+        "id": "story_chapter-3",
+        "storyId": "story-0",
+        "chapter": 4
+      },
+      {
+        "id": "story_chapter-4",
+        "storyId": "story-0",
+        "chapter": 5
+      },
+      {
+        "id": "story_chapter-5",
+        "storyId": "story-0",
+        "chapter": 6
+      },
+      {
+        "id": "story_chapter-6",
+        "storyId": "story-0",
+        "chapter": 7
+      },
+      {
+        "id": "story_chapter-7",
+        "storyId": "story-0",
+        "chapter": 1
+      },
+      {
+        "id": "story_chapter-8",
+        "storyId": "story-0",
+        "chapter": 2
+      },
+      {
+        "id": "story_chapter-9",
+        "storyId": "story-0",
+        "chapter": 3
+      },
+      {
+        "id": "story_chapter-10",
+        "storyId": "story-0",
+        "chapter": 4
+      },
+      {
+        "id": "story_chapter-11",
+        "storyId": "story-0",
+        "chapter": 5
+      },
+      {
+        "id": "story_chapter-12",
+        "storyId": "story-0",
+        "chapter": 6
+      },
+      {
+        "id": "story_chapter-13",
+        "storyId": "story-0",
+        "chapter": 7
+      },
+      {
+        "id": "story_chapter-14",
+        "storyId": "story-0",
+        "chapter": 1
+      },
+      {
+        "id": "story_chapter-15",
+        "storyId": "story-0",
+        "chapter": 2
+      },
+      {
+        "id": "story_chapter-16",
+        "storyId": "story-0",
+        "chapter": 3
+      },
+      {
+        "id": "story_chapter-17",
+        "storyId": "story-0",
+        "chapter": 4
+      },
+      {
+        "id": "story_chapter-18",
+        "storyId": "story-0",
+        "chapter": 5
+      },
+      {
+        "id": "story_chapter-19",
+        "storyId": "story-0",
+        "chapter": 6
+      },
+      {
+        "id": "story_chapter-20",
+        "storyId": "story-0",
+        "chapter": 7
+      },
+      {
+        "id": "story_chapter-21",
+        "storyId": "story-0",
+        "chapter": 1
+      },
+      {
+        "id": "story_chapter-22",
+        "storyId": "story-0",
+        "chapter": 2
+      },
+      {
+        "id": "story_chapter-23",
+        "storyId": "story-0",
+        "chapter": 3
+      },
+      {
+        "id": "story_chapter-24",
+        "storyId": "story-0",
+        "chapter": 4
+      },
+      {
+        "id": "story_chapter-25",
+        "storyId": "story-0",
+        "chapter": 5
+      },
+      {
+        "id": "story_chapter-26",
+        "storyId": "story-0",
+        "chapter": 6
+      },
+      {
+        "id": "story_chapter-27",
+        "storyId": "story-0",
+        "chapter": 7
+      }
+    ],
+    "index": {}
+  },
+  "storyChapterCharacters": {
+    "rows": [
+      {
+        "id": "story_chapter_character-0",
+        "chapterId": "story_chapter-0",
+        "name": "character-228"
+      },
+      {
+        "id": "story_chapter_character-1",
+        "chapterId": "story_chapter-0",
+        "name": "character-146"
+      },
+      {
+        "id": "story_chapter_character-2",
+        "chapterId": "story_chapter-0",
+        "name": "character-160"
+      },
+      {
+        "id": "story_chapter_character-3",
+        "chapterId": "story_chapter-0",
+        "name": "character-222"
+      },
+      {
+        "id": "story_chapter_character-4",
+        "chapterId": "story_chapter-0"
+      },
+      {
+        "id": "story_chapter_character-5",
+        "chapterId": "story_chapter-1",
+        "name": "character-228"
+      },
+      {
+        "id": "story_chapter_character-6",
+        "chapterId": "story_chapter-1",
+        "name": "character-146"
+      },
+      {
+        "id": "story_chapter_character-7",
+        "chapterId": "story_chapter-1",
+        "name": "character-160"
+      },
+      {
+        "id": "story_chapter_character-8",
+        "chapterId": "story_chapter-1",
+        "name": "character-222"
+      },
+      {
+        "id": "story_chapter_character-9",
+        "chapterId": "story_chapter-1",
+        "name": "character-173"
+      },
+      {
+        "id": "story_chapter_character-10",
+        "chapterId": "story_chapter-1",
+        "name": "character-205"
+      },
+      {
+        "id": "story_chapter_character-11",
+        "chapterId": "story_chapter-1"
+      },
+      {
+        "id": "story_chapter_character-12",
+        "chapterId": "story_chapter-2",
+        "name": "character-228"
+      },
+      {
+        "id": "story_chapter_character-13",
+        "chapterId": "story_chapter-2",
+        "name": "character-146"
+      },
+      {
+        "id": "story_chapter_character-14",
+        "chapterId": "story_chapter-2",
+        "name": "character-160"
+      },
+      {
+        "id": "story_chapter_character-15",
+        "chapterId": "story_chapter-2",
+        "name": "character-222"
+      },
+      {
+        "id": "story_chapter_character-16",
+        "chapterId": "story_chapter-2",
+        "name": "character-173"
+      },
+      {
+        "id": "story_chapter_character-17",
+        "chapterId": "story_chapter-2",
+        "name": "character-116"
+      },
+      {
+        "id": "story_chapter_character-18",
+        "chapterId": "story_chapter-2",
+        "name": "character-224"
+      },
+      {
+        "id": "story_chapter_character-19",
+        "chapterId": "story_chapter-2",
+        "name": "character-189"
+      },
+      {
+        "id": "story_chapter_character-20",
+        "chapterId": "story_chapter-2",
+        "name": "character-188"
+      },
+      {
+        "id": "story_chapter_character-21",
+        "chapterId": "story_chapter-2"
+      },
+      {
+        "id": "story_chapter_character-22",
+        "chapterId": "story_chapter-3",
+        "name": "character-228"
+      },
+      {
+        "id": "story_chapter_character-23",
+        "chapterId": "story_chapter-3",
+        "name": "character-146"
+      },
+      {
+        "id": "story_chapter_character-24",
+        "chapterId": "story_chapter-3",
+        "name": "character-160"
+      },
+      {
+        "id": "story_chapter_character-25",
+        "chapterId": "story_chapter-3",
+        "name": "character-222"
+      },
+      {
+        "id": "story_chapter_character-26",
+        "chapterId": "story_chapter-3",
+        "name": "character-173"
+      },
+      {
+        "id": "story_chapter_character-27",
+        "chapterId": "story_chapter-3",
+        "name": "character-158"
+      },
+      {
+        "id": "story_chapter_character-28",
+        "chapterId": "story_chapter-3",
+        "name": "character-190"
+      },
+      {
+        "id": "story_chapter_character-29",
+        "chapterId": "story_chapter-3",
+        "name": "character-234"
+      },
+      {
+        "id": "story_chapter_character-30",
+        "chapterId": "story_chapter-3",
+        "name": "character-244"
+      },
+      {
+        "id": "story_chapter_character-31",
+        "chapterId": "story_chapter-3"
+      },
+      {
+        "id": "story_chapter_character-32",
+        "chapterId": "story_chapter-4",
+        "name": "character-228"
+      },
+      {
+        "id": "story_chapter_character-33",
+        "chapterId": "story_chapter-4",
+        "name": "character-146"
+      },
+      {
+        "id": "story_chapter_character-34",
+        "chapterId": "story_chapter-4",
+        "name": "character-160"
+      },
+      {
+        "id": "story_chapter_character-35",
+        "chapterId": "story_chapter-4",
+        "name": "character-222"
+      },
+      {
+        "id": "story_chapter_character-36",
+        "chapterId": "story_chapter-4",
+        "name": "character-173"
+      },
+      {
+        "id": "story_chapter_character-37",
+        "chapterId": "story_chapter-4",
+        "name": "character-120"
+      },
+      {
+        "id": "story_chapter_character-38",
+        "chapterId": "story_chapter-4",
+        "name": "character-137"
+      },
+      {
+        "id": "story_chapter_character-39",
+        "chapterId": "story_chapter-4",
+        "name": "character-249"
+      },
+      {
+        "id": "story_chapter_character-40",
+        "chapterId": "story_chapter-4",
+        "name": "character-230"
+      },
+      {
+        "id": "story_chapter_character-41",
+        "chapterId": "story_chapter-4",
+        "name": "character-232"
+      },
+      {
+        "id": "story_chapter_character-42",
+        "chapterId": "story_chapter-4",
+        "name": "character-286"
+      },
+      {
+        "id": "story_chapter_character-43",
+        "chapterId": "story_chapter-4"
+      },
+      {
+        "id": "story_chapter_character-44",
+        "chapterId": "story_chapter-5",
+        "name": "character-228"
+      },
+      {
+        "id": "story_chapter_character-45",
+        "chapterId": "story_chapter-5",
+        "name": "character-146"
+      },
+      {
+        "id": "story_chapter_character-46",
+        "chapterId": "story_chapter-5",
+        "name": "character-160"
+      },
+      {
+        "id": "story_chapter_character-47",
+        "chapterId": "story_chapter-5",
+        "name": "character-222"
+      },
+      {
+        "id": "story_chapter_character-48",
+        "chapterId": "story_chapter-5",
+        "name": "character-173"
+      },
+      {
+        "id": "story_chapter_character-49",
+        "chapterId": "story_chapter-5",
+        "name": "character-205"
+      },
+      {
+        "id": "story_chapter_character-50",
+        "chapterId": "story_chapter-5",
+        "name": "character-286"
+      },
+      {
+        "id": "story_chapter_character-51",
+        "chapterId": "story_chapter-5"
+      },
+      {
+        "id": "story_chapter_character-52",
+        "chapterId": "story_chapter-6",
+        "name": "character-228"
+      },
+      {
+        "id": "story_chapter_character-53",
+        "chapterId": "story_chapter-6",
+        "name": "character-146"
+      },
+      {
+        "id": "story_chapter_character-54",
+        "chapterId": "story_chapter-6",
+        "name": "character-160"
+      },
+      {
+        "id": "story_chapter_character-55",
+        "chapterId": "story_chapter-6",
+        "name": "character-222"
+      },
+      {
+        "id": "story_chapter_character-56",
+        "chapterId": "story_chapter-6",
+        "name": "character-173"
+      },
+      {
+        "id": "story_chapter_character-57",
+        "chapterId": "story_chapter-6"
+      },
+      {
+        "id": "story_chapter_character-58",
+        "chapterId": "story_chapter-6"
+      },
+      {
+        "id": "story_chapter_character-59",
+        "chapterId": "story_chapter-6"
+      },
+      {
+        "id": "story_chapter_character-60",
+        "chapterId": "story_chapter-6"
+      },
+      {
+        "id": "story_chapter_character-61",
+        "chapterId": "story_chapter-7",
+        "name": "character-224"
+      },
+      {
+        "id": "story_chapter_character-62",
+        "chapterId": "story_chapter-7",
+        "name": "character-116"
+      },
+      {
+        "id": "story_chapter_character-63",
+        "chapterId": "story_chapter-7",
+        "name": "character-188"
+      },
+      {
+        "id": "story_chapter_character-64",
+        "chapterId": "story_chapter-7"
+      },
+      {
+        "id": "story_chapter_character-65",
+        "chapterId": "story_chapter-8",
+        "name": "character-224"
+      },
+      {
+        "id": "story_chapter_character-66",
+        "chapterId": "story_chapter-8",
+        "name": "character-116"
+      },
+      {
+        "id": "story_chapter_character-67",
+        "chapterId": "story_chapter-8",
+        "name": "character-188"
+      },
+      {
+        "id": "story_chapter_character-68",
+        "chapterId": "story_chapter-8",
+        "name": "character-183"
+      },
+      {
+        "id": "story_chapter_character-69",
+        "chapterId": "story_chapter-8",
+        "name": "character-189"
+      },
+      {
+        "id": "story_chapter_character-70",
+        "chapterId": "story_chapter-8",
+        "name": "character-228"
+      },
+      {
+        "id": "story_chapter_character-71",
+        "chapterId": "story_chapter-8",
+        "name": "character-222"
+      },
+      {
+        "id": "story_chapter_character-72",
+        "chapterId": "story_chapter-8"
+      },
+      {
+        "id": "story_chapter_character-73",
+        "chapterId": "story_chapter-9",
+        "name": "character-224"
+      },
+      {
+        "id": "story_chapter_character-74",
+        "chapterId": "story_chapter-9",
+        "name": "character-116"
+      },
+      {
+        "id": "story_chapter_character-75",
+        "chapterId": "story_chapter-9",
+        "name": "character-188"
+      },
+      {
+        "id": "story_chapter_character-76",
+        "chapterId": "story_chapter-9",
+        "name": "character-183"
+      },
+      {
+        "id": "story_chapter_character-77",
+        "chapterId": "story_chapter-9"
+      },
+      {
+        "id": "story_chapter_character-78",
+        "chapterId": "story_chapter-10",
+        "name": "character-224"
+      },
+      {
+        "id": "story_chapter_character-79",
+        "chapterId": "story_chapter-10",
+        "name": "character-116"
+      },
+      {
+        "id": "story_chapter_character-80",
+        "chapterId": "story_chapter-10",
+        "name": "character-188"
+      },
+      {
+        "id": "story_chapter_character-81",
+        "chapterId": "story_chapter-10"
+      },
+      {
+        "id": "story_chapter_character-82",
+        "chapterId": "story_chapter-11",
+        "name": "character-224"
+      },
+      {
+        "id": "story_chapter_character-83",
+        "chapterId": "story_chapter-11",
+        "name": "character-116"
+      },
+      {
+        "id": "story_chapter_character-84",
+        "chapterId": "story_chapter-11",
+        "name": "character-188"
+      },
+      {
+        "id": "story_chapter_character-85",
+        "chapterId": "story_chapter-11",
+        "name": "character-183"
+      },
+      {
+        "id": "story_chapter_character-86",
+        "chapterId": "story_chapter-11",
+        "name": "character-189"
+      },
+      {
+        "id": "story_chapter_character-87",
+        "chapterId": "story_chapter-11",
+        "name": "character-173"
+      },
+      {
+        "id": "story_chapter_character-88",
+        "chapterId": "story_chapter-11",
+        "name": "character-228"
+      },
+      {
+        "id": "story_chapter_character-89",
+        "chapterId": "story_chapter-11",
+        "name": "character-222"
+      },
+      {
+        "id": "story_chapter_character-90",
+        "chapterId": "story_chapter-11"
+      },
+      {
+        "id": "story_chapter_character-91",
+        "chapterId": "story_chapter-12",
+        "name": "character-224"
+      },
+      {
+        "id": "story_chapter_character-92",
+        "chapterId": "story_chapter-12",
+        "name": "character-116"
+      },
+      {
+        "id": "story_chapter_character-93",
+        "chapterId": "story_chapter-12",
+        "name": "character-188"
+      },
+      {
+        "id": "story_chapter_character-94",
+        "chapterId": "story_chapter-12"
+      },
+      {
+        "id": "story_chapter_character-95",
+        "chapterId": "story_chapter-13",
+        "name": "character-224"
+      },
+      {
+        "id": "story_chapter_character-96",
+        "chapterId": "story_chapter-13",
+        "name": "character-116"
+      },
+      {
+        "id": "story_chapter_character-97",
+        "chapterId": "story_chapter-13",
+        "name": "character-188"
+      },
+      {
+        "id": "story_chapter_character-98",
+        "chapterId": "story_chapter-13",
+        "name": "character-183"
+      },
+      {
+        "id": "story_chapter_character-99",
+        "chapterId": "story_chapter-13",
+        "name": "character-189"
+      },
+      {
+        "id": "story_chapter_character-100",
+        "chapterId": "story_chapter-13"
+      },
+      {
+        "id": "story_chapter_character-101",
+        "chapterId": "story_chapter-13"
+      },
+      {
+        "id": "story_chapter_character-102",
+        "chapterId": "story_chapter-14",
+        "name": "character-234"
+      },
+      {
+        "id": "story_chapter_character-103",
+        "chapterId": "story_chapter-14",
+        "name": "character-241"
+      },
+      {
+        "id": "story_chapter_character-104",
+        "chapterId": "story_chapter-14",
+        "name": "character-244"
+      },
+      {
+        "id": "story_chapter_character-105",
+        "chapterId": "story_chapter-14"
+      },
+      {
+        "id": "story_chapter_character-106",
+        "chapterId": "story_chapter-15",
+        "name": "character-234"
+      },
+      {
+        "id": "story_chapter_character-107",
+        "chapterId": "story_chapter-15",
+        "name": "character-241"
+      },
+      {
+        "id": "story_chapter_character-108",
+        "chapterId": "story_chapter-15",
+        "name": "character-244"
+      },
+      {
+        "id": "story_chapter_character-109",
+        "chapterId": "story_chapter-15",
+        "name": "character-190"
+      },
+      {
+        "id": "story_chapter_character-110",
+        "chapterId": "story_chapter-15",
+        "name": "character-158"
+      },
+      {
+        "id": "story_chapter_character-111",
+        "chapterId": "story_chapter-15"
+      },
+      {
+        "id": "story_chapter_character-112",
+        "chapterId": "story_chapter-16",
+        "name": "character-234"
+      },
+      {
+        "id": "story_chapter_character-113",
+        "chapterId": "story_chapter-16",
+        "name": "character-241"
+      },
+      {
+        "id": "story_chapter_character-114",
+        "chapterId": "story_chapter-16",
+        "name": "character-244"
+      },
+      {
+        "id": "story_chapter_character-115",
+        "chapterId": "story_chapter-16"
+      },
+      {
+        "id": "story_chapter_character-116",
+        "chapterId": "story_chapter-17",
+        "name": "character-234"
+      },
+      {
+        "id": "story_chapter_character-117",
+        "chapterId": "story_chapter-17",
+        "name": "character-241"
+      },
+      {
+        "id": "story_chapter_character-118",
+        "chapterId": "story_chapter-17",
+        "name": "character-244"
+      },
+      {
+        "id": "story_chapter_character-119",
+        "chapterId": "story_chapter-17"
+      },
+      {
+        "id": "story_chapter_character-120",
+        "chapterId": "story_chapter-18",
+        "name": "character-234"
+      },
+      {
+        "id": "story_chapter_character-121",
+        "chapterId": "story_chapter-18",
+        "name": "character-241"
+      },
+      {
+        "id": "story_chapter_character-122",
+        "chapterId": "story_chapter-18",
+        "name": "character-244"
+      },
+      {
+        "id": "story_chapter_character-123",
+        "chapterId": "story_chapter-18"
+      },
+      {
+        "id": "story_chapter_character-124",
+        "chapterId": "story_chapter-19",
+        "name": "character-234"
+      },
+      {
+        "id": "story_chapter_character-125",
+        "chapterId": "story_chapter-19",
+        "name": "character-241"
+      },
+      {
+        "id": "story_chapter_character-126",
+        "chapterId": "story_chapter-19",
+        "name": "character-244"
+      },
+      {
+        "id": "story_chapter_character-127",
+        "chapterId": "story_chapter-19"
+      },
+      {
+        "id": "story_chapter_character-128",
+        "chapterId": "story_chapter-20",
+        "name": "character-234"
+      },
+      {
+        "id": "story_chapter_character-129",
+        "chapterId": "story_chapter-20",
+        "name": "character-241"
+      },
+      {
+        "id": "story_chapter_character-130",
+        "chapterId": "story_chapter-20",
+        "name": "character-244"
+      },
+      {
+        "id": "story_chapter_character-131",
+        "chapterId": "story_chapter-20"
+      },
+      {
+        "id": "story_chapter_character-132",
+        "chapterId": "story_chapter-21",
+        "name": "character-120"
+      },
+      {
+        "id": "story_chapter_character-133",
+        "chapterId": "story_chapter-21",
+        "name": "character-232"
+      },
+      {
+        "id": "story_chapter_character-134",
+        "chapterId": "story_chapter-21",
+        "name": "character-137"
+      },
+      {
+        "id": "story_chapter_character-135",
+        "chapterId": "story_chapter-21",
+        "name": "character-249"
+      },
+      {
+        "id": "story_chapter_character-136",
+        "chapterId": "story_chapter-21"
+      },
+      {
+        "id": "story_chapter_character-137",
+        "chapterId": "story_chapter-22",
+        "name": "character-120"
+      },
+      {
+        "id": "story_chapter_character-138",
+        "chapterId": "story_chapter-22",
+        "name": "character-232"
+      },
+      {
+        "id": "story_chapter_character-139",
+        "chapterId": "story_chapter-22",
+        "name": "character-137"
+      },
+      {
+        "id": "story_chapter_character-140",
+        "chapterId": "story_chapter-22",
+        "name": "character-249"
+      },
+      {
+        "id": "story_chapter_character-141",
+        "chapterId": "story_chapter-22",
+        "name": "character-230"
+      },
+      {
+        "id": "story_chapter_character-142",
+        "chapterId": "story_chapter-22",
+        "name": "character-234"
+      },
+      {
+        "id": "story_chapter_character-143",
+        "chapterId": "story_chapter-22",
+        "name": "character-189"
+      },
+      {
+        "id": "story_chapter_character-144",
+        "chapterId": "story_chapter-22",
+        "name": "character-228"
+      },
+      {
+        "id": "story_chapter_character-145",
+        "chapterId": "story_chapter-22",
+        "name": "character-241"
+      },
+      {
+        "id": "story_chapter_character-146",
+        "chapterId": "story_chapter-22",
+        "name": "character-116"
+      },
+      {
+        "id": "story_chapter_character-147",
+        "chapterId": "story_chapter-22"
+      },
+      {
+        "id": "story_chapter_character-148",
+        "chapterId": "story_chapter-23",
+        "name": "character-120"
+      },
+      {
+        "id": "story_chapter_character-149",
+        "chapterId": "story_chapter-23",
+        "name": "character-232"
+      },
+      {
+        "id": "story_chapter_character-150",
+        "chapterId": "story_chapter-23",
+        "name": "character-137"
+      },
+      {
+        "id": "story_chapter_character-151",
+        "chapterId": "story_chapter-23",
+        "name": "character-249"
+      },
+      {
+        "id": "story_chapter_character-152",
+        "chapterId": "story_chapter-23",
+        "name": "character-230"
+      },
+      {
+        "id": "story_chapter_character-153",
+        "chapterId": "story_chapter-23",
+        "name": "character-158"
+      },
+      {
+        "id": "story_chapter_character-154",
+        "chapterId": "story_chapter-23",
+        "name": "character-183"
+      },
+      {
+        "id": "story_chapter_character-155",
+        "chapterId": "story_chapter-23"
+      },
+      {
+        "id": "story_chapter_character-156",
+        "chapterId": "story_chapter-24",
+        "name": "character-120"
+      },
+      {
+        "id": "story_chapter_character-157",
+        "chapterId": "story_chapter-24",
+        "name": "character-232"
+      },
+      {
+        "id": "story_chapter_character-158",
+        "chapterId": "story_chapter-24",
+        "name": "character-137"
+      },
+      {
+        "id": "story_chapter_character-159",
+        "chapterId": "story_chapter-24",
+        "name": "character-249"
+      },
+      {
+        "id": "story_chapter_character-160",
+        "chapterId": "story_chapter-24",
+        "name": "character-230"
+      },
+      {
+        "id": "story_chapter_character-161",
+        "chapterId": "story_chapter-24"
+      },
+      {
+        "id": "story_chapter_character-162",
+        "chapterId": "story_chapter-25",
+        "name": "character-120"
+      },
+      {
+        "id": "story_chapter_character-163",
+        "chapterId": "story_chapter-25",
+        "name": "character-232"
+      },
+      {
+        "id": "story_chapter_character-164",
+        "chapterId": "story_chapter-25",
+        "name": "character-230"
+      },
+      {
+        "id": "story_chapter_character-165",
+        "chapterId": "story_chapter-25",
+        "name": "character-249"
+      },
+      {
+        "id": "story_chapter_character-166",
+        "chapterId": "story_chapter-25"
+      },
+      {
+        "id": "story_chapter_character-167",
+        "chapterId": "story_chapter-26",
+        "name": "character-120"
+      },
+      {
+        "id": "story_chapter_character-168",
+        "chapterId": "story_chapter-26",
+        "name": "character-232"
+      },
+      {
+        "id": "story_chapter_character-169",
+        "chapterId": "story_chapter-26",
+        "name": "character-230"
+      },
+      {
+        "id": "story_chapter_character-170",
+        "chapterId": "story_chapter-26",
+        "name": "character-249"
+      },
+      {
+        "id": "story_chapter_character-171",
+        "chapterId": "story_chapter-26",
+        "name": "character-137"
+      },
+      {
+        "id": "story_chapter_character-172",
+        "chapterId": "story_chapter-26",
+        "name": "character-190"
+      },
+      {
+        "id": "story_chapter_character-173",
+        "chapterId": "story_chapter-26",
+        "name": "character-241"
+      },
+      {
+        "id": "story_chapter_character-174",
+        "chapterId": "story_chapter-26",
+        "name": "character-160"
+      },
+      {
+        "id": "story_chapter_character-175",
+        "chapterId": "story_chapter-26",
+        "name": "character-228"
+      },
+      {
+        "id": "story_chapter_character-176",
+        "chapterId": "story_chapter-26",
+        "name": "character-188"
+      },
+      {
+        "id": "story_chapter_character-177",
+        "chapterId": "story_chapter-26"
+      },
+      {
+        "id": "story_chapter_character-178",
+        "chapterId": "story_chapter-27",
+        "name": "character-120"
+      },
+      {
+        "id": "story_chapter_character-179",
+        "chapterId": "story_chapter-27",
+        "name": "character-232"
+      },
+      {
+        "id": "story_chapter_character-180",
+        "chapterId": "story_chapter-27",
+        "name": "character-230"
+      },
+      {
+        "id": "story_chapter_character-181",
+        "chapterId": "story_chapter-27",
+        "name": "character-249"
+      },
+      {
+        "id": "story_chapter_character-182",
+        "chapterId": "story_chapter-27",
+        "name": "character-137"
+      },
+      {
+        "id": "story_chapter_character-183",
+        "chapterId": "story_chapter-27"
+      }
+    ],
+    "index": {}
+  },
+  "storyPrologueCharacters": {
+    "rows": [
+      {
+        "id": "story_prologue_character-0",
+        "storyId": "story-0",
+        "characterId": "character-286",
+        "profileImageId": "basic_image-15255"
+      },
+      {
+        "id": "story_prologue_character-1",
+        "storyId": "story-0",
+        "characterId": "character-283",
+        "profileImageId": "basic_image-15256"
+      },
+      {
+        "id": "story_prologue_character-2",
+        "storyId": "story-0",
+        "characterId": "character-228",
+        "profileImageId": "basic_image-15257"
+      },
+      {
+        "id": "story_prologue_character-3",
+        "storyId": "story-0",
+        "characterId": "character-146",
+        "profileImageId": "basic_image-15258"
+      },
+      {
+        "id": "story_prologue_character-4",
+        "storyId": "story-0",
+        "characterId": "character-160",
+        "profileImageId": "basic_image-15259"
+      },
+      {
+        "id": "story_prologue_character-5",
+        "storyId": "story-0",
+        "characterId": "character-222",
+        "profileImageId": "basic_image-15260"
+      },
+      {
+        "id": "story_prologue_character-6",
+        "storyId": "story-0",
+        "characterId": "character-173",
+        "profileImageId": "basic_image-15261"
+      },
+      {
+        "id": "story_prologue_character-7",
+        "storyId": "story-0",
+        "characterId": "character-120",
+        "profileImageId": "basic_image-15262"
+      },
+      {
+        "id": "story_prologue_character-8",
+        "storyId": "story-0",
+        "characterId": "character-137",
+        "profileImageId": "basic_image-15263"
+      },
+      {
+        "id": "story_prologue_character-9",
+        "storyId": "story-0",
+        "characterId": "character-249",
+        "profileImageId": "basic_image-15264"
+      },
+      {
+        "id": "story_prologue_character-10",
+        "storyId": "story-0",
+        "characterId": "character-230",
+        "profileImageId": "basic_image-15265"
+      },
+      {
+        "id": "story_prologue_character-11",
+        "storyId": "story-0",
+        "characterId": "character-232",
+        "profileImageId": "basic_image-15266"
+      },
+      {
+        "id": "story_prologue_character-12",
+        "storyId": "story-0",
+        "characterId": "character-158",
+        "profileImageId": "basic_image-15267"
+      },
+      {
+        "id": "story_prologue_character-13",
+        "storyId": "story-0",
+        "characterId": "character-190",
+        "profileImageId": "basic_image-15268"
+      },
+      {
+        "id": "story_prologue_character-14",
+        "storyId": "story-0",
+        "characterId": "character-234",
+        "profileImageId": "basic_image-15269"
+      },
+      {
+        "id": "story_prologue_character-15",
+        "storyId": "story-0",
+        "characterId": "character-241",
+        "profileImageId": "basic_image-15270"
+      },
+      {
+        "id": "story_prologue_character-16",
+        "storyId": "story-0",
+        "characterId": "character-244",
+        "profileImageId": "basic_image-15271"
+      },
+      {
+        "id": "story_prologue_character-17",
+        "storyId": "story-0",
+        "characterId": "character-116",
+        "profileImageId": "basic_image-15272"
+      },
+      {
+        "id": "story_prologue_character-18",
+        "storyId": "story-0",
+        "characterId": "character-224",
+        "profileImageId": "basic_image-15273"
+      },
+      {
+        "id": "story_prologue_character-19",
+        "storyId": "story-0",
+        "characterId": "character-189",
+        "profileImageId": "basic_image-15274"
+      },
+      {
+        "id": "story_prologue_character-20",
+        "storyId": "story-0",
+        "characterId": "character-188",
+        "profileImageId": "basic_image-15275"
+      },
+      {
+        "id": "story_prologue_character-21",
+        "storyId": "story-0",
+        "characterId": "character-183",
+        "profileImageId": "basic_image-15276"
+      }
+    ],
+    "index": {}
+  },
+  "eventsInEveryChapter": {
+    "rows": [
+      {
+        "id": "event_in_every_chapter-0",
+        "storyId": "story-0",
+        "chapter": "Chapter 1",
+        "event": "Hurtling Hurdles",
+        "characterOfThePlayer": "Special Week",
+        "characterOfTheNPC": "El Condor Pasa, Grass Wonder, Seiun Sky, or King Halo."
+      },
+      {
+        "id": "event_in_every_chapter-1",
+        "storyId": "story-0",
+        "chapter": "Chapter 2",
+        "event": "Gourmet Gauntlet",
+        "characterOfThePlayer": "Eater Special Week , Server Grass Wonder, Seiun Sky, or King Halo",
+        "characterOfTheNPC": "Eater Oguri Cap , Server El Condor Pasa"
+      },
+      {
+        "id": "event_in_every_chapter-2",
+        "storyId": "story-0",
+        "chapter": "Chapter 3",
+        "event": "Dodgeball Demolition",
+        "characterOfThePlayer": "Anyone in Team Cosmos",
+        "characterOfTheNPC": "Anyone in Team Freesia"
+      },
+      {
+        "id": "event_in_every_chapter-3",
+        "storyId": "story-0",
+        "chapter": "Chapter 4",
+        "event": "Gourmet Gauntlet",
+        "characterOfThePlayer": "Eater Special Week , Server King Halo",
+        "characterOfTheNPC": "Eater Mejiro McQueen , Server Gold Ship"
+      },
+      {
+        "id": "event_in_every_chapter-4",
+        "storyId": "story-0",
+        "chapter": "Chapter 5",
+        "event": "Blazing Baskets",
+        "characterOfThePlayer": "Anyone in Team Cosmos",
+        "characterOfTheNPC": "Anyone in Team Lily"
+      },
+      {
+        "id": "event_in_every_chapter-5",
+        "storyId": "story-0",
+        "chapter": "Chapter 6",
+        "event": "Gourmet Gauntlet",
+        "characterOfThePlayer": "Eater Special Week , Server Grass Wonder, or El Condor Pasa",
+        "characterOfTheNPC": "Eater Oguri Cap , Server King Halo or Seiun Sky"
+      },
+      {
+        "id": "event_in_every_chapter-6",
+        "storyId": "story-0",
+        "chapter": "Chapter 7",
+        "event": "Slapdash Grand Prix",
+        "characterOfThePlayer": "Anyone in Team Cosmos (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
+        "characterOfTheNPC": "One member of all of the other teams"
+      },
+      {
+        "id": "event_in_every_chapter-7",
+        "storyId": "story-0",
+        "chapter": "Chapter 1",
+        "event": "Dodgeball Demolition",
+        "characterOfThePlayer": "Anyone in Team Freesia",
+        "characterOfTheNPC": "Anyone in Team Freesia (except for the character that the player chooses)"
+      },
+      {
+        "id": "event_in_every_chapter-8",
+        "storyId": "story-0",
+        "chapter": "Chapter 2",
+        "event": "Gourmet Gauntlet",
+        "characterOfThePlayer": "Server Silence Suzuka, Eater Anyone in Team Freesia except for Suzuka",
+        "characterOfTheNPC": "Server Seiun Sky, Eater Special Week / Server Kitasan Black, Eater Satono Diamond"
+      },
+      {
+        "id": "event_in_every_chapter-9",
+        "storyId": "story-0",
+        "chapter": "Chapter 3",
+        "event": "Dodgeball Demolition",
+        "characterOfThePlayer": "Mejiro Dober",
+        "characterOfTheNPC": "Air Groove, Mejiro McQueen and Matikanefukukitaru"
+      },
+      {
+        "id": "event_in_every_chapter-10",
+        "storyId": "story-0",
+        "chapter": "Chapter 4",
+        "event": "Blazing Baskets",
+        "characterOfThePlayer": "Mejiro Dober, Mejiro Bright or Matikanefukukitaru",
+        "characterOfTheNPC": "Air Groove"
+      },
+      {
+        "id": "event_in_every_chapter-11",
+        "storyId": "story-0",
+        "chapter": "Chapter 5",
+        "event": "Hurtling Hurdles",
+        "characterOfThePlayer": "Silence Suzuka",
+        "characterOfTheNPC": "King Halo, Grass Wonder or Seiun Sky"
+      },
+      {
+        "id": "event_in_every_chapter-12",
+        "storyId": "story-0",
+        "chapter": "Chapter 6",
+        "event": "Dodgeball Demolition",
+        "characterOfThePlayer": "Anyone in Team Freesia",
+        "characterOfTheNPC": "One member of all of the other teams"
+      },
+      {
+        "id": "event_in_every_chapter-13",
+        "storyId": "story-0",
+        "chapter": "Chapter 7",
+        "event": "Slapdash Grand Prix",
+        "characterOfThePlayer": "Anyone in Team Freesia (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
+        "characterOfTheNPC": "One member of all of the other teams"
+      },
+      {
+        "id": "event_in_every_chapter-14",
+        "storyId": "story-0",
+        "chapter": "Chapter 1",
+        "event": "Hurtling Hurdles",
+        "characterOfThePlayer": "Symboli Rudolf",
+        "characterOfTheNPC": "Anyone in Team Freesia"
+      },
+      {
+        "id": "event_in_every_chapter-15",
+        "storyId": "story-0",
+        "chapter": "Chapter 2",
+        "event": "Blazing Baskets",
+        "characterOfThePlayer": "Tokai Teio or Tsurumaru Tsuyoshi",
+        "characterOfTheNPC": "King Halo or Seiun Sky"
+      },
+      {
+        "id": "event_in_every_chapter-16",
+        "storyId": "story-0",
+        "chapter": "Chapter 3",
+        "event": "Hurtling Hurdles",
+        "characterOfThePlayer": "Mejiro McQueen or Gold Ship",
+        "characterOfTheNPC": "Anyone in Team Cosmos and anyone in Team Lily"
+      },
+      {
+        "id": "event_in_every_chapter-17",
+        "storyId": "story-0",
+        "chapter": "Chapter 4",
+        "event": "Dodgeball Demolition",
+        "characterOfThePlayer": "Tokai Teio or Tsurumaru Tsuyoshi",
+        "characterOfTheNPC": "Symboli Rudolf"
+      },
+      {
+        "id": "event_in_every_chapter-18",
+        "storyId": "story-0",
+        "chapter": "Chapter 5",
+        "event": "Gourmet Gauntlet",
+        "characterOfThePlayer": "Server Tokai Teio or Mejiro McQueen, Eater Tsurumaru Tsuyoshi",
+        "characterOfTheNPC": "Anyone in Team Freesia and anyone in Team Lily"
+      },
+      {
+        "id": "event_in_every_chapter-19",
+        "storyId": "story-0",
+        "chapter": "Chapter 6",
+        "event": "Hurtling Hurdles",
+        "characterOfThePlayer": "Anyone in Team Rose except for Tsurumaru Tsuyoshi",
+        "characterOfTheNPC": "One member of all of the other teams"
+      },
+      {
+        "id": "event_in_every_chapter-20",
+        "storyId": "story-0",
+        "chapter": "Chapter 7",
+        "event": "Slapdash Grand Prix",
+        "characterOfThePlayer": "Anyone in Team Rose (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
+        "characterOfTheNPC": "One member of all of the other teams"
+      },
+      {
+        "id": "event_in_every_chapter-21",
+        "storyId": "story-0",
+        "chapter": "Chapter 1",
+        "event": "Blazing Baskets",
+        "characterOfThePlayer": "Anyone in Team Lily",
+        "characterOfTheNPC": "Two other members of Team Lily"
+      },
+      {
+        "id": "event_in_every_chapter-22",
+        "storyId": "story-0",
+        "chapter": "Chapter 2",
+        "event": "Gourmet Gauntlet",
+        "characterOfThePlayer": "Daiwa Scarlet and Vodka",
+        "characterOfTheNPC": "Eater: Symboli Rudolf, Mejiro Dober and Special Week Server: Tokai Teio, Air Groove and Grass Wonder"
+      },
+      {
+        "id": "event_in_every_chapter-23",
+        "storyId": "story-0",
+        "chapter": "Chapter 3",
+        "event": "Blazing Baskets",
+        "characterOfThePlayer": "Sweep Tosho or Aston Machan",
+        "characterOfTheNPC": "Matikanefukukitaru, Gold Ship and El Condor Pasa"
+      },
+      {
+        "id": "event_in_every_chapter-24",
+        "storyId": "story-0",
+        "chapter": "Chapter 4",
+        "event": "Hurtling Hurdles",
+        "characterOfThePlayer": "Still in Love",
+        "characterOfTheNPC": "Sweep Tosho, Aston Machan and Kitasan Black"
+      },
+      {
+        "id": "event_in_every_chapter-25",
+        "storyId": "story-0",
+        "chapter": "Chapter 5",
+        "event": "Dodgeball Demolition",
+        "characterOfThePlayer": "Aston Machan, Still in Love, or Sweep Tosho",
+        "characterOfTheNPC": "Daiwa Scarlet and Vodka"
+      },
+      {
+        "id": "event_in_every_chapter-26",
+        "storyId": "story-0",
+        "chapter": "Chapter 6",
+        "event": "Blazing Baskets",
+        "characterOfThePlayer": "Anyone in Team Lily",
+        "characterOfTheNPC": "Three other members of Team Lily"
+      },
+      {
+        "id": "event_in_every_chapter-27",
+        "storyId": "story-0",
+        "chapter": "Chapter 7",
+        "event": "Slapdash Grand Prix",
+        "characterOfThePlayer": "Anyone in Team Lily (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
+        "characterOfTheNPC": "One member of all of the other teams"
+      }
+    ],
+    "index": {}
+  },
+  "rewards": {
+    "rows": [
+      {
+        "id": "reward-0",
+        "storyId": "story-0",
+        "chapter": "Chapter 1"
+      },
+      {
+        "id": "reward-1",
+        "storyId": "story-0",
+        "chapter": "Chapter 2"
+      },
+      {
+        "id": "reward-2",
+        "storyId": "story-0",
+        "chapter": "Chapter 3"
+      },
+      {
+        "id": "reward-3",
+        "storyId": "story-0",
+        "chapter": "Chapter 4"
+      },
+      {
+        "id": "reward-4",
+        "storyId": "story-0",
+        "chapter": "Chapter 5"
+      },
+      {
+        "id": "reward-5",
+        "storyId": "story-0",
+        "chapter": "Chapter 6"
+      },
+      {
+        "id": "reward-6",
+        "storyId": "story-0",
+        "chapter": "Chapter 7"
+      },
+      {
+        "id": "reward-7",
+        "storyId": "story-0",
+        "chapter": "Chapter 1"
+      },
+      {
+        "id": "reward-8",
+        "storyId": "story-0",
+        "chapter": "Chapter 2"
+      },
+      {
+        "id": "reward-9",
+        "storyId": "story-0",
+        "chapter": "Chapter 3"
+      },
+      {
+        "id": "reward-10",
+        "storyId": "story-0",
+        "chapter": "Chapter 4"
+      },
+      {
+        "id": "reward-11",
+        "storyId": "story-0",
+        "chapter": "Chapter 5"
+      },
+      {
+        "id": "reward-12",
+        "storyId": "story-0",
+        "chapter": "Chapter 6"
+      },
+      {
+        "id": "reward-13",
+        "storyId": "story-0",
+        "chapter": "Chapter 7"
+      },
+      {
+        "id": "reward-14",
+        "storyId": "story-0",
+        "chapter": "Chapter 1"
+      },
+      {
+        "id": "reward-15",
+        "storyId": "story-0",
+        "chapter": "Chapter 2"
+      },
+      {
+        "id": "reward-16",
+        "storyId": "story-0",
+        "chapter": "Chapter 3"
+      },
+      {
+        "id": "reward-17",
+        "storyId": "story-0",
+        "chapter": "Chapter 4"
+      },
+      {
+        "id": "reward-18",
+        "storyId": "story-0",
+        "chapter": "Chapter 5"
+      },
+      {
+        "id": "reward-19",
+        "storyId": "story-0",
+        "chapter": "Chapter 6"
+      },
+      {
+        "id": "reward-20",
+        "storyId": "story-0",
+        "chapter": "Chapter 7"
+      },
+      {
+        "id": "reward-21",
+        "storyId": "story-0",
+        "chapter": "Chapter 1"
+      },
+      {
+        "id": "reward-22",
+        "storyId": "story-0",
+        "chapter": "Chapter 2"
+      },
+      {
+        "id": "reward-23",
+        "storyId": "story-0",
+        "chapter": "Chapter 3"
+      },
+      {
+        "id": "reward-24",
+        "storyId": "story-0",
+        "chapter": "Chapter 4"
+      },
+      {
+        "id": "reward-25",
+        "storyId": "story-0",
+        "chapter": "Chapter 5"
+      },
+      {
+        "id": "reward-26",
+        "storyId": "story-0",
+        "chapter": "Chapter 6"
+      },
+      {
+        "id": "reward-27",
+        "storyId": "story-0",
+        "chapter": "Chapter 7"
+      },
+      {
+        "id": "reward-28",
+        "storyId": "story-0",
+        "chapter": "Chapter 1"
+      },
+      {
+        "id": "reward-29",
+        "storyId": "story-0",
+        "chapter": "Chapter 2"
+      },
+      {
+        "id": "reward-30",
+        "storyId": "story-0",
+        "chapter": "Chapter 3"
+      },
+      {
+        "id": "reward-31",
+        "storyId": "story-0",
+        "chapter": "Chapter 4"
+      },
+      {
+        "id": "reward-32",
+        "storyId": "story-0",
+        "chapter": "Chapter 5"
+      },
+      {
+        "id": "reward-33",
+        "storyId": "story-0",
+        "chapter": "Chapter 6"
+      },
+      {
+        "id": "reward-34",
+        "storyId": "story-0",
+        "chapter": "Chapter 7"
+      },
+      {
+        "id": "reward-35",
+        "storyId": "story-0",
+        "chapter": "Chapter 1"
+      },
+      {
+        "id": "reward-36",
+        "storyId": "story-0",
+        "chapter": "Chapter 2"
+      },
+      {
+        "id": "reward-37",
+        "storyId": "story-0",
+        "chapter": "Chapter 3"
+      },
+      {
+        "id": "reward-38",
+        "storyId": "story-0",
+        "chapter": "Chapter 4"
+      },
+      {
+        "id": "reward-39",
+        "storyId": "story-0",
+        "chapter": "Chapter 5"
+      },
+      {
+        "id": "reward-40",
+        "storyId": "story-0",
+        "chapter": "Chapter 6"
+      },
+      {
+        "id": "reward-41",
+        "storyId": "story-0",
+        "chapter": "Chapter 7"
+      },
+      {
+        "id": "reward-42",
+        "storyId": "story-0",
+        "chapter": "Chapter 1"
+      },
+      {
+        "id": "reward-43",
+        "storyId": "story-0",
+        "chapter": "Chapter 2"
+      },
+      {
+        "id": "reward-44",
+        "storyId": "story-0",
+        "chapter": "Chapter 3"
+      },
+      {
+        "id": "reward-45",
+        "storyId": "story-0",
+        "chapter": "Chapter 4"
+      },
+      {
+        "id": "reward-46",
+        "storyId": "story-0",
+        "chapter": "Chapter 5"
+      },
+      {
+        "id": "reward-47",
+        "storyId": "story-0",
+        "chapter": "Chapter 6"
+      },
+      {
+        "id": "reward-48",
+        "storyId": "story-0",
+        "chapter": "Chapter 7"
+      },
+      {
+        "id": "reward-49",
+        "storyId": "story-0",
+        "chapter": "Chapter 1"
+      },
+      {
+        "id": "reward-50",
+        "storyId": "story-0",
+        "chapter": "Chapter 2"
+      },
+      {
+        "id": "reward-51",
+        "storyId": "story-0",
+        "chapter": "Chapter 3"
+      },
+      {
+        "id": "reward-52",
+        "storyId": "story-0",
+        "chapter": "Chapter 4"
+      },
+      {
+        "id": "reward-53",
+        "storyId": "story-0",
+        "chapter": "Chapter 5"
+      },
+      {
+        "id": "reward-54",
+        "storyId": "story-0",
+        "chapter": "Chapter 6"
+      },
+      {
+        "id": "reward-55",
+        "storyId": "story-0",
+        "chapter": "Chapter 7"
+      }
+    ],
+    "index": {}
+  }
+}

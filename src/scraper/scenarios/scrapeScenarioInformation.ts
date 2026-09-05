@@ -39,6 +39,6 @@ export default async function scrapeScenarioInformation(browser: Browser) {
 	console.log(chalk.cyan(`[Scenarios] ${scenariosData.length} scenarios scraped`));
 
 	console.log(chalk.cyan("[Scenarios] Saving Scenarios"));
-	await fs.writeFile(`${PATHS.scenarios}/scenarios.json`, JSON.stringify(scenariosData, null, 2));
+	await fs.writeFile(`${PATHS.webScrapper.scenarios}/scenarios.json`, JSON.stringify(scenariosData, null, 2));
 	console.log(chalk.cyan("[Scenarios] Scenarios Saved and file created"));
 }

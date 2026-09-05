@@ -45,7 +45,7 @@ export async function scrapeSkillsInformation(browser: Browser): Promise<void> {
 	centralizedSkillsMultiBar.stopMultibar();
 	console.log(chalk.cyan(`[Skills] ${skillsData.length} skills scraped`));
 
-	await fs.writeFile(`${PATHS.skills}/skills.json`, JSON.stringify(skillsData, null, 2));
+	await fs.writeFile(`${PATHS.webScrapper.skills}/skills.json`, JSON.stringify(skillsData, null, 2));
 	console.log(chalk.green("[Done] Skills data saved."));
 	console.log(chalk.green("[Done] skills scraped."));
 }

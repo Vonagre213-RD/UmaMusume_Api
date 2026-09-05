@@ -74,7 +74,7 @@ const SELECTORS = {
     triviaItems: "div:has(h2#Trivia) + ul",
     songDiscographyTable: "div:has(h2#Song_Discography) + table",
     namesInOtherLanguagesTable: "div:has(h2#Names_in_Other_Languages) + table",
-    categoriesItems: "#catlinks > div > ul",
+    categoriesItems: "#catlinks > div:nth-child(1) ul a",
     studentIntroductionFigures: "div:has(>h2#Student_Introduction) ~ figure",
 
     noArticleText: ".noarticletext.mw-content-ltr",
@@ -157,7 +157,7 @@ const SELECTORS = {
     partyDashBiographyParagraphs: "//div[h2[@id='Biography']]/following::p[preceding::h2[1][@id='Biography']]",
     skillsGamemodesDivs: '//div[h2[@id="Skills"]]/following-sibling::div[h3][preceding::h2[1][@id="Skills"]]',
     prologueSynopsisParagraph: "div:has(h2#Synopsis) + p",
-    prologueCharactersDivs: '//div[h3[@id="Characters"]]/following-sibling::div[preceding::h3[1][@id="Characters"]]',
+    prologueCharactersDivs: "div:has(#Characters) ~ div .char-round-icon",
     aboutParagraph: "div:has(h2#About) + p",
     storiesList: "div:has(h2#Stories) + ul",
     partyDashInfoFigure: "figure + p",
@@ -196,7 +196,7 @@ const SELECTORS = {
     studentIntroductionSectionDiv: "div:has(h2#Student_Introduction)",
     categoriesSection: "div:has(#catlinks)",
 
-    linesTable: "div:has(#lines) + table",
+    linesTable: "div:has(#Lines) + table",
     infoboxTitleRow: "tr:has(th.infobox-title)",
     tableRowsExcludingHeader: "xpath=.//tr[not(parent::thead)]",
 
@@ -264,20 +264,25 @@ const SELECTORS = {
 };
 
 const PATHS = {
-    data: "./data",
-    reports: "./data/reports",
-    errors: "./data/reports/errors.json",
-    umasData: "./data/umas_data",
-    partyDashData: "./data/party_dash",
-    skills: "./data/skills",
-    supports: "./data/support",
-    trainees: "./data/trainees",
-    items: "./data/items",
-    races: "./data/races",
-    epithets: "./data/epithets",
-    scenarios: "./data/scenarios",
-    charactersTables:"./data/characters",
-    imagesTable: "./data/imagesTable"
+    errors: "./data/webScrapper/reports/errors.json",
+    webScrapper: {
+        data: "./data/webScrapper",
+        reports: "./data/webScrapper/reports",
+        umasData: "./data/webScrapper/umas_data",
+        partyDash: "./data/webScrapper/party_dash",
+        skills: "./data/webScrapper/skills",
+        supports: "./data/webScrapper/support",
+        trainees: "./data/webScrapper/trainees",
+        items: "./data/webScrapper/items",
+        races: "./data/webScrapper/races",
+        epithets: "./data/webScrapper/epithets",
+        scenarios: "./data/webScrapper/scenarios"
+    },
+    parsedPaths: {
+        characters: "./data/parsedData/characters",
+        imagesTable: "./data/parsedData/imagesTable",
+        partyDash: "./data/parsedData/partyDash"
+    }
 };
 
 const BASERESOURCEPATH = "resources/media";

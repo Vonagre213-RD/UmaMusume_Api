@@ -24,7 +24,7 @@ const franchisesData: {
 
 export default function parseCharacter() {
     for (const media of FRANCHISE_MEDIA) {
-        const rawCharactersData = fs.readFileSync(`${PATHS.umasData}/${media}.json`, "utf8");
+        const rawCharactersData = fs.readFileSync(`${PATHS.webScrapper.umasData}/${media}.json`, "utf8");
 
         const characters = JSON.parse(rawCharactersData);
 
@@ -41,10 +41,10 @@ export default function parseCharacter() {
         }
     }
 
-    fs.writeFileSync(`${PATHS.charactersTables}/mainPage.json`, JSON.stringify(mainPageTables, null, 2));
-    fs.writeFileSync(`${PATHS.imagesTable}/imagesTable.json`, JSON.stringify(basicImages, null, 2));
-    fs.writeFileSync(`${PATHS.charactersTables}/galleryPage.json`, JSON.stringify(galleryPageTables, null, 2));
-    fs.writeFileSync(`${PATHS.charactersTables}/irlPage.json`, JSON.stringify(irlPageTables, null, 2));
+    fs.writeFileSync(`${PATHS.parsedPaths.characters}/mainPage.json`, JSON.stringify(mainPageTables, null, 2));
+    fs.writeFileSync(`${PATHS.parsedPaths.imagesTable}/imagesTable.json`, JSON.stringify(basicImages, null, 2));
+    fs.writeFileSync(`${PATHS.parsedPaths.characters}/galleryPage.json`, JSON.stringify(galleryPageTables, null, 2));
+    fs.writeFileSync(`${PATHS.parsedPaths.characters}/irlPage.json`, JSON.stringify(irlPageTables, null, 2));
 }
 
 function initializePreParsingData() {

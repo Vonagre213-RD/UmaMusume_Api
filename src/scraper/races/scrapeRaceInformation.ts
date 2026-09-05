@@ -39,6 +39,6 @@ export default async function scrapeRaceInformation(browser: Browser) {
 	console.log(chalk.cyan(`[Races] ${racesData.length} races scraped`));
 
 	console.log(chalk.cyan("[Races] Saving Races"));
-	await fs.writeFile(`${PATHS.races}/races.json`, JSON.stringify(racesData, null, 2));
+	await fs.writeFile(`${PATHS.webScrapper.races}/races.json`, JSON.stringify(racesData, null, 2));
 	console.log(chalk.cyan("[Races] Races Saved and file created"));
 }

@@ -39,6 +39,6 @@ export default async function scrapeTraineeInformation(browser: Browser) {
 	console.log(chalk.cyan(`[Trainees] ${traineesData.length} trainees scraped`));
 
 	console.log(chalk.cyan("[Trainees] Saving Trainees"));
-	await fs.writeFile(`${PATHS.trainees}/trainees.json`, JSON.stringify(traineesData, null, 2));
+	await fs.writeFile(`${PATHS.webScrapper.trainees}/trainees.json`, JSON.stringify(traineesData, null, 2));
 	console.log(chalk.cyan("[Trainees] Trainees Saved and file created"));
 }

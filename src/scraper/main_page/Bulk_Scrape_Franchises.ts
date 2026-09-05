@@ -57,7 +57,7 @@ export default async function bulkScrapeMainFranchises(browser: Browser) {
     mainFranchisesMultiBar.stopMultibar();
 
     for (const franchiseData of FRANCHISES_DATA) {
-        await fs.writeFile(`${PATHS.umasData}/${franchiseData.franchise}.json`, JSON.stringify(franchiseData.characters));
+        await fs.writeFile(`${PATHS.webScrapper.umasData}/${franchiseData.franchise}.json`, JSON.stringify(franchiseData.characters));
     }
     console.log(chalk.green("[Done] All franchises scraped."));
 }

@@ -44,6 +44,6 @@ export default async function scrapeItemInformation(browser: Browser) {
 	console.log(chalk.cyan(`[Items] ${itemsData.length} items scraped`));
 
 	console.log(chalk.cyan("[Items] Saving Items"));
-	await fs.writeFile(`${PATHS.items}/items.json`, JSON.stringify(itemsData, null, 2));
+	await fs.writeFile(`${PATHS.webScrapper.items}/items.json`, JSON.stringify(itemsData, null, 2));
 	console.log(chalk.cyan("[Items] Items Saved and file created"));
 }

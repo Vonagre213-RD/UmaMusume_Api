@@ -9,65 +9,65 @@ import printReportError from "../helpers/print_report_error.js";
 import { scrapeGamemodeBasicEsqueleton } from "./scrapeGamemodeBasicEsqueleton.js";
 
 export async function scrapeBlazingBaskets(page: Page): Promise<Result<BlazingBaskets, Error>> {
-	try {
-		const eventUrl = "/Party_Dash:Blazing_Baskets";
-		const mainEventBasicEsqueleton = await scrapeGamemodeBasicEsqueleton(page, eventUrl);
-		const fieldEffects = await getFieldEffects(page);
-		const ballTypes = await getBallTypes(page);
-		const stats = await getStats(page);
+    try {
+        const eventUrl = "/Party_Dash:Blazing_Baskets";
+        const mainEventBasicEsqueleton = await scrapeGamemodeBasicEsqueleton(page, eventUrl);
+        const fieldEffects = await getFieldEffects(page);
+        const ballTypes = await getBallTypes(page);
+        const stats = await getStats(page);
 
-		const result = {
-			...mainEventBasicEsqueleton,
-			description: "A four-person basketball game where you use court gimmicks and items to get the ball into the goal.",
-			icon: (await getIcon(page)) as BasicImageType,
-			fieldEffects,
-			BallTypes: ballTypes,
-			stats
-		};
-		return ok(result);
-	} catch (err) {
-		if (err instanceof ReportError) {
-			printReportError(err);
-			addReportErrorToReport(err);
-			return error(err);
-		}
-		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_blazing_baskets.ts", page.url(), err);
-			return error(err);
-		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_blazing_baskets.ts", page.url(), Error(String(err)));
-		return error(parseError(err));
-	}
+        const result = {
+            ...mainEventBasicEsqueleton,
+            description: "A four-person basketball game where you use court gimmicks and items to get the ball into the goal.",
+            icon: (await getIcon(page)) as BasicImageType,
+            fieldEffects,
+            BallTypes: ballTypes,
+            stats
+        };
+        return ok(result);
+    } catch (err) {
+        if (err instanceof ReportError) {
+            printReportError(err);
+            addReportErrorToReport(err);
+            return error(err);
+        }
+        if (err instanceof Error) {
+            addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_blazing_baskets.ts", page.url(), err);
+            return error(err);
+        }
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_blazing_baskets.ts", page.url(), Error(String(err)));
+        return error(parseError(err));
+    }
 }
 
 async function getIcon(page: Page): Promise<BasicImageType | null> {
-	await page.goto(`${UMAMUSUME_WIKI_BASE_URL}/Party_Dash`);
-	const iconElement = page.locator(SELECTORS.blazingBasketsIcon);
-	const image = await getImage(page, iconElement, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.gamemodes);
-	return image;
+    await page.goto(`${UMAMUSUME_WIKI_BASE_URL}/Party_Dash`);
+    const iconElement = page.locator(SELECTORS.blazingBasketsIcon);
+    const image = await getImage(page, iconElement, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.gamemodes);
+    return image;
 }
 
 async function getFieldEffects(page: Page): Promise<{ name: string; effect: string }[]> {
-	const fieldEffectsTableElement = page.locator(SELECTORS.fieldEffectsTable);
-	return await basicTableScrapper<{ name: string; effect: string }>(fieldEffectsTableElement, "empty", ["name", "effect"]);
+    const fieldEffectsTableElement = page.locator(SELECTORS.fieldEffectsTable);
+    return await basicTableScrapper<{ name: string; effect: string }>(fieldEffectsTableElement, "empty", ["name", "effect"]);
 }
 
 async function getBallTypes(page: Page): Promise<ballTypeEntry[]> {
-	const ballTypesTableElement = page.locator(SELECTORS.ballTypesTable);
-	const rawBallTypes = await basicTableScrapper<ballTypeEntryRawExtractedData>(ballTypesTableElement, "empty", undefined, undefined, undefined, RESOURCESPATHS.party_dash.gamemodes);
+    const ballTypesTableElement = page.locator(SELECTORS.ballTypesTable);
+    const rawBallTypes = await basicTableScrapper<ballTypeEntryRawExtractedData>(ballTypesTableElement, "empty", undefined, undefined, undefined, RESOURCESPATHS.party_dash.gamemodes);
 
-	const ballTypes: ballTypeEntry[] = [];
+    const ballTypes: ballTypeEntry[] = [];
 
-	for (const raw of rawBallTypes) {
-		const texture = await buildImageData(page, raw.texture, UMAMUSUME_WIKI_BASE_URL);
-		if (!texture) continue;
-		ballTypes.push({ texture, BallType: raw.BallType, Effect: raw.Effect });
-	}
+    for (const raw of rawBallTypes) {
+        const texture = await buildImageData(page, raw.texture, UMAMUSUME_WIKI_BASE_URL);
+        if (!texture) continue;
+        ballTypes.push({ texture, BallType: raw.BallType, Effect: raw.Effect });
+    }
 
-	return ballTypes;
+    return ballTypes;
 }
 
 async function getStats(page: Page): Promise<MainEventsStats[]> {
-	const statsTableElement = page.locator(SELECTORS.mainEventsStatsTable);
-	return await basicTableScrapper<MainEventsStats>(statsTableElement, "empty");
+    const statsTableElement = page.locator(SELECTORS.mainEventsStatsTable);
+    return await basicTableScrapper<MainEventsStats>(statsTableElement, "empty");
 }
