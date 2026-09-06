@@ -35,7 +35,10 @@ export async function getSupportData(page: Page, url: string): Promise<Support> 
         getSupportHintSkillsAndStatsGains(page),
         getSupportEvents(page)
     ]);
+
+    const cardIdentificator = page.url().match(/.*\/(.*)/)![1]!
     const [jpReleaseDate, enReleaseDate] = await getReleaseDate(rightBlockDivs, page);
+
 
     const support = {
         portrait: supportPortrait!,
@@ -55,7 +58,9 @@ export async function getSupportData(page: Page, url: string): Promise<Support> 
         releaseDates: {
             en: enReleaseDate!,
             jp: jpReleaseDate!
-        }
+        },
+        cardIdentificator: cardIdentificator,
+        character: cardIdentificator.replaceAll(/[0-9]/, "").replace("-", "")
     };
 
     return support;

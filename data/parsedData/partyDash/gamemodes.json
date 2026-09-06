@@ -5,18 +5,13 @@
         "id": "grand_prix-0",
         "introduction": "The Slapdash Grand Prix is one of the gamemodes in the Umamusume: Pretty Derby - Party Dash game. This mode is a gauntlet of all 4 Main Events, Hurtling Hurdles, Blazing Baskets, Dodgeball Demolition, and Gourmet Gauntlet",
         "portraitImageId": "basic_image-15863",
-        "story": [
-          "The Slapdash Grand Prix was created by Yayoi Akikawa as a part of the Spring Fan Fest, her and Tazuna Hayakawa planned four events for it: Hurtling Hurdles, Blazing Baskets, Dodgeball Demolition, and Gourmet Gauntlet. These events are played in the game for four teams: Team Cosmos, Team Freesia, Team Rose, and Team Lily.",
-          "It is said in chapter 7 of Team Cosmos's story that the prize for winning the event is one year worth of carrots from Akikawa's personal garden.",
-          "In Slapdash Grand Prix, you are free to chose any team you want, or create a custom team with various Umamusume. In story mode, your team will automatically set to the team that you are using during story. You will be participating in all 4 events in succession in order:",
-          "Blazing Baskets and Dodgeball Demolition can be shuffled at the start of the Grand Prix. Gourmet Gauntlet and Hurtling Hurdles are set in proper order every gameplay. At the end of each event, Points are tallied to team's total depending on team's final placing on each event. The team with the most points overall wins.",
-          "At the end of the Grand Prix, there will be also individual awards that grants additional points to the team's total depending on individual performances. These awards are announced by Misato Akasaka."
-        ],
+        "story": "[\"The Slapdash Grand Prix was created by Yayoi Akikawa as a part of the Spring Fan Fest, her and Tazuna Hayakawa planned four events for it: Hurtling Hurdles, Blazing Baskets, Dodgeball Demolition, and Gourmet Gauntlet. These events are played in the game for four teams: Team Cosmos, Team Freesia, Team Rose, and Team Lily.\",\"It is said in chapter 7 of Team Cosmos's story that the prize for winning the event is one year worth of carrots from Akikawa's personal garden.\",\"In Slapdash Grand Prix, you are free to chose any team you want, or create a custom team with various Umamusume. In story mode, your team will automatically set to the team that you are using during story. You will be participating in all 4 events in succession in order:\",\"Blazing Baskets and Dodgeball Demolition can be shuffled at the start of the Grand Prix. Gourmet Gauntlet and Hurtling Hurdles are set in proper order every gameplay. At the end of each event, Points are tallied to team's total depending on team's final placing on each event. The team with the most points overall wins.\",\"At the end of the Grand Prix, there will be also individual awards that grants additional points to the team's total depending on individual performances. These awards are announced by Misato Akasaka.\"]",
         "gameplayId": "gameplay-0",
         "mainEventsId": "main_events-0"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "grand_prixes"
   },
   "gameplays": {
     "rows": [
@@ -27,7 +22,8 @@
         "endingRewards": "At the end of the Grand Prix, there will be also individual awards that grants additional points to the team's total depending on individual performances. These awards are announced by Misato Akasaka."
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "gameplays"
   },
   "successionOrders": {
     "rows": [
@@ -37,7 +33,8 @@
         "content": "Blazing Baskets\nDodgeball Demolition\nGourmet Gauntlet\nHurtling Hurdles"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "succession_orders"
   },
   "scoringSystems": {
     "rows": [
@@ -66,7 +63,8 @@
         "pointsGained": "100"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "scoring_systems"
   },
   "individualAwards": {
     "rows": [
@@ -107,7 +105,8 @@
         "pointsGained": "100"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "individual_awards"
   },
   "mainEvents": {
     "rows": [
@@ -115,7 +114,8 @@
         "id": "main_events-0"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "main_events"
   },
   "hurdles": {
     "rows": [
@@ -129,7 +129,8 @@
         "howToPlayId": "how_to_play-0"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "hurdles"
   },
   "baskets": {
     "rows": [
@@ -143,7 +144,8 @@
         "howToPlayId": "how_to_play-1"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "baskets"
   },
   "gauntlet": {
     "rows": [
@@ -157,7 +159,8 @@
         "howToPlayId": "how_to_play-2"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "gauntlet"
   },
   "dodgeball": {
     "rows": [
@@ -171,7 +174,8 @@
         "howToPlayId": "how_to_play-3"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "dodgeball"
   },
   "howToPlays": {
     "rows": [
@@ -192,7 +196,8 @@
         "description": "In Dodgeball Demolition, try to eliminate opponents by throwing dodgeballs, while avoiding any balls thrown at you. Two balls can be in the arena at the same time. Being hit will drain your HP and give you a few seconds of invulnerability. Running out of HP will knock you out of the current round. Points are awarded based off elimination order, or HP remaining in the case of time running out in a round. The highest score after 3 rounds wins."
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "how_to_plays"
   },
   "instructions": {
     "rows": [
@@ -293,7 +298,8 @@
         "description": "Points are awarded when a player is eliminated or at the end of a round. The first player eliminated gets 40 points, then 60, 80, and 100 points respectively for all players after that. Points are awarded at the same rate for all currently alive players if time expires, with the player at the highest HP getting the most points."
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "instructions"
   },
   "hurdleItems": {
     "rows": [
@@ -361,7 +367,8 @@
         "effect": "Gives a ton of Cleat Coins when using."
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "hurdle_items"
   },
   "hurdleStats": {
     "rows": [
@@ -396,7 +403,8 @@
         "effect": "Makes your skill charge faster."
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "hurdle_stats"
   },
   "basketFieldEffects": {
     "rows": [
@@ -425,7 +433,8 @@
         "effect": "Rows of tall boxes will be wheeled over the court. They can be jumped on to get some high ground."
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "basket_field_effects"
   },
   "basketBallTypes": {
     "rows": [
@@ -445,7 +454,8 @@
         "textureImageId": "basic_image-15879"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "basket_ball_types"
   },
   "basketStats": {
     "rows": [
@@ -480,7 +490,8 @@
         "effect": "Makes your skill charge faster."
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "basket_stats"
   },
   "gauntletSpecialDishes": {
     "rows": [
@@ -506,7 +517,8 @@
         "effect": "Instantly charges your Eater skill to full when eaten."
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "gauntlet_special_dishes"
   },
   "gauntletStatsSections": {
     "rows": [
@@ -521,7 +533,8 @@
         "title": "Eaters"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "gauntlet_stats_sections"
   },
   "gauntletStats": {
     "rows": [
@@ -586,7 +599,8 @@
         "effect": "Makes your eater skill charge faster."
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "gauntlet_stats"
   },
   "dodgeballBallTypes": {
     "rows": [
@@ -616,7 +630,8 @@
         "textureImageId": "basic_image-15891"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "dodgeball_ball_types"
   },
   "dodgeballStats": {
     "rows": [
@@ -651,14 +666,17 @@
         "effect": "Makes your Ultimate gauge charge faster."
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "dodgeball_stats"
   },
   "cameos": {
     "rows": [],
-    "index": {}
+    "index": {},
+    "sqlTableName": "cameos"
   },
   "galleryImages": {
     "rows": [],
-    "index": {}
+    "index": {},
+    "sqlTableName": "gallery_images"
   }
 }

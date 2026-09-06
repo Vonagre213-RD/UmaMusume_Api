@@ -263,8 +263,8 @@ const SELECTORS = {
     partyDashInfoboxRows: ".infobox > tbody tr"
 };
 
+export const errors = "./data/webScrapper/reports/errors.json";
 const PATHS = {
-    errors: "./data/webScrapper/reports/errors.json",
     webScrapper: {
         data: "./data/webScrapper",
         reports: "./data/webScrapper/reports",
@@ -281,7 +281,13 @@ const PATHS = {
     parsedPaths: {
         characters: "./data/parsedData/characters",
         imagesTable: "./data/parsedData/imagesTable",
-        partyDash: "./data/parsedData/partyDash"
+        partyDash: "./data/parsedData/partyDash",
+        supports: "./data/parsedData/supports",
+        items: "./data/parsedData/items",
+        races: "./data/parsedData/races",
+        scenarios: "./data/parsedData/scenarios",
+        epithets: "./data/parsedData/epithets",
+        skills: "./data/parsedData/skills"
     }
 };
 

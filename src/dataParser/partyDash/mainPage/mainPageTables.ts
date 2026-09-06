@@ -20,11 +20,11 @@ export interface IPartyDashMainPageTables {
 }
 
 export const partyDashMainPageTables: IPartyDashMainPageTables = {
-    mainPages: { rows: [], index: new Map() },
-    partyDashInfoBoxes: { rows: [], index: new Map() },
-    partyDashInfoBoxNames: { rows: [], index: new Map() },
-    partyDashGameInformations: { rows: [], index: new Map() },
-    partyDashDevelopers: { rows: [], index: new Map() },
-    partyDashPlatforms: { rows: [], index: new Map() },
-    partyDashInfoBoxImages: { rows: [], index: new Map() }
+    mainPages: { rows: [], index: new Map(), sqlTableName: "party_dash_main_pages" },
+    partyDashInfoBoxes: { rows: [], index: new Map(), sqlTableName: "party_dash_info_boxes" },
+    partyDashInfoBoxNames: { rows: [], index: new Map(), sqlTableName: "party_dash_info_box_names" },
+    partyDashGameInformations: { rows: [], index: new Map(), sqlTableName: "party_dash_game_informations" },
+    partyDashDevelopers: { rows: [], index: new Map(), sqlTableName: "party_dash_developers" },
+    partyDashPlatforms: { rows: [], index: new Map(), sqlTableName: "party_dash_platforms" },
+    partyDashInfoBoxImages: { rows: [], index: new Map(), sqlTableName: "party_dash_info_box_images" }
 };

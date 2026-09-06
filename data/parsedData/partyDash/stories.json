@@ -1,7 +1,8 @@
 {
   "stories": {
     "rows": [],
-    "index": {}
+    "index": {},
+    "sqlTableName": "stories"
   },
   "storyTranscripts": {
     "rows": [
@@ -54,7 +55,8 @@
         "chapter": 7
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "story_transcripts"
   },
   "storyTranscriptEntries": {
     "rows": [
@@ -474,7 +476,8 @@
         "prologueImageId": "basic_image-15341"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "story_transcript_entries"
   },
   "storyDialogues": {
     "rows": [
@@ -3473,7 +3476,8 @@
         "dialogue": "After this the credits roll with Umapyoi Densetsu sounding in the background"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "story_dialogues"
   },
   "storyTranscriptLines": {
     "rows": [
@@ -3568,7 +3572,8 @@
         "amountOfDialogues": 0
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "story_transcript_lines"
   },
   "storyTranscriptLineCharacters": {
     "rows": [
@@ -3798,7 +3803,8 @@
         "name": " Sweep Tosho"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "story_transcript_line_characters"
   },
   "storyEpisodes": {
     "rows": [
@@ -3999,7 +4005,8 @@
         "text": null
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "story_episodes"
   },
   "storyChapters": {
     "rows": [
@@ -4144,7 +4151,8 @@
         "chapter": 7
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "story_chapters"
   },
   "storyChapterCharacters": {
     "rows": [
@@ -5037,7 +5045,8 @@
         "chapterId": "story_chapter-27"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "story_chapter_characters"
   },
   "storyPrologueCharacters": {
     "rows": [
@@ -5174,7 +5183,8 @@
         "profileImageId": "basic_image-15276"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "story_prologue_characters"
   },
   "eventsInEveryChapter": {
     "rows": [
@@ -5403,7 +5413,8 @@
         "characterOfTheNPC": "One member of all of the other teams"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "events_in_every_chapter"
   },
   "rewards": {
     "rows": [
@@ -5688,6 +5699,7 @@
         "chapter": "Chapter 7"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "rewards"
   }
 }

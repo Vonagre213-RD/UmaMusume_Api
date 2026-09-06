@@ -13,7 +13,7 @@ export function parseGrandPrix(grandPrix: SlapdashGrandPrix): string {
         id: `grand_prix-${gamemodesTables.grandPrixes.rows.length}`,
         introduction: grandPrix.introduction,
         portraitImageId,
-        story: grandPrix.story,
+        story: JSON.stringify(grandPrix.story),
         gameplayId: parseGameplay(grandPrix.gameplay),
         mainEventsId: parseMainEvents(grandPrix.mainEvents)
     };

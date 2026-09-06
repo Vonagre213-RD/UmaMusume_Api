@@ -7,7 +7,7 @@
         "errorsPrintLevels": []
     },
     "webInformationScraper": {
-        "enabled": true,
+        "enabled": false,
         "maxTasks": 2,
         "franchiseMedia": { "scrape": true, "maxPages": 5 },
         "partyDash": { "scrape": true, "maxPages": 5 },

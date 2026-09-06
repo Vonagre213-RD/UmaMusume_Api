@@ -37,7 +37,7 @@ export function parseBreedingRecord(breedingRecord: BreedingRecord): string {
                     name: owner
                 };
 
-                const id = insertToTable(irlPageTables.owners, parsedOwner.id, parsedOwner);
+                const id = insertToTable(irlPageTables.owners, owner, parsedOwner);
 
                 const parsedBreedingRecordOwner: TBreedingRecord_Owner = {
                     id: `breedingRecord_Owner-${irlPageTables.breedingRecordOwners.rows.length}`,
@@ -56,7 +56,7 @@ export function parseBreedingRecord(breedingRecord: BreedingRecord): string {
                     name: trainer
                 };
 
-                const id = insertToTable(irlPageTables.trainers, parsedTrainer.id, parsedTrainer);
+                const id = insertToTable(irlPageTables.trainers, trainer, parsedTrainer);
 
                 const parsedBreedingRecordTrainer: TBreedingRecord_Trainer = {
                     id: `breedingRecord_Trainer-${irlPageTables.breedingRecordTrainers.rows.length}`,

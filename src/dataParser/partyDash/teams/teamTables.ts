@@ -9,8 +9,8 @@ export interface ITeamTables {
 }
 
 export const partyDashTeamTables: ITeamTables = {
-	teams: { rows: [], index: new Map() },
-	teamMembers: { rows: [], index: new Map() },
-	teamMemberStats: { rows: [], index: new Map() },
-	teamMemberSkills: { rows: [], index: new Map() }
+	teams: { rows: [], index: new Map(), sqlTableName: "teams" },
+	teamMembers: { rows: [], index: new Map(), sqlTableName: "team_members" },
+	teamMemberStats: { rows: [], index: new Map(), sqlTableName: "team_member_stats" },
+	teamMemberSkills: { rows: [], index: new Map(), sqlTableName: "team_member_skills" }
 };

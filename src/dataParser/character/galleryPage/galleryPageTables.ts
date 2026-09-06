@@ -8,7 +8,7 @@ export interface IGalleryPageTables {
 }
 
 export const galleryPageTables: IGalleryPageTables = {
-    galleryPages: { rows: [], index: new Map() },
-    gallerySections: { rows: [], index: new Map() },
-    gallerySectionImages: { rows: [], index: new Map() }
+    galleryPages: { rows: [], index: new Map(), sqlTableName: "gallery_pages" },
+    gallerySections: { rows: [], index: new Map(), sqlTableName: "gallery_sections" },
+    gallerySectionImages: { rows: [], index: new Map(), sqlTableName: "gallery_section_images" }
 };

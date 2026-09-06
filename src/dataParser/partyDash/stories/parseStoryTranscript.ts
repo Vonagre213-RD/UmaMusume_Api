@@ -1,6 +1,6 @@
 import type { TStoryDialogue, TStoryTranscript, TStoryTranscriptEntry } from "../../../types/dataParser/partyDash/stories/story.js";
 import type { StoryTranscriptBlock } from "../../../types/models/party_dash/story.js";
-import { charactersIdReference } from "../../character/character.js";
+import { charactersIdReference } from "../../dataIndexing/dataIndexing.js";
 import InsertImage from "../../helpers/insertImage.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
 import { storyTables } from "./storyTables.js";

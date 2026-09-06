@@ -3,7 +3,7 @@ export type TSlapdashGrandPrix = {
     id: string;
     introduction: string;
     portraitImageId: string;
-    story: string[];
+    story: string;
     gameplayId: string | null;
     mainEventsId: string | null;
 };

@@ -9,10 +9,11 @@ import { parseStoryRewards } from "./parseStoryRewards.js";
 import { parseStoryTranscript } from "./parseStoryTranscript.js";
 import { parseStoryTranscriptLines } from "./parseStoryTranscriptLines.js";
 import { storyTables } from "./storyTables.js";
+import { insertToTable } from "../../helpers/insertToTable.js";
 
 export function parsePartyDashStories(stories: (Story | PrologueStory)[]): void {
     for (const story of stories) {
-        const parsedStory: Partial<TStory> = {
+        const parsedStory: TStory = {
             id: `story-${storyTables.stories.rows.length}`,
             storyImageId: null,
             sypnosis: story.sypnosis
@@ -20,6 +21,7 @@ export function parsePartyDashStories(stories: (Story | PrologueStory)[]): void 
 
         if (storyIsPrologue(story)) {
             parsePrologueStory(story);
+            insertToTable(storyTables.stories, parsedStory.id, parsedStory);
             continue;
         }
 
@@ -45,6 +47,8 @@ export function parsePartyDashStories(stories: (Story | PrologueStory)[]): void 
         if (story.rewards) {
             parseStoryRewards(story.rewards);
         }
+
+        insertToTable(storyTables.stories, parsedStory.id, parsedStory);
     }
 }
 

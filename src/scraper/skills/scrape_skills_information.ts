@@ -19,55 +19,55 @@ export const skillsData: Skill[] = [];
 const skillsTaskProcessor = new TaskProcessor(CONFIGURATION_DATA.webInformationScraper.skills.maxPages);
 
 export async function scrapeSkillsInformation(browser: Browser): Promise<void> {
-	console.log(chalk.cyan("[Start] Scraping Skills..."));
+    console.log(chalk.cyan("[Start] Scraping Skills..."));
 
-	skillsTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.skills.maxPages);
-	console.log(chalk.cyan("[Skills] Opening page..."));
-	const page = await browser.newPage();
+    skillsTaskProcessor.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.skills.maxPages);
+    console.log(chalk.cyan("[Skills] Opening page..."));
+    const page = await browser.newPage();
 
-	skillsTexts = await getSkillsTextContents(page);
+    skillsTexts = await getSkillsTextContents(page);
 
-	await page.close();
-	console.log(chalk.cyan(`[Skills] Found ${skillsTexts.length} skills`));
+    await page.close();
+    console.log(chalk.cyan(`[Skills] Found ${skillsTexts.length} skills`));
 
-	const context = await createContextWithNoAds(browser);
+    const context = await createContextWithNoAds(browser);
 
-	console.log(chalk.cyan("[Skills] Setting up progress bar..."));
-	centralizedSkillsMultiBar.addBar("skillsBar", skillsTexts.length, 0, { current: "none" });
-	while (skillsTexts.length > 0 && skillsTaskProcessor.getActiveTasks() < skillsTaskProcessor.maxTasks) {
-		skillsTaskProcessor.addTask(() => optimizedSkillsScrapper(context));
-	}
+    console.log(chalk.cyan("[Skills] Setting up progress bar..."));
+    centralizedSkillsMultiBar.addBar("skillsBar", skillsTexts.length, 0, { current: "none" });
+    while (skillsTexts.length > 0 && skillsTaskProcessor.getActiveTasks() < skillsTaskProcessor.maxTasks) {
+        skillsTaskProcessor.addTask(() => optimizedSkillsScrapper(context));
+    }
 
-	console.log(chalk.cyan("[Skills] Processing tasks..."));
-	await skillsTaskProcessor.processTasks();
+    console.log(chalk.cyan("[Skills] Processing tasks..."));
+    await skillsTaskProcessor.processTasks();
 
-	centralizedSkillsMultiBar.clearBars();
-	centralizedSkillsMultiBar.stopMultibar();
-	console.log(chalk.cyan(`[Skills] ${skillsData.length} skills scraped`));
+    centralizedSkillsMultiBar.clearBars();
+    centralizedSkillsMultiBar.stopMultibar();
+    console.log(chalk.cyan(`[Skills] ${skillsData.length} skills scraped`));
 
-	await fs.writeFile(`${PATHS.webScrapper.skills}/skills.json`, JSON.stringify(skillsData, null, 2));
-	console.log(chalk.green("[Done] Skills data saved."));
-	console.log(chalk.green("[Done] skills scraped."));
+    await fs.writeFile(`${PATHS.webScrapper.skills}/skills.json`, JSON.stringify(skillsData, null, 2));
+    console.log(chalk.green("[Done] Skills data saved."));
+    console.log(chalk.green("[Done] skills scraped."));
 }
 
 async function createContextWithNoAds(browser: Browser): Promise<Context> {
-	const googleAdUrls = ["https://ads.google.com/", "https://adservice.google.com/", "https://googleads.g.doubleclick.net/", "https://pagead2.googlesyndication.com/", "https://tpc.googlesyndication.com/", "https://www.googleadservices.com/", "https://googleads.g.doubleclick.net/pagead/"];
+    const googleAdUrls = ["https://ads.google.com/", "https://adservice.google.com/", "https://googleads.g.doubleclick.net/", "https://pagead2.googlesyndication.com/", "https://tpc.googlesyndication.com/", "https://www.googleadservices.com/", "https://googleads.g.doubleclick.net/pagead/"];
 
-	const context: Context = await browser.newContext();
+    const context: Context = await browser.newContext();
 
-	await context.route("*/**", async (route: Route) => {
-		const url = route.request().url();
+    await context.route("*/**", async (route: Route) => {
+        const url = route.request().url();
 
-		for (const adUrl of googleAdUrls) {
-			if (url.includes(adUrl)) {
-				route.abort();
+        for (const adUrl of googleAdUrls) {
+            if (url.includes(adUrl)) {
+                route.abort();
 
-				return;
-			}
-		}
+                return;
+            }
+        }
 
-		route.continue();
-	});
+        route.continue();
+    });
 
-	return context;
+    return context;
 }

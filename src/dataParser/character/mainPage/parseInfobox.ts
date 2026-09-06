@@ -1,7 +1,7 @@
 import type { CharacterMainPage } from "../../../types/models/character.js";
 import type { CharacterInfoBox, InfoboxNames } from "../../../types/models/uma_main_page/infobox.js";
 import type { TCharacterInfoBox, TInfoboxImage, TInfoboxNames, TInfoboxProfile, TInfoboxVoice, TProfileImageColor, TProfileShoeSize, TProfileSoloSong, TThreeSizes } from "../../../types/dataParser/infobox.js";
-import { charactersIdReference } from "../character.js";
+import { charactersIdReference } from "../../dataIndexing/dataIndexing.js";
 import { mainPageTables } from "./mainPageTables.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
 import InsertImage from "../../helpers/insertImage.js";

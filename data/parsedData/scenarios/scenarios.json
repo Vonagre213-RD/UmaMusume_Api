@@ -1,0 +1,604 @@
+{
+  "scenarios": {
+    "rows": [
+      {
+        "id": "scenario-0",
+        "logoImageId": "basic_image-16085",
+        "releaseDate": "2026-02-23",
+        "hasSecretEvents": false,
+        "statsCapId": "scenario_stats_cap-0"
+      },
+      {
+        "id": "scenario-1",
+        "logoImageId": "basic_image-16086",
+        "releaseDate": "2025-02-23",
+        "hasSecretEvents": true,
+        "statsCapId": "scenario_stats_cap-1"
+      },
+      {
+        "id": "scenario-2",
+        "logoImageId": "basic_image-16087",
+        "releaseDate": "2026-06-28",
+        "hasSecretEvents": true,
+        "statsCapId": "scenario_stats_cap-2"
+      },
+      {
+        "id": "scenario-3",
+        "logoImageId": "basic_image-16088",
+        "releaseDate": "2025-06-26",
+        "hasSecretEvents": true,
+        "statsCapId": "scenario_stats_cap-3"
+      },
+      {
+        "id": "scenario-4",
+        "logoImageId": "basic_image-16089",
+        "releaseDate": "2025-10-28",
+        "hasSecretEvents": true,
+        "statsCapId": "scenario_stats_cap-4"
+      },
+      {
+        "id": "scenario-5",
+        "logoImageId": "basic_image-16090",
+        "releaseDate": "2024-06-25",
+        "hasSecretEvents": true,
+        "statsCapId": "scenario_stats_cap-5"
+      },
+      {
+        "id": "scenario-6",
+        "logoImageId": "basic_image-16091",
+        "releaseDate": "2024-02-23",
+        "hasSecretEvents": true,
+        "statsCapId": "scenario_stats_cap-6"
+      },
+      {
+        "id": "scenario-7",
+        "logoImageId": "basic_image-16092",
+        "releaseDate": "2023-08-23",
+        "hasSecretEvents": false,
+        "statsCapId": "scenario_stats_cap-7"
+      },
+      {
+        "id": "scenario-8",
+        "logoImageId": "basic_image-16093",
+        "releaseDate": "2022-08-23",
+        "hasSecretEvents": true,
+        "statsCapId": "scenario_stats_cap-8"
+      },
+      {
+        "id": "scenario-9",
+        "logoImageId": "basic_image-16094",
+        "releaseDate": "2023-02-23",
+        "hasSecretEvents": true,
+        "statsCapId": "scenario_stats_cap-9"
+      },
+      {
+        "id": "scenario-10",
+        "logoImageId": "basic_image-16095",
+        "releaseDate": "2021-08-29",
+        "hasSecretEvents": true,
+        "statsCapId": "scenario_stats_cap-10"
+      },
+      {
+        "id": "scenario-11",
+        "logoImageId": "basic_image-16096",
+        "releaseDate": "2021-02-24",
+        "hasSecretEvents": true,
+        "statsCapId": "scenario_stats_cap-11"
+      },
+      {
+        "id": "scenario-12",
+        "logoImageId": "basic_image-16097",
+        "releaseDate": "2022-02-23",
+        "hasSecretEvents": false,
+        "statsCapId": "scenario_stats_cap-12"
+      },
+      {
+        "id": "scenario-13",
+        "logoImageId": "basic_image-16098",
+        "releaseDate": "2024-10-28",
+        "hasSecretEvents": true,
+        "statsCapId": "scenario_stats_cap-13"
+      }
+    ],
+    "index": {},
+    "sqlTableName": "scenarios"
+  },
+  "scenarioStatsCaps": {
+    "rows": [
+      {
+        "id": "scenario_stats_cap-0",
+        "scenarioId": "scenario-0",
+        "speed": 2100,
+        "stamina": 1700,
+        "power": 1700,
+        "guts": 1700,
+        "wit": 1800
+      },
+      {
+        "id": "scenario_stats_cap-1",
+        "scenarioId": "scenario-1",
+        "speed": 1850,
+        "stamina": 1600,
+        "power": 1600,
+        "guts": 1500,
+        "wit": 1450
+      },
+      {
+        "id": "scenario_stats_cap-2",
+        "scenarioId": "scenario-2",
+        "speed": 2150,
+        "stamina": 1800,
+        "power": 1700,
+        "guts": 1700,
+        "wit": 1800
+      },
+      {
+        "id": "scenario_stats_cap-3",
+        "scenarioId": "scenario-3",
+        "speed": 1850,
+        "stamina": 1700,
+        "power": 1700,
+        "guts": 1600,
+        "wit": 1300
+      },
+      {
+        "id": "scenario_stats_cap-4",
+        "scenarioId": "scenario-4",
+        "speed": 1900,
+        "stamina": 1800,
+        "power": 1700,
+        "guts": 1700,
+        "wit": 1400
+      },
+      {
+        "id": "scenario_stats_cap-5",
+        "scenarioId": "scenario-5",
+        "speed": 1750,
+        "stamina": 1000,
+        "power": 1700,
+        "guts": 1700,
+        "wit": 1350
+      },
+      {
+        "id": "scenario_stats_cap-6",
+        "scenarioId": "scenario-6",
+        "speed": 1700,
+        "stamina": 1500,
+        "power": 1500,
+        "guts": 1500,
+        "wit": 1300
+      },
+      {
+        "id": "scenario_stats_cap-7",
+        "scenarioId": "scenario-7",
+        "speed": 1600,
+        "stamina": 1600,
+        "power": 1500,
+        "guts": 1500,
+        "wit": 1300
+      },
+      {
+        "id": "scenario_stats_cap-8",
+        "scenarioId": "scenario-8",
+        "speed": 1600,
+        "stamina": 1300,
+        "power": 1300,
+        "guts": 1500,
+        "wit": 1300
+      },
+      {
+        "id": "scenario_stats_cap-9",
+        "scenarioId": "scenario-9",
+        "speed": 1500,
+        "stamina": 1400,
+        "power": 1500,
+        "guts": 1300,
+        "wit": 1300
+      },
+      {
+        "id": "scenario_stats_cap-10",
+        "scenarioId": "scenario-10",
+        "speed": 1300,
+        "stamina": 1300,
+        "power": 1300,
+        "guts": 1300,
+        "wit": 1800
+      },
+      {
+        "id": "scenario_stats_cap-11",
+        "scenarioId": "scenario-11",
+        "speed": 1400,
+        "stamina": 1400,
+        "power": 1400,
+        "guts": 1400,
+        "wit": 1400
+      },
+      {
+        "id": "scenario_stats_cap-12",
+        "scenarioId": "scenario-12",
+        "speed": 1200,
+        "stamina": 1900,
+        "power": 1200,
+        "guts": 1200,
+        "wit": 1500
+      },
+      {
+        "id": "scenario_stats_cap-13",
+        "scenarioId": "scenario-13",
+        "speed": 1750,
+        "stamina": 1700,
+        "power": 1500,
+        "guts": 1300,
+        "wit": 1300
+      }
+    ],
+    "index": {},
+    "sqlTableName": "scenario_stats_caps"
+  },
+  "scenarioLinks": {
+    "rows": [
+      {
+        "id": "scenario_link-0",
+        "scenarioId": "scenario-0",
+        "link": "character-148"
+      },
+      {
+        "id": "scenario_link-1",
+        "scenarioId": "scenario-0",
+        "link": "character-177"
+      },
+      {
+        "id": "scenario_link-2",
+        "scenarioId": "scenario-0",
+        "link": "character-208"
+      },
+      {
+        "id": "scenario_link-3",
+        "scenarioId": "scenario-0",
+        "link": "character-151"
+      },
+      {
+        "id": "scenario_link-4",
+        "scenarioId": "scenario-0",
+        "link": "character-261"
+      },
+      {
+        "id": "scenario_link-5",
+        "scenarioId": "scenario-0",
+        "link": "character-180"
+      },
+      {
+        "id": "scenario_link-6",
+        "scenarioId": "scenario-1",
+        "link": "character-226"
+      },
+      {
+        "id": "scenario_link-7",
+        "scenarioId": "scenario-1",
+        "link": "character-225"
+      },
+      {
+        "id": "scenario_link-8",
+        "scenarioId": "scenario-1",
+        "link": "character-192"
+      },
+      {
+        "id": "scenario_link-9",
+        "scenarioId": "scenario-1",
+        "link": "character-206"
+      },
+      {
+        "id": "scenario_link-10",
+        "scenarioId": "scenario-1",
+        "link": "character-155"
+      },
+      {
+        "id": "scenario_link-11",
+        "scenarioId": "scenario-1",
+        "link": "character-281"
+      },
+      {
+        "id": "scenario_link-12",
+        "scenarioId": "scenario-2",
+        "link": "character-150"
+      },
+      {
+        "id": "scenario_link-13",
+        "scenarioId": "scenario-2",
+        "link": "character-186"
+      },
+      {
+        "id": "scenario_link-14",
+        "scenarioId": "scenario-2",
+        "link": "character-201"
+      },
+      {
+        "id": "scenario_link-15",
+        "scenarioId": "scenario-2",
+        "link": "character-199"
+      },
+      {
+        "id": "scenario_link-16",
+        "scenarioId": "scenario-2",
+        "link": "character-128"
+      },
+      {
+        "id": "scenario_link-17",
+        "scenarioId": "scenario-2",
+        "link": "character-283"
+      },
+      {
+        "id": "scenario_link-18",
+        "scenarioId": "scenario-2",
+        "link": "character-269"
+      },
+      {
+        "id": "scenario_link-19",
+        "scenarioId": "scenario-3",
+        "link": "character-237"
+      },
+      {
+        "id": "scenario_link-20",
+        "scenarioId": "scenario-3",
+        "link": "character-193"
+      },
+      {
+        "id": "scenario_link-21",
+        "scenarioId": "scenario-3",
+        "link": "character-168"
+      },
+      {
+        "id": "scenario_link-22",
+        "scenarioId": "scenario-3",
+        "link": "character-157"
+      },
+      {
+        "id": "scenario_link-23",
+        "scenarioId": "scenario-3",
+        "link": "character-216"
+      },
+      {
+        "id": "scenario_link-24",
+        "scenarioId": "scenario-3",
+        "link": "character-284"
+      },
+      {
+        "id": "scenario_link-25",
+        "scenarioId": "scenario-4",
+        "link": "character-241"
+      },
+      {
+        "id": "scenario_link-26",
+        "scenarioId": "scenario-4",
+        "link": "character-194"
+      },
+      {
+        "id": "scenario_link-27",
+        "scenarioId": "scenario-4",
+        "link": "character-243"
+      },
+      {
+        "id": "scenario_link-28",
+        "scenarioId": "scenario-4",
+        "link": "character-165"
+      },
+      {
+        "id": "scenario_link-29",
+        "scenarioId": "scenario-4",
+        "link": "character-252"
+      },
+      {
+        "id": "scenario_link-30",
+        "scenarioId": "scenario-4",
+        "link": "character-268"
+      },
+      {
+        "id": "scenario_link-31",
+        "scenarioId": "scenario-5",
+        "link": "character-228"
+      },
+      {
+        "id": "scenario_link-32",
+        "scenarioId": "scenario-5",
+        "link": "character-162"
+      },
+      {
+        "id": "scenario_link-33",
+        "scenarioId": "scenario-5",
+        "link": "character-210"
+      },
+      {
+        "id": "scenario_link-34",
+        "scenarioId": "scenario-5",
+        "link": "character-202"
+      },
+      {
+        "id": "scenario_link-35",
+        "scenarioId": "scenario-5",
+        "link": "character-171"
+      },
+      {
+        "id": "scenario_link-36",
+        "scenarioId": "scenario-5",
+        "link": "character-286"
+      },
+      {
+        "id": "scenario_link-37",
+        "scenarioId": "scenario-6",
+        "link": "character-251"
+      },
+      {
+        "id": "scenario_link-38",
+        "scenarioId": "scenario-6",
+        "link": "character-193"
+      },
+      {
+        "id": "scenario_link-39",
+        "scenarioId": "scenario-6",
+        "link": "character-253"
+      },
+      {
+        "id": "scenario_link-40",
+        "scenarioId": "scenario-6",
+        "link": "character-199"
+      },
+      {
+        "id": "scenario_link-41",
+        "scenarioId": "scenario-6",
+        "link": "character-242"
+      },
+      {
+        "id": "scenario_link-42",
+        "scenarioId": "scenario-6",
+        "link": "character-276"
+      },
+      {
+        "id": "scenario_link-43",
+        "scenarioId": "scenario-7",
+        "link": "character-158"
+      },
+      {
+        "id": "scenario_link-44",
+        "scenarioId": "scenario-7",
+        "link": "character-146"
+      },
+      {
+        "id": "scenario_link-45",
+        "scenarioId": "scenario-7",
+        "link": "character-179"
+      },
+      {
+        "id": "scenario_link-46",
+        "scenarioId": "scenario-7",
+        "link": "character-196"
+      },
+      {
+        "id": "scenario_link-47",
+        "scenarioId": "scenario-7",
+        "link": "character-220"
+      },
+      {
+        "id": "scenario_link-48",
+        "scenarioId": "scenario-7",
+        "link": "character-225"
+      },
+      {
+        "id": "scenario_link-49",
+        "scenarioId": "scenario-7",
+        "link": "character-239"
+      },
+      {
+        "id": "scenario_link-50",
+        "scenarioId": "scenario-7",
+        "link": "character-206"
+      },
+      {
+        "id": "scenario_link-51",
+        "scenarioId": "scenario-7",
+        "link": "character-125"
+      },
+      {
+        "id": "scenario_link-52",
+        "scenarioId": "scenario-7",
+        "link": "character-131"
+      },
+      {
+        "id": "scenario_link-53",
+        "scenarioId": "scenario-7",
+        "link": "character-174"
+      },
+      {
+        "id": "scenario_link-54",
+        "scenarioId": "scenario-7",
+        "link": "character-247"
+      },
+      {
+        "id": "scenario_link-55",
+        "scenarioId": "scenario-7",
+        "link": "character-271"
+      },
+      {
+        "id": "scenario_link-56",
+        "scenarioId": "scenario-8",
+        "link": "character-226"
+      },
+      {
+        "id": "scenario_link-57",
+        "scenarioId": "scenario-8",
+        "link": "character-115"
+      },
+      {
+        "id": "scenario_link-58",
+        "scenarioId": "scenario-8",
+        "link": "character-224"
+      },
+      {
+        "id": "scenario_link-59",
+        "scenarioId": "scenario-8",
+        "link": "character-194"
+      },
+      {
+        "id": "scenario_link-60",
+        "scenarioId": "scenario-8",
+        "link": "character-269"
+      },
+      {
+        "id": "scenario_link-61",
+        "scenarioId": "scenario-9",
+        "link": "character-262"
+      },
+      {
+        "id": "scenario_link-62",
+        "scenarioId": "scenario-10",
+        "link": "character-236"
+      },
+      {
+        "id": "scenario_link-63",
+        "scenarioId": "scenario-10",
+        "link": "character-210"
+      },
+      {
+        "id": "scenario_link-64",
+        "scenarioId": "scenario-10",
+        "link": "character-161"
+      },
+      {
+        "id": "scenario_link-65",
+        "scenarioId": "scenario-10",
+        "link": "character-275"
+      },
+      {
+        "id": "scenario_link-66",
+        "scenarioId": "scenario-11",
+        "link": "character-257"
+      },
+      {
+        "id": "scenario_link-67",
+        "scenarioId": "scenario-13",
+        "link": "character-124"
+      },
+      {
+        "id": "scenario_link-68",
+        "scenarioId": "scenario-13",
+        "link": "character-198"
+      },
+      {
+        "id": "scenario_link-69",
+        "scenarioId": "scenario-13",
+        "link": "character-118"
+      },
+      {
+        "id": "scenario_link-70",
+        "scenarioId": "scenario-13",
+        "link": "character-233"
+      },
+      {
+        "id": "scenario_link-71",
+        "scenarioId": "scenario-13",
+        "link": "character-238"
+      }
+    ],
+    "index": {},
+    "sqlTableName": "scenario_links"
+  }
+}

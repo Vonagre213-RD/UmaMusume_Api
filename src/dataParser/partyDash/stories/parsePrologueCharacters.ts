@@ -1,6 +1,6 @@
 import type { TStoryPrologueCharacter } from "../../../types/dataParser/partyDash/stories/story.js";
 import type { PrologueStory } from "../../../types/models/party_dash/story.js";
-import { charactersIdReference } from "../../character/character.js";
+import { charactersIdReference } from "../../dataIndexing/dataIndexing.js";
 import InsertImage from "../../helpers/insertImage.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
 import { storyTables } from "./storyTables.js";

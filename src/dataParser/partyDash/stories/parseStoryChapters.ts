@@ -1,6 +1,6 @@
 import type { TStoryChapter, TStoryChapterCharacter } from "../../../types/dataParser/partyDash/stories/story.js";
 import type { Chapter } from "../../../types/models/party_dash/story.js";
-import { charactersIdReference } from "../../character/character.js";
+import { charactersIdReference } from "../../dataIndexing/dataIndexing.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
 import { storyTables } from "./storyTables.js";
 

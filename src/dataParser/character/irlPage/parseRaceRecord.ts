@@ -2,7 +2,7 @@ import type { RaceRecordEntry } from "../../../types/models/irl_page/race_record
 import type { TRaceRecordEntry, TRaceRecordEntry_Character } from "../../../types/dataParser/character/irlPage/raceRecord.js";
 import { irlPageTables } from "./irlPageTables.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { charactersIdReference } from "../character.js";
+import { charactersIdReference } from "../../dataIndexing/dataIndexing.js";
 
 export function parseRaceRecord(raceRecord: RaceRecordEntry[]): void {
     for (const entry of raceRecord) {

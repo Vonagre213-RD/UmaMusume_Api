@@ -12,7 +12,7 @@ export async function initialize(): Promise<void> {
         ...Object.values(PATHS.parsedPaths)
     ];
 
-    sf.mkdirSync(`${PATHS.errors}/errors.json`)
+    sf.mkdirSync(`./data/webScrapper/reports/`, {recursive: true})
     await Promise.all(
         paths.map(async (value) => {
             const exists = sf.existsSync(value)

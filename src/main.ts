@@ -3,7 +3,7 @@ import chalk from "chalk";
 import { initialize } from "./scraper/helpers/initialize.js";
 import { testScrapeSupport } from "./scraper/supports/testScrapeSupport.js";
 import { webInformationScrapper } from "./scraper/web_information_scrapper.js";
-import { PATHS } from "./variables/globals.js";
+import { errors, PATHS } from "./variables/globals.js";
 import { errorsReport } from "./variables/report.js";
 import { CONFIGURATION_DATA } from "./variables/configuration_data.js";
 import { webDataParser } from "./dataParser/webDataParser.js";
@@ -28,7 +28,7 @@ async function main(): Promise<void> {
         await testScrapeSupport();
     }
 
-    await fs.writeFile(PATHS.errors, JSON.stringify(errorsReport, null, 2));
+    await fs.writeFile(errors, JSON.stringify(errorsReport, null, 2));
     console.log(chalk.green("[Done] Error report saved."));
     console.log(chalk.green.bold("\n[Finished] All done."));
 }

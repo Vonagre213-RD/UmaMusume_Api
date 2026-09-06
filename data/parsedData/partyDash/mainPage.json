@@ -9,7 +9,8 @@
         "infoboxId": "party_dash_infobox-0"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "party_dash_main_pages"
   },
   "partyDashInfoBoxes": {
     "rows": [
@@ -21,7 +22,8 @@
         "gameInformationId": "party_dash_game_information-0"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "party_dash_info_boxes"
   },
   "partyDashInfoBoxNames": {
     "rows": [
@@ -33,7 +35,8 @@
         "chinese_traditional": ""
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "party_dash_info_box_names"
   },
   "partyDashGameInformations": {
     "rows": [
@@ -44,7 +47,8 @@
         "engine": ""
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "party_dash_game_informations"
   },
   "partyDashDevelopers": {
     "rows": [
@@ -59,7 +63,8 @@
         "name": "ARC SYSTEM WORKS"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "party_dash_developers"
   },
   "partyDashPlatforms": {
     "rows": [
@@ -79,7 +84,8 @@
         "name": "Nintendo Switch"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "party_dash_platforms"
   },
   "partyDashInfoBoxImages": {
     "rows": [
@@ -109,6 +115,7 @@
         "basicImageId": "basic_image-15243"
       }
     ],
-    "index": {}
+    "index": {},
+    "sqlTableName": "party_dash_info_box_images"
   }
 }

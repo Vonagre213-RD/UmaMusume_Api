@@ -1,6 +1,6 @@
 import type { Character } from "../../../types/models/character.js";
 import type { TGalleryPage, TGallerySection, TGallerySectionImage } from "../../../types/dataParser/character/galleryPage/gallery.js";
-import { charactersIdReference } from "../character.js";
+import { charactersIdReference } from "../../dataIndexing/dataIndexing.js";
 import { galleryPageTables } from "./galleryPageTables.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
 import InsertImage from "../../helpers/insertImage.js";

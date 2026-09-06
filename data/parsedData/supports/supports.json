@@ -1,0 +1,82 @@
+{
+  "supports": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "supports"
+  },
+  "supportNames": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_names"
+  },
+  "supportReleaseDates": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_release_dates"
+  },
+  "supportSkills": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_skills"
+  },
+  "supportHintSkills": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_hint_skills"
+  },
+  "supportEventSkills": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_event_skills"
+  },
+  "supportEffectLevels": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_effect_levels"
+  },
+  "supportEffects": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_effects"
+  },
+  "supportStatGainBlocks": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_stat_gain_blocks"
+  },
+  "supportStatGains": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_stat_gains"
+  },
+  "supportEventSections": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_event_sections"
+  },
+  "supportChainEventLevels": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_chain_event_levels"
+  },
+  "supportChainEvents": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_chain_events"
+  },
+  "supportEventChoices": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_event_choices"
+  },
+  "supportEventOutcomes": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_event_outcomes"
+  },
+  "supportEventOutcomeBonuses": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "support_event_outcome_bonuses"
+  }
+}

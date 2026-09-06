@@ -3,7 +3,7 @@ import type { TRelationship_Character, TRelationshipEntry } from "../../../types
 import type { TRelationshipTriviaLink, TTriviaEntry } from "../../../types/dataParser/character/mainPage/trivia.js";
 import { mainPageTables } from "./mainPageTables.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { charactersIdReference } from "../character.js";
+import { charactersIdReference } from "../../dataIndexing/dataIndexing.js";
 
 export function parseRelationships(mainPage: CharacterMainPage): void {
     if (mainPage.relationships) {

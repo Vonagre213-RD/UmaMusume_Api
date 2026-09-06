@@ -17,16 +17,16 @@ export interface IStoryTables {
 }
 
 export const storyTables: IStoryTables = {
-	stories: { rows: [], index: new Map() },
-	storyTranscripts: { rows: [], index: new Map() },
-	storyTranscriptEntries: { rows: [], index: new Map() },
-	storyDialogues: { rows: [], index: new Map() },
-	storyTranscriptLines: { rows: [], index: new Map() },
-	storyTranscriptLineCharacters: { rows: [], index: new Map() },
-	storyEpisodes: { rows: [], index: new Map() },
-	storyChapters: { rows: [], index: new Map() },
-	storyChapterCharacters: { rows: [], index: new Map() },
-	storyPrologueCharacters: { rows: [], index: new Map() },
-	eventsInEveryChapter: { rows: [], index: new Map() },
-	rewards: { rows: [], index: new Map() }
+	stories: { rows: [], index: new Map(), sqlTableName: "stories" },
+	storyTranscripts: { rows: [], index: new Map(), sqlTableName: "story_transcripts" },
+	storyTranscriptEntries: { rows: [], index: new Map(), sqlTableName: "story_transcript_entries" },
+	storyDialogues: { rows: [], index: new Map(), sqlTableName: "story_dialogues" },
+	storyTranscriptLines: { rows: [], index: new Map(), sqlTableName: "story_transcript_lines" },
+	storyTranscriptLineCharacters: { rows: [], index: new Map(), sqlTableName: "story_transcript_line_characters" },
+	storyEpisodes: { rows: [], index: new Map(), sqlTableName: "story_episodes" },
+	storyChapters: { rows: [], index: new Map(), sqlTableName: "story_chapters" },
+	storyChapterCharacters: { rows: [], index: new Map(), sqlTableName: "story_chapter_characters" },
+	storyPrologueCharacters: { rows: [], index: new Map(), sqlTableName: "story_prologue_characters" },
+	eventsInEveryChapter: { rows: [], index: new Map(), sqlTableName: "events_in_every_chapter" },
+	rewards: { rows: [], index: new Map(), sqlTableName: "rewards" }
 };

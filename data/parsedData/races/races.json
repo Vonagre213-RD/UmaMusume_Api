@@ -1,0 +1,12 @@
+{
+  "races": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "races"
+  },
+  "raceNames": {
+    "rows": [],
+    "index": {},
+    "sqlTableName": "race_names"
+  }
+}
