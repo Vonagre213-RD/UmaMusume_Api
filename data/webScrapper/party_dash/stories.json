@@ -10,7 +10,7 @@
         "prologueImage": {
           "url": "https://umamusu.wiki/w/images/9/9b/Party_Dash_Prologue_1.png",
           "name": "Party_Dash_Prologue_1.png",
-          "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_1.png.png"
+          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_1.png.png"
         },
         "dialogues": [
           {
@@ -43,7 +43,7 @@
         "prologueImage": {
           "url": "https://umamusu.wiki/w/images/2/23/Party_Dash_Prologue_2.png",
           "name": "Party_Dash_Prologue_2.png",
-          "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_2.png.png"
+          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_2.png.png"
         },
         "dialogues": [
           {
@@ -68,7 +68,7 @@
         "prologueImage": {
           "url": "https://umamusu.wiki/w/images/0/07/Party_Dash_Prologue_3.png",
           "name": "Party_Dash_Prologue_3.png",
-          "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_3.png.png"
+          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_3.png.png"
         },
         "dialogues": [
           {
@@ -81,7 +81,7 @@
         "prologueImage": {
           "url": "https://umamusu.wiki/w/images/d/de/Party_Dash_Prologue_4.png",
           "name": "Party_Dash_Prologue_4.png",
-          "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_4.png.png"
+          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_4.png.png"
         },
         "dialogues": [
           {
@@ -94,7 +94,7 @@
         "prologueImage": {
           "url": "https://umamusu.wiki/w/images/e/ef/Party_Dash_Prologue_5.png",
           "name": "Party_Dash_Prologue_5.png",
-          "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_5.png.png"
+          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_5.png.png"
         },
         "dialogues": [
           {
@@ -107,7 +107,7 @@
         "prologueImage": {
           "url": "https://umamusu.wiki/w/images/8/85/Party_Dash_Prologue_6.png",
           "name": "Party_Dash_Prologue_6.png",
-          "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_6.png.png"
+          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_6.png.png"
         },
         "dialogues": [
           {
@@ -128,7 +128,7 @@
         "prologueImage": {
           "url": "https://umamusu.wiki/w/images/3/32/Party_Dash_Prologue_7.png",
           "name": "Party_Dash_Prologue_7.png",
-          "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_7.png.png"
+          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_7.png.png"
         },
         "dialogues": [
           {
@@ -149,7 +149,7 @@
         "prologueImage": {
           "url": "https://umamusu.wiki/w/images/b/b5/Party_Dash_Prologue_8.png",
           "name": "Party_Dash_Prologue_8.png",
-          "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_8.png.png"
+          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_8.png.png"
         },
         "dialogues": [
           {
@@ -170,7 +170,7 @@
         "prologueImage": {
           "url": "https://umamusu.wiki/w/images/e/e0/Party_Dash_Prologue_9.png",
           "name": "Party_Dash_Prologue_9.png",
-          "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_9.png.png"
+          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_9.png.png"
         },
         "dialogues": [
           {
@@ -195,7 +195,7 @@
         "prologueImage": {
           "url": "https://umamusu.wiki/w/images/8/89/Party_Dash_Prologue_10.png",
           "name": "Party_Dash_Prologue_10.png",
-          "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_10.png.png"
+          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_10.png.png"
         },
         "dialogues": [
           {
@@ -220,7 +220,7 @@
         "prologueImage": {
           "url": "https://umamusu.wiki/w/images/0/0a/Party_Dash_Prologue_11.png",
           "name": "Party_Dash_Prologue_11.png",
-          "path": "resources/media/resources/media/defaultPath/Party_Dash_Prologue_11.png.png"
+          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_11.png.png"
         },
         "dialogues": [
           {
@@ -484,7 +484,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/3/31/Beyond_Our_Dreams%21_Party_Dash_1-1.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_1-1.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-1.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-1.png.png"
             },
             "dialogues": [
               {
@@ -509,7 +509,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/d/d0/Beyond_Our_Dreams%21_Party_Dash_1-2.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_1-2.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-2.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-2.png.png"
             },
             "dialogues": [
               {
@@ -566,7 +566,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/e/e8/Beyond_Our_Dreams%21_Party_Dash_1-3.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_1-3.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-3.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-3.png.png"
             },
             "dialogues": [
               {
@@ -663,7 +663,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/1/1b/Beyond_Our_Dreams%21_Party_Dash_1-4.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_1-4.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-4.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-4.png.png"
             },
             "dialogues": [
               {
@@ -720,7 +720,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/1/13/Beyond_Our_Dreams%21_Party_Dash_1-5.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_1-5.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-5.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-5.png.png"
             },
             "dialogues": [
               {
@@ -791,7 +791,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/f/f6/Beyond_Our_Dreams%21_Party_Dash_2-1.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_2-1.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-1.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-1.png.png"
             },
             "dialogues": [
               {
@@ -836,7 +836,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/0/0f/Beyond_Our_Dreams%21_Party_Dash_2-2.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_2-2.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-2.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-2.png.png"
             },
             "dialogues": [
               {
@@ -873,7 +873,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/9/90/Beyond_Our_Dreams%21_Party_Dash_2-3.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_2-3.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-3.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-3.png.png"
             },
             "dialogues": [
               {
@@ -1014,7 +1014,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/6/65/Beyond_Our_Dreams%21_Party_Dash_2-4.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_2-4.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-4.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-4.png.png"
             },
             "dialogues": [
               {
@@ -1035,7 +1035,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/e/ee/Beyond_Our_Dreams%21_Party_Dash_2-5.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_2-5.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-5.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-5.png.png"
             },
             "dialogues": [
               {
@@ -1072,7 +1072,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/1/14/Beyond_Our_Dreams%21_Party_Dash_2-6.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_2-6.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-6.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-6.png.png"
             },
             "dialogues": [
               {
@@ -1113,7 +1113,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/0/03/Beyond_Our_Dreams%21_Party_Dash_2-7.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_2-7.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-7.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-7.png.png"
             },
             "dialogues": [
               {
@@ -1140,7 +1140,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/0/08/Beyond_Our_Dreams%21_Party_Dash_3-1.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_3-1.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-1.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-1.png.png"
             },
             "dialogues": [
               {
@@ -1189,7 +1189,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/5/56/Beyond_Our_Dreams%21_Party_Dash_3-2.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_3-2.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-2.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-2.png.png"
             },
             "dialogues": [
               {
@@ -1226,7 +1226,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/e/e3/Beyond_Our_Dreams%21_Party_Dash_3-3.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_3-3.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-3.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-3.png.png"
             },
             "dialogues": [
               {
@@ -1247,7 +1247,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/6/68/Beyond_Our_Dreams%21_Party_Dash_3-4.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_3-4.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-4.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-4.png.png"
             },
             "dialogues": [
               {
@@ -1312,7 +1312,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/0/07/Beyond_Our_Dreams%21_Party_Dash_3-5.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_3-5.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-5.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-5.png.png"
             },
             "dialogues": [
               {
@@ -1377,7 +1377,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/7/78/Beyond_Our_Dreams%21_Party_Dash_3-6.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_3-6.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-6.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-6.png.png"
             },
             "dialogues": [
               {
@@ -1402,7 +1402,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/a/ad/Beyond_Our_Dreams%21_Party_Dash_3-7.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_3-7.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-7.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-7.png.png"
             },
             "dialogues": [
               {
@@ -1439,7 +1439,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/e/e8/Beyond_Our_Dreams%21_Party_Dash_3-8.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_3-8.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-8.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-8.png.png"
             },
             "dialogues": [
               {
@@ -1478,7 +1478,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/5/53/Beyond_Our_Dreams%21_Party_Dash_4-1.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_4-1.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-1.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-1.png.png"
             },
             "dialogues": [
               {
@@ -1527,7 +1527,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/3/31/Beyond_Our_Dreams%21_Party_Dash_4-2.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_4-2.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-2.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-2.png.png"
             },
             "dialogues": [
               {
@@ -1580,7 +1580,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/a/ac/Beyond_Our_Dreams%21_Party_Dash_4-3.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_4-3.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-3.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-3.png.png"
             },
             "dialogues": [
               {
@@ -1593,7 +1593,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/1/1b/Beyond_Our_Dreams%21_Party_Dash_4-4.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_4-4.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-4.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-4.png.png"
             },
             "dialogues": [
               {
@@ -1618,7 +1618,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/c/c6/Beyond_Our_Dreams%21_Party_Dash_4-5.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_4-5.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-5.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-5.png.png"
             },
             "dialogues": [
               {
@@ -1655,7 +1655,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/3/3b/Beyond_Our_Dreams%21_Party_Dash_4-6.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_4-6.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-6.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-6.png.png"
             },
             "dialogues": [
               {
@@ -1692,7 +1692,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/f/f1/Beyond_Our_Dreams%21_Party_Dash_4-7.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_4-7.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-7.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-7.png.png"
             },
             "dialogues": [
               {
@@ -1725,7 +1725,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/6/63/Beyond_Our_Dreams%21_Party_Dash_4-8.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_4-8.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-8.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-8.png.png"
             },
             "dialogues": [
               {
@@ -1754,7 +1754,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/5/55/Beyond_Our_Dreams%21_Party_Dash_4-9.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_4-9.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-9.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-9.png.png"
             },
             "dialogues": [
               {
@@ -1795,7 +1795,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/4/46/Beyond_Our_Dreams%21_Party_Dash_4-10.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_4-10.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-10.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-10.png.png"
             },
             "dialogues": [
               {
@@ -1830,7 +1830,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/f/f9/Beyond_Our_Dreams%21_Party_Dash_5-1.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_5-1.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-1.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-1.png.png"
             },
             "dialogues": [
               {
@@ -1847,7 +1847,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/4/48/Beyond_Our_Dreams%21_Party_Dash_5-2.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_5-2.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-2.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-2.png.png"
             },
             "dialogues": [
               {
@@ -1912,7 +1912,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/6/63/Beyond_Our_Dreams%21_Party_Dash_5-3.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_5-3.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-3.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-3.png.png"
             },
             "dialogues": [
               {
@@ -1925,7 +1925,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/2/24/Beyond_Our_Dreams%21_Party_Dash_5-4.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_5-4.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-4.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-4.png.png"
             },
             "dialogues": [
               {
@@ -1966,7 +1966,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/b/bf/Beyond_Our_Dreams%21_Party_Dash_5-5.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_5-5.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-5.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-5.png.png"
             },
             "dialogues": [
               {
@@ -2019,7 +2019,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/e/ef/Beyond_Our_Dreams%21_Party_Dash_5-6.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_5-6.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-6.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-6.png.png"
             },
             "dialogues": [
               {
@@ -2044,7 +2044,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/5/5c/Beyond_Our_Dreams%21_Party_Dash_5-7.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_5-7.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-7.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-7.png.png"
             },
             "dialogues": [
               {
@@ -2089,7 +2089,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/1/11/Beyond_Our_Dreams%21_Party_Dash_5-8.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_5-8.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-8.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-8.png.png"
             },
             "dialogues": [
               {
@@ -2126,7 +2126,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/a/a1/Beyond_Our_Dreams%21_Party_Dash_5-9.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_5-9.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-9.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-9.png.png"
             },
             "dialogues": [
               {
@@ -2179,7 +2179,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/4/4b/Beyond_Our_Dreams%21_Party_Dash_5-10.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_5-10.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-10.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-10.png.png"
             },
             "dialogues": [
               {
@@ -2206,7 +2206,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/f/f4/Beyond_Our_Dreams%21_Party_Dash_6-1.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_6-1.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-1.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-1.png.png"
             },
             "dialogues": [
               {
@@ -2219,7 +2219,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/c/c6/Beyond_Our_Dreams%21_Party_Dash_6-2.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_6-2.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-2.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-2.png.png"
             },
             "dialogues": [
               {
@@ -2280,7 +2280,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/b/b7/Beyond_Our_Dreams%21_Party_Dash_6-3.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_6-3.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-3.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-3.png.png"
             },
             "dialogues": [
               {
@@ -2305,7 +2305,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/a/af/Beyond_Our_Dreams%21_Party_Dash_6-4.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_6-4.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-4.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-4.png.png"
             },
             "dialogues": [
               {
@@ -2362,7 +2362,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/b/b2/Beyond_Our_Dreams%21_Party_Dash_6-5.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_6-5.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-5.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-5.png.png"
             },
             "dialogues": [
               {
@@ -2423,7 +2423,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/6/65/Beyond_Our_Dreams%21_Party_Dash_6-6.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_6-6.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-6.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-6.png.png"
             },
             "dialogues": [
               {
@@ -2448,7 +2448,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/9/9e/Beyond_Our_Dreams%21_Party_Dash_6-7.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_6-7.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-7.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-7.png.png"
             },
             "dialogues": [
               {
@@ -2505,7 +2505,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/a/a7/Beyond_Our_Dreams%21_Party_Dash_6-8.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_6-8.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-8.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-8.png.png"
             },
             "dialogues": [
               {
@@ -2545,7 +2545,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/d/d3/Beyond_Our_Dreams%21_Party_Dash_7-1.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-1.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-1.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-1.png.png"
             },
             "dialogues": [
               {
@@ -2574,7 +2574,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/b/b5/Beyond_Our_Dreams%21_Party_Dash_7-2.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-2.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-2.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-2.png.png"
             },
             "dialogues": [
               {
@@ -2599,7 +2599,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/9/99/Beyond_Our_Dreams%21_Party_Dash_7-3.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-3.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-3.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-3.png.png"
             },
             "dialogues": []
           },
@@ -2607,7 +2607,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/0/00/Beyond_Our_Dreams%21_Party_Dash_7-4.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-4.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-4.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-4.png.png"
             },
             "dialogues": [
               {
@@ -2656,7 +2656,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/d/d9/Beyond_Our_Dreams%21_Party_Dash_7-5.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-5.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-5.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-5.png.png"
             },
             "dialogues": [
               {
@@ -2673,7 +2673,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/4/4f/Beyond_Our_Dreams%21_Party_Dash_7-6.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-6.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-6.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-6.png.png"
             },
             "dialogues": [
               {
@@ -2698,7 +2698,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/1/1f/Beyond_Our_Dreams%21_Party_Dash_7-7.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-7.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-7.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-7.png.png"
             },
             "dialogues": [
               {
@@ -2715,7 +2715,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/6/6d/Beyond_Our_Dreams%21_Party_Dash_7-8.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-8.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-8.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-8.png.png"
             },
             "dialogues": [
               {
@@ -2760,7 +2760,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/d/d0/Beyond_Our_Dreams%21_Party_Dash_7-9.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-9.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-9.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-9.png.png"
             },
             "dialogues": [
               {
@@ -2805,7 +2805,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/e/e9/Beyond_Our_Dreams%21_Party_Dash_7-10.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-10.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-10.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-10.png.png"
             },
             "dialogues": [
               {
@@ -2822,7 +2822,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/d/db/Beyond_Our_Dreams%21_Party_Dash_7-11.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-11.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-11.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-11.png.png"
             },
             "dialogues": [
               {
@@ -2843,7 +2843,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/4/4f/Beyond_Our_Dreams%21_Party_Dash_7-12.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-12.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-12.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-12.png.png"
             },
             "dialogues": [
               {
@@ -2892,7 +2892,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/0/0a/Beyond_Our_Dreams%21_Party_Dash_7-13.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-13.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-13.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-13.png.png"
             },
             "dialogues": [
               {
@@ -2913,7 +2913,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/1/1d/Beyond_Our_Dreams%21_Party_Dash_7-14.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-14.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-14.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-14.png.png"
             },
             "dialogues": [
               {
@@ -2954,7 +2954,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/b/b8/Beyond_Our_Dreams%21_Party_Dash_7-15.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_7-15.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-15.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-15.png.png"
             },
             "dialogues": [
               {
@@ -2971,7 +2971,7 @@
             "prologueImage": {
               "url": "https://umamusu.wiki/w/images/e/e1/Beyond_Our_Dreams%21_Party_Dash_Ending.png",
               "name": "Beyond_Our_Dreams%21_Party_Dash_Ending.png",
-              "path": "resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_Ending.png.png"
+              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_Ending.png.png"
             },
             "dialogues": []
           }
@@ -3023,7 +3023,8 @@
           "El Condor Pasa",
           "Grass Wonder",
           "Seiun Sky",
-          "and King Halo."
+          "",
+          "King Halo"
         ]
       },
       {
@@ -3035,7 +3036,8 @@
           "Seiun Sky",
           "King Halo",
           "Oguri Cap",
-          "and Yayoi Akikawa."
+          "",
+          "Yayoi Akikawa"
         ]
       },
       {
@@ -3050,7 +3052,8 @@
           "Silence Suzuka",
           "Mejiro Dober",
           "Mejiro Bright",
-          "and Matikanefukukitaru."
+          "",
+          "Matikanefukukitaru"
         ]
       },
       {
@@ -3065,7 +3068,8 @@
           "Mejiro McQueen",
           "Symboli Rudolf",
           "Tsurumaru Tsuyoshi",
-          "and Tokai Teio."
+          "",
+          "Tokai Teio"
         ]
       },
       {
@@ -3082,7 +3086,8 @@
           "Still in Love",
           "Sweep Tosho",
           "Yayoi Akikawa",
-          "and Tazuna Hayakawa."
+          "",
+          "Tazuna Hayakawa"
         ]
       },
       {
@@ -3095,7 +3100,8 @@
           "King Halo",
           "Oguri Cap",
           "Yayoi Akikawa",
-          "and Tazuna Hayakawa."
+          "",
+          "Tazuna Hayakawa"
         ]
       },
       {
@@ -3109,7 +3115,8 @@
           "Team Freesia",
           "Team Lily",
           "Team Rose",
-          "and Yayoi Akikawa."
+          "",
+          "Yayoi Akikawa"
         ]
       }
     ],
@@ -3167,94 +3174,45 @@
     "rewards": [
       {
         "chapter": "Chapter 1",
-        "event": "Hurtling Hurdles",
-        "characterOfThePlayer": "Special Week",
-        "characterOfTheNPC": "El Condor Pasa, Grass Wonder, Seiun Sky, or King Halo.",
-        "difficulty": "Maiden"
+        "matchCompletion": "X160 Fans /X320 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 2",
-        "event": "Gourmet Gauntlet",
-        "characterOfThePlayer": "Eater Special Week , Server Grass Wonder, Seiun Sky, or King Halo",
-        "characterOfTheNPC": "Eater Oguri Cap , Server El Condor Pasa",
-        "difficulty": "Maiden"
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 3",
-        "event": "Dodgeball Demolition",
-        "characterOfThePlayer": "Anyone in Team Cosmos",
-        "characterOfTheNPC": "Anyone in Team Freesia",
-        "difficulty": "Maiden"
+        "matchCompletion": "X270 Fans /X530 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 4",
-        "event": "Gourmet Gauntlet",
-        "characterOfThePlayer": "Eater Special Week , Server King Halo",
-        "characterOfTheNPC": "Eater Mejiro McQueen , Server Gold Ship",
-        "difficulty": "Maiden"
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 5",
-        "event": "Blazing Baskets",
-        "characterOfThePlayer": "Anyone in Team Cosmos",
-        "characterOfTheNPC": "Anyone in Team Lily",
-        "difficulty": "Maiden"
+        "matchCompletion": "X190 Fans /X370 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 6",
-        "event": "Gourmet Gauntlet",
-        "characterOfThePlayer": "Eater Special Week , Server Grass Wonder, or El Condor Pasa",
-        "characterOfTheNPC": "Eater Oguri Cap , Server King Halo or Seiun Sky",
-        "difficulty": "Normal"
+        "matchCompletion": "X250 Fans /X470 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 7",
-        "event": "Slapdash Grand Prix",
-        "characterOfThePlayer": "Anyone in Team Cosmos (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
-        "characterOfTheNPC": "One member of all of the other teams",
-        "difficulty": "Normal"
-      },
-      {
-        "chapter": "Chapter 1",
-        "event": "X160 Fans /X320 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 2",
-        "event": "X240 Fans /X450 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 3",
-        "event": "X270 Fans /X530 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 4",
-        "event": "X240 Fans /X450 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 5",
-        "event": "X190 Fans /X370 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 6",
-        "event": "X250 Fans /X470 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 7",
-        "event": "X2.150 Fans /X4.180 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
-        "characterOfTheNPC": "X4.000 Fans /X14.000 Tracen Points/Unlock Oguri Cap"
+        "matchCompletion": "X2.150 Fans /X4.180 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X4.000 Fans /X14.000 Tracen Points/Unlock Oguri Cap"
       }
     ],
     "storyImage": {
@@ -3405,7 +3363,8 @@
           "Silence Suzuka",
           "Air Groove",
           "Mejiro Bright",
-          "Matikanefukukitaru and Mejiro Dober."
+          "Matikanefukukitaru",
+          "Mejiro Dober"
         ]
       },
       {
@@ -3418,7 +3377,8 @@
           "Mejiro Dober",
           "Special Week",
           "Seiun Sky",
-          "Satono Diamond and Kitazan Black."
+          "Satono Diamond",
+          "Kitazan Black"
         ]
       },
       {
@@ -3428,7 +3388,8 @@
           "Air Groove",
           "Mejiro Bright",
           "Matikanefukukitaru",
-          "Mejiro Dober and Mejiro McQueen."
+          "Mejiro Dober",
+          "Mejiro McQueen"
         ]
       },
       {
@@ -3437,7 +3398,8 @@
           "Silence Suzuka",
           "Air Groove",
           "Mejiro Bright",
-          "Matikanefukukitaru and Mejiro Dober."
+          "Matikanefukukitaru",
+          "Mejiro Dober"
         ]
       },
       {
@@ -3451,7 +3413,8 @@
           "King Halo",
           "Special Week",
           "Seiun Sky",
-          "El Condor Pasa and Grass Wonder."
+          "El Condor Pasa",
+          "Grass Wonder"
         ]
       },
       {
@@ -3460,7 +3423,8 @@
           "Silence Suzuka",
           "Air Groove",
           "Mejiro Bright",
-          "Matikanefukukitaru and Mejiro Dober."
+          "Matikanefukukitaru",
+          "Mejiro Dober"
         ]
       },
       {
@@ -3472,7 +3436,8 @@
           "Matikanefukukitaru",
           "Mejiro Dober",
           "Team Cosmos",
-          "Team Lily and Team Rose."
+          "Team Lily",
+          "Team Rose"
         ]
       }
     ],
@@ -3530,94 +3495,45 @@
     "rewards": [
       {
         "chapter": "Chapter 1",
-        "event": "Dodgeball Demolition",
-        "characterOfThePlayer": "Anyone in Team Freesia",
-        "characterOfTheNPC": "Anyone in Team Freesia (except for the character that the player chooses)",
-        "difficulty": "Maiden"
+        "matchCompletion": "X160 Fans /X320 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 2",
-        "event": "Gourmet Gauntlet",
-        "characterOfThePlayer": "Server Silence Suzuka, Eater Anyone in Team Freesia except for Suzuka",
-        "characterOfTheNPC": "Server Seiun Sky, Eater Special Week / Server Kitasan Black, Eater Satono Diamond",
-        "difficulty": "Maiden"
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 3",
-        "event": "Dodgeball Demolition",
-        "characterOfThePlayer": "Mejiro Dober",
-        "characterOfTheNPC": "Air Groove, Mejiro McQueen and Matikanefukukitaru",
-        "difficulty": "Maiden"
+        "matchCompletion": "X270 Fans /X530 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 4",
-        "event": "Blazing Baskets",
-        "characterOfThePlayer": "Mejiro Dober, Mejiro Bright or Matikanefukukitaru",
-        "characterOfTheNPC": "Air Groove",
-        "difficulty": "Maiden"
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 5",
-        "event": "Hurtling Hurdles",
-        "characterOfThePlayer": "Silence Suzuka",
-        "characterOfTheNPC": "King Halo, Grass Wonder or Seiun Sky",
-        "difficulty": "Maiden"
+        "matchCompletion": "X190 Fans /X370 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 6",
-        "event": "Dodgeball Demolition",
-        "characterOfThePlayer": "Anyone in Team Freesia",
-        "characterOfTheNPC": "One member of all of the other teams",
-        "difficulty": "Normal"
+        "matchCompletion": "X250 Fans /X470 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 7",
-        "event": "Slapdash Grand Prix",
-        "characterOfThePlayer": "Anyone in Team Freesia (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
-        "characterOfTheNPC": "One member of all of the other teams",
-        "difficulty": "Normal"
-      },
-      {
-        "chapter": "Chapter 1",
-        "event": "X160 Fans /X320 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 2",
-        "event": "X240 Fans /X450 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 3",
-        "event": "X270 Fans /X530 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 4",
-        "event": "X240 Fans /X450 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 5",
-        "event": "X190 Fans /X370 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 6",
-        "event": "X250 Fans /X470 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 7",
-        "event": "X2.150 Fans /X4.180 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
-        "characterOfTheNPC": "X4.000 Fans /X14.000 Tracen Points/Unlock Satono Diamond"
+        "matchCompletion": "X2.150 Fans /X4.180 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X4.000 Fans /X14.000 Tracen Points/Unlock Satono Diamond"
       }
     ],
     "storyImage": null,
@@ -3670,7 +3586,8 @@
           "Symboli Rudolf",
           "Tokai Teio",
           "Tsurumaru Tsuyoshi",
-          "Mejiro McQueen and Gold Ship."
+          "Mejiro McQueen",
+          "Gold Ship"
         ]
       },
       {
@@ -3681,7 +3598,8 @@
           "Tsurumaru Tsuyoshi",
           "Mejiro McQueen",
           "Gold Ship",
-          "King Halo and Seiun Sky."
+          "King Halo",
+          "Seiun Sky"
         ]
       },
       {
@@ -3690,7 +3608,8 @@
           "Symboli Rudolf",
           "Tokai Teio",
           "Tsurumaru Tsuyoshi",
-          "Mejiro McQueen and Gold Ship."
+          "Mejiro McQueen",
+          "Gold Ship"
         ]
       },
       {
@@ -3699,7 +3618,8 @@
           "Symboli Rudolf",
           "Tokai Teio",
           "Tsurumaru Tsuyoshi",
-          "Mejiro McQueen and Gold Ship."
+          "Mejiro McQueen",
+          "Gold Ship"
         ]
       },
       {
@@ -3708,7 +3628,8 @@
           "Symboli Rudolf",
           "Tokai Teio",
           "Tsurumaru Tsuyoshi",
-          "Mejiro McQueen and Gold Ship."
+          "Mejiro McQueen",
+          "Gold Ship"
         ]
       },
       {
@@ -3717,7 +3638,8 @@
           "Symboli Rudolf",
           "Tokai Teio",
           "Tsurumaru Tsuyoshi",
-          "Mejiro McQueen and Gold Ship."
+          "Mejiro McQueen",
+          "Gold Ship"
         ]
       },
       {
@@ -3726,7 +3648,8 @@
           "Symboli Rudolf",
           "Tokai Teio",
           "Tsurumaru Tsuyoshi",
-          "Mejiro McQueen and Gold Ship."
+          "Mejiro McQueen",
+          "Gold Ship"
         ]
       }
     ],
@@ -3784,94 +3707,45 @@
     "rewards": [
       {
         "chapter": "Chapter 1",
-        "event": "Hurtling Hurdles",
-        "characterOfThePlayer": "Symboli Rudolf",
-        "characterOfTheNPC": "Anyone in Team Freesia",
-        "difficulty": "Maiden"
+        "matchCompletion": "X160 Fans /X320 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 2",
-        "event": "Blazing Baskets",
-        "characterOfThePlayer": "Tokai Teio or Tsurumaru Tsuyoshi",
-        "characterOfTheNPC": "King Halo or Seiun Sky",
-        "difficulty": "Maiden"
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 3",
-        "event": "Hurtling Hurdles",
-        "characterOfThePlayer": "Mejiro McQueen or Gold Ship",
-        "characterOfTheNPC": "Anyone in Team Cosmos and anyone in Team Lily",
-        "difficulty": "Maiden"
+        "matchCompletion": "X270 Fans /X530 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 4",
-        "event": "Dodgeball Demolition",
-        "characterOfThePlayer": "Tokai Teio or Tsurumaru Tsuyoshi",
-        "characterOfTheNPC": "Symboli Rudolf",
-        "difficulty": "Maiden"
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 5",
-        "event": "Gourmet Gauntlet",
-        "characterOfThePlayer": "Server Tokai Teio or Mejiro McQueen, Eater Tsurumaru Tsuyoshi",
-        "characterOfTheNPC": "Anyone in Team Freesia and anyone in Team Lily",
-        "difficulty": "Maiden"
+        "matchCompletion": "X190 Fans /X370 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 6",
-        "event": "Hurtling Hurdles",
-        "characterOfThePlayer": "Anyone in Team Rose except for Tsurumaru Tsuyoshi",
-        "characterOfTheNPC": "One member of all of the other teams",
-        "difficulty": "Normal"
+        "matchCompletion": "X250 Fans /X470 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 7",
-        "event": "Slapdash Grand Prix",
-        "characterOfThePlayer": "Anyone in Team Rose (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
-        "characterOfTheNPC": "One member of all of the other teams",
-        "difficulty": "Normal"
-      },
-      {
-        "chapter": "Chapter 1",
-        "event": "X160 Fans /X320 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 2",
-        "event": "X240 Fans /X450 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 3",
-        "event": "X270 Fans /X530 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 4",
-        "event": "X240 Fans /X450 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 5",
-        "event": "X190 Fans /X370 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 6",
-        "event": "X250 Fans /X470 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 7",
-        "event": "X2.150 Fans /X4.180 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
-        "characterOfTheNPC": "X4.000 Fans /X14.000 Tracen Points/Unlock Mr. C.B."
+        "matchCompletion": "X2.150 Fans /X4.180 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X4.000 Fans /X14.000 Tracen Points/Unlock Mr. C.B."
       }
     ],
     "storyImage": {
@@ -3929,7 +3803,8 @@
           "Sweep Tosho",
           "Daiwa Scarlet",
           "Vodka",
-          "and Still in Love."
+          "",
+          "Still in Love"
         ]
       },
       {
@@ -3945,7 +3820,8 @@
           "Special Week",
           "Tokai Teio",
           "Air Groove",
-          "and Grass Wonder."
+          "",
+          "Grass Wonder"
         ]
       },
       {
@@ -3958,7 +3834,8 @@
           "Still in Love",
           "Gold Ship",
           "Matikanefukukitaru",
-          "and El Condor Pasa."
+          "",
+          "El Condor Pasa"
         ]
       },
       {
@@ -3969,7 +3846,8 @@
           "Daiwa Scarlet",
           "Vodka",
           "Still in Love",
-          "and Kitasan Black."
+          "",
+          "Kitasan Black"
         ]
       },
       {
@@ -3979,7 +3857,8 @@
           "Sweep Tosho",
           "Still in Love",
           "Vodka",
-          "and Daiwa Scarlet."
+          "",
+          "Daiwa Scarlet"
         ]
       },
       {
@@ -3995,7 +3874,8 @@
           "Grass Wonder",
           "Special Week",
           "Mejiro Bright",
-          "and Mejiro Dober."
+          "",
+          "Mejiro Dober"
         ]
       },
       {
@@ -4006,7 +3886,8 @@
           "Still in Love",
           "Vodka",
           "Daiwa Scarlet",
-          "and Kitasan Black."
+          "",
+          "Kitasan Black"
         ]
       }
     ],
@@ -4064,94 +3945,45 @@
     "rewards": [
       {
         "chapter": "Chapter 1",
-        "event": "Blazing Baskets",
-        "characterOfThePlayer": "Anyone in Team Lily",
-        "characterOfTheNPC": "Two other members of Team Lily",
-        "difficulty": "Maiden"
+        "matchCompletion": "X160 Fans /X320 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 2",
-        "event": "Gourmet Gauntlet",
-        "characterOfThePlayer": "Daiwa Scarlet and Vodka",
-        "characterOfTheNPC": "Eater: Symboli Rudolf, Mejiro Dober and Special Week Server: Tokai Teio, Air Groove and Grass Wonder",
-        "difficulty": "Maiden"
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 3",
-        "event": "Blazing Baskets",
-        "characterOfThePlayer": "Sweep Tosho or Aston Machan",
-        "characterOfTheNPC": "Matikanefukukitaru, Gold Ship and El Condor Pasa",
-        "difficulty": "Maiden"
+        "matchCompletion": "X270 Fans /X530 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 4",
-        "event": "Hurtling Hurdles",
-        "characterOfThePlayer": "Still in Love",
-        "characterOfTheNPC": "Sweep Tosho, Aston Machan and Kitasan Black",
-        "difficulty": "Maiden"
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 5",
-        "event": "Dodgeball Demolition",
-        "characterOfThePlayer": "Aston Machan, Still in Love, or Sweep Tosho",
-        "characterOfTheNPC": "Daiwa Scarlet and Vodka",
-        "difficulty": "Maiden"
+        "matchCompletion": "X190 Fans /X370 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 6",
-        "event": "Blazing Baskets",
-        "characterOfThePlayer": "Anyone in Team Lily",
-        "characterOfTheNPC": "Three other members of Team Lily",
-        "difficulty": "Normal"
+        "matchCompletion": "X250 Fans /X470 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
       },
       {
         "chapter": "Chapter 7",
-        "event": "Slapdash Grand Prix",
-        "characterOfThePlayer": "Anyone in Team Lily (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
-        "characterOfTheNPC": "One member of all of the other teams",
-        "difficulty": "Normal"
-      },
-      {
-        "chapter": "Chapter 1",
-        "event": "X160 Fans /X320 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 2",
-        "event": "X240 Fans /X450 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 3",
-        "event": "X270 Fans /X530 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 4",
-        "event": "X240 Fans /X450 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 5",
-        "event": "X190 Fans /X370 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 6",
-        "event": "X250 Fans /X470 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points",
-        "characterOfTheNPC": "X1.000 Fans /X3.500 Tracen Points"
-      },
-      {
-        "chapter": "Chapter 7",
-        "event": "X2.150 Fans /X4.180 Tracen Points",
-        "characterOfThePlayer": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
-        "characterOfTheNPC": "X4.000 Fans /X14.000 Tracen Points/Unlock Kitasan Black"
+        "matchCompletion": "X2.150 Fans /X4.180 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X4.000 Fans /X14.000 Tracen Points/Unlock Kitasan Black"
       }
     ],
     "storyImage": null,

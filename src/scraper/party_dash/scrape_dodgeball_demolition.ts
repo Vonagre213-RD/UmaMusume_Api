@@ -19,7 +19,7 @@ export async function scrapeDodgeballDemolition(page: Page): Promise<Result<Dodg
 			...mainEventBasicEsqueleton,
 			description: "A battle royale-like game where you dodge the ball until you're the last one standing.",
 			icon: (await getIcon(page)) as BasicImageType,
-			BallTypes: ballTypes,
+			ballTypes: ballTypes,
 			stats
 		};
 		return ok(result);
@@ -47,14 +47,14 @@ async function getIcon(page: Page): Promise<BasicImageType | null> {
 
 async function getBallTypes(page: Page): Promise<ballTypeEntry[]> {
 	const ballTypesTableElement = page.locator(SELECTORS.ballTypesTable);
-	const rawBallTypes = await basicTableScrapper<ballTypeEntryRawExtractedData>(ballTypesTableElement, "empty", undefined, undefined, undefined, RESOURCESPATHS.party_dash.gamemodes);
+	const rawBallTypes = await basicTableScrapper<ballTypeEntryRawExtractedData>(ballTypesTableElement, "empty", ["texture", "ballType", "effect"], undefined, undefined, RESOURCESPATHS.party_dash.gamemodes);
 
 	const ballTypes: ballTypeEntry[] = [];
 
 	for (const raw of rawBallTypes) {
 		const texture = await buildImageData(page, raw.texture, UMAMUSUME_WIKI_BASE_URL);
 		if (!texture) continue;
-		ballTypes.push({ texture, BallType: raw.BallType, Effect: raw.Effect });
+		ballTypes.push({ texture, ballType: raw.ballType, effect: raw.effect });
 	}
 
 	return ballTypes;

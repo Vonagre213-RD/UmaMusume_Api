@@ -1,4 +1,7 @@
 {
+    "customSectionsConfig": {
+        "detailedSupportBonusesData": false
+    },
     "config": {
         "bestQualityImages": false,
         "imageQuality": "max",
@@ -7,16 +10,76 @@
         "errorsPrintLevels": []
     },
     "webInformationScraper": {
-        "enabled": false,
-        "maxTasks": 2,
-        "franchiseMedia": { "scrape": true, "maxPages": 5 },
-        "partyDash": { "scrape": true, "maxPages": 5 },
-        "supports": { "scrape": true, "maxPages": 5 },
-        "trainees": { "scrape": true, "maxPages": 5 },
-        "items": { "scrape": true, "maxPages": 5 },
-        "races": { "scrape": true, "maxPages": 5 },
-        "scenarios": { "scrape": true, "maxPages": 5 },
-        "epithets": { "scrape": true, "maxPages": 3 },
-        "skills": { "scrape": true, "maxPages": 5 }
+        "enabled":false,
+        "maxTasks": 1,
+        "franchiseMedia": {
+            "scrape": true,
+            "maxPages": 5
+        },
+        "partyDash": {
+            "scrape": true,
+            "maxPages": 5
+        },
+        "supports": {
+            "scrape": false,
+            "maxPages": 5
+        },
+        "trainees": {
+            "scrape": false,
+            "maxPages": 5
+        },
+        "items": {
+            "scrape": false,
+            "maxPages": 5
+        },
+        "races": {
+            "scrape": false,
+            "maxPages": 5
+        },
+        "scenarios": {
+            "scrape": false,
+            "maxPages": 5
+        },
+        "epithets": {
+            "scrape": false,
+            "maxPages": 3
+        },
+        "skills": {
+            "scrape": false,
+            "maxPages": 5
+        }
+    },
+    "dataParser": {
+        "enabled": true
+    },
+    "databaseCreator": {
+        "enabled": true,
+        "franchiseMedia": {
+            "enabled": true
+        },
+        "partyDash": {
+            "enabled": true
+        },
+        "supports": {
+            "enabled": true
+        },
+        "trainees": {
+            "enabled": true
+        },
+        "items": {
+            "enabled": true
+        },
+        "races": {
+            "enabled": true
+        },
+        "scenarios": {
+            "enabled": true
+        },
+        "epithets": {
+            "enabled": true
+        },
+        "skills": {
+            "enabled": true
+        }
     }
 }

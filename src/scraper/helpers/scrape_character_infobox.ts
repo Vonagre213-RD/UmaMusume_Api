@@ -10,6 +10,7 @@ import { createCharacterInfoboxPlaceholder } from "./create_character_infobox_pl
 import { getImage } from "./get_image.js";
 import { createPageInfobox, getInfoboxTableInformation } from "./Infobox_helpers.js";
 import printReportError from "./print_report_error.js";
+import { stringToCamelCase } from "./string_to_camel_case.js";
 
 export async function scrapeCharacterInfobox(page: Page): Promise<Result<CharacterInfoBox, Error>> {
 	try {
@@ -48,11 +49,12 @@ export async function scrapeCharacterInfobox(page: Page): Promise<Result<Charact
 export async function scrapeCharacterInfoboxImages(page: Page): Promise<BasicImageType[]> {
 	const infobox = await page.locator(".infobox").first().locator(SELECTORS.tabberPanel).all();
 	const characterInfoboxImages: BasicImageType[] = [];
-
+	const umaName = await page.locator("h1#firstHeading").textContent();
 	for (const article of infobox) {
 		const type = (await article.getAttribute("id"))!.match(REGEX.selectBeforeLastDash)![1];
 
-		const image = await getImage(page, article, UMAMUSUME_WIKI_BASE_URL, type, RESOURCESPATHS.main_page.infobox);
+		const image = (await getImage(page, article, UMAMUSUME_WIKI_BASE_URL, type, RESOURCESPATHS.main_page.infobox)) as BasicImageType;
+		image.name = `${umaName}_${image.name}`;
 		characterInfoboxImages.push(image as BasicImageType);
 	}
 
@@ -64,6 +66,7 @@ function updateCharacterInfobox(infobox: CharacterInfoBox, row: ColumnWithHeader
 		return;
 	}
 
+	row.header = stringToCamelCase(row.header, "_");
 	if (row.header === "threeSizes") {
 		const numericThreeSizes = row.columnData!.replaceAll(REGEX.selectLetters, "").split(" ");
 

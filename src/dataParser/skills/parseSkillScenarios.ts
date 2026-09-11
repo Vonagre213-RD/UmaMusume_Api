@@ -1,23 +1,23 @@
-import type { Skill } from "../../types/models/skills/skill.js";
-import { skillTables } from "./skillTables.js";
 import type { TSkillScenario } from "../../types/dataParser/skills/skills.js";
-import { insertToTable } from "../helpers/insertToTable.js";
+import type { Skill } from "../../types/models/skills/skill.js";
 import { scenarioIdIndexes } from "../dataIndexing/dataIndexing.js";
+import { insertToTable } from "../helpers/insertToTable.js";
+import { skillTables } from "./skillTables.js";
 
 export function parseSkillScenarios(skill: Skill): void {
-    if (!skill.scenarios) return;
+	if (!skill.scenarios) return;
 
-    for (const scenario of skill.scenarios) {
-        const scenarioId = scenarioIdIndexes.get(scenario);
+	for (const scenario of skill.scenarios) {
+		const scenarioId = scenarioIdIndexes.get(scenario);
 
-        if (!scenarioId) continue;
+		if (!scenarioId) continue;
 
-        const row: TSkillScenario = {
-            id: `skill_scenario-${skillTables.skillScenarios.rows.length}`,
-            skillId: `skill-${skillTables.skills.rows.length}`,
-            scenarioId
-        };
+		const row: TSkillScenario = {
+			id: `skill_scenario-${skillTables.tables.skillScenarios.rows.length}`,
+			skillId: `skill-${skillTables.tables.skills.rows.length}`,
+			scenarioId
+		};
 
-        insertToTable(skillTables.skillScenarios, row.id, row);
-    }
+		insertToTable(skillTables.tables.skillScenarios, row.id, row);
+	}
 }

@@ -5,63 +5,63 @@ import { insertToTable } from "../../helpers/insertToTable.js";
 import { irlPageTables } from "./irlPageTables.js";
 
 export function parseRacingCareer(racingCareer: RacingCareer): string {
-    const parsedRacingCareer: TRacingCareer = {
-        id: `racing_career-${irlPageTables.racingCareers.rows.length}`
-    };
+	const parsedRacingCareer: TRacingCareer = {
+		id: `racing_career-${irlPageTables.tables.racingCareers.rows.length}`
+	};
 
-    insertToTable(irlPageTables.racingCareers, parsedRacingCareer.id, parsedRacingCareer);
+	insertToTable(irlPageTables.tables.racingCareers, parsedRacingCareer.id, parsedRacingCareer);
 
-    if (racingCareer.paragraphs) {
-        for (const racingCareerParagraph of racingCareer.paragraphs) {
-            const parsedRacingCareerParagraph: TRacingCareerParagraph = {
-                id: `racing_career_paragraph-${irlPageTables.racingCareerParagraphs.rows.length}`,
-                racingCareerId: parsedRacingCareer.id,
-                title: racingCareerParagraph.title
-            };
+	if (racingCareer.paragraphs) {
+		for (const racingCareerParagraph of racingCareer.paragraphs) {
+			const parsedRacingCareerParagraph: TRacingCareerParagraph = {
+				id: `racing_career_paragraph-${irlPageTables.tables.racingCareerParagraphs.rows.length}`,
+				racingCareerId: parsedRacingCareer.id,
+				title: racingCareerParagraph.title
+			};
 
-            insertToTable(irlPageTables.racingCareerParagraphs, parsedRacingCareerParagraph.id, parsedRacingCareerParagraph);
+			insertToTable(irlPageTables.tables.racingCareerParagraphs, parsedRacingCareerParagraph.id, parsedRacingCareerParagraph);
 
-            if (racingCareerParagraph.paragraphs) {
-                for (const paragraph of racingCareerParagraph.paragraphs) {
-                    const parsedParagraph: TRacingCareerParagraphLine = {
-                        id: `racing_career_paragraph_line-${irlPageTables.racingCareerParagraphLines.rows.length}`,
-                        content: paragraph,
-                        paragraphId: parsedRacingCareerParagraph.id
-                    };
+			if (racingCareerParagraph.paragraphs) {
+				for (const paragraph of racingCareerParagraph.paragraphs) {
+					const parsedParagraph: TRacingCareerParagraphLine = {
+						id: `racing_career_paragraph_line-${irlPageTables.tables.racingCareerParagraphLines.rows.length}`,
+						content: paragraph,
+						paragraphId: parsedRacingCareerParagraph.id
+					};
 
-                    insertToTable(irlPageTables.racingCareerParagraphLines, parsedParagraph.id, parsedParagraph);
-                }
-            }
-        }
-    }
+					insertToTable(irlPageTables.tables.racingCareerParagraphLines, parsedParagraph.id, parsedParagraph);
+				}
+			}
+		}
+	}
 
-    if (racingCareer.quotes) {
-        for (const quote of racingCareer.quotes) {
-            const parsedQuote: TRacingCareerQuote = {
-                id: `racing_career_quote-${irlPageTables.racingCareerQuotes.rows.length}`,
-                content: quote.content,
-                reference: quote.reference,
-                racingCareerId: parsedRacingCareer.id
-            };
+	if (racingCareer.quotes) {
+		for (const quote of racingCareer.quotes) {
+			const parsedQuote: TRacingCareerQuote = {
+				id: `racing_career_quote-${irlPageTables.tables.racingCareerQuotes.rows.length}`,
+				content: quote.content,
+				reference: quote.reference,
+				racingCareerId: parsedRacingCareer.id
+			};
 
-            insertToTable(irlPageTables.racingCareerQuotes, parsedQuote.id, parsedQuote);
-        }
-    }
+			insertToTable(irlPageTables.tables.racingCareerQuotes, parsedQuote.id, parsedQuote);
+		}
+	}
 
-    if (racingCareer.media) {
-        for (const media of racingCareer.media) {
-            const imageId = InsertImage(null, media.caption, media.path, media.url);
+	if (racingCareer.media) {
+		for (const media of racingCareer.media) {
+			const imageId = InsertImage(null, media.caption, media.path, media.url);
 
-            const parsedMedia: TRacingCareerMedia = {
-                id: `racing_career_media-${irlPageTables.racingCareerMedia.rows.length}`,
-                racingCareerId: parsedRacingCareer.id,
-                caption: media.caption,
-                basicImageId: imageId
-            };
+			const parsedMedia: TRacingCareerMedia = {
+				id: `racing_career_media-${irlPageTables.tables.racingCareerMedia.rows.length}`,
+				racingCareerId: parsedRacingCareer.id,
+				caption: media.caption,
+				basicImageId: imageId
+			};
 
-            insertToTable(irlPageTables.racingCareerMedia, parsedMedia.id, parsedMedia);
-        }
-    }
+			insertToTable(irlPageTables.tables.racingCareerMedia, parsedMedia.id, parsedMedia);
+		}
+	}
 
-    return parsedRacingCareer.id
+	return parsedRacingCareer.id;
 }

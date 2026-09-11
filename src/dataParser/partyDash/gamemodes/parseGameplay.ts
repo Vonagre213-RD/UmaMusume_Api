@@ -1,25 +1,19 @@
 import type { SlapdashGrandPrixGameplaySection } from "../../../types/models/party_dash/gamemodes.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
 import { gamemodesTables } from "./gamemodesTables.js";
-import { parseSuccessionOrder } from "./parseSuccessionOrder.js";
-import { parseScoringSystem } from "./parseScoringSystem.js";
 import { parseIndividualAwards } from "./parseIndividualAwards.js";
+import { parseScoringSystem } from "./parseScoringSystem.js";
+import { parseSuccessionOrder } from "./parseSuccessionOrder.js";
 
-export function parseGameplay(
-	gameplay: SlapdashGrandPrixGameplaySection,
-): string {
+export function parseGameplay(gameplay: SlapdashGrandPrixGameplaySection): string {
 	const row = {
-		id: `gameplay-${gamemodesTables.gameplays.rows.length}`,
+		id: `gameplay-${gamemodesTables.tables.gameplays.rows.length}`,
 		description: gameplay.description,
 		shufflingModes: gameplay.shufflingModes,
-		endingRewards: gameplay.endingRewards,
+		endingRewards: gameplay.endingRewards
 	};
 
-	const gameplayId = insertToTable(
-		gamemodesTables.gameplays,
-		row.id,
-		row,
-	);
+	const gameplayId = insertToTable(gamemodesTables.tables.gameplays, row.id, row);
 
 	parseSuccessionOrder(gameplay.succesionOrder, gameplayId);
 	parseScoringSystem(gameplay.scoringSystem, gameplayId);

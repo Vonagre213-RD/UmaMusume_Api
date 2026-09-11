@@ -4,17 +4,17 @@ import { insertToTable } from "../../helpers/insertToTable.js";
 import { storyTables } from "./storyTables.js";
 
 export function parseStoryEpisodes(episodes: Episode[]): void {
-    const storyId = `story-${storyTables.stories.rows.length}`;
+	const storyId = `story-${storyTables.tables.stories.rows.length}`;
 
-    for (const episode of episodes) {
-        const parsedEpisode: TStoryEpisode = {
-            id: `story_episode-${storyTables.storyEpisodes.rows.length}`,
-            storyId,
-            episode: episode.episode,
-            name: episode.name,
-            text: episode.text
-        };
+	for (const episode of episodes) {
+		const parsedEpisode: TStoryEpisode = {
+			id: `story_episode-${storyTables.tables.storyEpisodes.rows.length}`,
+			storyId,
+			episode: episode.episode,
+			name: episode.name,
+			text: episode.text
+		};
 
-        insertToTable(storyTables.storyEpisodes, parsedEpisode.id, parsedEpisode);
-    }
+		insertToTable(storyTables.tables.storyEpisodes, parsedEpisode.id, parsedEpisode);
+	}
 }

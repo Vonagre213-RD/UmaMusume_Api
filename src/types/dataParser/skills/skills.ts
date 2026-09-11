@@ -99,4 +99,21 @@ export type TSkillTriggerGroupEffect = {
 	effectName: string;
 	amount: number;
 	target: string | null;
+	specialScalingId: string | null;
+};
+
+// one to one (TSkillTriggerGroupEffect)
+export type TSkillSpecialScaling = {
+	id: string;
+	baseValue: number;
+	description: string;
+};
+
+// many to one (TSkillSpecialScaling)
+export type TSkillSpecialScalingTableRow = {
+	id: string;
+	specialScalingId: string;
+	multiplier: number;
+	stat: string;
+	total: number;
 };

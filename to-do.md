@@ -12,10 +12,9 @@
 
  - [X] skills (they betrayed me, gametora it's the goat)
 
+ - [X] Music
+ > no need for an individual Scrapper section, the database relations normalization already give the songs all the important info
 
- - [ ] Media data
-
- - [ ] Music
  >I would like to find a way to actually allow the users to download the music, but that seems hard, so I will leave it for last
 --
  - [X] Support cards 
@@ -30,9 +29,37 @@
 
  - [X] Epithets
 
-    only after I finish
+* ## Sections for the parser
 
+ - [X] Support cards 
 
+ - [X] Trainees
+
+ - [X] Races
+
+ - [X] Scenarios
+
+ - [X] Items
+
+ - [X] Epithets
+
+ - [X] Party dash
+
+ - [X] skills 
+
+ - [X] Music
+
+ * ## Sections for the databaseCreator
+
+ - [X] tables queries
+
+ - [X] queries creator
+
+ - [X] queries executer
+
+ - [X] horse parents updater
+
+ - [X] characters partyDash section updater
 
 * ## other code things to add:
 
@@ -54,27 +81,11 @@
 
 - [X] create a proper task processor way via a class
 
-- [ ] make more reutilizable functions
+- [X] make more reutilizable functions
     > I'm on it
 
 - [ ] make the bars of items, races and epithets have the names ot that item
 
-- [ ] update support scrapping so it works with multiple stat gain and tells at which level it unlocks
+- [X] update support scrapping so it works with multiple stat gain and tells at which level it unlocks
 
 
-* ## not prioritary things:
-
-- [ ]  do optimizations with eval to parts with lots of data like songs not necessary at all, it's pretty fast 
-> no
-
-- [X]  ~~for the url scrapper make it also with the worker multiple system way or make it all in one single browser~~ 
-
- > Just use an evaluate, it would fix the await playwright problem
- > I did this right away lol
-
-- [ ] add various modes on how the program will function, like various browsers, test mode, single browser for perfomance
->not necessary a complex one, nor various browsers, pages do the job more optimized
-
-- [ ] adapt old scrapper sections to use the new helpers and the generic infobox scrappera(although I gotta add a way for it to no explode when theres no row Header? the one in bold like mayor wins)
-    > it's also partially done
-    > too lazy for this, (Hummmm, I should be in a "lazytown"?)

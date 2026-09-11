@@ -3,15 +3,15 @@ import { insertToTable } from "../helpers/insertToTable.js";
 import { itemTables } from "./itemsTables.js";
 
 export function parseItemUses(item: Item): void {
-    if (!item.uses) return;
+	if (!item.uses) return;
 
-    for (const use of item.uses) {
-        const row = {
-            id: `item_use-${itemTables.itemUses.rows.length}`,
-            itemTableId: `item-${item.id}`,
-            use
-        };
+	for (const use of item.uses) {
+		const row = {
+			id: `item_use-${itemTables.tables.itemUses.rows.length}`,
+			itemTableId: `item-${item.id}`,
+			use
+		};
 
-        insertToTable(itemTables.itemUses, row.id, row);
-    }
+		insertToTable(itemTables.tables.itemUses, row.id, row);
+	}
 }

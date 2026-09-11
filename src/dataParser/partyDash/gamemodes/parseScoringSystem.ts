@@ -2,18 +2,15 @@ import type { SlapdashGrandPrixGameplaySection } from "../../../types/models/par
 import { insertToTable } from "../../helpers/insertToTable.js";
 import { gamemodesTables } from "./gamemodesTables.js";
 
-export function parseScoringSystem(
-	entries: SlapdashGrandPrixGameplaySection["scoringSystem"],
-	gameplayId: string,
-): void {
+export function parseScoringSystem(entries: SlapdashGrandPrixGameplaySection["scoringSystem"], gameplayId: string): void {
 	for (const entry of entries) {
 		const row = {
-			id: `scoring_system-${gamemodesTables.scoringSystems.rows.length}`,
+			id: `scoring_system-${gamemodesTables.tables.scoringSystems.rows.length}`,
 			gameplayId,
 			placing: entry.placing,
-			pointsGained: entry.pointsGained,
+			pointsGained: entry.pointsGained
 		};
 
-		insertToTable(gamemodesTables.scoringSystems, row.id, row);
+		insertToTable(gamemodesTables.tables.scoringSystems, row.id, row);
 	}
 }

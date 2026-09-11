@@ -1,12 +1,13 @@
 import * as fs from "node:fs/promises";
 import chalk from "chalk";
-import { initialize } from "./scraper/helpers/initialize.js";
-import { testScrapeSupport } from "./scraper/supports/testScrapeSupport.js";
-import { webInformationScrapper } from "./scraper/web_information_scrapper.js";
-import { errors, PATHS } from "./variables/globals.js";
-import { errorsReport } from "./variables/report.js";
-import { CONFIGURATION_DATA } from "./variables/configuration_data.js";
+import { databaseParser } from "./databaseParsing/databaseParser.js";
 import { webDataParser } from "./dataParser/webDataParser.js";
+import { initialize } from "./scraper/helpers/initialize.js";
+import { testScrapeSkill } from "./scraper/skills/test_scrape_skill.js";
+import { webInformationScrapper } from "./scraper/web_information_scrapper.js";
+import { CONFIGURATION_DATA } from "./variables/configuration_data.js";
+import { errors } from "./variables/globals.js";
+import { errorsReport } from "./variables/report.js";
 
 async function main(): Promise<void> {
     const test = false;
@@ -20,12 +21,19 @@ async function main(): Promise<void> {
             console.log(chalk.cyan("[Done] Scraping web information data..."));
         }
 
-        webDataParser();
+        if (CONFIGURATION_DATA.dataParser.enabled) {
+            webDataParser();
+        }
+
+        if (CONFIGURATION_DATA.databaseCreator.enabled) {
+            databaseParser();
+        }
     } else {
         //        await scrapeScenarioInformation();
         //        await testScrapeScenario()
         //        await testScrapeTrainee()
-        await testScrapeSupport();
+        await testScrapeSkill();
+        // await testScrapeUma("/Silence_Suzuka", "./j.json");
     }
 
     await fs.writeFile(errors, JSON.stringify(errorsReport, null, 2));

@@ -1,15 +1,15 @@
 import type { TDeathAndRetirement } from "../../../types/dataParser/character/irlPage/deathAndRetirement.js";
-import { irlPageTables } from "./irlPageTables.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
+import { irlPageTables } from "./irlPageTables.js";
 
 export function parseDeathAndRetirement(list: string[]): void {
-    for (const content of list) {
-        const row: TDeathAndRetirement = {
-            id: `death_and_retirement-${irlPageTables.deathAndRetirements.rows.length}`,
-            irlPageId: `irl_page-${irlPageTables.irlPages.rows.length}`,
-            content
-        };
+	for (const content of list) {
+		const row: TDeathAndRetirement = {
+			id: `death_and_retirement-${irlPageTables.tables.deathAndRetirements.rows.length}`,
+			irlPageId: `irl_page-${irlPageTables.tables.irlPages.rows.length}`,
+			content
+		};
 
-        insertToTable(irlPageTables.deathAndRetirements, row.id, row);
-    }
+		insertToTable(irlPageTables.tables.deathAndRetirements, row.id, row);
+	}
 }

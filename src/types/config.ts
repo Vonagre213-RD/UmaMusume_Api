@@ -6,7 +6,14 @@ export type WebInformationScrapperSectionConfig = {
 	maxPages: number;
 };
 
+export type DatabaseCreatorSectionConfig = {
+	enabled: boolean;
+};
+
 export type Config = {
+	customSectionsConfig: {
+		detailedSupportBonusesData: boolean;
+	};
 	config: {
 		bestQualityImages: boolean;
 		imageQuality: ImageQualities;
@@ -27,4 +34,23 @@ export type Config = {
 		epithets: WebInformationScrapperSectionConfig;
 		skills: WebInformationScrapperSectionConfig;
 	};
+	dataParser: {
+		enabled: boolean;
+	};
+	databaseCreator: {
+		enabled: boolean;
+		franchiseMedia: DatabaseCreatorSectionConfig;
+		partyDash: DatabaseCreatorSectionConfig;
+		supports: DatabaseCreatorSectionConfig;
+		trainees: DatabaseCreatorSectionConfig;
+		items: DatabaseCreatorSectionConfig;
+		races: DatabaseCreatorSectionConfig;
+		scenarios: DatabaseCreatorSectionConfig;
+		epithets: DatabaseCreatorSectionConfig;
+		skills: DatabaseCreatorSectionConfig;
+
+		[key: string]: boolean | DatabaseCreatorSectionConfig;
+	};
+
+	[key: string]: object;
 };

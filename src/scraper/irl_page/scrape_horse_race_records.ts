@@ -9,7 +9,7 @@ import printReportError from "../helpers/print_report_error.js";
 
 export default async function scrapeHorseRaceRecords(page: Page): Promise<Result<RaceRecordEntry[], Error>> {
 	try {
-		const hasSection = await page.locator("div:has(h2#RaceRecords)").locator(`//div[h2[@id='RaceRecords']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+		const hasSection = await page.locator("div:has(h2#Race_Records)").first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
 			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseRaceRecords.ts", "warning", page.url(), "section not found");
@@ -17,7 +17,7 @@ export default async function scrapeHorseRaceRecords(page: Page): Promise<Result
 
 		const scrapedTable = await scrapeTable(page);
 
-		const sanitizedTable = await sanitizeTable(scrapedTable);
+		const sanitizedTable = sanitizeTable(scrapedTable);
 
 		return ok(sanitizedTable);
 	} catch (err) {
@@ -35,7 +35,7 @@ export default async function scrapeHorseRaceRecords(page: Page): Promise<Result
 	}
 }
 
-async function sanitizeTable(scrapeTable: ColumnWithHeader[][]): Promise<RaceRecordEntry[]> {
+function sanitizeTable(scrapeTable: ColumnWithHeader[][]): RaceRecordEntry[] {
 	const sanitizedTable: RaceRecordEntry[] = [];
 	const numericFields = ["gate", "odds", "fav", "fin", "margin"];
 
@@ -51,8 +51,11 @@ async function sanitizeTable(scrapeTable: ColumnWithHeader[][]): Promise<RaceRec
 				rowPlaceholder.distance = Number(distance);
 				continue;
 			}
+
 			if (numericFields.includes(column.header)) {
-				rowPlaceholder[column.header] = Number(column.columnData);
+				const number = Number(column.columnData === "" ? "0" : column.columnData);
+
+				rowPlaceholder[column.header] = Number.isNaN(number) ? 0 : number;
 				continue;
 			}
 

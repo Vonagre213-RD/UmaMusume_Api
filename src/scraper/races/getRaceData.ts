@@ -41,7 +41,7 @@ async function getLeftElementInformation(page: Page, leftElement: Locator): Prom
 	return [icon!, enName!, jpName!];
 }
 
-async function getRightElementInformation(page: Page, rightElement: Locator): Promise<[string, string, string, "right" | "left", string, string, number | "varies", BasicImageType, string]> {
+async function getRightElementInformation(page: Page, rightElement: Locator): Promise<[string, string, string, "right" | "left" | "varies", string, string, number | "varies", BasicImageType, string]> {
 	const divs = rightElement.locator(":scope > div").first().locator(":scope > div");
 
 	const [[year, turn], [surface, track, direction], [type, distance], [gradeImage, grade]] = await Promise.all([getRaceDates(divs), getRaceTrack(page, divs), getRaceDistance(divs), getRaceGrade(page, rightElement)]);
@@ -55,10 +55,13 @@ async function getRaceDates(divs: Locator): Promise<[string, string]> {
 	return [texts[0]!, texts[1]!];
 }
 
-async function getRaceTrack(page: Page, divs: Locator): Promise<[string, string, "right" | "left"]> {
+async function getRaceTrack(page: Page, divs: Locator): Promise<[string, string, "right" | "left" | "varies"]> {
 	const texts = await divs.nth(1).locator(":scope > div").allTextContents();
 	const arrowImage = await getImage(page, divs.nth(1).locator(":scope > div").first(), GAMETORIA_MEDIA_BASE_URL, undefined, RESOURCESPATHS.game.races);
 
+	if (!arrowImage) {
+		return [texts[0]!, texts[1]!, "varies"];
+	}
 	const direction = arrowImage?.name.replaceAll("arrow_", "").toLowerCase() as "right" | "left";
 	return [texts[0]!, texts[1]!, direction!];
 }

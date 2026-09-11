@@ -6,16 +6,16 @@ import { insertToTable } from "../../helpers/insertToTable.js";
 import { storyTables } from "./storyTables.js";
 
 export function parsePrologueCharacters(characters: PrologueStory["characters"]): void {
-	const storyId = `story-${storyTables.stories.rows.length}`;
+	const storyId = `story-${storyTables.tables.stories.rows.length}`;
 
 	for (const character of characters) {
 		const parsedCharacter: TStoryPrologueCharacter = {
-			id: `story_prologue_character-${storyTables.storyPrologueCharacters.rows.length}`,
+			id: `story_prologue_character-${storyTables.tables.storyPrologueCharacters.rows.length}`,
 			storyId,
 			characterId: charactersIdReference.get(character.characterName)!,
 			profileImageId: InsertImage(null, character.profileImage.name, character.profileImage.path, character.profileImage.url)
 		};
 
-		insertToTable(storyTables.storyPrologueCharacters, parsedCharacter.id, parsedCharacter);
+		insertToTable(storyTables.tables.storyPrologueCharacters, parsedCharacter.id, parsedCharacter);
 	}
 }

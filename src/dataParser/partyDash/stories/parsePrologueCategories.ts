@@ -6,11 +6,11 @@ import { storyTables } from "./storyTables.js";
 export function parsePrologueCategories(categories: string[]): void {
 	for (const category of categories) {
 		const row: TPageCategory = {
-			id: `page_categories-${mainPageTables.pageCategories.rows.length}`,
-			mainPageId: `story-${storyTables.stories.rows.length}`,
+			id: `page_categories-${mainPageTables.tables.pageCategories.rows.length}`,
+			mainPageId: `story-${storyTables.tables.stories.rows.length}`,
 			name: category
 		};
 
-		insertToTable(mainPageTables.pageCategories, row.id, row);
+		insertToTable(mainPageTables.tables.pageCategories, row.id, row);
 	}
 }

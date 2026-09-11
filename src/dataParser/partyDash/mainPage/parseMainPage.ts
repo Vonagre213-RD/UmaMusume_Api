@@ -7,17 +7,17 @@ import { parsePartyDashMainPageInfoBox } from "./parseInfoBox.js";
 import { parsePartyDashMainPageTrivia } from "./parseTrivia.js";
 
 export function parsePartyDashMainPage(partyDashMainPage: PartyDashMainPage): void {
-    const image = partyDashMainPage.gamePicture;
+	const image = partyDashMainPage.gamePicture;
 
-    const parsedMainPage: TMainPage = {
-        id: `main_page-${partyDashMainPageTables.mainPages.rows.length}`,
-        introduction: partyDashMainPage.introduction,
-        about: partyDashMainPage.about,
-        gamePictureId: InsertImage(null, image.name, image.path, image.url),
-        infoboxId: parsePartyDashMainPageInfoBox(partyDashMainPage)
-    };
+	const parsedMainPage: TMainPage = {
+		id: `party_dash_main_page-${partyDashMainPageTables.tables.mainPages.rows.length}`,
+		introduction: partyDashMainPage.introduction,
+		about: partyDashMainPage.about,
+		gamePictureId: InsertImage(null, image.name, image.path, image.url),
+		infoboxId: parsePartyDashMainPageInfoBox(partyDashMainPage)
+	};
 
-    parsePartyDashMainPageTrivia(partyDashMainPage);
+	parsePartyDashMainPageTrivia(partyDashMainPage);
 
-    insertToTable(partyDashMainPageTables.mainPages, parsedMainPage.id, parsedMainPage);
+	insertToTable(partyDashMainPageTables.tables.mainPages, parsedMainPage.id, parsedMainPage);
 }

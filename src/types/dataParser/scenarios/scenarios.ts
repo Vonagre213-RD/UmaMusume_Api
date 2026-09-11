@@ -4,7 +4,7 @@ export type TScenario = {
 	logoImageId: string;
 	releaseDate: string;
 	hasSecretEvents: boolean;
-    statsCapId: string
+	statsCapId: string;
 };
 
 // one to one (TScenario)

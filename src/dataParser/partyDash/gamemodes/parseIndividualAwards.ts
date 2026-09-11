@@ -2,18 +2,15 @@ import type { SlapdashGrandPrixGameplaySection } from "../../../types/models/par
 import { insertToTable } from "../../helpers/insertToTable.js";
 import { gamemodesTables } from "./gamemodesTables.js";
 
-export function parseIndividualAwards(
-	entries: SlapdashGrandPrixGameplaySection["individualAwards"],
-	gameplayId: string,
-): void {
+export function parseIndividualAwards(entries: SlapdashGrandPrixGameplaySection["individualAwards"], gameplayId: string): void {
 	for (const entry of entries) {
 		const row = {
-			id: `individual_award-${gamemodesTables.individualAwards.rows.length}`,
+			id: `individual_award-${gamemodesTables.tables.individualAwards.rows.length}`,
 			gameplayId,
 			award: entry.award,
-			pointsGained: entry.pointsGained,
+			pointsGained: entry.pointsGained
 		};
 
-		insertToTable(gamemodesTables.individualAwards, row.id, row);
+		insertToTable(gamemodesTables.tables.individualAwards, row.id, row);
 	}
 }

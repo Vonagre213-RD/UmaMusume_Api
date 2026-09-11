@@ -1,23 +1,23 @@
-import type { Skill } from "../../types/models/skills/skill.js";
-import { skillTables } from "./skillTables.js";
 import type { TSkillCharacterEvent } from "../../types/dataParser/skills/skills.js";
+import type { Skill } from "../../types/models/skills/skill.js";
+import { traineeIdReference } from "../dataIndexing/dataIndexing.js";
 import { insertToTable } from "../helpers/insertToTable.js";
-import { charactersIdReference } from "../dataIndexing/dataIndexing.js";
+import { skillTables } from "./skillTables.js";
 
 export function parseSkillCharacterEvents(skill: Skill): void {
-    if (!skill.obtentionData.charactersEvent) return;
+	if (!skill.obtentionData.charactersEvent) return;
 
-    for (const character of skill.obtentionData.charactersEvent) {
-        const characterId = charactersIdReference.get(character);
+	for (const character of skill.obtentionData.charactersEvent) {
+		const characterId = traineeIdReference.get(character);
 
-        if (!characterId) continue;
+		if (!characterId) continue;
 
-        const row: TSkillCharacterEvent = {
-            id: `skill_character_event-${skillTables.skillCharacterEvents.rows.length}`,
-            skillId: `skill-${skillTables.skills.rows.length}`,
-            characterId
-        };
+		const row: TSkillCharacterEvent = {
+			id: `skill_character_event-${skillTables.tables.skillCharacterEvents.rows.length}`,
+			skillId: `skill-${skillTables.tables.skills.rows.length}`,
+			characterId
+		};
 
-        insertToTable(skillTables.skillCharacterEvents, row.id, row);
-    }
+		insertToTable(skillTables.tables.skillCharacterEvents, row.id, row);
+	}
 }

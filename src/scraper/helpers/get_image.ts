@@ -46,18 +46,22 @@ export async function getImage(page: Page, element: Locator, baseUrl: string, cu
 	}
 
 	if (!path) {
-		path = "resources/media/defaultPath";
+		path = "/resources/media/defaultPath";
 	}
 
 	if (!imageUrl.includes(baseUrl) && !imageUrl.includes("https://media.gametora.com")) {
 		imageUrl = `${baseUrl}${imageUrl}`;
 	}
 
-	return {
+	const image = {
 		url: imageUrl!,
 		name: name.replaceAll(REGEX.selectImageExtensions, ""),
 		path: `${path}/${name.replaceAll(" ", "_").replaceAll(REGEX.selectImageExtensions, "")}.png`
 	};
+
+	image.path = image.path.replaceAll("//", "/");
+
+	return image;
 }
 
 export type RawDomImgData = {
@@ -126,6 +130,7 @@ export async function buildImageData(page: Page, data: RawDomImgData, baseUrl: s
 			path: `${BASERESOURCEPATH}${path}/${name.replaceAll(" ", "_")}.png`
 		};
 
+		image.path = image.path.replaceAll("//", "/");
 		return image;
 	} catch (_err) {
 		return null;

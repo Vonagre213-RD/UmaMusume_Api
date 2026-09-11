@@ -8,11 +8,11 @@ export interface Race {
 	};
 	year: string;
 	turn: string;
-	surface: string;
+	surface: string | "varies";
 	track: string;
-	type: string;
+	type: string | "varies";
 	distance: number | "varies";
 	gradeImage: BasicImageType;
 	grade: string;
-	direction: "left" | "right";
+	direction: "left" | "right" | "varies";
 }

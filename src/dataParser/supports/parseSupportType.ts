@@ -1,3 +1,3 @@
 export function parseSupportType(): void {
-    // TODO: implement parsing
+	// TODO: implement parsing
 }

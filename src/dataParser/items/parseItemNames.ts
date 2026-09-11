@@ -3,12 +3,12 @@ import { insertToTable } from "../helpers/insertToTable.js";
 import { itemTables } from "./itemsTables.js";
 
 export function parseItemNames(item: Item): void {
-    const row = {
-        id: `item_name-${itemTables.itemNames.rows.length}`,
-        itemTableId: `item-${item.id}`,
-        en: item.names.en,
-        jp: item.names.jp
-    };
+	const row = {
+		id: `item_name-${itemTables.tables.itemNames.rows.length}`,
+		itemTableId: `item-${item.id}`,
+		en: item.names.en,
+		jp: item.names.jp
+	};
 
-    insertToTable(itemTables.itemNames, row.id, row);
+	insertToTable(itemTables.tables.itemNames, row.id, row);
 }

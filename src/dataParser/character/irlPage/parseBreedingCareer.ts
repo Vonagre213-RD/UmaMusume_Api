@@ -1,15 +1,15 @@
 import type { TBreedingCareer } from "../../../types/dataParser/character/irlPage/breedingCareer.js";
-import { irlPageTables } from "./irlPageTables.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
+import { irlPageTables } from "./irlPageTables.js";
 
 export function parseBreedingCareer(list: string[]): void {
-    for (const content of list) {
-        const row: TBreedingCareer = {
-            id: `breeding_career-${irlPageTables.breedingCareers.rows.length}`,
-            irlPageId: `irl_page-${irlPageTables.irlPages.rows.length}`,
-            content
-        };
+	for (const content of list) {
+		const row: TBreedingCareer = {
+			id: `breeding_career-${irlPageTables.tables.breedingCareers.rows.length}`,
+			irlPageId: `irl_page-${irlPageTables.tables.irlPages.rows.length}`,
+			content
+		};
 
-        insertToTable(irlPageTables.breedingCareers, row.id, row);
-    }
+		insertToTable(irlPageTables.tables.breedingCareers, row.id, row);
+	}
 }

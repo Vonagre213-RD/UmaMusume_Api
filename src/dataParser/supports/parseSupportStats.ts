@@ -4,28 +4,28 @@ import { insertToTable } from "../helpers/insertToTable.js";
 import { supportTables } from "./supportTables.js";
 
 export function parseSupportStats(support: Support): void {
-    const id = `support-${supportTables.supports.rows.length}`;
+	const id = `support-${supportTables.tables.supports.rows.length}`;
 
-    if (support.stats) {
-        for (const stat of support.stats) {
-            const parsedStat: TSupportStatGainBlock = {
-                id: `support_stat_gain_block-${supportTables.supportStatGainBlocks.rows.length}`,
-                supportId: id,
-                unlocksAt: stat.unlocksAt
-            };
+	if (support.stats) {
+		for (const stat of support.stats) {
+			const parsedStat: TSupportStatGainBlock = {
+				id: `support_stat_gain_block-${supportTables.tables.supportStatGainBlocks.rows.length}`,
+				supportId: id,
+				unlocksAt: stat.unlocksAt
+			};
 
-            insertToTable(supportTables.supportStatGainBlocks, parsedStat.id, parsedStat);
+			insertToTable(supportTables.tables.supportStatGainBlocks, parsedStat.id, parsedStat);
 
-            for (const statGain of stat.stats) {
-                const parsedStatGain: TSupportStatGain = {
-                    id: `support_stat_gain-${supportTables.supportStatGains.rows.length}`,
-                    statGainBlockId: parsedStat.id,
-                    name: statGain.name,
-                    values: JSON.stringify(statGain.values)
-                };
+			for (const statGain of stat.stats) {
+				const parsedStatGain: TSupportStatGain = {
+					id: `support_stat_gain-${supportTables.tables.supportStatGains.rows.length}`,
+					statGainBlockId: parsedStat.id,
+					name: statGain.name,
+					statValues: JSON.stringify(statGain.values)
+				};
 
-                insertToTable(supportTables.supportStatGains, parsedStatGain.id, parsedStatGain)
-            }
-        }
-    }
+				insertToTable(supportTables.tables.supportStatGains, parsedStatGain.id, parsedStatGain);
+			}
+		}
+	}
 }

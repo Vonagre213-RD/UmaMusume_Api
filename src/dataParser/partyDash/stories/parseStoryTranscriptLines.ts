@@ -4,25 +4,25 @@ import { insertToTable } from "../../helpers/insertToTable.js";
 import { storyTables } from "./storyTables.js";
 
 export function parseStoryTranscriptLines(transcriptLines: StoryTranscriptLineBlock[]): void {
-    const storyId = `story-${storyTables.stories.rows.length}`;
+	const storyId = `story-${storyTables.tables.stories.rows.length}`;
 
-    for (const line of transcriptLines) {
-        const parsedLine: TStoryTranscriptLine = {
-            id: `story_transcript_line-${storyTables.storyTranscriptLines.rows.length}`,
-            storyId,
-            amountOfDialogues: line.amountOfDialogues
-        };
+	for (const line of transcriptLines) {
+		const parsedLine: TStoryTranscriptLine = {
+			id: `story_transcript_line-${storyTables.tables.storyTranscriptLines.rows.length}`,
+			storyId,
+			amountOfDialogues: line.amountOfDialogues
+		};
 
-        insertToTable(storyTables.storyTranscriptLines, parsedLine.id, parsedLine);
+		insertToTable(storyTables.tables.storyTranscriptLines, parsedLine.id, parsedLine);
 
-        for (const character of line.characters) {
-            const parsedCharacter: TStoryTranscriptLineCharacter = {
-                id: `story_transcript_line_character-${storyTables.storyTranscriptLineCharacters.rows.length}`,
-                transcriptLineId: parsedLine.id,
-                name: character
-            };
+		for (const character of line.characters) {
+			const parsedCharacter: TStoryTranscriptLineCharacter = {
+				id: `story_transcript_line_character-${storyTables.tables.storyTranscriptLineCharacters.rows.length}`,
+				transcriptLineId: parsedLine.id,
+				name: character
+			};
 
-            insertToTable(storyTables.storyTranscriptLineCharacters, parsedCharacter.id, parsedCharacter);
-        }
-    }
+			insertToTable(storyTables.tables.storyTranscriptLineCharacters, parsedCharacter.id, parsedCharacter);
+		}
+	}
 }

@@ -32,10 +32,11 @@ export async function scrapeHorseInfobox(page: Page): Promise<Result<RacehorseIn
         infobox.profileInformation.silks = await getSilksData(page);
 
         const hasMayorWins = await infoboxElement.locator("b").getByText("Major wins").isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+
         const hasInfoboxExternalLinks = await infoboxElement.locator("th").getByText("External Links").isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
         if (hasMayorWins) {
-            infobox.mayorWins = (await infoboxElement.locator(SELECTORS.infoboxMayorWins).innerHTML()).split(REGEX.selectBreakTags);
+            infobox.profileInformation.mayorWins = (await infoboxElement.locator(SELECTORS.infoboxMayorWins).innerHTML()).split(REGEX.selectBreakTags);
         }
 
         if (hasInfoboxExternalLinks) {
@@ -75,6 +76,7 @@ async function getExternalLinks(infoboxElement: Locator, infobox: RacehorseInfob
 
             if (anchorElementUrl) {
                 value = anchorElementUrl.getAttribute("href") as string;
+
                 if (td_elements.length === 2) {
                     return {
                         header: td_elements[0]!.textContent,
@@ -82,6 +84,7 @@ async function getExternalLinks(infoboxElement: Locator, infobox: RacehorseInfob
                     };
                 }
             }
+
             return {
                 header: "single",
                 value
@@ -103,7 +106,7 @@ async function getExternalLinks(infoboxElement: Locator, infobox: RacehorseInfob
             return;
         }
 
-        infobox.externalLinks![row.header] = row.value;
+        infobox.externalLinks![row.header.toLowerCase()] = row.value;
     });
 }
 
@@ -123,6 +126,7 @@ async function scrapeCharacterInfoboxImages(page: Page): Promise<RacehorseInfobo
     const infobox = await page.locator(".infobox").first().locator(SELECTORS.tabberPanel).all();
     const characterInfoboxImages: RacehorseInfoboxImageEntry[] = [];
     const tabs = await page.locator(SELECTORS.tabberTabs).all();
+    const umaName = await page.locator("h1#firstHeading").textContent();
 
     for (const [index, article] of infobox.entries()) {
         await tabs[index]!.click({ button: "left" });
@@ -142,6 +146,7 @@ async function scrapeCharacterInfoboxImages(page: Page): Promise<RacehorseInfobo
         }
 
         const image: BasicImageType = (await getImage(page, article, UMAMUSUME_WIKI_BASE_URL, type, RESOURCESPATHS.real_life.infobox)) as BasicImageType;
+        image.name = `${umaName}_${image.name}`;
 
         const infoboxImage: RacehorseInfoboxImageEntry = {
             description: description,
@@ -156,7 +161,6 @@ async function scrapeCharacterInfoboxImages(page: Page): Promise<RacehorseInfobo
 async function updateInfoboxProfileSectionInformation(infobox: RacehorseInfobox, row: [string, string]): Promise<void> {
     const profileInformationSections: Exclude<keyof IrlHorseProfileInformation, "silk">[] = ["birthday", "agency", "silks", "foaled", "sire", "dam", "damsire", "sex", "color", "owner", "trainer", "race_record", "earnings"];
 
-    const _namesLanguages = ["kanji", "romanji"];
 
     if (row[1] === "") {
         return;

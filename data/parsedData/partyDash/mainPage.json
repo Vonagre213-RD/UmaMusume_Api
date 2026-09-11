@@ -1,121 +1,131 @@
 {
-  "mainPages": {
-    "rows": [
-      {
-        "id": "main_page-0",
-        "introduction": "Umamusume: Pretty Derby – Party Dash (ウマ娘 プリティーダービー 熱血ハチャメチャ大感謝祭!, Umamusume Puritī Dābī Nekketsu Hachamecha Daikanshasai!) is a spin-off party video game produced by Cygames and ARC SYSTEM WORKS released on Steam, Nintendo Switch and PlayStation 4/5 in August 30th, 2024. The game was announced at a Nintendo Direct live stream on June 21st, 2023.",
-        "about": "Tracen Academy's time-honored Spring Fan Fest will play host to a very special event this time—the Slapdash Grand Prix. Pick a team from a pixelated roster of fan-favorite Umamusume, and conquer all four events to take home the trophy![1]",
-        "gamePictureId": "basic_image-15238",
-        "infoboxId": "party_dash_infobox-0"
-      }
-    ],
-    "index": {},
-    "sqlTableName": "party_dash_main_pages"
-  },
-  "partyDashInfoBoxes": {
-    "rows": [
-      {
-        "id": "party_dash_infobox-0",
-        "mainPageId": "party_dash_main_page-0",
-        "title": "Umamusume: Pretty Derby – Party Dash",
-        "namesId": "party_dash_infobox_names-0",
-        "gameInformationId": "party_dash_game_information-0"
-      }
-    ],
-    "index": {},
-    "sqlTableName": "party_dash_info_boxes"
-  },
-  "partyDashInfoBoxNames": {
-    "rows": [
-      {
-        "id": "party_dash_infobox_names-0",
-        "english": "Umamusume: Pretty Derby – Party Dash",
-        "kanji": "ウマ娘 プリティーダービー 熱血ハチャメチャ大感謝祭!",
-        "romaji": "Umamusume Puritī Dābī Nekketsu Hachamecha Daikanshasai!",
-        "chinese_traditional": ""
-      }
-    ],
-    "index": {},
-    "sqlTableName": "party_dash_info_box_names"
-  },
-  "partyDashGameInformations": {
-    "rows": [
-      {
-        "id": "party_dash_game_information-0",
-        "publisher": "",
-        "release": "",
-        "engine": ""
-      }
-    ],
-    "index": {},
-    "sqlTableName": "party_dash_game_informations"
-  },
-  "partyDashDevelopers": {
-    "rows": [
-      {
-        "id": "party_dash_developer-0",
-        "gameInformationId": "party_dash_game_information-0",
-        "name": "Cygames"
-      },
-      {
-        "id": "party_dash_developer-1",
-        "gameInformationId": "party_dash_game_information-0",
-        "name": "ARC SYSTEM WORKS"
-      }
-    ],
-    "index": {},
-    "sqlTableName": "party_dash_developers"
-  },
-  "partyDashPlatforms": {
-    "rows": [
-      {
-        "id": "party_dash_platform-0",
-        "gameInformationId": "party_dash_game_information-0",
-        "name": "Windows (through Steam)"
-      },
-      {
-        "id": "party_dash_platform-1",
-        "gameInformationId": "party_dash_game_information-0",
-        "name": "PlayStation 4/5"
-      },
-      {
-        "id": "party_dash_platform-2",
-        "gameInformationId": "party_dash_game_information-0",
-        "name": "Nintendo Switch"
-      }
-    ],
-    "index": {},
-    "sqlTableName": "party_dash_platforms"
-  },
-  "partyDashInfoBoxImages": {
-    "rows": [
-      {
-        "id": "party_dash_infobox_image-0",
-        "infoboxId": "party_dash_infobox-0",
-        "basicImageId": "basic_image-15239"
-      },
-      {
-        "id": "party_dash_infobox_image-1",
-        "infoboxId": "party_dash_infobox-0",
-        "basicImageId": "basic_image-15240"
-      },
-      {
-        "id": "party_dash_infobox_image-2",
-        "infoboxId": "party_dash_infobox-0",
-        "basicImageId": "basic_image-15241"
-      },
-      {
-        "id": "party_dash_infobox_image-3",
-        "infoboxId": "party_dash_infobox-0",
-        "basicImageId": "basic_image-15242"
-      },
-      {
-        "id": "party_dash_infobox_image-4",
-        "infoboxId": "party_dash_infobox-0",
-        "basicImageId": "basic_image-15243"
-      }
-    ],
-    "index": {},
-    "sqlTableName": "party_dash_info_box_images"
+  "sectionName": "partyDash",
+  "tables": {
+    "mainPages": {
+      "rows": [
+        {
+          "id": "party_dash_main_page-0",
+          "introduction": "Umamusume: Pretty Derby – Party Dash (ウマ娘 プリティーダービー 熱血ハチャメチャ大感謝祭!, Umamusume Puritī Dābī Nekketsu Hachamecha Daikanshasai!) is a spin-off party video game produced by Cygames and ARC SYSTEM WORKS released on Steam, Nintendo Switch and PlayStation 4/5 in August 30th, 2024. The game was announced at a Nintendo Direct live stream on June 21st, 2023.",
+          "about": "Tracen Academy's time-honored Spring Fan Fest will play host to a very special event this time—the Slapdash Grand Prix. Pick a team from a pixelated roster of fan-favorite Umamusume, and conquer all four events to take home the trophy![1]",
+          "gamePictureId": "basic_image-4532",
+          "infoboxId": "party_dash_infobox-0"
+        }
+      ],
+      "index": {},
+      "sqlTableName": "party_dash_main_pages",
+      "order": 0
+    },
+    "partyDashInfoBoxes": {
+      "rows": [
+        {
+          "id": "party_dash_infobox-0",
+          "mainPageId": "party_dash_main_page-0",
+          "title": "Umamusume: Pretty Derby – Party Dash",
+          "namesId": "party_dash_infobox_names-0",
+          "gameInformationId": "party_dash_game_information-0"
+        }
+      ],
+      "index": {},
+      "sqlTableName": "party_dash_info_boxes",
+      "order": 1
+    },
+    "partyDashInfoBoxNames": {
+      "rows": [
+        {
+          "id": "party_dash_infobox_names-0",
+          "english": "Umamusume: Pretty Derby – Party Dash",
+          "kanji": "ウマ娘 プリティーダービー 熱血ハチャメチャ大感謝祭!",
+          "romaji": "Umamusume Puritī Dābī Nekketsu Hachamecha Daikanshasai!",
+          "chinese_traditional": ""
+        }
+      ],
+      "index": {},
+      "sqlTableName": "party_dash_info_box_names",
+      "order": 0
+    },
+    "partyDashGameInformations": {
+      "rows": [
+        {
+          "id": "party_dash_game_information-0",
+          "publisher": "",
+          "release": "",
+          "engine": ""
+        }
+      ],
+      "index": {},
+      "sqlTableName": "party_dash_game_informations",
+      "order": 0
+    },
+    "partyDashDevelopers": {
+      "rows": [
+        {
+          "id": "party_dash_developer-0",
+          "gameInformationId": "party_dash_game_information-0",
+          "name": "Cygames"
+        },
+        {
+          "id": "party_dash_developer-1",
+          "gameInformationId": "party_dash_game_information-0",
+          "name": "ARC SYSTEM WORKS"
+        }
+      ],
+      "index": {},
+      "sqlTableName": "party_dash_developers",
+      "order": 1
+    },
+    "partyDashPlatforms": {
+      "rows": [
+        {
+          "id": "party_dash_platform-0",
+          "gameInformationId": "party_dash_game_information-0",
+          "name": "Windows (through Steam)"
+        },
+        {
+          "id": "party_dash_platform-1",
+          "gameInformationId": "party_dash_game_information-0",
+          "name": "PlayStation 4/5"
+        },
+        {
+          "id": "party_dash_platform-2",
+          "gameInformationId": "party_dash_game_information-0",
+          "name": "Nintendo Switch"
+        }
+      ],
+      "index": {},
+      "sqlTableName": "party_dash_platforms",
+      "order": 1
+    },
+    "partyDashInfoBoxImages": {
+      "rows": [
+        {
+          "id": "party_dash_infobox_image-0",
+          "infoboxId": "party_dash_infobox-0",
+          "basicImageId": "basic_image-4533"
+        },
+        {
+          "id": "party_dash_infobox_image-1",
+          "infoboxId": "party_dash_infobox-0",
+          "basicImageId": "basic_image-4534"
+        },
+        {
+          "id": "party_dash_infobox_image-2",
+          "infoboxId": "party_dash_infobox-0",
+          "basicImageId": "basic_image-4535"
+        },
+        {
+          "id": "party_dash_infobox_image-3",
+          "infoboxId": "party_dash_infobox-0",
+          "basicImageId": "basic_image-4536"
+        },
+        {
+          "id": "party_dash_infobox_image-4",
+          "infoboxId": "party_dash_infobox-0",
+          "basicImageId": "basic_image-4537"
+        }
+      ],
+      "index": {},
+      "sqlTableName": "party_dash_info_box_images",
+      "order": 2
+    }
   }
 }

@@ -125,12 +125,13 @@
           "Inari One",
           "Nakayama Festa"
         ],
+        "gallery": null,
         "items": [
           {
             "icon": {
               "url": "https://umamusu.wiki/w/images/b/b3/HH_Staminade.png",
               "name": "HH_Staminade.png",
-              "path": "resources/media/party_dash/gamemodes/HH_Staminade.png.png"
+              "path": "/resources/media/party_dash/gamemodes/HH_Staminade.png.png"
             },
             "itemName": "Staminade",
             "effect": "Temporarily grants unlimited stamina. While active, the stamina bar turns rainbow."
@@ -139,7 +140,7 @@
             "icon": {
               "url": "https://umamusu.wiki/w/images/9/98/HH_Speedy_Shoes.png",
               "name": "HH_Speedy_Shoes.png",
-              "path": "resources/media/party_dash/gamemodes/HH_Speedy_Shoes.png.png"
+              "path": "/resources/media/party_dash/gamemodes/HH_Speedy_Shoes.png.png"
             },
             "itemName": "Speedy Shoes",
             "effect": "Temporarily increases movement speed."
@@ -148,7 +149,7 @@
             "icon": {
               "url": "https://umamusu.wiki/w/images/8/8e/HH_Cleat_Coin.png",
               "name": "HH_Cleat_Coin.png",
-              "path": "resources/media/party_dash/gamemodes/HH_Cleat_Coin.png.png"
+              "path": "/resources/media/party_dash/gamemodes/HH_Cleat_Coin.png.png"
             },
             "itemName": "Cleat Coin",
             "effect": "Gain points when using."
@@ -157,7 +158,7 @@
             "icon": {
               "url": "https://umamusu.wiki/w/images/a/a0/HH_Banana_Peel.png",
               "name": "HH_Banana_Peel.png",
-              "path": "resources/media/party_dash/gamemodes/HH_Banana_Peel.png.png"
+              "path": "/resources/media/party_dash/gamemodes/HH_Banana_Peel.png.png"
             },
             "itemName": "Banana Peel",
             "effect": "Throw either forward or backward. Anyone who steps on it will be temporarily stunned."
@@ -166,7 +167,7 @@
             "icon": {
               "url": "https://umamusu.wiki/w/images/9/97/HH_Goofy_Balloon.png",
               "name": "HH_Goofy_Balloon.png",
-              "path": "resources/media/party_dash/gamemodes/HH_Goofy_Balloon.png.png"
+              "path": "/resources/media/party_dash/gamemodes/HH_Goofy_Balloon.png.png"
             },
             "itemName": "Goofy Balloon",
             "effect": "Throw either forward or backward. Anyone who steps on it will be suspended in midair temporarily."
@@ -175,7 +176,7 @@
             "icon": {
               "url": "https://umamusu.wiki/w/images/f/fb/HH_Penguin_Suit.png",
               "name": "HH_Penguin_Suit.png",
-              "path": "resources/media/party_dash/gamemodes/HH_Penguin_Suit.png.png"
+              "path": "/resources/media/party_dash/gamemodes/HH_Penguin_Suit.png.png"
             },
             "itemName": "Penguin Suit",
             "effect": "Throw either forward or backward. Anyone who steps on it will accidentally try it on, being shortly delayed."
@@ -184,7 +185,7 @@
             "icon": {
               "url": "https://umamusu.wiki/w/images/5/5c/HH_Sticky_Slime.png",
               "name": "HH_Sticky_Slime.png",
-              "path": "resources/media/party_dash/gamemodes/HH_Sticky_Slime.png.png"
+              "path": "/resources/media/party_dash/gamemodes/HH_Sticky_Slime.png.png"
             },
             "itemName": "Sticky Slime",
             "effect": "Throw either forward or backward. Anyone who steps on it will be slowed."
@@ -193,7 +194,7 @@
             "icon": {
               "url": "https://umamusu.wiki/w/images/8/8a/HH_Dream_Disc.png",
               "name": "HH_Dream_Disc.png",
-              "path": "resources/media/party_dash/gamemodes/HH_Dream_Disc.png.png"
+              "path": "/resources/media/party_dash/gamemodes/HH_Dream_Disc.png.png"
             },
             "itemName": "Dream Disc",
             "effect": "Grants temporary immunity to dashes, skills, and obstacles. Will be given more often to players falling behind."
@@ -202,7 +203,7 @@
             "icon": {
               "url": "https://umamusu.wiki/w/images/e/e0/HH_Starlight_Mic.png",
               "name": "HH_Starlight_Mic.png",
-              "path": "resources/media/party_dash/gamemodes/HH_Starlight_Mic.png.png"
+              "path": "/resources/media/party_dash/gamemodes/HH_Starlight_Mic.png.png"
             },
             "itemName": "Starlight Mic",
             "effect": "Gives a ton of Cleat Coins when using."
@@ -265,6 +266,8 @@
           "path": "/party_dash/gamemodes/thumb.php?f=BB_Icon&width=48.png"
         },
         "description": "A four-person basketball game where you use court gimmicks and items to get the ball into the goal.",
+        "cameos": null,
+        "gallery": null,
         "fieldEffects": [
           {
             "name": "Conveyor Belts",
@@ -283,27 +286,33 @@
             "effect": "Rows of tall boxes will be wheeled over the court. They can be jumped on to get some high ground."
           }
         ],
-        "BallTypes": [
+        "ballTypes": [
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/8/82/BB_Normal_Ball.png",
               "name": "BB_Normal_Ball.png",
-              "path": "resources/media/party_dash/gamemodes/BB_Normal_Ball.png.png"
-            }
+              "path": "/resources/media/party_dash/gamemodes/BB_Normal_Ball.png.png"
+            },
+            "ballType": "Normal Ball",
+            "effect": "No effect."
           },
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/e/e4/BB_Special_Ball.png",
               "name": "BB_Special_Ball.png",
-              "path": "resources/media/party_dash/gamemodes/BB_Special_Ball.png.png"
-            }
+              "path": "/resources/media/party_dash/gamemodes/BB_Special_Ball.png.png"
+            },
+            "ballType": "Special Ball",
+            "effect": "Keeping possession of the ball for a certain amount of time until it flashes gold will grant you a guaranteed shot. The time is lowered for players who are behind in points."
           },
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/1/13/BB_Bonus_Ball.png",
               "name": "BB_Bonus_Ball.png",
-              "path": "resources/media/party_dash/gamemodes/BB_Bonus_Ball.png.png"
-            }
+              "path": "/resources/media/party_dash/gamemodes/BB_Bonus_Ball.png.png"
+            },
+            "ballType": "Bonus Ball",
+            "effect": "Grants double points when scoring, after bonuses. Usually appear after a certain amount of time."
           }
         ],
         "stats": [
@@ -363,41 +372,53 @@
           "path": "/party_dash/gamemodes/thumb.php?f=DD_Icon&width=48.png"
         },
         "description": "A battle royale-like game where you dodge the ball until you're the last one standing.",
-        "BallTypes": [
+        "cameos": null,
+        "gallery": null,
+        "ballTypes": [
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/a/ad/DD_Heavy_Ball.png",
               "name": "DD_Heavy_Ball.png",
-              "path": "resources/media/party_dash/gamemodes/DD_Heavy_Ball.png.png"
-            }
+              "path": "/resources/media/party_dash/gamemodes/DD_Heavy_Ball.png.png"
+            },
+            "ballType": "Heavy Ball",
+            "effect": "Slows you down while holding it, and is thrown slower. Does more damage than a standard ball."
           },
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/f/f5/DD_Light_Ball.png",
               "name": "DD_Light_Ball.png",
-              "path": "resources/media/party_dash/gamemodes/DD_Light_Ball.png.png"
-            }
+              "path": "/resources/media/party_dash/gamemodes/DD_Light_Ball.png.png"
+            },
+            "ballType": "Light Ball",
+            "effect": "Is thrown faster than a standard ball, but does less damage."
           },
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/e/e1/DD_Super_Ball.png",
               "name": "DD_Super_Ball.png",
-              "path": "resources/media/party_dash/gamemodes/DD_Super_Ball.png.png"
-            }
+              "path": "/resources/media/party_dash/gamemodes/DD_Super_Ball.png.png"
+            },
+            "ballType": "Super Ball",
+            "effect": "Allows you to throw Special shots without charging them."
           },
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/4/46/DD_Giant_Ball.png",
               "name": "DD_Giant_Ball.png",
-              "path": "resources/media/party_dash/gamemodes/DD_Giant_Ball.png.png"
-            }
+              "path": "/resources/media/party_dash/gamemodes/DD_Giant_Ball.png.png"
+            },
+            "ballType": "Giant Ball",
+            "effect": "Damages in a larger area."
           },
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/4/4a/DD_Pickpocket_Ball.png",
               "name": "DD_Pickpocket_Ball.png",
-              "path": "resources/media/party_dash/gamemodes/DD_Pickpocket_Ball.png.png"
-            }
+              "path": "/resources/media/party_dash/gamemodes/DD_Pickpocket_Ball.png.png"
+            },
+            "ballType": "Pickpocket Ball",
+            "effect": "Being hit with this ball will steal a small number of points and drop them on the ground as Cleat Coins for anyone to pick up."
           }
         ],
         "stats": [
@@ -457,6 +478,7 @@
           "path": "/party_dash/gamemodes/thumb.php?f=GG_Icon&width=48.png"
         },
         "description": "An eating contest where you need to compete to see who eats the more, using combos and skills.",
+        "cameos": null,
         "gallery": [
           {
             "url": "https://umamusu.wiki/w/thumb.php?f=Gourmet_Gauntlet_Eyecatch.jpg&width=120",
@@ -489,7 +511,7 @@
             "icon": {
               "url": "https://umamusu.wiki/w/images/a/a6/GG_Pleasing_Parfait.png",
               "name": "GG_Pleasing_Parfait.png",
-              "path": "resources/media/party_dash/gamemodes/GG_Pleasing_Parfait.png.png"
+              "path": "/resources/media/party_dash/gamemodes/GG_Pleasing_Parfait.png.png"
             },
             "name": "Pleasing Parfait",
             "effect": "No additional effects. Is the most common."
@@ -498,7 +520,7 @@
             "icon": {
               "url": "https://umamusu.wiki/w/images/a/ad/GG_Mountain_of_Carrots.png",
               "name": "GG_Mountain_of_Carrots.png",
-              "path": "resources/media/party_dash/gamemodes/GG_Mountain_of_Carrots.png.png"
+              "path": "/resources/media/party_dash/gamemodes/GG_Mountain_of_Carrots.png.png"
             },
             "name": "Mountain of Carrots",
             "effect": "Is scored as 5 plates when eaten."
@@ -507,7 +529,7 @@
             "icon": {
               "url": "https://umamusu.wiki/w/images/1/1f/GG_Carrot_Hamburger_Steak.png",
               "name": "GG_Carrot_Hamburger_Steak.png",
-              "path": "resources/media/party_dash/gamemodes/GG_Carrot_Hamburger_Steak.png.png"
+              "path": "/resources/media/party_dash/gamemodes/GG_Carrot_Hamburger_Steak.png.png"
             },
             "name": "Carrot Hamburger Steak",
             "effect": "Instantly charges your Eater skill to full when eaten."

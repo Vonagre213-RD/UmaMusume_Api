@@ -1,2 +1,1 @@
-export function parseTeamDescription(): void {
-}
+export function parseTeamDescription(): void {}

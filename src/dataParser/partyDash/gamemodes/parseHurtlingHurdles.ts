@@ -4,49 +4,38 @@ import { insertToTable } from "../../helpers/insertToTable.js";
 import { gamemodesTables } from "./gamemodesTables.js";
 import { parseMainEventBasicEsqueleton } from "./parseMainEventBasicEsqueleton.js";
 
-export function parseHurtlingHurdles(
-	event: HurtlingHurdles,
-	mainEventsId: string,
-): void {
-	const base = parseMainEventBasicEsqueleton(event);
+export function parseHurtlingHurdles(event: HurtlingHurdles, mainEventsId: string): void {
+	const gamemodeId = `hurdles-${gamemodesTables.tables.hurdles.rows.length}`;
+	const base = parseMainEventBasicEsqueleton(event, gamemodeId);
 
 	const row = {
-		id: `hurdles-${gamemodesTables.hurdles.rows.length}`,
+		id: gamemodeId,
 		mainEventsId,
-		...base,
+		...base
 	};
 
-	const hurdlesId = insertToTable(
-		gamemodesTables.hurdles,
-		row.id,
-		row,
-	);
+	const hurdlesId = insertToTable(gamemodesTables.tables.hurdles, row.id, row);
 
 	for (const item of event.items) {
 		const itemRow = {
-			id: `hurdle_item-${gamemodesTables.hurdleItems.rows.length}`,
+			id: `hurdle_item-${gamemodesTables.tables.hurdleItems.rows.length}`,
 			hurtlingHurdlesId: hurdlesId,
-			iconImageId: InsertImage(
-				null,
-				item.icon.name,
-				item.icon.path,
-				item.icon.url,
-			),
+			iconImageId: InsertImage(null, item.icon.name, item.icon.path, item.icon.url),
 			itemName: item.itemName,
-			effect: item.effect,
+			effect: item.effect
 		};
 
-		insertToTable(gamemodesTables.hurdleItems, itemRow.id, itemRow);
+		insertToTable(gamemodesTables.tables.hurdleItems, itemRow.id, itemRow);
 	}
 
 	for (const stat of event.hurtlingHurdlesStats) {
 		const statRow = {
-			id: `hurdle_stat-${gamemodesTables.hurdleStats.rows.length}`,
+			id: `hurdle_stat-${gamemodesTables.tables.hurdleStats.rows.length}`,
 			hurtlingHurdlesId: hurdlesId,
 			stat: stat.stat,
-			effect: stat.effect,
+			effect: stat.effect
 		};
 
-		insertToTable(gamemodesTables.hurdleStats, statRow.id, statRow);
+		insertToTable(gamemodesTables.tables.hurdleStats, statRow.id, statRow);
 	}
 }

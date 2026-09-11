@@ -57,8 +57,8 @@ export default async function scrapeStory(page: Page, url: string): Promise<Resu
 				const chapter = Number(elementText.match(REGEX.selectDigitBeforeColon)![1]!);
 				const characters = elementText
 					.match(REGEX.selectTextAfterColon)![1]!
-					.split(",")
-					.map((c) => c.trim());
+					.split(/,|and/)
+					.map((c) => c.replaceAll(".", "").trim());
 
 				return {
 					chapter,
@@ -72,7 +72,8 @@ export default async function scrapeStory(page: Page, url: string): Promise<Resu
 		const eventsInEveryChapter = await basicTableScrapper<EventsInEveryChapterEntry>(tableElement, "chapter");
 
 		const rewardsElement = page.locator(SELECTORS.rewardsDiv);
-		const rewards = await basicTableScrapper<RewardsEntry>(rewardsElement, "chapter");
+		const rewards = await basicTableScrapper<RewardsEntry>(rewardsElement, "chapter", ["chapter", "matchCompletion", "storyCompletionFirstTime", "matchCompletionFirstTIme"]);
+
 		const figure = await page.locator("figure").isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 		let storyImage = null;
 

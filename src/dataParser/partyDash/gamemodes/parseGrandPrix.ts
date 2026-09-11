@@ -6,17 +6,16 @@ import { parseGameplay } from "./parseGameplay.js";
 import { parseMainEvents } from "./parseMainEvents.js";
 
 export function parseGrandPrix(grandPrix: SlapdashGrandPrix): string {
+	const portraitImageId = InsertImage(null, "GrandPrixPortrait", grandPrix.portrait.path, grandPrix.portrait.url);
 
-    const portraitImageId = InsertImage(null, "GrandPrixPortrait", grandPrix.portrait.path, grandPrix.portrait.url);
+	const row = {
+		id: `grand_prix-${gamemodesTables.tables.grandPrixes.rows.length}`,
+		introduction: grandPrix.introduction,
+		portraitImageId: portraitImageId,
+		story: JSON.stringify(grandPrix.story),
+		gameplayId: parseGameplay(grandPrix.gameplay),
+		mainEventsId: parseMainEvents(grandPrix.mainEvents)
+	};
 
-    const row = {
-        id: `grand_prix-${gamemodesTables.grandPrixes.rows.length}`,
-        introduction: grandPrix.introduction,
-        portraitImageId,
-        story: JSON.stringify(grandPrix.story),
-        gameplayId: parseGameplay(grandPrix.gameplay),
-        mainEventsId: parseMainEvents(grandPrix.mainEvents)
-    };
-
-    return insertToTable(gamemodesTables.grandPrixes, row.id, row);
+	return insertToTable(gamemodesTables.tables.grandPrixes, row.id, row);
 }

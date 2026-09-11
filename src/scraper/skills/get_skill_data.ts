@@ -1,25 +1,25 @@
 import type { Locator, Page } from "playwright";
 import type { BasicImageType } from "../../types/models/party_dash/shared_types.js";
-import type { PossibleEvolution, Skill, TriggerGroup } from "../../types/models/skills/skill.js";
+import type { PossibleEvolution, RawSpecialScalingTableRow, Skill, SpecialScaling, SpecialScalingTableRow, TriggerGroup } from "../../types/models/skills/skill.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { GAMETORIA_MEDIA_BASE_URL, REGEX, RESOURCESPATHS, SELECTORS } from "../../variables/globals.js";
+import { basicTableScrapper } from "../helpers/basic_table_scrapper.js";
 import { getImage } from "../helpers/get_image.js";
 
 export default async function getSkillData(skillLocator: Locator, page: Page): Promise<Skill> {
 	const moreButton = skillLocator.locator("div").last();
 
-	await moreButton.click({ button: "left" });
+	await moreButton.click({ button: "left", timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 	await page.locator(SELECTORS.skillTooltip).first().waitFor({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 	const skillTooltip = page.locator(SELECTORS.skillTooltip).first();
 
-	const [[icon, jpName, enName], [jpDescription, enDescription], rarity, otherVersions, triggerGroups, baseCost, activation, evolvesFrom, characters, charactersEvents] = await Promise.all([
+	const [[icon, jpName, enName], [jpDescription, enDescription], rarity, otherVersions, baseCost, activation, evolvesFrom, characters, charactersEvents] = await Promise.all([
 		getSkillNameAndIcon(page, skillTooltip),
 		getSkillDescriptions(skillTooltip),
 		getSkillRarity(skillTooltip),
 		getOtherVersions(skillTooltip),
-		getTriggerGroups(skillTooltip),
 		getBaseCost(skillTooltip),
 		getActivation(skillTooltip),
 		getEvolvesFrom(skillTooltip),
@@ -27,10 +27,11 @@ export default async function getSkillData(skillLocator: Locator, page: Page): P
 		getCharactersObtentionData(page, skillTooltip, "Characters (event):")
 	]);
 
+	const triggerGroups = await getTriggerGroups(page, skillTooltip);
 	const supportHints = await getSupportInformation(page, skillTooltip, "Supports (hint):");
 	const supportEvents = await getSupportInformation(page, skillTooltip, "Supports (event):");
 	const possibleEvolutions = await getPossibleEvolutions(page, skillTooltip);
-	const scenarios = await getScenariosIds(page, skillLocator);
+	const scenarios = await getScenariosIds(page, skillTooltip);
 
 	const data: Skill = {
 		icon: icon,
@@ -232,7 +233,7 @@ async function getActivation(skillTooltip: Locator): Promise<string> {
 	return activation!.replaceAll("Activation:", "").trim();
 }
 
-async function getTriggerGroups(skillTooltip: Locator): Promise<TriggerGroup[]> {
+async function getTriggerGroups(page: Page, skillTooltip: Locator): Promise<TriggerGroup[]> {
 	const hasTriggerGroups = await skillTooltip.locator("div", { hasText: "Trigger" }).first().isVisible();
 
 	const triggerGroups: TriggerGroup[] = [];
@@ -240,7 +241,7 @@ async function getTriggerGroups(skillTooltip: Locator): Promise<TriggerGroup[]> 
 	if (!hasTriggerGroups) {
 		const singleTriggerGroup = skillTooltip.locator(":scope > div", { hasText: REGEX.selectConditionsLabel });
 
-		const triggerData = await getTriggerGroupsData(singleTriggerGroup);
+		const triggerData = await getTriggerGroupsData(page, singleTriggerGroup);
 
 		triggerGroups.push(triggerData);
 
@@ -249,7 +250,7 @@ async function getTriggerGroups(skillTooltip: Locator): Promise<TriggerGroup[]> 
 
 	const triggerGroupsLocators = await skillTooltip.locator("div ", { hasText: REGEX.selectNumberedTriggerLabel }).all();
 	for (const locator of triggerGroupsLocators) {
-		const group = await getTriggerGroupsData(locator);
+		const group = await getTriggerGroupsData(page, locator);
 
 		triggerGroups.push(group);
 	}
@@ -270,7 +271,7 @@ async function getBaseCost(skillTooltip: Locator): Promise<number> {
 
 	return baseCost;
 }
-async function getTriggerGroupsData(triggerGroupLocator: Locator): Promise<TriggerGroup> {
+async function getTriggerGroupsData(page: Page, triggerGroupLocator: Locator): Promise<TriggerGroup> {
 	const [conditionsText, hasPreconditions, baseDurationText, hasBaseDuration, hasBaseCooldown] = await Promise.all([
 		triggerGroupLocator.locator("div").filter({ hasText: REGEX.selectConditionsLabel }).textContent(),
 		triggerGroupLocator.locator("div").filter({ hasText: "Preconditions:" }).isVisible(),
@@ -291,7 +292,6 @@ async function getTriggerGroupsData(triggerGroupLocator: Locator): Promise<Trigg
 
 	if (baseDuration && baseDurationText !== "Infinite" && hasBaseDuration) {
 		const sanitizedText = baseDurationText!.replaceAll(REGEX.selectLettersSpacesAndPercents, "");
-
 		baseDuration = Number(sanitizedText);
 	}
 
@@ -309,6 +309,7 @@ async function getTriggerGroupsData(triggerGroupLocator: Locator): Promise<Trigg
 		name: string;
 		amount: number;
 		target: string | null;
+		specialScaling: SpecialScaling | null;
 	}[] = [];
 
 	for (const effectElement of effectsElements) {
@@ -342,10 +343,52 @@ async function getTriggerGroupsData(triggerGroupLocator: Locator): Promise<Trigg
 			continue;
 		}
 
+		let amount: number = Number(effectTexts[2]!.replaceAll(REGEX.removeAllText, ""));
+
+		if (!amount || Number.isNaN(amount)) {
+			amount = 0;
+		}
+
+		let specialScaling: SpecialScaling | null = null;
+		if (text.includes("Special scaling")) {
+			const specialScalingElement = effectElement.locator("span", { hasText: "Special scaling" });
+			await specialScalingElement.click({ button: "left" });
+
+			const tableContainer = page.locator(SELECTORS.tooltipWindow).last();
+
+			const tableElement = tableContainer.locator("table");
+
+			const tableRawData = await basicTableScrapper<RawSpecialScalingTableRow>(tableElement, "empty", ["stat", "multiplier", "total"]);
+
+			const tableData: SpecialScalingTableRow[] = tableRawData.map((row) => {
+				return {
+					stat: row.stat,
+					multiplier: Number(row.multiplier.replaceAll(/[a-zA-Z]/g, "")),
+					total: Number(row.total)
+				};
+			});
+
+			const allDivs = tableElement.locator("..").locator("div");
+
+			const baseValue = Number((await allDivs.first().textContent())!.replaceAll(/[a-zA-Z ]/g, "").replace(/\.$/, ""));
+
+			const description = await allDivs.last().textContent();
+
+			const specialScalingData: SpecialScaling = {
+				baseValue: baseValue,
+				descripttion: description!,
+				scalingValues: tableData
+			};
+
+			specialScaling = specialScalingData;
+			await specialScalingElement.evaluate((el) => el.remove());
+		}
+
 		effects.push({
 			name: effectTexts[1]!.replaceAll(REGEX.selectEffectNumberedPrefix, "").trim()!,
-			amount: Number(effectTexts[2]!.replaceAll(REGEX.selectParentheses, "")),
-			target: target ?? null
+			amount: amount,
+			target: target ?? null,
+			specialScaling: specialScaling
 		});
 	}
 

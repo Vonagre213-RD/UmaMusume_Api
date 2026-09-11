@@ -4,29 +4,29 @@ import { insertToTable } from "../helpers/insertToTable.js";
 import { supportTables } from "./supportTables.js";
 
 export function parseSupportEffects(support: Support): void {
-    const id = `support-${supportTables.supports.rows.length}`;
+	const id = `support-${supportTables.tables.supports.rows.length}`;
 
-    if (support.supportEffects) {
-        for (const effectLevel of support.supportEffects) {
-            const parsedEffectLevel: TSupportEffectLevel = {
-                id: `support_effect_level-${supportTables.supportEffectLevels.rows.length}`,
-                supportId: id,
-                level: effectLevel.level
-            };
+	if (support.supportEffects) {
+		for (const effectLevel of support.supportEffects) {
+			const parsedEffectLevel: TSupportEffectLevel = {
+				id: `support_effect_level-${supportTables.tables.supportEffectLevels.rows.length}`,
+				supportId: id,
+				level: effectLevel.level
+			};
 
-            insertToTable(supportTables.supportEffectLevels, parsedEffectLevel.id, parsedEffectLevel);
+			insertToTable(supportTables.tables.supportEffectLevels, parsedEffectLevel.id, parsedEffectLevel);
 
-            for (const effect of effectLevel.effects) {
-                const parsedEffect: TSupportEffect = {
-                    id: `support_effect-${supportTables.supportEffects.rows.length}`,
-                    effectLevelId: parsedEffectLevel.id,
-                    unlockedAt: effect.unlockedAt,
-                    name: effect.name,
-                    value: effect.value
-                };
+			for (const effect of effectLevel.effects) {
+				const parsedEffect: TSupportEffect = {
+					id: `support_effect-${supportTables.tables.supportEffects.rows.length}`,
+					effectLevelId: parsedEffectLevel.id,
+					unlockedAt: effect.unlockedAt,
+					name: effect.name,
+					value: effect.value
+				};
 
-                insertToTable(supportTables.supportEffects, parsedEffect.id, parsedEffect);
-            }
-        }
-    }
+				insertToTable(supportTables.tables.supportEffects, parsedEffect.id, parsedEffect);
+			}
+		}
+	}
 }

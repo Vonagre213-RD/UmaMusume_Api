@@ -1,17 +1,14 @@
 import { insertToTable } from "../../helpers/insertToTable.js";
 import { gamemodesTables } from "./gamemodesTables.js";
 
-export function parseSuccessionOrder(
-	entries: string[],
-	gameplayId: string,
-): void {
+export function parseSuccessionOrder(entries: string[], gameplayId: string): void {
 	for (const content of entries) {
 		const row = {
-			id: `succession_order-${gamemodesTables.successionOrders.rows.length}`,
+			id: `succession_order-${gamemodesTables.tables.successionOrders.rows.length}`,
 			gameplayId,
-			content,
+			content
 		};
 
-		insertToTable(gamemodesTables.successionOrders, row.id, row);
+		insertToTable(gamemodesTables.tables.successionOrders, row.id, row);
 	}
 }

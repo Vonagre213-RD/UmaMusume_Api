@@ -4,13 +4,13 @@ export type TRace = {
 	iconImageId: string;
 	year: string;
 	turn: string;
-	surface: string;
+	surface: string | "varies";
 	track: string;
-	type: string;
+	type: string | "varies";
 	distance: number | "varies";
 	gradeImageId: string;
 	grade: string;
-	direction: "left" | "right";
+	direction: "left" | "right" | "varies";
 	raceNamesId: string;
 };
 

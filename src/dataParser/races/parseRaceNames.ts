@@ -3,12 +3,12 @@ import { insertToTable } from "../helpers/insertToTable.js";
 import { raceTables } from "./raceTables.js";
 
 export function parseRaceNames(race: Race): string {
-    const row = {
-        id: `race_name-${raceTables.raceNames.rows.length}`,
-        raceId: `race-${raceTables.races.rows.length}`,
-        en: race.names.en,
-        jp: race.names.jp
-    };
+	const row = {
+		id: `race_name-${raceTables.tables.raceNames.rows.length}`,
+		raceId: `race-${raceTables.tables.races.rows.length}`,
+		en: race.names.en,
+		jp: race.names.jp
+	};
 
-    return insertToTable(raceTables.raceNames, row.id, row);
+	return insertToTable(raceTables.tables.raceNames, row.id, row);
 }

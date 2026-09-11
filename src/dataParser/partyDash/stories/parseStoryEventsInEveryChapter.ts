@@ -4,19 +4,19 @@ import { insertToTable } from "../../helpers/insertToTable.js";
 import { storyTables } from "./storyTables.js";
 
 export function parseStoryEventsInEveryChapter(eventsInEveryChapter: EventsInEveryChapterEntry[]): void {
-    const storyId = `story-${storyTables.stories.rows.length}`;
+	const storyId = `story-${storyTables.tables.stories.rows.length}`;
 
-    for (const event of eventsInEveryChapter) {
-        const parsedEvent: TEventInEveryChapter = {
-            id: `event_in_every_chapter-${storyTables.eventsInEveryChapter.rows.length}`,
-            storyId,
-            chapter: event.chapter,
-            event: event.event,
-characterOfThePlayer: event.characterOfThePlayer,
-            characterOfTheNPC: event.characterOfTheNPC,
-            dificulty: event.dificulty
-        };
+	for (const event of eventsInEveryChapter) {
+		const parsedEvent: TEventInEveryChapter = {
+			id: `event_in_every_chapter-${storyTables.tables.eventsInEveryChapter.rows.length}`,
+			storyId,
+			chapter: event.chapter,
+			event: event.event,
+			characterOfThePlayer: event.characterOfThePlayer,
+			characterOfTheNPC: event.characterOfTheNPC,
+			difficulty: event.difficulty
+		};
 
-        insertToTable(storyTables.eventsInEveryChapter, parsedEvent.id, parsedEvent);
-    }
+		insertToTable(storyTables.tables.eventsInEveryChapter, parsedEvent.id, parsedEvent);
+	}
 }
