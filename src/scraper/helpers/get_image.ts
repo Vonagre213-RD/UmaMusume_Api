@@ -3,7 +3,9 @@ import type { BasicImageType } from "../../types/models/party_dash/party_dash.js
 import { isOk } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { BASERESOURCEPATH, REGEX } from "../../variables/globals.js";
+import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import getImageUrlInBestQuality from "./get_img_url_in_best_quality.js";
+import printReportError from "./print_report_error.js";
 
 export async function getImage(page: Page, element: Locator, baseUrl: string, customName?: string, customPath?: string): Promise<BasicImageType | null> {
 	const hasHrefLink = await element.locator("a").first().isVisible();
@@ -23,6 +25,7 @@ export async function getImage(page: Page, element: Locator, baseUrl: string, cu
 	let imageUrl = await element.locator("img").getAttribute("src");
 	let name = customName;
 	let path = customPath;
+	const hasAnchor = await imageElement.locator("../..").locator("a").isVisible();
 
 	if (hrefLink && imageUrl && !imageUrl.includes("gametora")) {
 		const result = await getImageUrlInBestQuality(page, hrefLink, CONFIGURATION_DATA.config.imageQuality);
@@ -46,20 +49,29 @@ export async function getImage(page: Page, element: Locator, baseUrl: string, cu
 	}
 
 	if (!path) {
-		path = "/resources/media/defaultPath";
+		path = "/defaultPath";
 	}
 
 	if (!imageUrl.includes(baseUrl) && !imageUrl.includes("https://media.gametora.com")) {
 		imageUrl = `${baseUrl}${imageUrl}`;
 	}
+	if (hasAnchor) {
+		const el = await imageElement.locator("../..").locator("a").getAttribute("href");
+		name = el!.replaceAll("/File:", "");
+	}
+
+	const sanitizedName = name.replaceAll(REGEX.selectImageExtensions, "").replaceAll(/[ .,:?]/g, "_");
 
 	const image = {
 		url: imageUrl!,
-		name: name.replaceAll(REGEX.selectImageExtensions, ""),
-		path: `${path}/${name.replaceAll(" ", "_").replaceAll(REGEX.selectImageExtensions, "")}.png`
+		name: name.replaceAll(REGEX.selectImageExtensions, "").replaceAll(" ", "_").trim(),
+		path: `${BASERESOURCEPATH}${path.replaceAll(/[ .,:?]/g, "_")}/${sanitizedName}.png`
 	};
+	if (!image.path.startsWith("./")) {
+		image.path = `./${image.path.replace(/^\//, "")}`;
+	}
 
-	image.path = image.path.replaceAll("//", "/");
+	image.path = image.path.replaceAll("//", "/").replaceAll("/.png/", "");
 
 	return image;
 }
@@ -111,28 +123,45 @@ export async function buildImageData(page: Page, data: RawDomImgData, baseUrl: s
 			currentWidth = Number(src!.match(REGEX.selectWidthParameterValue)![1]);
 		}
 		if (width && href && currentWidth && width > currentWidth) {
-			href = href.replace(REGEX.selectWidthParameterSuffix, `width=${width}`);
+			href = href.replace(REGEX.selectWidthParameterSuffix, `width = ${width}`);
 		}
 
 		if (!src!.includes(baseUrl)) {
-			src = `${baseUrl}${src}`;
+			src = `${baseUrl}${src} `;
 		}
 		if (!path) {
-			path = `${BASERESOURCEPATH}/defaultPath`;
+			path = "/defaultPath";
 		}
-		if (!path.startsWith("/")) {
-			path = `/${path}`;
-		}
+
+		const sanitizedName = name.replaceAll(REGEX.selectImageExtensions, "").replaceAll(/[ .,:?]/g, "_");
+
+		path = path.replaceAll(/[ .,:?]/g, "");
 
 		const image = {
 			url: src!,
-			name: name,
-			path: `${BASERESOURCEPATH}${path}/${name.replaceAll(" ", "_")}.png`
+			name: name.replaceAll(REGEX.selectImageExtensions, "").trim(),
+			path: `${BASERESOURCEPATH}${path}/${sanitizedName}.png`
 		};
 
-		image.path = image.path.replaceAll("//", "/");
+		image.path = image.path.replaceAll("//", "/").replaceAll("/.png/", "");
+
+		if (!image.path.startsWith("./")) {
+			image.path = `./${image.path.replace(/^\//, "")}`;
+		}
+
 		return image;
-	} catch (_err) {
+	} catch (err) {
+		if (err instanceof ReportError) {
+			printReportError(err);
+			addReportErrorToReport(err);
+			return null;
+		}
+		if (err instanceof Error) {
+			addErrorToReport(err.message, "warning", "src/scraper/helpers/get_image.ts", page.url(), err);
+			return null;
+		}
+		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/helpers/get_image.ts", page.url(), Error(String(err)));
+
 		return null;
 	}
 }

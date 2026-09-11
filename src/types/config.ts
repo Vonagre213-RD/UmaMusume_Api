@@ -10,6 +10,11 @@ export type DatabaseCreatorSectionConfig = {
 	enabled: boolean;
 };
 
+export type ImagesDownloaderConfig = {
+	enabled: boolean;
+	maxTasks: number;
+};
+
 export type Config = {
 	customSectionsConfig: {
 		detailedSupportBonusesData: boolean;
@@ -37,6 +42,7 @@ export type Config = {
 	dataParser: {
 		enabled: boolean;
 	};
+	imagesDownloader: ImagesDownloaderConfig;
 	databaseCreator: {
 		enabled: boolean;
 		franchiseMedia: DatabaseCreatorSectionConfig;

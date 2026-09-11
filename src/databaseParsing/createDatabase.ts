@@ -19,6 +19,7 @@ export default function createDatabase() {
         database.exec(table);
     }
 
+    database.exec("BEGIN TRANSACTION")
     for (const query of data) {
         console.log("[===============]")
         console.log(`query string: ${query.query}`);
@@ -26,6 +27,8 @@ export default function createDatabase() {
         console.log("[===============]")
         database.prepare(query.query).run(...query.values);
     }
+
+    database.exec("COMMIT")
     updateHorseData(database);
     updateCharactersData(database);
 }
@@ -50,8 +53,6 @@ function updateCharactersData(database: DatabaseSync) {
         if (!partyDashCharacter) {
             continue;
         }
-        console.log(partyDashCharacter.name);
-
         database.prepare(`UPDATE characters set partyDashCharacterId = ? where id = ?`).run(partyDashCharacter.id, character.id);
     }
 }

@@ -8,6 +8,8 @@ import { webInformationScrapper } from "./scraper/web_information_scrapper.js";
 import { CONFIGURATION_DATA } from "./variables/configuration_data.js";
 import { errors } from "./variables/globals.js";
 import { errorsReport } from "./variables/report.js";
+import { imagesDownloader } from "./imagesDownloader/imagesDownloader.js";
+import { testScrapeUma } from "./scraper/helpers/test_scrape_uma.js";
 
 async function main(): Promise<void> {
     const test = false;
@@ -28,12 +30,16 @@ async function main(): Promise<void> {
         if (CONFIGURATION_DATA.databaseCreator.enabled) {
             databaseParser();
         }
+
+        if (CONFIGURATION_DATA.imagesDownloader.enabled) {
+            await imagesDownloader();
+        }
     } else {
         //        await scrapeScenarioInformation();
         //        await testScrapeScenario()
         //        await testScrapeTrainee()
-        await testScrapeSkill();
-        // await testScrapeUma("/Silence_Suzuka", "./j.json");
+        // testScrapeSkill();
+        await testScrapeUma("/Buena_Vista", "./j.json");
     }
 
     await fs.writeFile(errors, JSON.stringify(errorsReport, null, 2));

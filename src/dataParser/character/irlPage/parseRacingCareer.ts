@@ -50,7 +50,7 @@ export function parseRacingCareer(racingCareer: RacingCareer): string {
 
 	if (racingCareer.media) {
 		for (const media of racingCareer.media) {
-			const imageId = InsertImage(null, media.caption, media.path, media.url);
+			const imageId = InsertImage(null, media.name, media.path, media.url);
 
 			const parsedMedia: TRacingCareerMedia = {
 				id: `racing_career_media-${irlPageTables.tables.racingCareerMedia.rows.length}`,

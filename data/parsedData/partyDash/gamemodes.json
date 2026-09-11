@@ -6,7 +6,7 @@
         {
           "id": "grand_prix-0",
           "introduction": "The Slapdash Grand Prix is one of the gamemodes in the Umamusume: Pretty Derby - Party Dash game. This mode is a gauntlet of all 4 Main Events, Hurtling Hurdles, Blazing Baskets, Dodgeball Demolition, and Gourmet Gauntlet",
-          "portraitImageId": "basic_image-4911",
+          "portraitImageId": "basic_image-1160",
           "story": "[\"The Slapdash Grand Prix was created by Yayoi Akikawa as a part of the Spring Fan Fest, her and Tazuna Hayakawa planned four events for it: Hurtling Hurdles, Blazing Baskets, Dodgeball Demolition, and Gourmet Gauntlet. These events are played in the game for four teams: Team Cosmos, Team Freesia, Team Rose, and Team Lily.\",\"It is said in chapter 7 of Team Cosmos's story that the prize for winning the event is one year worth of carrots from Akikawa's personal garden.\",\"In Slapdash Grand Prix, you are free to chose any team you want, or create a custom team with various Umamusume. In story mode, your team will automatically set to the team that you are using during story. You will be participating in all 4 events in succession in order:\",\"Blazing Baskets and Dodgeball Demolition can be shuffled at the start of the Grand Prix. Gourmet Gauntlet and Hurtling Hurdles are set in proper order every gameplay. At the end of each event, Points are tallied to team's total depending on team's final placing on each event. The team with the most points overall wins.\",\"At the end of the Grand Prix, there will be also individual awards that grants additional points to the team's total depending on individual performances. These awards are announced by Misato Akasaka.\"]",
           "gameplayId": "gameplay-0",
           "mainEventsId": "main_events-0"
@@ -132,8 +132,8 @@
           "mainEventsId": "main_events-0",
           "introduction": "Hurtling Hurdles is a Slapdash Grand Prix event in Party Dash where the objective is to acquire as many points as possible by running on a track full of obstacles.",
           "description": "An event where you have to run and be the first to cross the goal, avoiding obstacles not only on the school's field, but also on the city.",
-          "iconImageId": "basic_image-4912",
-          "portraitImageId": "basic_image-4913",
+          "iconImageId": "basic_image-1161",
+          "portraitImageId": "basic_image-1162",
           "howToPlayId": "how_to_play-0"
         }
       ],
@@ -148,8 +148,8 @@
           "mainEventsId": "main_events-0",
           "introduction": "Blazing Baskets is a Slapdash Grand Prix event in Party Dash where the objective is to score as many points by shooting a basketball into one or more hoops.",
           "description": "A four-person basketball game where you use court gimmicks and items to get the ball into the goal.",
-          "iconImageId": "basic_image-4923",
-          "portraitImageId": "basic_image-4924",
+          "iconImageId": "basic_image-1172",
+          "portraitImageId": "basic_image-1173",
           "howToPlayId": "how_to_play-1"
         }
       ],
@@ -164,8 +164,8 @@
           "mainEventsId": "main_events-0",
           "introduction": "Gourmet Gauntlet is a Slapdash Grand Prix event in Party Dash where the objective is to serve your Eater as much food as possible in order to rack up the most dishes at the end.",
           "description": "An eating contest where you need to compete to see who eats the more, using combos and skills.",
-          "iconImageId": "basic_image-4933",
-          "portraitImageId": "basic_image-4934",
+          "iconImageId": "basic_image-1182",
+          "portraitImageId": "basic_image-1177",
           "howToPlayId": "how_to_play-2"
         }
       ],
@@ -180,8 +180,8 @@
           "mainEventsId": "main_events-0",
           "introduction": "Dodgeball Demolition is a Slapdash Grand Prix event in Party Dash where the objective is to be the last one standing in three rounds of dodgeball.",
           "description": "A battle royale-like game where you dodge the ball until you're the last one standing.",
-          "iconImageId": "basic_image-4938",
-          "portraitImageId": "basic_image-4939",
+          "iconImageId": "basic_image-1186",
+          "portraitImageId": "basic_image-1187",
           "howToPlayId": "how_to_play-3"
         }
       ],
@@ -320,63 +320,63 @@
         {
           "id": "hurdle_item-0",
           "hurtlingHurdlesId": "hurdles-0",
-          "iconImageId": "basic_image-4914",
+          "iconImageId": "basic_image-1163",
           "itemName": "Staminade",
           "effect": "Temporarily grants unlimited stamina. While active, the stamina bar turns rainbow."
         },
         {
           "id": "hurdle_item-1",
           "hurtlingHurdlesId": "hurdles-0",
-          "iconImageId": "basic_image-4915",
+          "iconImageId": "basic_image-1164",
           "itemName": "Speedy Shoes",
           "effect": "Temporarily increases movement speed."
         },
         {
           "id": "hurdle_item-2",
           "hurtlingHurdlesId": "hurdles-0",
-          "iconImageId": "basic_image-4916",
+          "iconImageId": "basic_image-1165",
           "itemName": "Cleat Coin",
           "effect": "Gain points when using."
         },
         {
           "id": "hurdle_item-3",
           "hurtlingHurdlesId": "hurdles-0",
-          "iconImageId": "basic_image-4917",
+          "iconImageId": "basic_image-1166",
           "itemName": "Banana Peel",
           "effect": "Throw either forward or backward. Anyone who steps on it will be temporarily stunned."
         },
         {
           "id": "hurdle_item-4",
           "hurtlingHurdlesId": "hurdles-0",
-          "iconImageId": "basic_image-4918",
+          "iconImageId": "basic_image-1167",
           "itemName": "Goofy Balloon",
           "effect": "Throw either forward or backward. Anyone who steps on it will be suspended in midair temporarily."
         },
         {
           "id": "hurdle_item-5",
           "hurtlingHurdlesId": "hurdles-0",
-          "iconImageId": "basic_image-4919",
+          "iconImageId": "basic_image-1168",
           "itemName": "Penguin Suit",
           "effect": "Throw either forward or backward. Anyone who steps on it will accidentally try it on, being shortly delayed."
         },
         {
           "id": "hurdle_item-6",
           "hurtlingHurdlesId": "hurdles-0",
-          "iconImageId": "basic_image-4920",
+          "iconImageId": "basic_image-1169",
           "itemName": "Sticky Slime",
           "effect": "Throw either forward or backward. Anyone who steps on it will be slowed."
         },
         {
           "id": "hurdle_item-7",
           "hurtlingHurdlesId": "hurdles-0",
-          "iconImageId": "basic_image-4921",
+          "iconImageId": "basic_image-1170",
           "itemName": "Dream Disc",
           "effect": "Grants temporary immunity to dashes, skills, and obstacles. Will be given more often to players falling behind."
         },
         {
           "id": "hurdle_item-8",
           "hurtlingHurdlesId": "hurdles-0",
-          "iconImageId": "basic_image-4922",
+          "iconImageId": "basic_image-1171",
           "itemName": "Starlight Mic",
           "effect": "Gives a ton of Cleat Coins when using."
         }
@@ -458,21 +458,21 @@
         {
           "id": "basket_ball_type-0",
           "blazingBasketsId": "baskets-0",
-          "textureImageId": "basic_image-4925",
+          "textureImageId": "basic_image-1174",
           "ballType": "Normal Ball",
           "effect": "No effect."
         },
         {
           "id": "basket_ball_type-1",
           "blazingBasketsId": "baskets-0",
-          "textureImageId": "basic_image-4926",
+          "textureImageId": "basic_image-1175",
           "ballType": "Special Ball",
           "effect": "Keeping possession of the ball for a certain amount of time until it flashes gold will grant you a guaranteed shot. The time is lowered for players who are behind in points."
         },
         {
           "id": "basket_ball_type-2",
           "blazingBasketsId": "baskets-0",
-          "textureImageId": "basic_image-4927",
+          "textureImageId": "basic_image-1176",
           "ballType": "Bonus Ball",
           "effect": "Grants double points when scoring, after bonuses. Usually appear after a certain amount of time."
         }
@@ -523,21 +523,21 @@
         {
           "id": "gauntlet_special_dish-0",
           "gourmetGauntletId": "gauntlet-0",
-          "iconImageId": "basic_image-4935",
+          "iconImageId": "basic_image-1183",
           "name": "Pleasing Parfait",
           "effect": "No additional effects. Is the most common."
         },
         {
           "id": "gauntlet_special_dish-1",
           "gourmetGauntletId": "gauntlet-0",
-          "iconImageId": "basic_image-4936",
+          "iconImageId": "basic_image-1184",
           "name": "Mountain of Carrots",
           "effect": "Is scored as 5 plates when eaten."
         },
         {
           "id": "gauntlet_special_dish-2",
           "gourmetGauntletId": "gauntlet-0",
-          "iconImageId": "basic_image-4937",
+          "iconImageId": "basic_image-1185",
           "name": "Carrot Hamburger Steak",
           "effect": "Instantly charges your Eater skill to full when eaten."
         }
@@ -635,35 +635,35 @@
         {
           "id": "dodgeball_ball_type-0",
           "dodgeballDemolitionId": "dodgeball-0",
-          "textureImageId": "basic_image-4940",
+          "textureImageId": "basic_image-1188",
           "ballType": "Heavy Ball",
           "effect": "Slows you down while holding it, and is thrown slower. Does more damage than a standard ball."
         },
         {
           "id": "dodgeball_ball_type-1",
           "dodgeballDemolitionId": "dodgeball-0",
-          "textureImageId": "basic_image-4941",
+          "textureImageId": "basic_image-1189",
           "ballType": "Light Ball",
           "effect": "Is thrown faster than a standard ball, but does less damage."
         },
         {
           "id": "dodgeball_ball_type-2",
           "dodgeballDemolitionId": "dodgeball-0",
-          "textureImageId": "basic_image-4942",
+          "textureImageId": "basic_image-1190",
           "ballType": "Super Ball",
           "effect": "Allows you to throw Special shots without charging them."
         },
         {
           "id": "dodgeball_ball_type-3",
           "dodgeballDemolitionId": "dodgeball-0",
-          "textureImageId": "basic_image-4943",
+          "textureImageId": "basic_image-1191",
           "ballType": "Giant Ball",
           "effect": "Damages in a larger area."
         },
         {
           "id": "dodgeball_ball_type-4",
           "dodgeballDemolitionId": "dodgeball-0",
-          "textureImageId": "basic_image-4944",
+          "textureImageId": "basic_image-1192",
           "ballType": "Pickpocket Ball",
           "effect": "Being hit with this ball will steal a small number of points and drop them on the ground as Cleat Coins for anyone to pick up."
         }
@@ -836,27 +836,27 @@
         {
           "id": "gallery_image-0",
           "gamemodeId": "gauntlet-0",
-          "basicImageId": "basic_image-4928"
+          "basicImageId": "basic_image-1177"
         },
         {
           "id": "gallery_image-1",
           "gamemodeId": "gauntlet-0",
-          "basicImageId": "basic_image-4929"
+          "basicImageId": "basic_image-1178"
         },
         {
           "id": "gallery_image-2",
           "gamemodeId": "gauntlet-0",
-          "basicImageId": "basic_image-4930"
+          "basicImageId": "basic_image-1179"
         },
         {
           "id": "gallery_image-3",
           "gamemodeId": "gauntlet-0",
-          "basicImageId": "basic_image-4931"
+          "basicImageId": "basic_image-1180"
         },
         {
           "id": "gallery_image-4",
           "gamemodeId": "gauntlet-0",
-          "basicImageId": "basic_image-4932"
+          "basicImageId": "basic_image-1181"
         }
       ],
       "index": {},

@@ -3,17 +3,17 @@
         "detailedSupportBonusesData": false
     },
     "config": {
-        "bestQualityImages": false,
+        "bestQualityImages": true,
         "imageQuality": "max",
-        "headless": true,
+        "headless":true,
         "defaultTimeoutTime": 120000,
         "errorsPrintLevels": []
     },
     "webInformationScraper": {
-        "enabled":false,
+        "enabled":true,
         "maxTasks": 1,
         "franchiseMedia": {
-            "scrape": true,
+            "scrape": false,
             "maxPages": 5
         },
         "partyDash": {
@@ -52,10 +52,14 @@
     "dataParser": {
         "enabled": true
     },
+    "imagesDownloader": {
+        "enabled": true,
+        "maxTasks": 5
+    },
     "databaseCreator": {
         "enabled": true,
         "franchiseMedia": {
-            "enabled": true
+            "enabled": false
         },
         "partyDash": {
             "enabled": true

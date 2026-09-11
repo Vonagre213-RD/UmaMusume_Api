@@ -29,6 +29,10 @@ export const CONFIGURATION_DATA: Config = {
 	dataParser: {
 		enabled: true
 	},
+	imagesDownloader: {
+		enabled: true,
+		maxTasks: 5
+	},
 	databaseCreator: {
 		enabled: true,
 		franchiseMedia: { enabled: true },

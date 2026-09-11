@@ -5,98 +5,98 @@
       "rows": [
         {
           "id": "scenario-0",
-          "logoImageId": "basic_image-5827",
+          "logoImageId": "basic_image-2075",
           "releaseDate": "2026-06-28",
           "hasSecretEvents": true,
           "statsCapId": "scenario_stats_cap-0"
         },
         {
           "id": "scenario-1",
-          "logoImageId": "basic_image-5828",
+          "logoImageId": "basic_image-2076",
           "releaseDate": "2026-02-23",
           "hasSecretEvents": false,
           "statsCapId": "scenario_stats_cap-1"
         },
         {
           "id": "scenario-2",
-          "logoImageId": "basic_image-5829",
+          "logoImageId": "basic_image-2077",
           "releaseDate": "2025-10-28",
           "hasSecretEvents": true,
           "statsCapId": "scenario_stats_cap-2"
         },
         {
           "id": "scenario-3",
-          "logoImageId": "basic_image-5830",
+          "logoImageId": "basic_image-2078",
           "releaseDate": "2025-06-26",
           "hasSecretEvents": true,
           "statsCapId": "scenario_stats_cap-3"
         },
         {
           "id": "scenario-4",
-          "logoImageId": "basic_image-5831",
+          "logoImageId": "basic_image-2079",
           "releaseDate": "2025-02-23",
           "hasSecretEvents": true,
           "statsCapId": "scenario_stats_cap-4"
         },
         {
           "id": "scenario-5",
-          "logoImageId": "basic_image-5832",
+          "logoImageId": "basic_image-2080",
           "releaseDate": "2024-10-28",
           "hasSecretEvents": true,
           "statsCapId": "scenario_stats_cap-5"
         },
         {
           "id": "scenario-6",
-          "logoImageId": "basic_image-5833",
+          "logoImageId": "basic_image-2081",
           "releaseDate": "2024-06-25",
           "hasSecretEvents": true,
           "statsCapId": "scenario_stats_cap-6"
         },
         {
           "id": "scenario-7",
-          "logoImageId": "basic_image-5834",
+          "logoImageId": "basic_image-2082",
           "releaseDate": "2024-02-23",
           "hasSecretEvents": true,
           "statsCapId": "scenario_stats_cap-7"
         },
         {
           "id": "scenario-8",
-          "logoImageId": "basic_image-5835",
+          "logoImageId": "basic_image-2083",
           "releaseDate": "2023-08-23",
           "hasSecretEvents": false,
           "statsCapId": "scenario_stats_cap-8"
         },
         {
           "id": "scenario-9",
-          "logoImageId": "basic_image-5836",
+          "logoImageId": "basic_image-2084",
           "releaseDate": "2023-02-23",
           "hasSecretEvents": true,
           "statsCapId": "scenario_stats_cap-9"
         },
         {
           "id": "scenario-10",
-          "logoImageId": "basic_image-5837",
+          "logoImageId": "basic_image-2085",
           "releaseDate": "2022-02-23",
           "hasSecretEvents": false,
           "statsCapId": "scenario_stats_cap-10"
         },
         {
           "id": "scenario-11",
-          "logoImageId": "basic_image-5838",
+          "logoImageId": "basic_image-2086",
           "releaseDate": "2022-08-23",
           "hasSecretEvents": true,
           "statsCapId": "scenario_stats_cap-11"
         },
         {
           "id": "scenario-12",
-          "logoImageId": "basic_image-5839",
+          "logoImageId": "basic_image-2087",
           "releaseDate": "2021-08-29",
           "hasSecretEvents": true,
           "statsCapId": "scenario_stats_cap-12"
         },
         {
           "id": "scenario-13",
-          "logoImageId": "basic_image-5840",
+          "logoImageId": "basic_image-2088",
           "releaseDate": "2021-02-24",
           "hasSecretEvents": true,
           "statsCapId": "scenario_stats_cap-13"

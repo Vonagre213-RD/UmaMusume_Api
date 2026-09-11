@@ -5,1159 +5,1159 @@
       "rows": [
         {
           "id": "item-5601",
-          "iconImageId": "basic_image-5322",
+          "iconImageId": "basic_image-1570",
           "description": "ウマ娘の因子についてまとめられたレポート。因子強化で使用できる。",
           "cap": 9999
         },
         {
           "id": "item-5001",
-          "iconImageId": "basic_image-5323",
+          "iconImageId": "basic_image-1571",
           "description": "A paper on the spark of horsegirls.",
           "cap": 9999
         },
         {
           "id": "item-3001",
-          "iconImageId": "basic_image-5324",
+          "iconImageId": "basic_image-1572",
           "description": "A ticket for entry in a League of Heroes race. Does not carry over to the next event.",
           "cap": 99
         },
         {
           "id": "item-2001",
-          "iconImageId": "basic_image-5325",
+          "iconImageId": "basic_image-1573",
           "description": "A ticket for entry in the Aim for the Stars! Dream Team Scout Race. Does not carry over to the next event.",
           "cap": 100
         },
         {
           "id": "item-1001",
-          "iconImageId": "basic_image-5326",
+          "iconImageId": "basic_image-1574",
           "description": "Obtained by participating in the Aim for the Stars! Dream Team Scout Race. Used to scout team members.",
           "cap": 999999
         },
         {
           "id": "item-349",
-          "iconImageId": "basic_image-5327",
+          "iconImageId": "basic_image-1575",
           "description": "",
           "cap": 999999999
         },
         {
           "id": "item-348",
-          "iconImageId": "basic_image-5328",
+          "iconImageId": "basic_image-1576",
           "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-346",
-          "iconImageId": "basic_image-5329",
+          "iconImageId": "basic_image-1577",
           "description": "サクサク衣のカーネルクリスピーと、スパイス感がクセになるにんじんカラーのコブマヨソース！使用するとTPが100回復する。",
           "cap": 9999
         },
         {
           "id": "item-347",
-          "iconImageId": "basic_image-5330",
+          "iconImageId": "basic_image-1578",
           "description": "ホクホク食感のポテトと一緒に袋に入れてフリフリする、にんじんオッチャホイ風味のスパイス！使用するとTPが100回復する。",
           "cap": 9999
         },
         {
           "id": "item-345",
-          "iconImageId": "basic_image-5331",
+          "iconImageId": "basic_image-1579",
           "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-344",
-          "iconImageId": "basic_image-5332",
+          "iconImageId": "basic_image-1580",
           "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-341",
-          "iconImageId": "basic_image-5333",
+          "iconImageId": "basic_image-1581",
           "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-338",
-          "iconImageId": "basic_image-5334",
+          "iconImageId": "basic_image-1582",
           "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-336",
-          "iconImageId": "basic_image-5335",
+          "iconImageId": "basic_image-1583",
           "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-333",
-          "iconImageId": "basic_image-5336",
+          "iconImageId": "basic_image-1584",
           "description": "育成などに役立つトレーナーの能力を引き出す不思議な力。トレーナーアビリティの発動で使用できる。",
           "cap": 999999999
         },
         {
           "id": "item-330",
-          "iconImageId": "basic_image-5337",
+          "iconImageId": "basic_image-1585",
           "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-328",
-          "iconImageId": "basic_image-5338",
+          "iconImageId": "basic_image-1586",
           "description": "外はサクサク中はホロッとした食感のオーいしいドーナツ。使用するとTPが30回復する。",
           "cap": 9999
         },
         {
           "id": "item-327",
-          "iconImageId": "basic_image-5339",
+          "iconImageId": "basic_image-1587",
           "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-326",
-          "iconImageId": "basic_image-5340",
+          "iconImageId": "basic_image-1588",
           "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-323",
-          "iconImageId": "basic_image-5341",
+          "iconImageId": "basic_image-1589",
           "description": "SSR確定カムバックガチャ 第1Rが引けるチケット。ガチャの一覧から使用できる。",
           "cap": 9999
         },
         {
           "id": "item-324",
-          "iconImageId": "basic_image-5342",
+          "iconImageId": "basic_image-1590",
           "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-322",
-          "iconImageId": "basic_image-5343",
+          "iconImageId": "basic_image-1591",
           "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-321",
-          "iconImageId": "basic_image-5344",
+          "iconImageId": "basic_image-1592",
           "description": "サクサクッとした衣の食感と、柔らかくてジューシーな鶏肉の旨味が楽しめるフライドチキン！使用するとTPが100回復する。",
           "cap": 9999
         },
         {
           "id": "item-319",
-          "iconImageId": "basic_image-5345",
+          "iconImageId": "basic_image-1593",
           "description": "ウマ娘の新たな力を呼び覚ます絆のロゼットリボン。覚醒Lv強化とヒントLv強化で使用できる。",
           "cap": 99999
         },
         {
           "id": "item-314",
-          "iconImageId": "basic_image-5346",
+          "iconImageId": "basic_image-1594",
           "description": "ジュエル30個で継承専用ウマ娘登録数を5つ増やすことができる。",
           "cap": 0
         },
         {
           "id": "item-313",
-          "iconImageId": "basic_image-5347",
+          "iconImageId": "basic_image-1595",
           "description": "フェノーメノのGOLDコイン。1枚10万マニーに変換できる。",
           "cap": 9999
         },
         {
           "id": "item-312",
-          "iconImageId": "basic_image-5348",
+          "iconImageId": "basic_image-1596",
           "description": "ゴールドシップのGOLDコイン。1枚10万マニーに変換できる。",
           "cap": 9999
         },
         {
           "id": "item-311",
-          "iconImageId": "basic_image-5349",
+          "iconImageId": "basic_image-1597",
           "description": "オルフェーヴルのGOLDコイン。1枚10万マニーに変換できる。",
           "cap": 9999
         },
         {
           "id": "item-310",
-          "iconImageId": "basic_image-5350",
+          "iconImageId": "basic_image-1598",
           "description": "ナカヤマフェスタのGOLDコイン。1枚10万マニーに変換できる。",
           "cap": 9999
         },
         {
           "id": "item-309",
-          "iconImageId": "basic_image-5351",
+          "iconImageId": "basic_image-1599",
           "description": "ドリームジャーニーのGOLDコイン。1枚10万マニーに変換できる。",
           "cap": 9999
         },
         {
           "id": "item-308",
-          "iconImageId": "basic_image-5352",
+          "iconImageId": "basic_image-1600",
           "description": "ステイゴールドのGOLDコイン。1枚10万マニーに変換できる。",
           "cap": 9999
         },
         {
           "id": "item-304",
-          "iconImageId": "basic_image-5353",
+          "iconImageId": "basic_image-1601",
           "description": "継承専用ウマ娘を獲得できるチケット。1枚で1人獲得できる。",
           "cap": 9999
         },
         {
           "id": "item-300",
-          "iconImageId": "basic_image-5354",
+          "iconImageId": "basic_image-1602",
           "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-307",
-          "iconImageId": "basic_image-5355",
+          "iconImageId": "basic_image-1603",
           "description": "シチューソースでじっくり煮込んだとろっとろのビーフと肉汁たっぷりのハンバーグ！使用するとTPが100回復する。",
           "cap": 9999
         },
         {
           "id": "item-298",
-          "iconImageId": "basic_image-5356",
+          "iconImageId": "basic_image-1604",
           "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-296",
-          "iconImageId": "basic_image-5357",
+          "iconImageId": "basic_image-1605",
           "description": "限定セールの1日の最大オープン数を永続的に増やすことができる。",
           "cap": 3
         },
         {
           "id": "item-290",
-          "iconImageId": "basic_image-5358",
+          "iconImageId": "basic_image-1606",
           "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-289",
-          "iconImageId": "basic_image-5359",
+          "iconImageId": "basic_image-1607",
           "description": "リストの中から好きな★3育成ウマ娘と交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-288",
-          "iconImageId": "basic_image-5360",
+          "iconImageId": "basic_image-1608",
           "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-294",
-          "iconImageId": "basic_image-5361",
+          "iconImageId": "basic_image-1609",
           "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-287",
-          "iconImageId": "basic_image-5362",
+          "iconImageId": "basic_image-1610",
           "description": "金の塊。1つ1000万マニーに変換できる。",
           "cap": 9999
         },
         {
           "id": "item-283",
-          "iconImageId": "basic_image-5363",
+          "iconImageId": "basic_image-1611",
           "description": "リストの中から好きなSSRサポートカードと交換できる引換券。",
           "cap": 9999
         },
         {
           "id": "item-281",
-          "iconImageId": "basic_image-5364",
+          "iconImageId": "basic_image-1612",
           "description": "コーヒーとミルクをバランスよくブレンドした味わい深い缶コーヒー。使用するとTPが100回復する。",
           "cap": 9999
         },
         {
           "id": "item-278",
-          "iconImageId": "basic_image-5365",
+          "iconImageId": "basic_image-1613",
           "description": "A voucher that can be exchanged for a ★3 character of your liking from a list.",
           "cap": 9999
         },
         {
           "id": "item-274",
-          "iconImageId": "basic_image-5366",
+          "iconImageId": "basic_image-1614",
           "description": "A ticket to pull from the \"★3 5th NEW GATE\" banner with, including the characters that appeared during the NEW GATE concert and were released by 2024/3/21. Usable at the Gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-282",
-          "iconImageId": "basic_image-5367",
+          "iconImageId": "basic_image-1615",
           "description": "ウマ娘がおさんぽへ行きたい気持ち。1つにつき1回ウマさんぽへ行ける。",
           "cap": 10
         },
         {
           "id": "item-273",
-          "iconImageId": "basic_image-5368",
+          "iconImageId": "basic_image-1616",
           "description": "A ticket to pull from the \"★3 5th YELL\" banner with, including the characters that appeared during the YELL concert and were released by 2024/1/31. Usable at the Gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-272",
-          "iconImageId": "basic_image-5369",
+          "iconImageId": "basic_image-1617",
           "description": "A voucher that can be exchanged for an SSR support card of your liking from a list.",
           "cap": 9999
         },
         {
           "id": "item-270",
-          "iconImageId": "basic_image-5370",
+          "iconImageId": "basic_image-1618",
           "description": "A voucher that can be exchanged for a ★3 character of your liking from a list.",
           "cap": 9999
         },
         {
           "id": "item-271",
-          "iconImageId": "basic_image-5371",
+          "iconImageId": "basic_image-1619",
           "description": "A voucher that can be exchanged for an SSR support card of your liking from a list.",
           "cap": 9999
         },
         {
           "id": "item-268",
-          "iconImageId": "basic_image-5372",
+          "iconImageId": "basic_image-1620",
           "description": "栄えあるウマ娘の新たな力を呼び覚ますメダリオン。覚醒Lv強化で使用できる。",
           "cap": 40
         },
         {
           "id": "item-265",
-          "iconImageId": "basic_image-5373",
+          "iconImageId": "basic_image-1621",
           "description": "A ★3 Guaranteed Gacha Ticket commemorating the \"BEGINNING OF A NEW ERA\" movie, featuring all characters up to the 31st December 2024",
           "cap": 9999
         },
         {
           "id": "item-262",
-          "iconImageId": "basic_image-5374",
+          "iconImageId": "basic_image-1622",
           "description": "A ticket that lets you select a horsegirl's sparks once without spending carats. Usable without owning the Spark Selection Pass.",
           "cap": 9999
         },
         {
           "id": "item-264",
-          "iconImageId": "basic_image-5375",
+          "iconImageId": "basic_image-1623",
           "description": "Confectionary super popular in BoCity! It'll blow your hat off!",
           "cap": 9999
         },
         {
           "id": "item-260",
-          "iconImageId": "basic_image-5376",
+          "iconImageId": "basic_image-1624",
           "description": "A ticket that lets you reroll a horsegirl's sparks once without spending carats. Usable without owning the Spark Reroll Pass.",
           "cap": 9999
         },
         {
           "id": "item-259",
-          "iconImageId": "basic_image-5377",
+          "iconImageId": "basic_image-1625",
           "description": "A ticket to pull from the \"★3 5th EVENT GAZE\" banner with, including the characters that appeared during the -GAZE- concert and were released by 2023/9/11. Usable at the Gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-258",
-          "iconImageId": "basic_image-5378",
+          "iconImageId": "basic_image-1626",
           "description": "A ticket to pull from the \"★3 5th EVENT WISH\" banner with, including the characters that appeared during the -WISH- concert and were released by 2023/7/10. Usable at the Gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-256",
-          "iconImageId": "basic_image-5379",
+          "iconImageId": "basic_image-1627",
           "description": "A larger hall makes for a larger race!",
           "cap": 0
         },
         {
           "id": "item-255",
-          "iconImageId": "basic_image-5380",
+          "iconImageId": "basic_image-1628",
           "description": "A voucher that can be exchanged for an SSR support card of your liking from a list.",
           "cap": 9999
         },
         {
           "id": "item-254",
-          "iconImageId": "basic_image-5381",
+          "iconImageId": "basic_image-1629",
           "description": "A voucher that can be exchanged for a ★3 character of your liking from a list.",
           "cap": 9999
         },
         {
           "id": "item-241",
-          "iconImageId": "basic_image-5382",
+          "iconImageId": "basic_image-1630",
           "description": "2026/1/31までにガチャで登場したサポートカードが引けるチケット。ガチャの一覧から使用できる。",
           "cap": 9999
         },
         {
           "id": "item-240",
-          "iconImageId": "basic_image-5383",
+          "iconImageId": "basic_image-1631",
           "description": "2026/1/31までにガチャで登場した育成ウマ娘が引けるチケット。ガチャの一覧から使用できる。",
           "cap": 9999
         },
         {
           "id": "item-239",
-          "iconImageId": "basic_image-5384",
+          "iconImageId": "basic_image-1632",
           "description": "2026/1/31までにガチャで登場したサポートカードが引けるチケット。ガチャの一覧から使用できる。",
           "cap": 9999
         },
         {
           "id": "item-238",
-          "iconImageId": "basic_image-5385",
+          "iconImageId": "basic_image-1633",
           "description": "2026/1/31までにガチャで登場した育成ウマ娘が引けるチケット。ガチャの一覧から使用できる。",
           "cap": 9999
         },
         {
           "id": "item-237",
-          "iconImageId": "basic_image-5386",
+          "iconImageId": "basic_image-1634",
           "description": "A ticket to pull from the SR or above guaranteed \"Make Debut 5R\" character gacha with. Usable at the gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-236",
-          "iconImageId": "basic_image-5387",
+          "iconImageId": "basic_image-1635",
           "description": "A ticket to pull from the ★2 or above guaranteed \"Make Debut 5R\" character gacha with. Usable at the gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-235",
-          "iconImageId": "basic_image-5388",
+          "iconImageId": "basic_image-1636",
           "description": "A ticket to pull from the SSR guaranteed \"Make Debut 5R\" character gacha with. Usable at the gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-234",
-          "iconImageId": "basic_image-5389",
+          "iconImageId": "basic_image-1637",
           "description": "A ticket to pull from the ★3 guaranteed \"Make Debut 5R\" character gacha with. Usable at the gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-231",
-          "iconImageId": "basic_image-5390",
+          "iconImageId": "basic_image-1638",
           "description": "Proof of the unity of your circle.",
           "cap": 999999999
         },
         {
           "id": "item-233",
-          "iconImageId": "basic_image-5391",
+          "iconImageId": "basic_image-1639",
           "description": "A biscuit with a crispy outside and an inside filled with honey maple syrup.",
           "cap": 9999
         },
         {
           "id": "item-230",
-          "iconImageId": "basic_image-5392",
+          "iconImageId": "basic_image-1640",
           "description": "Drinks to gather during the UMA Summer event.",
           "cap": 999999999
         },
         {
           "id": "item-222",
-          "iconImageId": "basic_image-5393",
+          "iconImageId": "basic_image-1641",
           "description": "Deluxe juice treasured throughout the galaxy.",
           "cap": 9999
         },
         {
           "id": "item-223",
-          "iconImageId": "basic_image-5394",
+          "iconImageId": "basic_image-1642",
           "description": "A bucket filled with lots of fried chicken, flavored with the legendary seven spices and herbs.",
           "cap": 9999
         },
         {
           "id": "item-221",
-          "iconImageId": "basic_image-5395",
+          "iconImageId": "basic_image-1643",
           "description": "A ticket to pull from the SR or above guaranteed \"Make Debut 4R\" character gacha with. Usable at the gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-219",
-          "iconImageId": "basic_image-5396",
+          "iconImageId": "basic_image-1644",
           "description": "A ticket to pull from the SSR guaranteed \"Make Debut 4R\" character gacha with. Usable at the gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-220",
-          "iconImageId": "basic_image-5397",
+          "iconImageId": "basic_image-1645",
           "description": "A ticket to pull from the ★2 or above guaranteed \"Make Debut 4R\" character gacha with. Usable at the gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-218",
-          "iconImageId": "basic_image-5398",
+          "iconImageId": "basic_image-1646",
           "description": "A ticket to pull from the ★3 guaranteed \"Make Debut 4R\" character gacha with. Usable at the gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-216",
-          "iconImageId": "basic_image-5399",
+          "iconImageId": "basic_image-1647",
           "description": "A voucher that can be exchanged for a ★3 character of your liking from a list.",
           "cap": 9999
         },
         {
           "id": "item-215",
-          "iconImageId": "basic_image-5400",
+          "iconImageId": "basic_image-1648",
           "description": "A ticket to pull from the \"★3 5th YELL&NEW GATE\" banner with, including the characters that appeared during the YELL and NEW GATE concerts and were released by 2024/3/21. Usable at the Gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-214",
-          "iconImageId": "basic_image-5401",
+          "iconImageId": "basic_image-1649",
           "description": "A voucher that can be exchanged for an SSR support card of your liking from a list.",
           "cap": 9999
         },
         {
           "id": "item-213",
-          "iconImageId": "basic_image-5402",
+          "iconImageId": "basic_image-1650",
           "description": "A voucher that can be exchanged for a ★3 character of your liking from a list.",
           "cap": 9999
         },
         {
           "id": "item-211",
-          "iconImageId": "basic_image-5403",
+          "iconImageId": "basic_image-1651",
           "description": "Mostly received as part of the Training Pass",
           "cap": 9999
         },
         {
           "id": "item-210",
-          "iconImageId": "basic_image-5404",
+          "iconImageId": "basic_image-1652",
           "description": "A voucher that can be exchanged for a ★3 character of your liking from a list.",
           "cap": 9999
         },
         {
           "id": "item-209",
-          "iconImageId": "basic_image-5405",
+          "iconImageId": "basic_image-1653",
           "description": "A ticket to pull from the \"★3 5th WISH&GAZE\" banner with, including the characters that appeared during the WISH and GAZE concerts and were released by 2023/09/20. Usable at the Gacha menu.",
           "cap": 9999
         },
         {
           "id": "item-207",
-          "iconImageId": "basic_image-5406",
+          "iconImageId": "basic_image-1654",
           "description": "A voucher that can be exchanged for an SSR support card of your liking from a list.",
           "cap": 1
         },
         {
           "id": "item-206",
-          "iconImageId": "basic_image-5407",
+          "iconImageId": "basic_image-1655",
           "description": "A voucher that can be exchanged for a ★3 character of your liking from a list.",
           "cap": 1
         },
         {
           "id": "item-205",
-          "iconImageId": "basic_image-5408",
+          "iconImageId": "basic_image-1656",
           "description": "A voucher that can be exchanged for a SSR support card of your liking from a list.",
           "cap": 9999
         },
         {
           "id": "item-204",
-          "iconImageId": "basic_image-5409",
+          "iconImageId": "basic_image-1657",
           "description": "A voucher that can be exchanged for a ★3 character of your liking from a list.",
           "cap": 9999
         },
         {
           "id": "item-198",
-          "iconImageId": "basic_image-5410",
+          "iconImageId": "basic_image-1658",
           "description": "A ticket for entry in the Champions Meeting.  Does not carry over to the next event.",
           "cap": 9999
         },
         {
           "id": "item-197",
-          "iconImageId": "basic_image-5411",
+          "iconImageId": "basic_image-1659",
           "description": "Can be exchanged for an SSR Support Card of your choice from the list.",
           "cap": 9999
         },
         {
           "id": "item-196",
-          "iconImageId": "basic_image-5412",
+          "iconImageId": "basic_image-1660",
           "description": "Can be exchanged for a 3★ Trainee of your choice from the list.",
           "cap": 9999
         },
         {
           "id": "item-195",
-          "iconImageId": "basic_image-5413",
+          "iconImageId": "basic_image-1661",
           "description": "A Spark research report created by Agnes Tachyon. Can be used for Spark Enhancement.",
           "cap": 9999
         },
         {
           "id": "item-194",
-          "iconImageId": "basic_image-5414",
+          "iconImageId": "basic_image-1662",
           "description": "A ticket that can be used for scouting Support Cards released before Nov 9, 2026. Can be used from the Scout list.",
           "cap": 9999
         },
         {
           "id": "item-193",
-          "iconImageId": "basic_image-5415",
+          "iconImageId": "basic_image-1663",
           "description": "A ticket that can be used for scouting Trainees released before Nov 9, 2026. Can be used from the Scout list.",
           "cap": 9999
         },
         {
           "id": "item-192",
-          "iconImageId": "basic_image-5416",
+          "iconImageId": "basic_image-1664",
           "description": "A ticket that can be used for scouting Support Cards released before Nov 9, 2026. Can be used from the Scout list.",
           "cap": 9999
         },
         {
           "id": "item-191",
-          "iconImageId": "basic_image-5417",
+          "iconImageId": "basic_image-1665",
           "description": "A ticket that can be used for scouting Trainees released before Nov 9, 2026. Can be used from the Scout list.",
           "cap": 9999
         },
         {
           "id": "item-190",
-          "iconImageId": "basic_image-5418",
+          "iconImageId": "basic_image-1666",
           "description": "A key that can be used in the Archive's Gallery to unlock your memories with an Umamusume.",
           "cap": 9999
         },
         {
           "id": "item-189",
-          "iconImageId": "basic_image-5419",
+          "iconImageId": "basic_image-1667",
           "description": "Ornaments used to decorate the tree in Sparkly Magic Show.",
           "cap": 999999999
         },
         {
           "id": "item-179",
-          "iconImageId": "basic_image-5420",
+          "iconImageId": "basic_image-1668",
           "description": "Proof of winning the dirt G1 M.C. Nambu Hai. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-178",
-          "iconImageId": "basic_image-5421",
+          "iconImageId": "basic_image-1669",
           "description": "Can be exchanged for an SSR Support Card of your choice from the list.",
           "cap": 9999
         },
         {
           "id": "item-177",
-          "iconImageId": "basic_image-5422",
+          "iconImageId": "basic_image-1670",
           "description": "Proof of winning the dirt G1 Kashiwa Kinen. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-176",
-          "iconImageId": "basic_image-5423",
+          "iconImageId": "basic_image-1671",
           "description": "Proof of winning the dirt G1 Zen-Nippon Junior Yushun. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-175",
-          "iconImageId": "basic_image-5424",
+          "iconImageId": "basic_image-1672",
           "description": "Proof of winning the dirt G1 Kawasaki Kinen. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-174",
-          "iconImageId": "basic_image-5425",
+          "iconImageId": "basic_image-1673",
           "description": "A peculiar star-shaped fruit. Restores 30 TP.",
           "cap": 9999
         },
         {
           "id": "item-170",
-          "iconImageId": "basic_image-5426",
+          "iconImageId": "basic_image-1674",
           "description": "Adds music to the Jukebox.",
           "cap": 1
         },
         {
           "id": "item-168",
-          "iconImageId": "basic_image-5427",
+          "iconImageId": "basic_image-1675",
           "description": "Grants entry to a Daily Legend Race.",
           "cap": 1
         },
         {
           "id": "item-165",
-          "iconImageId": "basic_image-5428",
+          "iconImageId": "basic_image-1676",
           "description": "Can be exchanged for an SSR Support Card of your choice from the list.",
           "cap": 9999
         },
         {
           "id": "item-164",
-          "iconImageId": "basic_image-5429",
+          "iconImageId": "basic_image-1677",
           "description": "Can be exchanged for a 3★ Trainee of your choice from the list.",
           "cap": 9999
         },
         {
           "id": "item-163",
-          "iconImageId": "basic_image-5430",
+          "iconImageId": "basic_image-1678",
           "description": "A lengthy and comprehensive textbook on running. Contributes to Hint Level.",
           "cap": 99999
         },
         {
           "id": "item-162",
-          "iconImageId": "basic_image-5431",
+          "iconImageId": "basic_image-1679",
           "description": "A lengthy book with tips on running. Contributes to Hint Level.",
           "cap": 99999
         },
         {
           "id": "item-161",
-          "iconImageId": "basic_image-5432",
+          "iconImageId": "basic_image-1680",
           "description": "A comprehensive textbook on running. Contributes to Hint Level.",
           "cap": 99999
         },
         {
           "id": "item-160",
-          "iconImageId": "basic_image-5433",
+          "iconImageId": "basic_image-1681",
           "description": "A book with tips on running. Contributes to Hint Level.",
           "cap": 99999
         },
         {
           "id": "item-159",
-          "iconImageId": "basic_image-5434",
+          "iconImageId": "basic_image-1682",
           "description": "Obtained by participating in the Racing Carnival. Can be exchanged at the shop for various items.",
           "cap": 999999
         },
         {
           "id": "item-156",
-          "iconImageId": "basic_image-5435",
+          "iconImageId": "basic_image-1683",
           "description": "A token granted for passing a Trainer Aptitude Test. Can be exchanged at the shop for various items.",
           "cap": 999999999
         },
         {
           "id": "item-155",
-          "iconImageId": "basic_image-5436",
+          "iconImageId": "basic_image-1684",
           "description": "A ticket that can be used for scouting Support Cards released before Oct 31, 2025. Can be used from the scout list.",
           "cap": 9999
         },
         {
           "id": "item-154",
-          "iconImageId": "basic_image-5437",
+          "iconImageId": "basic_image-1685",
           "description": "A ticket that can be used for scouting Trainees released before Oct 31, 2025. Can be used from the scout list.",
           "cap": 9999
         },
         {
           "id": "item-153",
-          "iconImageId": "basic_image-5438",
+          "iconImageId": "basic_image-1686",
           "description": "A ticket that can be used for scouting Support Cards released before Oct 31, 2025. Can be used from the scout list.",
           "cap": 9999
         },
         {
           "id": "item-152",
-          "iconImageId": "basic_image-5439",
+          "iconImageId": "basic_image-1687",
           "description": "A ticket that can be used for scouting Trainees released before Oct 31, 2025. Can be used from the scout list.",
           "cap": 9999
         },
         {
           "id": "item-150",
-          "iconImageId": "basic_image-5440",
+          "iconImageId": "basic_image-1688",
           "description": "Fragments of a gold gem capable of tapping into hidden potential. Can be exchanged at the shop for a Gold Uncap Crystal.",
           "cap": 99999
         },
         {
           "id": "item-149",
-          "iconImageId": "basic_image-5441",
+          "iconImageId": "basic_image-1689",
           "description": "Fragments of a rainbow gem capable of tapping into hidden potential. Can be exchanged at the shop for a Rainbow Uncap Crystal.",
           "cap": 99999
         },
         {
           "id": "item-145",
-          "iconImageId": "basic_image-5442",
+          "iconImageId": "basic_image-1690",
           "description": "A gold gem capable of tapping into hidden potential. Uncaps an SR Support Card.",
           "cap": 99999
         },
         {
           "id": "item-141",
-          "iconImageId": "basic_image-5443",
+          "iconImageId": "basic_image-1691",
           "description": "Can be exchanged for an SSR Support Card of your choice from the list.",
           "cap": 9999
         },
         {
           "id": "item-144",
-          "iconImageId": "basic_image-5444",
+          "iconImageId": "basic_image-1692",
           "description": "A rainbow gem capable of tapping into hidden potential. Uncaps an SSR Support Card.",
           "cap": 99999
         },
         {
           "id": "item-140",
-          "iconImageId": "basic_image-5445",
+          "iconImageId": "basic_image-1693",
           "description": "Can be exchanged for a 3★ trainee of your choice from the list.",
           "cap": 9999
         },
         {
           "id": "item-136",
-          "iconImageId": "basic_image-5446",
+          "iconImageId": "basic_image-1694",
           "description": "A ticket that can be used in SR+ Guaranteed Make Debut Scout Race 1. Can be used from the scout list.",
           "cap": 9999
         },
         {
           "id": "item-135",
-          "iconImageId": "basic_image-5447",
+          "iconImageId": "basic_image-1695",
           "description": "A ticket that can be used in 2★+ Guaranteed Make Debut Scout Race 1. Can be used from the scout list.",
           "cap": 9999
         },
         {
           "id": "item-134",
-          "iconImageId": "basic_image-5448",
+          "iconImageId": "basic_image-1696",
           "description": "Proof of Club solidarity. Can be exchanged at the shop for various items.",
           "cap": 999999999
         },
         {
           "id": "item-133",
-          "iconImageId": "basic_image-5449",
+          "iconImageId": "basic_image-1697",
           "description": "A bookmark which lets you recall memories made with horsegirls in the past.",
           "cap": 9999
         },
         {
           "id": "item-132",
-          "iconImageId": "basic_image-5450",
+          "iconImageId": "basic_image-1698",
           "description": "The more, the merrier! Allows you to increase your maximum Follow count by 1.",
           "cap": 0
         },
         {
           "id": "item-130",
-          "iconImageId": "basic_image-5451",
+          "iconImageId": "basic_image-1699",
           "description": "Can be exchanged for a 3★ trainee of your choice from the list.",
           "cap": 9999
         },
         {
           "id": "item-131",
-          "iconImageId": "basic_image-5452",
+          "iconImageId": "basic_image-1700",
           "description": "Can be exchanged for an SSR Support Card of your choice from the list.",
           "cap": 9999
         },
         {
           "id": "item-120",
-          "iconImageId": "basic_image-5453",
+          "iconImageId": "basic_image-1701",
           "description": "Moves a runner to an outer bracket (6–8). Can be used in modes such as Team Trials.",
           "cap": 9999
         },
         {
           "id": "item-119",
-          "iconImageId": "basic_image-5454",
+          "iconImageId": "basic_image-1702",
           "description": "Moves a runner to an inner bracket (1–3). Can be used in modes such as Team Trials.",
           "cap": 9999
         },
         {
           "id": "item-117",
-          "iconImageId": "basic_image-5455",
+          "iconImageId": "basic_image-1703",
           "description": "Changes the weather to Sunny and track conditions to Firm. Can be used in modes such as Team Trials.",
           "cap": 9999
         },
         {
           "id": "item-118",
-          "iconImageId": "basic_image-5456",
+          "iconImageId": "basic_image-1704",
           "description": "Changes the weather to Rain and track conditions to Heavy. Can be used in modes such as Team Trials.",
           "cap": 9999
         },
         {
           "id": "item-116",
-          "iconImageId": "basic_image-5457",
+          "iconImageId": "basic_image-1705",
           "description": "Raises a runner's mood to Great. Can be used in modes such as Team Trials.",
           "cap": 9999
         },
         {
           "id": "item-115",
-          "iconImageId": "basic_image-5458",
+          "iconImageId": "basic_image-1706",
           "description": "Some say this grants the blessing of the Three Goddesses. Can be exchanged at the shop for various items.",
           "cap": 999999999
         },
         {
           "id": "item-114",
-          "iconImageId": "basic_image-5459",
+          "iconImageId": "basic_image-1707",
           "description": "A ticket that can be used in the SSR Guaranteed Make Debut Scout. Can be used from the scout list.",
           "cap": 9999
         },
         {
           "id": "item-113",
-          "iconImageId": "basic_image-5460",
+          "iconImageId": "basic_image-1708",
           "description": "A ticket that can be used in the 3★ Guaranteed Make Debut Scout Race 1. Can be used from the scout list.",
           "cap": 9999
         },
         {
           "id": "item-111",
-          "iconImageId": "basic_image-5461",
+          "iconImageId": "basic_image-1709",
           "description": "Used for scouting Support Cards. Can be used from the scout list.",
           "cap": 9999
         },
         {
           "id": "item-110",
-          "iconImageId": "basic_image-5462",
+          "iconImageId": "basic_image-1710",
           "description": "A strange force capable of drawing out one's abilities. Can be used to level up Support Cards.",
           "cap": 999999999
         },
         {
           "id": "item-106",
-          "iconImageId": "basic_image-5463",
+          "iconImageId": "basic_image-1711",
           "description": "Proof of winning the dirt G1 Tokyo Daishoten. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-105",
-          "iconImageId": "basic_image-5464",
+          "iconImageId": "basic_image-1712",
           "description": "Proof of winning the dirt G1 Teio Sho. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-104",
-          "iconImageId": "basic_image-5465",
+          "iconImageId": "basic_image-1713",
           "description": "Proof of winning the dirt G1 JBC Ladies' Classic. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-103",
-          "iconImageId": "basic_image-5466",
+          "iconImageId": "basic_image-1714",
           "description": "Proof of winning the dirt G1 JBC Classic. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-102",
-          "iconImageId": "basic_image-5467",
+          "iconImageId": "basic_image-1715",
           "description": "Proof of winning the dirt G1 JBC Sprint. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-101",
-          "iconImageId": "basic_image-5468",
+          "iconImageId": "basic_image-1716",
           "description": "Proof of winning the classic-year G1 Japan Derby. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-98",
-          "iconImageId": "basic_image-5469",
+          "iconImageId": "basic_image-1717",
           "description": "Proof of friendship between trainers. Can be exchanged at the shop for various items.",
           "cap": 999999999
         },
         {
           "id": "item-96",
-          "iconImageId": "basic_image-5470",
+          "iconImageId": "basic_image-1718",
           "description": "Required to run in a Daily Race.",
           "cap": 3
         },
         {
           "id": "item-97",
-          "iconImageId": "basic_image-5471",
+          "iconImageId": "basic_image-1719",
           "description": "Required to run in a Legend Race.",
           "cap": 3
         },
         {
           "id": "item-95",
-          "iconImageId": "basic_image-5472",
+          "iconImageId": "basic_image-1720",
           "description": "Don't be late on race day! Lets you try a Career goal race again.",
           "cap": 9999
         },
         {
           "id": "item-92",
-          "iconImageId": "basic_image-5473",
+          "iconImageId": "basic_image-1721",
           "description": "Proof of winning the junior-year G1 Hopeful Stakes. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-89",
-          "iconImageId": "basic_image-5474",
+          "iconImageId": "basic_image-1722",
           "description": "Proof of winning the junior-year G1 Hanshin J.F. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-91",
-          "iconImageId": "basic_image-5475",
+          "iconImageId": "basic_image-1723",
           "description": "Proof of winning the long G1 Arima Kinen. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-90",
-          "iconImageId": "basic_image-5476",
+          "iconImageId": "basic_image-1724",
           "description": "Proof of winning the junior-year G1 Asahi Hai F.S. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-88",
-          "iconImageId": "basic_image-5477",
+          "iconImageId": "basic_image-1725",
           "description": "Proof of winning the dirt G1 Champions Cup. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-85",
-          "iconImageId": "basic_image-5478",
+          "iconImageId": "basic_image-1726",
           "description": "Proof of winning the mile G1 Mile Championship. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-87",
-          "iconImageId": "basic_image-5479",
+          "iconImageId": "basic_image-1727",
           "description": "Proof of winning the medium G1 Japan Cup. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-86",
-          "iconImageId": "basic_image-5480",
+          "iconImageId": "basic_image-1728",
           "description": "Proof of winning the medium G1 Queen Elizabeth II Cup. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-84",
-          "iconImageId": "basic_image-5481",
+          "iconImageId": "basic_image-1729",
           "description": "Proof of winning the medium G1 Tenno Sho (Autumn). Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-83",
-          "iconImageId": "basic_image-5482",
+          "iconImageId": "basic_image-1730",
           "description": "Proof of winning the classic-year G1 Kikuka Sho. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-81",
-          "iconImageId": "basic_image-5483",
+          "iconImageId": "basic_image-1731",
           "description": "Proof of winning the sprint G1 Sprinters Stakes. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-82",
-          "iconImageId": "basic_image-5484",
+          "iconImageId": "basic_image-1732",
           "description": "Proof of winning the classic-year G1 Shuka Sho. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-80",
-          "iconImageId": "basic_image-5485",
+          "iconImageId": "basic_image-1733",
           "description": "Proof of winning the medium G1 Takarazuka Kinen. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-79",
-          "iconImageId": "basic_image-5486",
+          "iconImageId": "basic_image-1734",
           "description": "Proof of winning the mile G1 Yasuda Kinen. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-78",
-          "iconImageId": "basic_image-5487",
+          "iconImageId": "basic_image-1735",
           "description": "Proof of winning the classic-year G1 Japanese Derby. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-77",
-          "iconImageId": "basic_image-5488",
+          "iconImageId": "basic_image-1736",
           "description": "Proof of winning the classic-year G1 Japanese Oaks. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-76",
-          "iconImageId": "basic_image-5489",
+          "iconImageId": "basic_image-1737",
           "description": "Proof of winning the mile G1 Victoria Mile. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-75",
-          "iconImageId": "basic_image-5490",
+          "iconImageId": "basic_image-1738",
           "description": "Proof of winning the classic-year G1 NHK Mile Cup. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-73",
-          "iconImageId": "basic_image-5491",
+          "iconImageId": "basic_image-1739",
           "description": "Proof of winning the classic-year G1 Satsuki Sho. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-74",
-          "iconImageId": "basic_image-5492",
+          "iconImageId": "basic_image-1740",
           "description": "Proof of winning the long G1 Tenno Sho (Spring). Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-72",
-          "iconImageId": "basic_image-5493",
+          "iconImageId": "basic_image-1741",
           "description": "Proof of winning the classic-year G1 Oka Sho. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-71",
-          "iconImageId": "basic_image-5494",
+          "iconImageId": "basic_image-1742",
           "description": "Proof of winning the medium G1 Osaka Hai. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-69",
-          "iconImageId": "basic_image-5495",
+          "iconImageId": "basic_image-1743",
           "description": "Proof of winning the dirt G1 February Stakes. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-70",
-          "iconImageId": "basic_image-5496",
+          "iconImageId": "basic_image-1744",
           "description": "Proof of winning the sprint G1 Takamatsunomiya Kinen. Can be used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-59",
-          "iconImageId": "basic_image-5497",
+          "iconImageId": "basic_image-1745",
           "description": "Preparation is key. Can be used in various situations and places at Tracen Academy.",
           "cap": 999999999
         },
         {
           "id": "item-58",
-          "iconImageId": "basic_image-5498",
+          "iconImageId": "basic_image-1746",
           "description": "Obtainable through events. Various rewards can be obtained by collecting these.",
           "cap": 999999999
         },
         {
           "id": "item-57",
-          "iconImageId": "basic_image-5499",
+          "iconImageId": "basic_image-1747",
           "description": "A lucky four-leaf clover. Can be exchanged at the shop for various items.",
           "cap": 999999
         },
         {
           "id": "item-50",
-          "iconImageId": "basic_image-5500",
+          "iconImageId": "basic_image-1748",
           "description": "A rainbow amulet in the shape of a cleat. Can be exchanged at the shop for various items.",
           "cap": 999999
         },
         {
           "id": "item-49",
-          "iconImageId": "basic_image-5501",
+          "iconImageId": "basic_image-1749",
           "description": "A gold amulet in the shape of a cleat. Can be exchanged at the shop for various items.",
           "cap": 999999
         },
         {
           "id": "item-48",
-          "iconImageId": "basic_image-5502",
+          "iconImageId": "basic_image-1750",
           "description": "A silver amulet in the shape of a cleat. Can be exchanged at the shop for various items.",
           "cap": 999999
         },
         {
           "id": "item-45",
-          "iconImageId": "basic_image-5503",
+          "iconImageId": "basic_image-1751",
           "description": "A coin used in the Prize Derby. Obtainable through events.",
           "cap": 999999
         },
         {
           "id": "item-43",
-          "iconImageId": "basic_image-5504",
+          "iconImageId": "basic_image-1752",
           "description": "A rainbow-colored jewel in the shape of a carrot. It holds mystical power.",
           "cap": 9999999
         },
         {
           "id": "item-44",
-          "iconImageId": "basic_image-5505",
+          "iconImageId": "basic_image-1753",
           "description": "Glimmers with the power of an Umamusume's dream come true. Used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-41",
-          "iconImageId": "basic_image-5506",
+          "iconImageId": "basic_image-1754",
           "description": "A ticket used to scout trainees. Can be used from the scout list.",
           "cap": 9999
         },
         {
           "id": "item-32",
-          "iconImageId": "basic_image-5507",
+          "iconImageId": "basic_image-1755",
           "description": "Drink this for revitalization! Restores 30 TP.",
           "cap": 9999
         },
         {
           "id": "item-35",
-          "iconImageId": "basic_image-5508",
+          "iconImageId": "basic_image-1756",
           "description": "A must-have for veteran trainers! Restores 5 RP.",
           "cap": 9999
         },
         {
           "id": "item-34",
-          "iconImageId": "basic_image-5509",
+          "iconImageId": "basic_image-1757",
           "description": "A jolt of energy that lasts for hours! Restores 1 RP.",
           "cap": 9999
         },
         {
           "id": "item-13",
-          "iconImageId": "basic_image-5510",
+          "iconImageId": "basic_image-1758",
           "description": "Brand-name shoes that keep clean in the sloppiest of dirt. Used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-4",
-          "iconImageId": "basic_image-5511",
+          "iconImageId": "basic_image-1759",
           "description": "A bestseller that revolutionized the mile shoe industry. Used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-10",
-          "iconImageId": "basic_image-5512",
+          "iconImageId": "basic_image-1760",
           "description": "Shoes from the \"Light Weight\" series that'll keep you light on your feet over long distances. Used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-7",
-          "iconImageId": "basic_image-5513",
+          "iconImageId": "basic_image-1761",
           "description": "The medium-distance shoes you can always trust. Used to raise Potential Level.",
           "cap": 99999
         },
         {
           "id": "item-1",
-          "iconImageId": "basic_image-5514",
+          "iconImageId": "basic_image-1762",
           "description": "The hottest new shoe from a popular sprinting brand. Used to raise Potential Level.",
           "cap": 99999
         }

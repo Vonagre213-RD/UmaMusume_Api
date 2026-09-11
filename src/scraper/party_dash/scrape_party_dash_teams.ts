@@ -119,7 +119,17 @@ async function getTeam(browser: Browser, teamTitle: string): Promise<void> {
 		teams.push(team);
 
 		return;
-	} catch (_err) {
+	} catch (err) {
+		if (err instanceof ReportError) {
+			printReportError(err);
+			addReportErrorToReport(err);
+			return;
+		}
+		if (err instanceof Error) {
+			addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_party_dash_teams.ts", page?.url() ?? teamTitle, err);
+			return;
+		}
+		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_party_dash_teams.ts", page?.url() ?? teamTitle, Error(String(err)));
 	} finally {
 		if (page) {
 			await page.close();

@@ -8,181 +8,183 @@ import { getImage } from "../helpers/get_image.js";
 import printReportError from "../helpers/print_report_error.js";
 
 export default async function scrapeHorseRacingCareer(page: Page): Promise<Result<RacingCareer, Error>> {
-	try {
-		const hasSection = await page.locator("div:has(h2#Racing_career)").locator(`//div[h2[@id='Racing_career']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+    try {
+        const hasSection = await page.locator("div:has(h2#Racing_career)").locator(`//div[h2[@id='Racing_career']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-		if (!hasSection) {
-			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", "warning", page.url(), "section not found");
-		}
+        if (!hasSection) {
+            throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", "warning", page.url(), "section not found");
+        }
 
-		const racing_careerParagraphs = await scrapeRacingCareerParagraphs(page);
-		const quotes = await scrapeRacingCareerQuotes(page);
-		const media = await scrapeRacingCareerMedia(page);
+        const racing_careerParagraphs = await scrapeRacingCareerParagraphs(page);
+        const quotes = await scrapeRacingCareerQuotes(page);
+        const media = await scrapeRacingCareerMedia(page);
 
-		return ok({
-			paragraphs: isOk(racing_careerParagraphs) ? racing_careerParagraphs.value : null,
-			quotes: isOk(quotes) ? quotes.value : null,
-			media: isOk(media) ? media.value : null
-		});
-	} catch (err) {
-		if (err instanceof ReportError) {
-			printReportError(err);
-			addReportErrorToReport(err);
-			return error(err);
-		}
-		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err);
-			return error(err);
-		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)));
-		return error(parseError(err));
-	}
+        return ok({
+            paragraphs: isOk(racing_careerParagraphs) ? racing_careerParagraphs.value : null,
+            quotes: isOk(quotes) ? quotes.value : null,
+            media: isOk(media) ? media.value : null
+        });
+    } catch (err) {
+        if (err instanceof ReportError) {
+            printReportError(err);
+            addReportErrorToReport(err);
+            return error(err);
+        }
+        if (err instanceof Error) {
+            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err);
+            return error(err);
+        }
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)));
+        return error(parseError(err));
+    }
 }
 
 async function scrapeRacingCareerMedia(page: Page): Promise<Result<RacingCareerMedia[] | null, Error>> {
-	try {
-		const hasMedia = await page.locator(SELECTORS.racing_careerMedia).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+    try {
+        const hasMedia = await page.locator(SELECTORS.racing_careerMedia).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-		if (!hasMedia) {
-			return error(Error("has no media in racing career"));
-		}
+        if (!hasMedia) {
+            return error(Error("has no media in racing career"));
+        }
 
-		const racing_careerQuoteElements = await page.locator(SELECTORS.racing_careerMediaFigures).all();
+        const racing_careerQuoteElements = await page.locator(SELECTORS.racing_careerMediaFigures).all();
 
-		const images = await Promise.all(
-			racing_careerQuoteElements.map(async (figure) => {
-				const imageCaption = await figure.locator("figcaption").textContent();
-				const imagePath = `${RESOURCESPATHS.real_life.racingCareer}/${imageCaption!.replaceAll(" ", "_")}.png`;
-				const imageData = await getImage(page, figure, UMAMUSUME_WIKI_BASE_URL, imageCaption!.replaceAll("_", ""), imagePath);
+        const images = await Promise.all(
+            racing_careerQuoteElements.map(async (figure) => {
+                const imageCaption = await figure.locator("figcaption").textContent();
+                const imagePath = `${RESOURCESPATHS.real_life.racingCareer}`;
 
-				return {
-					caption: imageCaption as string,
-					url: imageData?.url ?? "",
-					path: imageData?.path ?? imagePath
-				};
-			})
-		);
+                const imageData = await getImage(page, figure, UMAMUSUME_WIKI_BASE_URL, imageCaption!.replaceAll("_", ""), imagePath);
 
-		return ok(images);
-	} catch (err) {
-		if (err instanceof ReportError) {
-			printReportError(err);
-			addReportErrorToReport(err);
-			return error(err);
-		}
-		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err);
-			return error(err);
-		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)));
-		return error(parseError(err));
-	}
+                return {
+                    name: imageData?.name ?? "",
+                    caption: imageCaption as string,
+                    url: imageData?.url ?? "",
+                    path: imageData?.path ?? imagePath
+                };
+            })
+        );
+
+        return ok(images);
+    } catch (err) {
+        if (err instanceof ReportError) {
+            printReportError(err);
+            addReportErrorToReport(err);
+            return error(err);
+        }
+        if (err instanceof Error) {
+            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err);
+            return error(err);
+        }
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)));
+        return error(parseError(err));
+    }
 }
 async function scrapeRacingCareerQuotes(page: Page): Promise<Result<RacingCareerQuotes[] | null, Error>> {
-	try {
-		const hasQuotes = await page.locator(SELECTORS.racing_careerQuotes_block).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
+    try {
+        const hasQuotes = await page.locator(SELECTORS.racing_careerQuotes_block).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
-		if (!hasQuotes) {
-			return error(Error("doesn't has quotes"));
-		}
+        if (!hasQuotes) {
+            return error(Error("doesn't has quotes"));
+        }
 
-		const racing_careerQuoteElements = await page.locator(SELECTORS.racing_careerQuotes).allTextContents();
-		const quotes = racing_careerQuoteElements.map((element) => {
-			const texts = element
-				.split("\n")
-				.filter((t) => t !== "")
-				.map((t) => t.replaceAll("\n", "").replaceAll(REGEX.selectBracketsAndTextInsideGreedy, "").trim());
+        const racing_careerQuoteElements = await page.locator(SELECTORS.racing_careerQuotes).allTextContents();
+        const quotes = racing_careerQuoteElements.map((element) => {
+            const texts = element
+                .split("\n")
+                .filter((t) => t !== "")
+                .map((t) => t.replaceAll("\n", "").replaceAll(REGEX.selectBracketsAndTextInsideGreedy, "").trim());
 
-			if (texts.length === 2) {
-				return {
-					content: texts[0] as string,
-					reference: (texts[1] as string).replaceAll("-", "").trim()
-				};
-			}
+            if (texts.length === 2) {
+                return {
+                    content: texts[0] as string,
+                    reference: (texts[1] as string).replaceAll("-", "").trim()
+                };
+            }
 
-			return {
-				content: texts[0] as string,
-				reference: null
-			};
-		});
+            return {
+                content: texts[0] as string,
+                reference: null
+            };
+        });
 
-		return ok(quotes);
-	} catch (err) {
-		if (err instanceof ReportError) {
-			printReportError(err);
-			addReportErrorToReport(err);
-			return error(err);
-		}
-		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err);
-			return error(err);
-		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)));
-		return error(parseError(err));
-	}
+        return ok(quotes);
+    } catch (err) {
+        if (err instanceof ReportError) {
+            printReportError(err);
+            addReportErrorToReport(err);
+            return error(err);
+        }
+        if (err instanceof Error) {
+            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err);
+            return error(err);
+        }
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)));
+        return error(parseError(err));
+    }
 }
 async function scrapeRacingCareerParagraphs(page: Page): Promise<Result<RacingCareerParagraph[] | null, Error>> {
-	try {
-		const racing_careerSection = await page.locator(SELECTORS.racing_careerSections).all();
+    try {
+        const racing_careerSection = await page.locator(SELECTORS.racing_careerSections).all();
 
-		const sections = [];
+        const sections = [];
 
-		for (const section_header of racing_careerSection) {
-			const data = await section_header.evaluate((element) => {
-				let header: HTMLHeadingElement | null = element.querySelector("h3")!;
+        for (const section_header of racing_careerSection) {
+            const data = await section_header.evaluate((element) => {
+                let header: HTMLHeadingElement | null = element.querySelector("h3")!;
 
-				if (!header) {
-					header = element.querySelector("h4");
+                if (!header) {
+                    header = element.querySelector("h4");
 
-					if (!header) {
-						return;
-					}
-				}
+                    if (!header) {
+                        return;
+                    }
+                }
 
-				const title = header!.textContent.replaceAll(/[\t\n]/g, "").trim();
+                const title = header!.textContent.replaceAll(/[\t\n]/g, "").trim();
 
-				const section: {
-					title: string;
-					paragraphs: string[];
-				} = {
-					title,
-					paragraphs: []
-				};
+                const section: {
+                    title: string;
+                    paragraphs: string[];
+                } = {
+                    title,
+                    paragraphs: []
+                };
 
-				let currentSibling = element.nextElementSibling;
+                let currentSibling = element.nextElementSibling;
 
-				while (currentSibling) {
-					if (currentSibling === null || currentSibling.tagName === "DIV") {
-						break;
-					}
+                while (currentSibling) {
+                    if (currentSibling === null || currentSibling.tagName === "DIV") {
+                        break;
+                    }
 
-					const currentSiblingText = currentSibling.textContent.replaceAll(/\[.*\]/g, "").replaceAll("\n", "") as string;
+                    const currentSiblingText = currentSibling.textContent.replaceAll(/\[.*\]/g, "").replaceAll("\n", "") as string;
 
-					section.paragraphs.push(currentSiblingText);
-					currentSibling = currentSibling.nextElementSibling;
-				}
+                    section.paragraphs.push(currentSiblingText);
+                    currentSibling = currentSibling.nextElementSibling;
+                }
 
-				return section;
-			});
+                return section;
+            });
 
-			if (!data) {
-				continue;
-			}
-			sections.push(data);
-		}
+            if (!data) {
+                continue;
+            }
+            sections.push(data);
+        }
 
-		return ok(sections);
-	} catch (err) {
-		if (err instanceof ReportError) {
-			printReportError(err);
-			addReportErrorToReport(err);
-			return error(err);
-		}
-		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err);
-			return error(err);
-		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)));
-		return error(parseError(err));
-	}
+        return ok(sections);
+    } catch (err) {
+        if (err instanceof ReportError) {
+            printReportError(err);
+            addReportErrorToReport(err);
+            return error(err);
+        }
+        if (err instanceof Error) {
+            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err);
+            return error(err);
+        }
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)));
+        return error(parseError(err));
+    }
 }

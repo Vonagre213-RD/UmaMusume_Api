@@ -9,9 +9,9 @@
       "At the end of the Grand Prix, there will be also individual awards that grants additional points to the team's total depending on individual performances. These awards are announced by Misato Akasaka."
     ],
     "portrait": {
-      "url": "https://umamusu.wiki/w/thumb.php?f=Slapdash_Grand_Prix_Logo.png&width=400",
-      "name": "thumb.php?f=Slapdash_Grand_Prix_Logo&width=400",
-      "path": "/party_dash/gamemodes/thumb.php?f=Slapdash_Grand_Prix_Logo&width=400.png"
+      "url": "https://umamusu.wiki/w/images/2/20/Slapdash_Grand_Prix_Logo.png",
+      "name": "Slapdash_Grand_Prix_Logo",
+      "path": "./resources/media/party_dash/gamemodes/Slapdash_Grand_Prix_Logo.png"
     },
     "gameplay": {
       "description": "In Slapdash Grand Prix, you are free to chose any team you want, or create a custom team with various Umamusume. In story mode, your team will automatically set to the team that you are using during story. You will be participating in all 4 events in succession in order:",
@@ -69,9 +69,9 @@
       "hurtlingHurdles": {
         "introduction": "Hurtling Hurdles is a Slapdash Grand Prix event in Party Dash where the objective is to acquire as many points as possible by running on a track full of obstacles.",
         "portrait": {
-          "url": "https://umamusu.wiki/w/thumb.php?f=Hurtling_Hurdles_Eyecatch.jpg&width=400",
-          "name": "thumb.php?f=Hurtling_Hurdles_Eyecatch&width=400",
-          "path": "/party_dash/gamemodes/thumb.php?f=Hurtling_Hurdles_Eyecatch&width=400.png"
+          "url": "https://umamusu.wiki/w/images/6/65/Hurtling_Hurdles_Eyecatch.jpg",
+          "name": "Hurtling_Hurdles_Eyecatch",
+          "path": "./resources/media/party_dash/gamemodes/Hurtling_Hurdles_Eyecatch.png"
         },
         "howToPlay": {
           "description": "In Hurtling Hurdles, aim to gather the most points over the 5 sections of track. Players move forward automatically, and can move up or down a set number of horizontal lanes along the way. The player with the most points at the end of the race wins.",
@@ -95,9 +95,9 @@
           ]
         },
         "icon": {
-          "url": "https://umamusu.wiki/w/thumb.php?f=HH_Icon.png&width=48",
-          "name": "thumb.php?f=HH_Icon&width=48",
-          "path": "/party_dash/gamemodes/thumb.php?f=HH_Icon&width=48.png"
+          "url": "https://umamusu.wiki/w/images/6/68/HH_Icon.png",
+          "name": "HH_Icon",
+          "path": "./resources/media/party_dash/gamemodes/HH_Icon.png"
         },
         "description": "An event where you have to run and be the first to cross the goal, avoiding obstacles not only on the school's field, but also on the city.",
         "cameos": [
@@ -130,8 +130,8 @@
           {
             "icon": {
               "url": "https://umamusu.wiki/w/images/b/b3/HH_Staminade.png",
-              "name": "HH_Staminade.png",
-              "path": "/resources/media/party_dash/gamemodes/HH_Staminade.png.png"
+              "name": "HH_Staminade",
+              "path": "./resources/media/party_dash/gamemodes/HH_Staminade.png"
             },
             "itemName": "Staminade",
             "effect": "Temporarily grants unlimited stamina. While active, the stamina bar turns rainbow."
@@ -139,8 +139,8 @@
           {
             "icon": {
               "url": "https://umamusu.wiki/w/images/9/98/HH_Speedy_Shoes.png",
-              "name": "HH_Speedy_Shoes.png",
-              "path": "/resources/media/party_dash/gamemodes/HH_Speedy_Shoes.png.png"
+              "name": "HH_Speedy_Shoes",
+              "path": "./resources/media/party_dash/gamemodes/HH_Speedy_Shoes.png"
             },
             "itemName": "Speedy Shoes",
             "effect": "Temporarily increases movement speed."
@@ -148,8 +148,8 @@
           {
             "icon": {
               "url": "https://umamusu.wiki/w/images/8/8e/HH_Cleat_Coin.png",
-              "name": "HH_Cleat_Coin.png",
-              "path": "/resources/media/party_dash/gamemodes/HH_Cleat_Coin.png.png"
+              "name": "HH_Cleat_Coin",
+              "path": "./resources/media/party_dash/gamemodes/HH_Cleat_Coin.png"
             },
             "itemName": "Cleat Coin",
             "effect": "Gain points when using."
@@ -157,8 +157,8 @@
           {
             "icon": {
               "url": "https://umamusu.wiki/w/images/a/a0/HH_Banana_Peel.png",
-              "name": "HH_Banana_Peel.png",
-              "path": "/resources/media/party_dash/gamemodes/HH_Banana_Peel.png.png"
+              "name": "HH_Banana_Peel",
+              "path": "./resources/media/party_dash/gamemodes/HH_Banana_Peel.png"
             },
             "itemName": "Banana Peel",
             "effect": "Throw either forward or backward. Anyone who steps on it will be temporarily stunned."
@@ -166,8 +166,8 @@
           {
             "icon": {
               "url": "https://umamusu.wiki/w/images/9/97/HH_Goofy_Balloon.png",
-              "name": "HH_Goofy_Balloon.png",
-              "path": "/resources/media/party_dash/gamemodes/HH_Goofy_Balloon.png.png"
+              "name": "HH_Goofy_Balloon",
+              "path": "./resources/media/party_dash/gamemodes/HH_Goofy_Balloon.png"
             },
             "itemName": "Goofy Balloon",
             "effect": "Throw either forward or backward. Anyone who steps on it will be suspended in midair temporarily."
@@ -175,8 +175,8 @@
           {
             "icon": {
               "url": "https://umamusu.wiki/w/images/f/fb/HH_Penguin_Suit.png",
-              "name": "HH_Penguin_Suit.png",
-              "path": "/resources/media/party_dash/gamemodes/HH_Penguin_Suit.png.png"
+              "name": "HH_Penguin_Suit",
+              "path": "./resources/media/party_dash/gamemodes/HH_Penguin_Suit.png"
             },
             "itemName": "Penguin Suit",
             "effect": "Throw either forward or backward. Anyone who steps on it will accidentally try it on, being shortly delayed."
@@ -184,8 +184,8 @@
           {
             "icon": {
               "url": "https://umamusu.wiki/w/images/5/5c/HH_Sticky_Slime.png",
-              "name": "HH_Sticky_Slime.png",
-              "path": "/resources/media/party_dash/gamemodes/HH_Sticky_Slime.png.png"
+              "name": "HH_Sticky_Slime",
+              "path": "./resources/media/party_dash/gamemodes/HH_Sticky_Slime.png"
             },
             "itemName": "Sticky Slime",
             "effect": "Throw either forward or backward. Anyone who steps on it will be slowed."
@@ -193,8 +193,8 @@
           {
             "icon": {
               "url": "https://umamusu.wiki/w/images/8/8a/HH_Dream_Disc.png",
-              "name": "HH_Dream_Disc.png",
-              "path": "/resources/media/party_dash/gamemodes/HH_Dream_Disc.png.png"
+              "name": "HH_Dream_Disc",
+              "path": "./resources/media/party_dash/gamemodes/HH_Dream_Disc.png"
             },
             "itemName": "Dream Disc",
             "effect": "Grants temporary immunity to dashes, skills, and obstacles. Will be given more often to players falling behind."
@@ -202,8 +202,8 @@
           {
             "icon": {
               "url": "https://umamusu.wiki/w/images/e/e0/HH_Starlight_Mic.png",
-              "name": "HH_Starlight_Mic.png",
-              "path": "/resources/media/party_dash/gamemodes/HH_Starlight_Mic.png.png"
+              "name": "HH_Starlight_Mic",
+              "path": "./resources/media/party_dash/gamemodes/HH_Starlight_Mic.png"
             },
             "itemName": "Starlight Mic",
             "effect": "Gives a ton of Cleat Coins when using."
@@ -235,9 +235,9 @@
       "blazingBaskets": {
         "introduction": "Blazing Baskets is a Slapdash Grand Prix event in Party Dash where the objective is to score as many points by shooting a basketball into one or more hoops.",
         "portrait": {
-          "url": "https://umamusu.wiki/w/thumb.php?f=Blazing_Baskets_Eyecatch.jpg&width=400",
-          "name": "thumb.php?f=Blazing_Baskets_Eyecatch&width=400",
-          "path": "/party_dash/gamemodes/thumb.php?f=Blazing_Baskets_Eyecatch&width=400.png"
+          "url": "https://umamusu.wiki/w/images/2/26/Blazing_Baskets_Eyecatch.jpg",
+          "name": "Blazing_Baskets_Eyecatch",
+          "path": "./resources/media/party_dash/gamemodes/Blazing_Baskets_Eyecatch.png"
         },
         "howToPlay": {
           "description": "In Blazing Baskets, try to score the most number of points by successfully making shots into the hoops. While in possession of the ball, players will move slower. Multiple hoops will appear as the event goes on, as well as many field effects. After any successful shot, the hoops switch to the opposite side of the court. Any player reaching the point goal (normally 300 points) will end the game immediately with them as the winner. Otherwise, the player with the most points at the end of the time limit wins.",
@@ -261,9 +261,9 @@
           ]
         },
         "icon": {
-          "url": "https://umamusu.wiki/w/thumb.php?f=BB_Icon.png&width=48",
-          "name": "thumb.php?f=BB_Icon&width=48",
-          "path": "/party_dash/gamemodes/thumb.php?f=BB_Icon&width=48.png"
+          "url": "https://umamusu.wiki/w/images/2/2f/BB_Icon.png",
+          "name": "BB_Icon",
+          "path": "./resources/media/party_dash/gamemodes/BB_Icon.png"
         },
         "description": "A four-person basketball game where you use court gimmicks and items to get the ball into the goal.",
         "cameos": null,
@@ -290,8 +290,8 @@
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/8/82/BB_Normal_Ball.png",
-              "name": "BB_Normal_Ball.png",
-              "path": "/resources/media/party_dash/gamemodes/BB_Normal_Ball.png.png"
+              "name": "BB_Normal_Ball",
+              "path": "./resources/media/party_dash/gamemodes/BB_Normal_Ball.png"
             },
             "ballType": "Normal Ball",
             "effect": "No effect."
@@ -299,8 +299,8 @@
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/e/e4/BB_Special_Ball.png",
-              "name": "BB_Special_Ball.png",
-              "path": "/resources/media/party_dash/gamemodes/BB_Special_Ball.png.png"
+              "name": "BB_Special_Ball",
+              "path": "./resources/media/party_dash/gamemodes/BB_Special_Ball.png"
             },
             "ballType": "Special Ball",
             "effect": "Keeping possession of the ball for a certain amount of time until it flashes gold will grant you a guaranteed shot. The time is lowered for players who are behind in points."
@@ -308,8 +308,8 @@
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/1/13/BB_Bonus_Ball.png",
-              "name": "BB_Bonus_Ball.png",
-              "path": "/resources/media/party_dash/gamemodes/BB_Bonus_Ball.png.png"
+              "name": "BB_Bonus_Ball",
+              "path": "./resources/media/party_dash/gamemodes/BB_Bonus_Ball.png"
             },
             "ballType": "Bonus Ball",
             "effect": "Grants double points when scoring, after bonuses. Usually appear after a certain amount of time."
@@ -341,9 +341,9 @@
       "dodgeballDemolition": {
         "introduction": "Dodgeball Demolition is a Slapdash Grand Prix event in Party Dash where the objective is to be the last one standing in three rounds of dodgeball.",
         "portrait": {
-          "url": "https://umamusu.wiki/w/thumb.php?f=Dodgeball_Demolition_Eyecatch.jpg&width=400",
-          "name": "thumb.php?f=Dodgeball_Demolition_Eyecatch&width=400",
-          "path": "/party_dash/gamemodes/thumb.php?f=Dodgeball_Demolition_Eyecatch&width=400.png"
+          "url": "https://umamusu.wiki/w/images/2/29/Dodgeball_Demolition_Eyecatch.jpg",
+          "name": "Dodgeball_Demolition_Eyecatch",
+          "path": "./resources/media/party_dash/gamemodes/Dodgeball_Demolition_Eyecatch.png"
         },
         "howToPlay": {
           "description": "In Dodgeball Demolition, try to eliminate opponents by throwing dodgeballs, while avoiding any balls thrown at you. Two balls can be in the arena at the same time. Being hit will drain your HP and give you a few seconds of invulnerability. Running out of HP will knock you out of the current round. Points are awarded based off elimination order, or HP remaining in the case of time running out in a round. The highest score after 3 rounds wins.",
@@ -367,9 +367,9 @@
           ]
         },
         "icon": {
-          "url": "https://umamusu.wiki/w/thumb.php?f=DD_Icon.png&width=48",
-          "name": "thumb.php?f=DD_Icon&width=48",
-          "path": "/party_dash/gamemodes/thumb.php?f=DD_Icon&width=48.png"
+          "url": "https://umamusu.wiki/w/images/1/10/DD_Icon.png",
+          "name": "DD_Icon",
+          "path": "./resources/media/party_dash/gamemodes/DD_Icon.png"
         },
         "description": "A battle royale-like game where you dodge the ball until you're the last one standing.",
         "cameos": null,
@@ -378,8 +378,8 @@
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/a/ad/DD_Heavy_Ball.png",
-              "name": "DD_Heavy_Ball.png",
-              "path": "/resources/media/party_dash/gamemodes/DD_Heavy_Ball.png.png"
+              "name": "DD_Heavy_Ball",
+              "path": "./resources/media/party_dash/gamemodes/DD_Heavy_Ball.png"
             },
             "ballType": "Heavy Ball",
             "effect": "Slows you down while holding it, and is thrown slower. Does more damage than a standard ball."
@@ -387,8 +387,8 @@
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/f/f5/DD_Light_Ball.png",
-              "name": "DD_Light_Ball.png",
-              "path": "/resources/media/party_dash/gamemodes/DD_Light_Ball.png.png"
+              "name": "DD_Light_Ball",
+              "path": "./resources/media/party_dash/gamemodes/DD_Light_Ball.png"
             },
             "ballType": "Light Ball",
             "effect": "Is thrown faster than a standard ball, but does less damage."
@@ -396,8 +396,8 @@
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/e/e1/DD_Super_Ball.png",
-              "name": "DD_Super_Ball.png",
-              "path": "/resources/media/party_dash/gamemodes/DD_Super_Ball.png.png"
+              "name": "DD_Super_Ball",
+              "path": "./resources/media/party_dash/gamemodes/DD_Super_Ball.png"
             },
             "ballType": "Super Ball",
             "effect": "Allows you to throw Special shots without charging them."
@@ -405,8 +405,8 @@
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/4/46/DD_Giant_Ball.png",
-              "name": "DD_Giant_Ball.png",
-              "path": "/resources/media/party_dash/gamemodes/DD_Giant_Ball.png.png"
+              "name": "DD_Giant_Ball",
+              "path": "./resources/media/party_dash/gamemodes/DD_Giant_Ball.png"
             },
             "ballType": "Giant Ball",
             "effect": "Damages in a larger area."
@@ -414,8 +414,8 @@
           {
             "texture": {
               "url": "https://umamusu.wiki/w/images/4/4a/DD_Pickpocket_Ball.png",
-              "name": "DD_Pickpocket_Ball.png",
-              "path": "/resources/media/party_dash/gamemodes/DD_Pickpocket_Ball.png.png"
+              "name": "DD_Pickpocket_Ball",
+              "path": "./resources/media/party_dash/gamemodes/DD_Pickpocket_Ball.png"
             },
             "ballType": "Pickpocket Ball",
             "effect": "Being hit with this ball will steal a small number of points and drop them on the ground as Cleat Coins for anyone to pick up."
@@ -447,9 +447,9 @@
       "gourmetGauntlet": {
         "introduction": "Gourmet Gauntlet is a Slapdash Grand Prix event in Party Dash where the objective is to serve your Eater as much food as possible in order to rack up the most dishes at the end.",
         "portrait": {
-          "url": "https://umamusu.wiki/w/thumb.php?f=Gourmet_Gauntlet_Eyecatch.jpg&width=400",
-          "name": "thumb.php?f=Gourmet_Gauntlet_Eyecatch&width=400",
-          "path": "/party_dash/gamemodes/thumb.php?f=Gourmet_Gauntlet_Eyecatch&width=400.png"
+          "url": "https://umamusu.wiki/w/images/d/db/Gourmet_Gauntlet_Eyecatch.jpg",
+          "name": "Gourmet_Gauntlet_Eyecatch",
+          "path": "./resources/media/party_dash/gamemodes/Gourmet_Gauntlet_Eyecatch.png"
         },
         "howToPlay": {
           "description": "In Gourmet Gauntlet, you pick two characters to play. The first will be the Server, and the second will be the Eater. Players control the Server, and run around the field to gather dishes to bring back to their table to feed the Eater. The team with the most dishes eaten at the end of the time limit wins.",
@@ -473,45 +473,45 @@
           ]
         },
         "icon": {
-          "url": "https://umamusu.wiki/w/thumb.php?f=GG_Icon.png&width=48",
-          "name": "thumb.php?f=GG_Icon&width=48",
-          "path": "/party_dash/gamemodes/thumb.php?f=GG_Icon&width=48.png"
+          "url": "https://umamusu.wiki/w/images/6/64/GG_Icon.png",
+          "name": "GG_Icon",
+          "path": "./resources/media/party_dash/gamemodes/GG_Icon.png"
         },
         "description": "An eating contest where you need to compete to see who eats the more, using combos and skills.",
         "cameos": null,
         "gallery": [
           {
             "url": "https://umamusu.wiki/w/thumb.php?f=Gourmet_Gauntlet_Eyecatch.jpg&width=120",
-            "name": "thumb.php?f=Gourmet_Gauntlet_Eyecatch&width=120",
-            "path": "/party_dash/stories/thumb.php?f=Gourmet_Gauntlet_Eyecatch&width=120.png"
+            "name": "Gourmet_Gauntlet_Eyecatch",
+            "path": "./resources/media/party_dash/stories/Gourmet_Gauntlet_Eyecatch.png"
           },
           {
             "url": "https://umamusu.wiki/w/thumb.php?f=Gourmet_Gauntlet_Introduction.png&width=120",
-            "name": "thumb.php?f=Gourmet_Gauntlet_Introduction&width=120",
-            "path": "/party_dash/stories/thumb.php?f=Gourmet_Gauntlet_Introduction&width=120.png"
+            "name": "Gourmet_Gauntlet_Introduction",
+            "path": "./resources/media/party_dash/stories/Gourmet_Gauntlet_Introduction.png"
           },
           {
             "url": "https://umamusu.wiki/w/thumb.php?f=Gourmet_Gauntlet_Start.png&width=120",
-            "name": "thumb.php?f=Gourmet_Gauntlet_Start&width=120",
-            "path": "/party_dash/stories/thumb.php?f=Gourmet_Gauntlet_Start&width=120.png"
+            "name": "Gourmet_Gauntlet_Start",
+            "path": "./resources/media/party_dash/stories/Gourmet_Gauntlet_Start.png"
           },
           {
             "url": "https://umamusu.wiki/w/thumb.php?f=Gourmet_Gauntlet_Game.png&width=120",
-            "name": "thumb.php?f=Gourmet_Gauntlet_Game&width=120",
-            "path": "/party_dash/stories/thumb.php?f=Gourmet_Gauntlet_Game&width=120.png"
+            "name": "Gourmet_Gauntlet_Game",
+            "path": "./resources/media/party_dash/stories/Gourmet_Gauntlet_Game.png"
           },
           {
-            "url": "https://umamusu.wiki/w/thumb.php?f=Gourmet_Gauntlet_Win.png&width=120",
-            "name": "thumb.php?f=Gourmet_Gauntlet_Win&width=120",
-            "path": "/party_dash/stories/thumb.php?f=Gourmet_Gauntlet_Win&width=120.png"
+            "url": "https://umamusu.wiki/w/images/5/5e/Gourmet_Gauntlet_Win.png",
+            "name": "Gourmet_Gauntlet_Win",
+            "path": "./resources/media/party_dash/stories/Gourmet_Gauntlet_Win.png"
           }
         ],
         "specialDishes": [
           {
             "icon": {
               "url": "https://umamusu.wiki/w/images/a/a6/GG_Pleasing_Parfait.png",
-              "name": "GG_Pleasing_Parfait.png",
-              "path": "/resources/media/party_dash/gamemodes/GG_Pleasing_Parfait.png.png"
+              "name": "GG_Pleasing_Parfait",
+              "path": "./resources/media/party_dash/gamemodes/GG_Pleasing_Parfait.png"
             },
             "name": "Pleasing Parfait",
             "effect": "No additional effects. Is the most common."
@@ -519,8 +519,8 @@
           {
             "icon": {
               "url": "https://umamusu.wiki/w/images/a/ad/GG_Mountain_of_Carrots.png",
-              "name": "GG_Mountain_of_Carrots.png",
-              "path": "/resources/media/party_dash/gamemodes/GG_Mountain_of_Carrots.png.png"
+              "name": "GG_Mountain_of_Carrots",
+              "path": "./resources/media/party_dash/gamemodes/GG_Mountain_of_Carrots.png"
             },
             "name": "Mountain of Carrots",
             "effect": "Is scored as 5 plates when eaten."
@@ -528,8 +528,8 @@
           {
             "icon": {
               "url": "https://umamusu.wiki/w/images/1/1f/GG_Carrot_Hamburger_Steak.png",
-              "name": "GG_Carrot_Hamburger_Steak.png",
-              "path": "/resources/media/party_dash/gamemodes/GG_Carrot_Hamburger_Steak.png.png"
+              "name": "GG_Carrot_Hamburger_Steak",
+              "path": "./resources/media/party_dash/gamemodes/GG_Carrot_Hamburger_Steak.png"
             },
             "name": "Carrot Hamburger Steak",
             "effect": "Instantly charges your Eater skill to full when eaten."

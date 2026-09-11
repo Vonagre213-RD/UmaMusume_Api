@@ -3,29 +3,29 @@
     "title": "Umamusume: Pretty Derby – Party Dash",
     "imageEntries": [
       {
-        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogo.png&width=150",
-        "name": "Umamusume: Pretty Derby – Party Dash_WW logo",
-        "path": "/main_page/infobox/WW_logo.png"
+        "url": "https://umamusu.wiki/w/images/a/a7/PartyDashLogo.png",
+        "name": "Umamusume: Pretty Derby – Party Dash_PartyDashLogo",
+        "path": "./resources/media/main_page/infobox/PartyDashLogo.png"
       },
       {
-        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoJP.png&width=150",
-        "name": "Umamusume: Pretty Derby – Party Dash_JP logo",
-        "path": "/main_page/infobox/JP_logo.png"
+        "url": "https://umamusu.wiki/w/images/2/20/PartyDashLogoJP.png",
+        "name": "Umamusume: Pretty Derby – Party Dash_PartyDashLogoJP",
+        "path": "./resources/media/main_page/infobox/PartyDashLogoJP.png"
       },
       {
-        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoTW.png&width=150",
-        "name": "Umamusume: Pretty Derby – Party Dash_TW logo",
-        "path": "/main_page/infobox/TW_logo.png"
+        "url": "https://umamusu.wiki/w/images/0/01/PartyDashLogoTW.png",
+        "name": "Umamusume: Pretty Derby – Party Dash_PartyDashLogoTW",
+        "path": "./resources/media/main_page/infobox/PartyDashLogoTW.png"
       },
       {
-        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoCN.png&width=150",
-        "name": "Umamusume: Pretty Derby – Party Dash_CN logo",
-        "path": "/main_page/infobox/CN_logo.png"
+        "url": "https://umamusu.wiki/w/images/4/49/PartyDashLogoCN.png",
+        "name": "Umamusume: Pretty Derby – Party Dash_PartyDashLogoCN",
+        "path": "./resources/media/main_page/infobox/PartyDashLogoCN.png"
       },
       {
-        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoKR.png&width=150",
-        "name": "Umamusume: Pretty Derby – Party Dash_KR logo",
-        "path": "/main_page/infobox/KR_logo.png"
+        "url": "https://umamusu.wiki/w/images/a/a0/PartyDashLogoKR.png",
+        "name": "Umamusume: Pretty Derby – Party Dash_PartyDashLogoKR",
+        "path": "./resources/media/main_page/infobox/PartyDashLogoKR.png"
       }
     ],
     "names": {
@@ -87,8 +87,8 @@
     }
   ],
   "gamePicture": {
-    "url": "https://umamusu.wiki/w/thumb.php?f=Umamusume_Pretty_Derby_%E2%80%93_Party_Dash_Reveal_Trailer_-_YouTube_-_0-0-07.jpeg&width=300",
-    "name": "All the events in the game, pictured from the release trailer.",
-    "path": "/party_dash/gamemodes/All_the_events_in_the_game,_pictured_from_the_release_trailer..png"
+    "url": "https://umamusu.wiki/w/images/2/25/Umamusume_Pretty_Derby_%E2%80%93_Party_Dash_Reveal_Trailer_-_YouTube_-_0-0-07.jpeg",
+    "name": "Umamusume_Pretty_Derby_%E2%80%93_Party_Dash_Reveal_Trailer_-_YouTube_-_0-0-07.jpeg",
+    "path": "./resources/media/party_dash/gamemodes/Umamusume_Pretty_Derby_%E2%80%93_Party_Dash_Reveal_Trailer_-_YouTube_-_0-0-07_jpeg.png"
   }
 }

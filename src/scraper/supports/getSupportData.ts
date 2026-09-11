@@ -4,8 +4,10 @@ import type { Rarities } from "../../types/models/game/support.js";
 import type { ChainEvent, EventChoice, StatGain, StatGainBlock, Support, SupportEffect, SupportEffectLevel, SupportEventsSection } from "../../types/supports/support.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
 import { GAMETORA_BASE_URL, GAMETORIA_MEDIA_BASE_URL, REGEX, RESOURCESPATHS, SELECTORS } from "../../variables/globals.js";
+import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import { changeGametoraServer } from "../helpers/change_gametora_server.js";
 import { getImage } from "../helpers/get_image.js";
+import printReportError from "../helpers/print_report_error.js";
 
 export async function getSupportData(page: Page, url: string): Promise<Support> {
 	await page.goto(`${GAMETORA_BASE_URL}${url}`, {
@@ -466,8 +468,17 @@ async function getElementChoices(windowElement: Locator) {
 				position: choicePosition,
 				outcomes: outcomes
 			});
-		} catch (_err) {
-			// silently skip failed choice parsing
+		} catch (err) {
+			if (err instanceof ReportError) {
+				printReportError(err);
+				addReportErrorToReport(err);
+				continue;
+			}
+			if (err instanceof Error) {
+				addErrorToReport(err.message, "warning", "src/scraper/supports/getSupportData.ts", "", err);
+				continue;
+			}
+			addErrorToReport(Error(String(err)).message, "warning", "src/scraper/supports/getSupportData.ts", "", Error(String(err)));
 		}
 	}
 
@@ -506,7 +517,18 @@ async function getChoicesElementData(choiceElement: Locator): Promise<[string[][
 		}
 
 		return [data, notes];
-	} catch (_err) {
+	} catch (err) {
+		if (err instanceof ReportError) {
+			printReportError(err);
+			addReportErrorToReport(err);
+			return null;
+		}
+		if (err instanceof Error) {
+			addErrorToReport(err.message, "warning", "src/scraper/supports/getSupportData.ts", "", err);
+			return null;
+		}
+		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/supports/getSupportData.ts", "", Error(String(err)));
+
 		return null;
 	}
 }

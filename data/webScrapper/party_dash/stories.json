@@ -8,9 +8,9 @@
       },
       {
         "prologueImage": {
-          "url": "https://umamusu.wiki/w/images/9/9b/Party_Dash_Prologue_1.png",
-          "name": "Party_Dash_Prologue_1.png",
-          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_1.png.png"
+          "url": "https://umamusu.wiki/w/images/9/9b/Party_Dash_Prologue_1.png ",
+          "name": "Party_Dash_Prologue_1",
+          "path": "./resources/media/party_dash/stories/Party_Dash_Prologue_1.png"
         },
         "dialogues": [
           {
@@ -41,9 +41,9 @@
       },
       {
         "prologueImage": {
-          "url": "https://umamusu.wiki/w/images/2/23/Party_Dash_Prologue_2.png",
-          "name": "Party_Dash_Prologue_2.png",
-          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_2.png.png"
+          "url": "https://umamusu.wiki/w/images/2/23/Party_Dash_Prologue_2.png ",
+          "name": "Party_Dash_Prologue_2",
+          "path": "./resources/media/party_dash/stories/Party_Dash_Prologue_2.png"
         },
         "dialogues": [
           {
@@ -66,9 +66,9 @@
       },
       {
         "prologueImage": {
-          "url": "https://umamusu.wiki/w/images/0/07/Party_Dash_Prologue_3.png",
-          "name": "Party_Dash_Prologue_3.png",
-          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_3.png.png"
+          "url": "https://umamusu.wiki/w/images/0/07/Party_Dash_Prologue_3.png ",
+          "name": "Party_Dash_Prologue_3",
+          "path": "./resources/media/party_dash/stories/Party_Dash_Prologue_3.png"
         },
         "dialogues": [
           {
@@ -79,9 +79,9 @@
       },
       {
         "prologueImage": {
-          "url": "https://umamusu.wiki/w/images/d/de/Party_Dash_Prologue_4.png",
-          "name": "Party_Dash_Prologue_4.png",
-          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_4.png.png"
+          "url": "https://umamusu.wiki/w/images/d/de/Party_Dash_Prologue_4.png ",
+          "name": "Party_Dash_Prologue_4",
+          "path": "./resources/media/party_dash/stories/Party_Dash_Prologue_4.png"
         },
         "dialogues": [
           {
@@ -92,9 +92,9 @@
       },
       {
         "prologueImage": {
-          "url": "https://umamusu.wiki/w/images/e/ef/Party_Dash_Prologue_5.png",
-          "name": "Party_Dash_Prologue_5.png",
-          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_5.png.png"
+          "url": "https://umamusu.wiki/w/images/e/ef/Party_Dash_Prologue_5.png ",
+          "name": "Party_Dash_Prologue_5",
+          "path": "./resources/media/party_dash/stories/Party_Dash_Prologue_5.png"
         },
         "dialogues": [
           {
@@ -105,9 +105,9 @@
       },
       {
         "prologueImage": {
-          "url": "https://umamusu.wiki/w/images/8/85/Party_Dash_Prologue_6.png",
-          "name": "Party_Dash_Prologue_6.png",
-          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_6.png.png"
+          "url": "https://umamusu.wiki/w/images/8/85/Party_Dash_Prologue_6.png ",
+          "name": "Party_Dash_Prologue_6",
+          "path": "./resources/media/party_dash/stories/Party_Dash_Prologue_6.png"
         },
         "dialogues": [
           {
@@ -126,9 +126,9 @@
       },
       {
         "prologueImage": {
-          "url": "https://umamusu.wiki/w/images/3/32/Party_Dash_Prologue_7.png",
-          "name": "Party_Dash_Prologue_7.png",
-          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_7.png.png"
+          "url": "https://umamusu.wiki/w/images/3/32/Party_Dash_Prologue_7.png ",
+          "name": "Party_Dash_Prologue_7",
+          "path": "./resources/media/party_dash/stories/Party_Dash_Prologue_7.png"
         },
         "dialogues": [
           {
@@ -147,9 +147,9 @@
       },
       {
         "prologueImage": {
-          "url": "https://umamusu.wiki/w/images/b/b5/Party_Dash_Prologue_8.png",
-          "name": "Party_Dash_Prologue_8.png",
-          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_8.png.png"
+          "url": "https://umamusu.wiki/w/images/b/b5/Party_Dash_Prologue_8.png ",
+          "name": "Party_Dash_Prologue_8",
+          "path": "./resources/media/party_dash/stories/Party_Dash_Prologue_8.png"
         },
         "dialogues": [
           {
@@ -168,9 +168,9 @@
       },
       {
         "prologueImage": {
-          "url": "https://umamusu.wiki/w/images/e/e0/Party_Dash_Prologue_9.png",
-          "name": "Party_Dash_Prologue_9.png",
-          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_9.png.png"
+          "url": "https://umamusu.wiki/w/images/e/e0/Party_Dash_Prologue_9.png ",
+          "name": "Party_Dash_Prologue_9",
+          "path": "./resources/media/party_dash/stories/Party_Dash_Prologue_9.png"
         },
         "dialogues": [
           {
@@ -193,9 +193,9 @@
       },
       {
         "prologueImage": {
-          "url": "https://umamusu.wiki/w/images/8/89/Party_Dash_Prologue_10.png",
-          "name": "Party_Dash_Prologue_10.png",
-          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_10.png.png"
+          "url": "https://umamusu.wiki/w/images/8/89/Party_Dash_Prologue_10.png ",
+          "name": "Party_Dash_Prologue_10",
+          "path": "./resources/media/party_dash/stories/Party_Dash_Prologue_10.png"
         },
         "dialogues": [
           {
@@ -218,9 +218,9 @@
       },
       {
         "prologueImage": {
-          "url": "https://umamusu.wiki/w/images/0/0a/Party_Dash_Prologue_11.png",
-          "name": "Party_Dash_Prologue_11.png",
-          "path": "/resources/media/resources/media/defaultPath/Party_Dash_Prologue_11.png.png"
+          "url": "https://umamusu.wiki/w/images/0/0a/Party_Dash_Prologue_11.png ",
+          "name": "Party_Dash_Prologue_11",
+          "path": "./resources/media/party_dash/stories/Party_Dash_Prologue_11.png"
         },
         "dialogues": [
           {
@@ -243,176 +243,176 @@
         "characterName": "Yayoi Akikawa",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Yayoi_Akikawa_%28Icon%29.png&width=50",
-          "name": "Yayoi Akikawa_Profile",
-          "path": "/game/characters/Yayoi_Akikawa_Profile.png"
+          "name": "/Yayoi_Akikawa",
+          "path": "./resources/media/game/characters/Yayoi_Akikawa.png"
         }
       },
       {
         "characterName": "Tazuna Hayakawa",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Tazuna_Hayakawa_%28Icon%29.png&width=50",
-          "name": "Tazuna Hayakawa_Profile",
-          "path": "/game/characters/Tazuna_Hayakawa_Profile.png"
+          "name": "/Tazuna_Hayakawa",
+          "path": "./resources/media/game/characters/Tazuna_Hayakawa.png"
         }
       },
       {
         "characterName": "Special Week",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Special_Week_%28Icon%29.png&width=50",
-          "name": "Special Week_Profile",
-          "path": "/game/characters/Special_Week_Profile.png"
+          "name": "/Special_Week",
+          "path": "./resources/media/game/characters/Special_Week.png"
         }
       },
       {
         "characterName": "El Condor Pasa",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=El_Condor_Pasa_%28Icon%29.png&width=50",
-          "name": "El Condor Pasa_Profile",
-          "path": "/game/characters/El_Condor_Pasa_Profile.png"
+          "name": "/El_Condor_Pasa",
+          "path": "./resources/media/game/characters/El_Condor_Pasa.png"
         }
       },
       {
         "characterName": "Grass Wonder",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Grass_Wonder_%28Icon%29.png&width=50",
-          "name": "Grass Wonder_Profile",
-          "path": "/game/characters/Grass_Wonder_Profile.png"
+          "name": "/Grass_Wonder",
+          "path": "./resources/media/game/characters/Grass_Wonder.png"
         }
       },
       {
         "characterName": "Seiun Sky",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Seiun_Sky_%28Icon%29.png&width=50",
-          "name": "Seiun Sky_Profile",
-          "path": "/game/characters/Seiun_Sky_Profile.png"
+          "name": "/Seiun_Sky",
+          "path": "./resources/media/game/characters/Seiun_Sky.png"
         }
       },
       {
         "characterName": "King Halo",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=King_Halo_%28Icon%29.png&width=50",
-          "name": "King Halo_Profile",
-          "path": "/game/characters/King_Halo_Profile.png"
+          "name": "/King_Halo",
+          "path": "./resources/media/game/characters/King_Halo.png"
         }
       },
       {
         "characterName": "Aston Machan",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Aston_Machan_%28Icon%29.png&width=50",
-          "name": "Aston Machan_Profile",
-          "path": "/game/characters/Aston_Machan_Profile.png"
+          "name": "/Aston_Machan",
+          "path": "./resources/media/game/characters/Aston_Machan.png"
         }
       },
       {
         "characterName": "Daiwa Scarlet",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Daiwa_Scarlet_%28Icon%29.png&width=50",
-          "name": "Daiwa Scarlet_Profile",
-          "path": "/game/characters/Daiwa_Scarlet_Profile.png"
+          "name": "/Daiwa_Scarlet",
+          "path": "./resources/media/game/characters/Daiwa_Scarlet.png"
         }
       },
       {
         "characterName": "Vodka",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Vodka_%28Icon%29.png&width=50",
-          "name": "Vodka_Profile",
-          "path": "/game/characters/Vodka_Profile.png"
+          "name": "/Vodka",
+          "path": "./resources/media/game/characters/Vodka.png"
         }
       },
       {
         "characterName": "Still in Love",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Still_in_Love_%28Icon%29.png&width=50",
-          "name": "Still in Love_Profile",
-          "path": "/game/characters/Still_in_Love_Profile.png"
+          "name": "/Still_in_Love",
+          "path": "./resources/media/game/characters/Still_in_Love.png"
         }
       },
       {
         "characterName": "Sweep Tosho",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Sweep_Tosho_%28Icon%29.png&width=50",
-          "name": "Sweep Tosho_Profile",
-          "path": "/game/characters/Sweep_Tosho_Profile.png"
+          "name": "/Sweep_Tosho",
+          "path": "./resources/media/game/characters/Sweep_Tosho.png"
         }
       },
       {
         "characterName": "Gold Ship",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Gold_Ship_%28Icon%29.png&width=50",
-          "name": "Gold Ship_Profile",
-          "path": "/game/characters/Gold_Ship_Profile.png"
+          "name": "/Gold_Ship",
+          "path": "./resources/media/game/characters/Gold_Ship.png"
         }
       },
       {
         "characterName": "Mejiro McQueen",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Mejiro_McQueen_%28Icon%29.png&width=50",
-          "name": "Mejiro McQueen_Profile",
-          "path": "/game/characters/Mejiro_McQueen_Profile.png"
+          "name": "/Mejiro_McQueen",
+          "path": "./resources/media/game/characters/Mejiro_McQueen.png"
         }
       },
       {
         "characterName": "Symboli Rudolf",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Symboli_Rudolf_%28Icon%29.png&width=50",
-          "name": "Symboli Rudolf_Profile",
-          "path": "/game/characters/Symboli_Rudolf_Profile.png"
+          "name": "/Symboli_Rudolf",
+          "path": "./resources/media/game/characters/Symboli_Rudolf.png"
         }
       },
       {
         "characterName": "Tokai Teio",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Tokai_Teio_%28Icon%29.png&width=50",
-          "name": "Tokai Teio_Profile",
-          "path": "/game/characters/Tokai_Teio_Profile.png"
+          "name": "/Tokai_Teio",
+          "path": "./resources/media/game/characters/Tokai_Teio.png"
         }
       },
       {
         "characterName": "Tsurumaru Tsuyoshi",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Tsurumaru_Tsuyoshi_%28Icon%29.png&width=50",
-          "name": "Tsurumaru Tsuyoshi_Profile",
-          "path": "/game/characters/Tsurumaru_Tsuyoshi_Profile.png"
+          "name": "/Tsurumaru_Tsuyoshi",
+          "path": "./resources/media/game/characters/Tsurumaru_Tsuyoshi.png"
         }
       },
       {
         "characterName": "Air Groove",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Air_Groove_%28Icon%29.png&width=50",
-          "name": "Air Groove_Profile",
-          "path": "/game/characters/Air_Groove_Profile.png"
+          "name": "/Air_Groove",
+          "path": "./resources/media/game/characters/Air_Groove.png"
         }
       },
       {
         "characterName": "Silence Suzuka",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Silence_Suzuka_%28Icon%29.png&width=50",
-          "name": "Silence Suzuka_Profile",
-          "path": "/game/characters/Silence_Suzuka_Profile.png"
+          "name": "/Silence_Suzuka",
+          "path": "./resources/media/game/characters/Silence_Suzuka.png"
         }
       },
       {
         "characterName": "Mejiro Dober",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Mejiro_Dober_%28Icon%29.png&width=50",
-          "name": "Mejiro Dober_Profile",
-          "path": "/game/characters/Mejiro_Dober_Profile.png"
+          "name": "/Mejiro_Dober",
+          "path": "./resources/media/game/characters/Mejiro_Dober.png"
         }
       },
       {
         "characterName": "Mejiro Bright",
         "profileImage": {
           "url": "https://umamusu.wiki/w/thumb.php?f=Mejiro_Bright_%28Icon%29.png&width=50",
-          "name": "Mejiro Bright_Profile",
-          "path": "/game/characters/Mejiro_Bright_Profile.png"
+          "name": "/Mejiro_Bright",
+          "path": "./resources/media/game/characters/Mejiro_Bright.png"
         }
       },
       {
         "characterName": "Matikanefukukitaru",
         "profileImage": {
-          "url": "https://umamusu.wiki/w/thumb.php?f=Matikanefukukitaru_%28Icon%29.png&width=50",
-          "name": "Matikanefukukitaru_Profile",
-          "path": "/game/characters/Matikanefukukitaru_Profile.png"
+          "url": "https://umamusu.wikiundefined",
+          "name": "/Matikanefukukitaru",
+          "path": "./resources/media/game/characters/Matikanefukukitaru.png"
         }
       }
     ],
@@ -482,9 +482,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/3/31/Beyond_Our_Dreams%21_Party_Dash_1-1.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_1-1.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-1.png.png"
+              "url": "https://umamusu.wiki/w/images/3/31/Beyond_Our_Dreams%21_Party_Dash_1-1.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_1-1",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_1-1.png"
             },
             "dialogues": [
               {
@@ -507,9 +507,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/d/d0/Beyond_Our_Dreams%21_Party_Dash_1-2.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_1-2.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-2.png.png"
+              "url": "https://umamusu.wiki/w/images/d/d0/Beyond_Our_Dreams%21_Party_Dash_1-2.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_1-2",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_1-2.png"
             },
             "dialogues": [
               {
@@ -564,9 +564,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/e/e8/Beyond_Our_Dreams%21_Party_Dash_1-3.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_1-3.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-3.png.png"
+              "url": "https://umamusu.wiki/w/images/e/e8/Beyond_Our_Dreams%21_Party_Dash_1-3.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_1-3",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_1-3.png"
             },
             "dialogues": [
               {
@@ -661,9 +661,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/1/1b/Beyond_Our_Dreams%21_Party_Dash_1-4.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_1-4.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-4.png.png"
+              "url": "https://umamusu.wiki/w/images/1/1b/Beyond_Our_Dreams%21_Party_Dash_1-4.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_1-4",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_1-4.png"
             },
             "dialogues": [
               {
@@ -718,9 +718,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/1/13/Beyond_Our_Dreams%21_Party_Dash_1-5.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_1-5.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_1-5.png.png"
+              "url": "https://umamusu.wiki/w/images/1/13/Beyond_Our_Dreams%21_Party_Dash_1-5.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_1-5",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_1-5.png"
             },
             "dialogues": [
               {
@@ -789,9 +789,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/f/f6/Beyond_Our_Dreams%21_Party_Dash_2-1.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_2-1.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-1.png.png"
+              "url": "https://umamusu.wiki/w/images/f/f6/Beyond_Our_Dreams%21_Party_Dash_2-1.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-1",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_2-1.png"
             },
             "dialogues": [
               {
@@ -834,9 +834,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/0/0f/Beyond_Our_Dreams%21_Party_Dash_2-2.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_2-2.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-2.png.png"
+              "url": "https://umamusu.wiki/w/images/0/0f/Beyond_Our_Dreams%21_Party_Dash_2-2.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-2",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_2-2.png"
             },
             "dialogues": [
               {
@@ -871,9 +871,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/9/90/Beyond_Our_Dreams%21_Party_Dash_2-3.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_2-3.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-3.png.png"
+              "url": "https://umamusu.wiki/w/images/9/90/Beyond_Our_Dreams%21_Party_Dash_2-3.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-3",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_2-3.png"
             },
             "dialogues": [
               {
@@ -1012,9 +1012,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/6/65/Beyond_Our_Dreams%21_Party_Dash_2-4.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_2-4.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-4.png.png"
+              "url": "https://umamusu.wiki/w/images/6/65/Beyond_Our_Dreams%21_Party_Dash_2-4.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-4",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_2-4.png"
             },
             "dialogues": [
               {
@@ -1033,9 +1033,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/e/ee/Beyond_Our_Dreams%21_Party_Dash_2-5.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_2-5.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-5.png.png"
+              "url": "https://umamusu.wiki/w/images/e/ee/Beyond_Our_Dreams%21_Party_Dash_2-5.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-5",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_2-5.png"
             },
             "dialogues": [
               {
@@ -1070,9 +1070,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/1/14/Beyond_Our_Dreams%21_Party_Dash_2-6.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_2-6.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-6.png.png"
+              "url": "https://umamusu.wiki/w/images/1/14/Beyond_Our_Dreams%21_Party_Dash_2-6.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-6",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_2-6.png"
             },
             "dialogues": [
               {
@@ -1111,9 +1111,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/0/03/Beyond_Our_Dreams%21_Party_Dash_2-7.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_2-7.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_2-7.png.png"
+              "url": "https://umamusu.wiki/w/images/0/03/Beyond_Our_Dreams%21_Party_Dash_2-7.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_2-7",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_2-7.png"
             },
             "dialogues": [
               {
@@ -1138,9 +1138,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/0/08/Beyond_Our_Dreams%21_Party_Dash_3-1.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_3-1.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-1.png.png"
+              "url": "https://umamusu.wiki/w/images/0/08/Beyond_Our_Dreams%21_Party_Dash_3-1.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-1",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_3-1.png"
             },
             "dialogues": [
               {
@@ -1187,9 +1187,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/5/56/Beyond_Our_Dreams%21_Party_Dash_3-2.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_3-2.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-2.png.png"
+              "url": "https://umamusu.wiki/w/images/5/56/Beyond_Our_Dreams%21_Party_Dash_3-2.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-2",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_3-2.png"
             },
             "dialogues": [
               {
@@ -1224,9 +1224,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/e/e3/Beyond_Our_Dreams%21_Party_Dash_3-3.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_3-3.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-3.png.png"
+              "url": "https://umamusu.wiki/w/images/e/e3/Beyond_Our_Dreams%21_Party_Dash_3-3.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-3",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_3-3.png"
             },
             "dialogues": [
               {
@@ -1245,9 +1245,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/6/68/Beyond_Our_Dreams%21_Party_Dash_3-4.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_3-4.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-4.png.png"
+              "url": "https://umamusu.wiki/w/images/6/68/Beyond_Our_Dreams%21_Party_Dash_3-4.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-4",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_3-4.png"
             },
             "dialogues": [
               {
@@ -1310,9 +1310,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/0/07/Beyond_Our_Dreams%21_Party_Dash_3-5.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_3-5.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-5.png.png"
+              "url": "https://umamusu.wiki/w/images/0/07/Beyond_Our_Dreams%21_Party_Dash_3-5.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-5",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_3-5.png"
             },
             "dialogues": [
               {
@@ -1375,9 +1375,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/7/78/Beyond_Our_Dreams%21_Party_Dash_3-6.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_3-6.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-6.png.png"
+              "url": "https://umamusu.wiki/w/images/7/78/Beyond_Our_Dreams%21_Party_Dash_3-6.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-6",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_3-6.png"
             },
             "dialogues": [
               {
@@ -1400,9 +1400,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/a/ad/Beyond_Our_Dreams%21_Party_Dash_3-7.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_3-7.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-7.png.png"
+              "url": "https://umamusu.wiki/w/images/a/ad/Beyond_Our_Dreams%21_Party_Dash_3-7.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-7",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_3-7.png"
             },
             "dialogues": [
               {
@@ -1437,9 +1437,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/e/e8/Beyond_Our_Dreams%21_Party_Dash_3-8.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_3-8.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_3-8.png.png"
+              "url": "https://umamusu.wiki/w/images/e/e8/Beyond_Our_Dreams%21_Party_Dash_3-8.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_3-8",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_3-8.png"
             },
             "dialogues": [
               {
@@ -1476,9 +1476,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/5/53/Beyond_Our_Dreams%21_Party_Dash_4-1.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_4-1.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-1.png.png"
+              "url": "https://umamusu.wiki/w/images/5/53/Beyond_Our_Dreams%21_Party_Dash_4-1.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-1",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_4-1.png"
             },
             "dialogues": [
               {
@@ -1525,9 +1525,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/3/31/Beyond_Our_Dreams%21_Party_Dash_4-2.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_4-2.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-2.png.png"
+              "url": "https://umamusu.wiki/w/images/3/31/Beyond_Our_Dreams%21_Party_Dash_4-2.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-2",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_4-2.png"
             },
             "dialogues": [
               {
@@ -1578,9 +1578,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/a/ac/Beyond_Our_Dreams%21_Party_Dash_4-3.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_4-3.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-3.png.png"
+              "url": "https://umamusu.wiki/w/images/a/ac/Beyond_Our_Dreams%21_Party_Dash_4-3.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-3",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_4-3.png"
             },
             "dialogues": [
               {
@@ -1591,9 +1591,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/1/1b/Beyond_Our_Dreams%21_Party_Dash_4-4.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_4-4.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-4.png.png"
+              "url": "https://umamusu.wiki/w/images/1/1b/Beyond_Our_Dreams%21_Party_Dash_4-4.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-4",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_4-4.png"
             },
             "dialogues": [
               {
@@ -1616,9 +1616,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/c/c6/Beyond_Our_Dreams%21_Party_Dash_4-5.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_4-5.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-5.png.png"
+              "url": "https://umamusu.wiki/w/images/c/c6/Beyond_Our_Dreams%21_Party_Dash_4-5.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-5",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_4-5.png"
             },
             "dialogues": [
               {
@@ -1653,9 +1653,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/3/3b/Beyond_Our_Dreams%21_Party_Dash_4-6.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_4-6.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-6.png.png"
+              "url": "https://umamusu.wiki/w/images/3/3b/Beyond_Our_Dreams%21_Party_Dash_4-6.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-6",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_4-6.png"
             },
             "dialogues": [
               {
@@ -1690,9 +1690,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/f/f1/Beyond_Our_Dreams%21_Party_Dash_4-7.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_4-7.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-7.png.png"
+              "url": "https://umamusu.wiki/w/images/f/f1/Beyond_Our_Dreams%21_Party_Dash_4-7.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-7",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_4-7.png"
             },
             "dialogues": [
               {
@@ -1723,9 +1723,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/6/63/Beyond_Our_Dreams%21_Party_Dash_4-8.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_4-8.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-8.png.png"
+              "url": "https://umamusu.wiki/w/images/6/63/Beyond_Our_Dreams%21_Party_Dash_4-8.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-8",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_4-8.png"
             },
             "dialogues": [
               {
@@ -1752,9 +1752,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/5/55/Beyond_Our_Dreams%21_Party_Dash_4-9.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_4-9.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-9.png.png"
+              "url": "https://umamusu.wiki/w/images/5/55/Beyond_Our_Dreams%21_Party_Dash_4-9.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-9",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_4-9.png"
             },
             "dialogues": [
               {
@@ -1793,9 +1793,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/4/46/Beyond_Our_Dreams%21_Party_Dash_4-10.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_4-10.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_4-10.png.png"
+              "url": "https://umamusu.wiki/w/images/4/46/Beyond_Our_Dreams%21_Party_Dash_4-10.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_4-10",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_4-10.png"
             },
             "dialogues": [
               {
@@ -1828,9 +1828,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/f/f9/Beyond_Our_Dreams%21_Party_Dash_5-1.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_5-1.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-1.png.png"
+              "url": "https://umamusu.wiki/w/images/f/f9/Beyond_Our_Dreams%21_Party_Dash_5-1.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-1",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_5-1.png"
             },
             "dialogues": [
               {
@@ -1845,9 +1845,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/4/48/Beyond_Our_Dreams%21_Party_Dash_5-2.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_5-2.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-2.png.png"
+              "url": "https://umamusu.wiki/w/images/4/48/Beyond_Our_Dreams%21_Party_Dash_5-2.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-2",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_5-2.png"
             },
             "dialogues": [
               {
@@ -1910,9 +1910,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/6/63/Beyond_Our_Dreams%21_Party_Dash_5-3.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_5-3.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-3.png.png"
+              "url": "https://umamusu.wiki/w/images/6/63/Beyond_Our_Dreams%21_Party_Dash_5-3.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-3",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_5-3.png"
             },
             "dialogues": [
               {
@@ -1923,9 +1923,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/2/24/Beyond_Our_Dreams%21_Party_Dash_5-4.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_5-4.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-4.png.png"
+              "url": "https://umamusu.wiki/w/images/2/24/Beyond_Our_Dreams%21_Party_Dash_5-4.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-4",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_5-4.png"
             },
             "dialogues": [
               {
@@ -1964,9 +1964,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/b/bf/Beyond_Our_Dreams%21_Party_Dash_5-5.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_5-5.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-5.png.png"
+              "url": "https://umamusu.wiki/w/images/b/bf/Beyond_Our_Dreams%21_Party_Dash_5-5.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-5",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_5-5.png"
             },
             "dialogues": [
               {
@@ -2017,9 +2017,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/e/ef/Beyond_Our_Dreams%21_Party_Dash_5-6.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_5-6.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-6.png.png"
+              "url": "https://umamusu.wiki/w/images/e/ef/Beyond_Our_Dreams%21_Party_Dash_5-6.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-6",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_5-6.png"
             },
             "dialogues": [
               {
@@ -2042,9 +2042,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/5/5c/Beyond_Our_Dreams%21_Party_Dash_5-7.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_5-7.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-7.png.png"
+              "url": "https://umamusu.wiki/w/images/5/5c/Beyond_Our_Dreams%21_Party_Dash_5-7.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-7",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_5-7.png"
             },
             "dialogues": [
               {
@@ -2087,9 +2087,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/1/11/Beyond_Our_Dreams%21_Party_Dash_5-8.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_5-8.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-8.png.png"
+              "url": "https://umamusu.wiki/w/images/1/11/Beyond_Our_Dreams%21_Party_Dash_5-8.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-8",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_5-8.png"
             },
             "dialogues": [
               {
@@ -2124,9 +2124,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/a/a1/Beyond_Our_Dreams%21_Party_Dash_5-9.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_5-9.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-9.png.png"
+              "url": "https://umamusu.wiki/w/images/a/a1/Beyond_Our_Dreams%21_Party_Dash_5-9.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-9",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_5-9.png"
             },
             "dialogues": [
               {
@@ -2177,9 +2177,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/4/4b/Beyond_Our_Dreams%21_Party_Dash_5-10.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_5-10.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_5-10.png.png"
+              "url": "https://umamusu.wiki/w/images/4/4b/Beyond_Our_Dreams%21_Party_Dash_5-10.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_5-10",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_5-10.png"
             },
             "dialogues": [
               {
@@ -2204,9 +2204,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/f/f4/Beyond_Our_Dreams%21_Party_Dash_6-1.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_6-1.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-1.png.png"
+              "url": "https://umamusu.wiki/w/images/f/f4/Beyond_Our_Dreams%21_Party_Dash_6-1.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-1",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_6-1.png"
             },
             "dialogues": [
               {
@@ -2217,9 +2217,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/c/c6/Beyond_Our_Dreams%21_Party_Dash_6-2.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_6-2.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-2.png.png"
+              "url": "https://umamusu.wiki/w/images/c/c6/Beyond_Our_Dreams%21_Party_Dash_6-2.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-2",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_6-2.png"
             },
             "dialogues": [
               {
@@ -2278,9 +2278,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/b/b7/Beyond_Our_Dreams%21_Party_Dash_6-3.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_6-3.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-3.png.png"
+              "url": "https://umamusu.wiki/w/images/b/b7/Beyond_Our_Dreams%21_Party_Dash_6-3.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-3",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_6-3.png"
             },
             "dialogues": [
               {
@@ -2303,9 +2303,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/a/af/Beyond_Our_Dreams%21_Party_Dash_6-4.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_6-4.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-4.png.png"
+              "url": "https://umamusu.wiki/w/images/a/af/Beyond_Our_Dreams%21_Party_Dash_6-4.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-4",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_6-4.png"
             },
             "dialogues": [
               {
@@ -2360,9 +2360,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/b/b2/Beyond_Our_Dreams%21_Party_Dash_6-5.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_6-5.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-5.png.png"
+              "url": "https://umamusu.wiki/w/images/b/b2/Beyond_Our_Dreams%21_Party_Dash_6-5.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-5",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_6-5.png"
             },
             "dialogues": [
               {
@@ -2421,9 +2421,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/6/65/Beyond_Our_Dreams%21_Party_Dash_6-6.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_6-6.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-6.png.png"
+              "url": "https://umamusu.wiki/w/images/6/65/Beyond_Our_Dreams%21_Party_Dash_6-6.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-6",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_6-6.png"
             },
             "dialogues": [
               {
@@ -2446,9 +2446,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/9/9e/Beyond_Our_Dreams%21_Party_Dash_6-7.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_6-7.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-7.png.png"
+              "url": "https://umamusu.wiki/w/images/9/9e/Beyond_Our_Dreams%21_Party_Dash_6-7.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-7",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_6-7.png"
             },
             "dialogues": [
               {
@@ -2503,9 +2503,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/a/a7/Beyond_Our_Dreams%21_Party_Dash_6-8.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_6-8.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_6-8.png.png"
+              "url": "https://umamusu.wiki/w/images/a/a7/Beyond_Our_Dreams%21_Party_Dash_6-8.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_6-8",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_6-8.png"
             },
             "dialogues": [
               {
@@ -2543,9 +2543,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/d/d3/Beyond_Our_Dreams%21_Party_Dash_7-1.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-1.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-1.png.png"
+              "url": "https://umamusu.wiki/w/images/d/d3/Beyond_Our_Dreams%21_Party_Dash_7-1.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-1",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-1.png"
             },
             "dialogues": [
               {
@@ -2572,9 +2572,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/b/b5/Beyond_Our_Dreams%21_Party_Dash_7-2.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-2.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-2.png.png"
+              "url": "https://umamusu.wiki/w/images/b/b5/Beyond_Our_Dreams%21_Party_Dash_7-2.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-2",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-2.png"
             },
             "dialogues": [
               {
@@ -2597,17 +2597,17 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/9/99/Beyond_Our_Dreams%21_Party_Dash_7-3.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-3.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-3.png.png"
+              "url": "https://umamusu.wiki/w/images/9/99/Beyond_Our_Dreams%21_Party_Dash_7-3.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-3",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-3.png"
             },
             "dialogues": []
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/0/00/Beyond_Our_Dreams%21_Party_Dash_7-4.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-4.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-4.png.png"
+              "url": "https://umamusu.wiki/w/images/0/00/Beyond_Our_Dreams%21_Party_Dash_7-4.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-4",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-4.png"
             },
             "dialogues": [
               {
@@ -2654,9 +2654,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/d/d9/Beyond_Our_Dreams%21_Party_Dash_7-5.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-5.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-5.png.png"
+              "url": "https://umamusu.wiki/w/images/d/d9/Beyond_Our_Dreams%21_Party_Dash_7-5.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-5",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-5.png"
             },
             "dialogues": [
               {
@@ -2671,9 +2671,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/4/4f/Beyond_Our_Dreams%21_Party_Dash_7-6.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-6.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-6.png.png"
+              "url": "https://umamusu.wiki/w/images/4/4f/Beyond_Our_Dreams%21_Party_Dash_7-6.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-6",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-6.png"
             },
             "dialogues": [
               {
@@ -2696,9 +2696,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/1/1f/Beyond_Our_Dreams%21_Party_Dash_7-7.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-7.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-7.png.png"
+              "url": "https://umamusu.wiki/w/images/1/1f/Beyond_Our_Dreams%21_Party_Dash_7-7.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-7",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-7.png"
             },
             "dialogues": [
               {
@@ -2713,9 +2713,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/6/6d/Beyond_Our_Dreams%21_Party_Dash_7-8.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-8.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-8.png.png"
+              "url": "https://umamusu.wiki/w/images/6/6d/Beyond_Our_Dreams%21_Party_Dash_7-8.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-8",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-8.png"
             },
             "dialogues": [
               {
@@ -2758,9 +2758,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/d/d0/Beyond_Our_Dreams%21_Party_Dash_7-9.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-9.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-9.png.png"
+              "url": "https://umamusu.wiki/w/images/d/d0/Beyond_Our_Dreams%21_Party_Dash_7-9.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-9",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-9.png"
             },
             "dialogues": [
               {
@@ -2803,9 +2803,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/e/e9/Beyond_Our_Dreams%21_Party_Dash_7-10.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-10.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-10.png.png"
+              "url": "https://umamusu.wiki/w/images/e/e9/Beyond_Our_Dreams%21_Party_Dash_7-10.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-10",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-10.png"
             },
             "dialogues": [
               {
@@ -2820,9 +2820,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/d/db/Beyond_Our_Dreams%21_Party_Dash_7-11.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-11.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-11.png.png"
+              "url": "https://umamusu.wiki/w/images/d/db/Beyond_Our_Dreams%21_Party_Dash_7-11.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-11",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-11.png"
             },
             "dialogues": [
               {
@@ -2841,9 +2841,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/4/4f/Beyond_Our_Dreams%21_Party_Dash_7-12.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-12.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-12.png.png"
+              "url": "https://umamusu.wiki/w/images/4/4f/Beyond_Our_Dreams%21_Party_Dash_7-12.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-12",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-12.png"
             },
             "dialogues": [
               {
@@ -2890,9 +2890,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/0/0a/Beyond_Our_Dreams%21_Party_Dash_7-13.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-13.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-13.png.png"
+              "url": "https://umamusu.wiki/w/images/0/0a/Beyond_Our_Dreams%21_Party_Dash_7-13.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-13",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-13.png"
             },
             "dialogues": [
               {
@@ -2911,9 +2911,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/1/1d/Beyond_Our_Dreams%21_Party_Dash_7-14.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-14.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-14.png.png"
+              "url": "https://umamusu.wiki/w/images/1/1d/Beyond_Our_Dreams%21_Party_Dash_7-14.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-14",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-14.png"
             },
             "dialogues": [
               {
@@ -2952,9 +2952,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/b/b8/Beyond_Our_Dreams%21_Party_Dash_7-15.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_7-15.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_7-15.png.png"
+              "url": "https://umamusu.wiki/w/images/b/b8/Beyond_Our_Dreams%21_Party_Dash_7-15.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_7-15",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_7-15.png"
             },
             "dialogues": [
               {
@@ -2969,9 +2969,9 @@
           },
           {
             "prologueImage": {
-              "url": "https://umamusu.wiki/w/images/e/e1/Beyond_Our_Dreams%21_Party_Dash_Ending.png",
-              "name": "Beyond_Our_Dreams%21_Party_Dash_Ending.png",
-              "path": "/resources/media/resources/media/defaultPath/Beyond_Our_Dreams%21_Party_Dash_Ending.png.png"
+              "url": "https://umamusu.wiki/w/images/e/e1/Beyond_Our_Dreams%21_Party_Dash_Ending.png ",
+              "name": "Beyond_Our_Dreams%21_Party_Dash_Ending",
+              "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams%21_Party_Dash_Ending.png"
             },
             "dialogues": []
           }
@@ -3216,9 +3216,9 @@
       }
     ],
     "storyImage": {
-      "url": "https://umamusu.wiki/w/thumb.php?f=Beyond_Our_Dreams%21_Party_Dash_Ending.png&width=400",
-      "name": "thumb.php?f=Beyond_Our_Dreams%21_Party_Dash_Ending&width=400",
-      "path": "/party_dash/stories/thumb.php?f=Beyond_Our_Dreams%21_Party_Dash_Ending&width=400.png"
+      "url": "https://umamusu.wiki/w/images/e/e1/Beyond_Our_Dreams%21_Party_Dash_Ending.png",
+      "name": "Beyond_Our_Dreams!_Party_Dash_Ending",
+      "path": "./resources/media/party_dash/stories/Beyond_Our_Dreams!_Party_Dash_Ending.png"
     },
     "transcriptLines": [
       {
@@ -3749,9 +3749,9 @@
       }
     ],
     "storyImage": {
-      "url": "https://umamusu.wiki/w/thumb.php?f=A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending.png&width=400",
-      "name": "thumb.php?f=A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending&width=400",
-      "path": "/party_dash/stories/thumb.php?f=A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending&width=400.png"
+      "url": "https://umamusu.wiki/w/images/2/2b/A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending.png",
+      "name": "A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending",
+      "path": "./resources/media/party_dash/stories/A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending.png"
     },
     "transcriptLines": null
   },

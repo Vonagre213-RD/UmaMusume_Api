@@ -27,7 +27,13 @@ export async function basicTableScrapper<T extends object>(tableElement: Locator
 			function getRawImgData(element: HTMLElement): RawDomImgData {
 				const imgElement = element.querySelector("img");
 				const anchorElement = element.querySelector("a");
-				const imageAlt = imgElement!.getAttribute("alt");
+				let imageAlt = imgElement!.getAttribute("alt");
+
+				const parent = element.parentElement;
+
+if (parent && parent.tagName === "a") {
+				imageAlt = parent!.getAttribute("href")!.replaceAll("/File:", "");
+			}
 
 				const customPath = null;
 				const fileHeight = imgElement!.getAttribute("data-file-height");

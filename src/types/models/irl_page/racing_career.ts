@@ -1,21 +1,22 @@
 export type RacingCareerMedia = {
-	caption: string;
-	url: string;
-	path: string;
+    caption: string;
+    name: string,
+    url: string;
+    path: string;
 };
 
 export type RacingCareerQuotes = {
-	content: string;
-	reference: string | null;
+    content: string;
+    reference: string | null;
 };
 
 export type RacingCareerParagraph = {
-	title: string;
-	paragraphs: string[] | null;
+    title: string;
+    paragraphs: string[] | null;
 };
 
 export type RacingCareer = {
-	paragraphs: RacingCareerParagraph[] | null;
-	quotes: RacingCareerQuotes[] | null;
-	media: RacingCareerMedia[] | null;
+    paragraphs: RacingCareerParagraph[] | null;
+    quotes: RacingCareerQuotes[] | null;
+    media: RacingCareerMedia[] | null;
 };
