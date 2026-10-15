@@ -30,10 +30,10 @@ export async function scrapeDodgeballDemolition(page: Page): Promise<Result<Dodg
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_dodgeball_demolition.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_dodgeball_demolition.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_dodgeball_demolition.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_dodgeball_demolition.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }
@@ -41,7 +41,7 @@ export async function scrapeDodgeballDemolition(page: Page): Promise<Result<Dodg
 async function getIcon(page: Page): Promise<BasicImageType | null> {
 	await page.goto(`${UMAMUSUME_WIKI_BASE_URL}/Party_Dash`);
 	const iconElement = page.locator(SELECTORS.dodgeballDemolitionIcon);
-	const image = await getImage(page, iconElement, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.gamemodes);
+	const image = await getImage(iconElement, undefined, RESOURCESPATHS.party_dash.gamemodes);
 	return image;
 }
 
@@ -52,7 +52,7 @@ async function getBallTypes(page: Page): Promise<ballTypeEntry[]> {
 	const ballTypes: ballTypeEntry[] = [];
 
 	for (const raw of rawBallTypes) {
-		const texture = await buildImageData(page, raw.texture, UMAMUSUME_WIKI_BASE_URL);
+		const texture = await buildImageData(raw.texture);
 		if (!texture) continue;
 		ballTypes.push({ texture, ballType: raw.ballType, effect: raw.effect });
 	}

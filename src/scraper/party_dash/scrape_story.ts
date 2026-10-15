@@ -78,7 +78,7 @@ export default async function scrapeStory(page: Page, url: string): Promise<Resu
 		let storyImage = null;
 
 		if (figure) {
-			storyImage = await getImage(page, page.locator("figure").first(), UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.stories);
+			storyImage = await getImage(page.locator("figure").first(), undefined, RESOURCESPATHS.party_dash.stories);
 		}
 
 		const story: Story = {
@@ -105,10 +105,10 @@ export default async function scrapeStory(page: Page, url: string): Promise<Resu
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_story.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_story.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_story.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_story.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

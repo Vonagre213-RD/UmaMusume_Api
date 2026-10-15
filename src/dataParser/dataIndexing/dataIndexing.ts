@@ -24,142 +24,168 @@ export const partyDashTeamsCharactersId = new Map<string, string[]>();
 export const partyDashCharactersIdIndexes = new Map<string, string>();
 
 export function dataIndexing(): void {
-	const franchisesData: {
-		franchise: FranchiseMedia;
-		characters: Character[];
-	}[] = [];
+    const franchisesData: {
+        franchise: FranchiseMedia;
+        characters: Character[];
+    }[] = [];
 
-	for (const media of FRANCHISE_MEDIA) {
-		const rawCharactersData = fs.readFileSync(`${PATHS.webScrapper.umasData}/${media}.json`, "utf8");
-		const characters = JSON.parse(rawCharactersData);
-		franchisesData.push({ franchise: media, characters });
-	}
+    for (const media of FRANCHISE_MEDIA) {
+        const dataPath = `${PATHS.webScrapper.umasData}/${media}.json`;
 
-	franchisesData.forEach((franchise) => {
-		franchise.characters.sort((a, b) => (a.name > b.name ? 1 : -1));
-	});
+        if (!fs.existsSync(dataPath)) {
+            continue;
+        }
+        const rawCharactersData = fs.readFileSync(dataPath, "utf8");
+        const characters = JSON.parse(rawCharactersData);
+        franchisesData.push({ franchise: media, characters });
+    }
 
-	let currFranchiseDataIndex = 0;
-	franchisesData.forEach((franchise) => {
-		franchise.characters.forEach((character) => {
-			charactersIdReference.set(character.name, `character-${currFranchiseDataIndex}`);
-			currFranchiseDataIndex++;
-		});
-	});
+    franchisesData.forEach((franchise) => {
+        franchise.characters.sort((a, b) => (a.name > b.name ? 1 : -1));
+    });
 
-	indexHorses(franchisesData);
-	indexSkills();
-	indexScenarios();
-	indexSupports();
-	indexTrainees();
-	indexTeamsCharacters();
+    let currFranchiseDataIndex = 0;
+    franchisesData.forEach((franchise) => {
+        franchise.characters.forEach((character) => {
+            charactersIdReference.set(character.name, `character-${currFranchiseDataIndex}`);
+            currFranchiseDataIndex++;
+        });
+    });
+
+    indexHorses(franchisesData);
+    indexSkills();
+    indexScenarios();
+    indexSupports();
+    indexTrainees();
+    indexTeamsCharacters();
 }
 
 //put in it's own file later i'm too lazy now
 
 function indexTeamsCharacters() {
-	const teams: Team[] = JSON.parse(fs.readFileSync(`${PATHS.webScrapper.partyDash}/teams.json`, "utf-8"));
+    const dataPath = `${PATHS.webScrapper.partyDash}/teams.json`
+    if (!fs.existsSync(dataPath)) {
+        return null;
+    }
+    const teams: Team[] = JSON.parse(fs.readFileSync(dataPath, "utf-8"));
 
-	teams.sort((a, b) => (a > b ? 1 : -1));
+    teams.sort((a, b) => (a > b ? 1 : -1));
 
-	teams.forEach((team, _i) => {
-		team.members.sort((a, b) => (a > b ? 1 : -1));
+    teams.forEach((team, _i) => {
+        team.members.sort((a, b) => (a > b ? 1 : -1));
 
-		const members: string[] = [];
-		team.members.forEach((member, i) => {
-			partyDashCharactersIdIndexes.set(member.name, `partyDash_Character-${i}`);
+        const members: string[] = [];
+        team.members.forEach((member, i) => {
+            partyDashCharactersIdIndexes.set(member.name, `partyDash_Character-${i}`);
 
-			members.push(charactersIdReference.get(member.name)!);
-		});
+            members.push(charactersIdReference.get(member.name)!);
+        });
 
-		partyDashTeamsCharactersId.set(team.name, members);
-	});
+        partyDashTeamsCharactersId.set(team.name, members);
+    });
 }
 function indexTrainees() {
-	const trainees: Trainee[] = JSON.parse(fs.readFileSync(`${PATHS.webScrapper.trainees}/trainees.json`, "utf-8"));
+    const dataPath = `${PATHS.webScrapper.trainees}/trainees.json`;
 
-	trainees.sort((a, b) => (a > b ? 1 : -1));
+    if (!fs.existsSync(dataPath)) {
+        return null;
+    }
+    const trainees: Trainee[] = JSON.parse(fs.readFileSync(dataPath, "utf-8"));
 
-	trainees.forEach((trainee, i) => {
-		const event = trainee.basicInfo.event ? `_${trainee.basicInfo.event.replaceAll(" ", "_")}` : "";
-		const traineeName = `${trainee.basicInfo.trainee.replaceAll(" ", "_")}${event}`;
-		traineeIdReference.set(traineeName, `trainee-${i}`);
-	});
+    trainees.sort((a, b) => (a > b ? 1 : -1));
+
+    trainees.forEach((trainee, i) => {
+        const event = trainee.basicInfo.event ? `_${trainee.basicInfo.event.replaceAll(" ", "_")}` : "";
+        const traineeName = `${trainee.basicInfo.trainee.replaceAll(" ", "_")}${event}`;
+        traineeIdReference.set(traineeName, `trainee-${i}`);
+    });
 }
 
 function indexSkills() {
-	const skillsData: Skill[] = JSON.parse(fs.readFileSync(`${PATHS.webScrapper.skills}/skills.json`, "utf-8"));
+    const dataPath = `${PATHS.webScrapper.skills}/skills.json`;
+    if (!fs.existsSync(dataPath)) {
+        return null;
+    }
+    const skillsData: Skill[] = JSON.parse(fs.readFileSync(dataPath, "utf-8"));
 
-	skillsData.sort((a, b) => ((a.basicNamingInfo.jpName ?? "") > (b.basicNamingInfo.jpName ?? "") ? 1 : -1));
+    skillsData.sort((a, b) => ((a.basicNamingInfo.jpName ?? "") > (b.basicNamingInfo.jpName ?? "") ? 1 : -1));
 
-	for (const [index, skill] of skillsData.entries()) {
-		const name = skill.basicNamingInfo.jpName as string;
-		const id = `skill-${index}`;
+    for (const [index, skill] of skillsData.entries()) {
+        const name = skill.basicNamingInfo.jpName as string;
+        const id = `skill-${index}`;
 
-		skillsIdIndexes.set(name, id);
+        skillsIdIndexes.set(name, id);
 
-		if (skill.basicNamingInfo.enName) {
-			enToJpSkillName.set(skill.basicNamingInfo.enName, name);
-		}
-	}
+        if (skill.basicNamingInfo.enName) {
+            enToJpSkillName.set(skill.basicNamingInfo.enName, name);
+        }
+    }
 }
 
 function indexHorses(franchisesData: { franchise: FranchiseMedia; characters: Character[] }[]) {
-	const flattenedHorses: Horse[] = [];
+    const flattenedHorses: Horse[] = [];
 
-	franchisesData.forEach((franchise) => {
-		franchise.characters.forEach((characters) => {
-			if (characters.irl_page?.pedigree) {
-				const flattenedHorse = flattenHorse(characters.irl_page.pedigree);
+    franchisesData.forEach((franchise) => {
+        franchise.characters.forEach((characters) => {
+            if (characters.irl_page?.pedigree) {
+                const flattenedHorse = flattenHorse(characters.irl_page.pedigree);
 
-				flattenedHorses.push(...flattenedHorse);
-			}
-		});
-	});
+                flattenedHorses.push(...flattenedHorse);
+            }
+        });
+    });
 
-	flattenedHorses.sort((a, b) => (a.name > b.name ? 1 : -1));
+    flattenedHorses.sort((a, b) => (a.name > b.name ? 1 : -1));
 
-	let currentHorseId = 0;
-	flattenedHorses.forEach((horse) => {
-		horsesIdIndexes.set(horse.name, `horse-${currentHorseId}`);
-		currentHorseId++;
-	});
+    let currentHorseId = 0;
+    flattenedHorses.forEach((horse) => {
+        horsesIdIndexes.set(horse.name, `horse-${currentHorseId}`);
+        currentHorseId++;
+    });
 
-	flattenedHorses.forEach((horse) => {
-		const parsedHorse: THorse = {
-			id: horsesIdIndexes.get(horse.name)!,
-			name: horse.name,
-			country: horse.country,
-			sireId: horse.sire ? (horsesIdIndexes.get(horse.sire.name) ?? null) : null,
-			damId: horse.dam ? (horsesIdIndexes.get(horse.dam.name) ?? null) : null
-		};
+    flattenedHorses.forEach((horse) => {
+        const parsedHorse: THorse = {
+            id: horsesIdIndexes.get(horse.name)!,
+            name: horse.name,
+            country: horse.country,
+            sireId: horse.sire ? (horsesIdIndexes.get(horse.sire.name) ?? null) : null,
+            damId: horse.dam ? (horsesIdIndexes.get(horse.dam.name) ?? null) : null
+        };
 
-		insertToTable<THorse>(irlPageTables.tables.horses, parsedHorse.name, parsedHorse);
-	});
+        insertToTable<THorse>(irlPageTables.tables.horses, parsedHorse.name, parsedHorse);
+    });
 }
 
 function flattenHorse(horse: Horse | null): Horse[] {
-	if (!horse) {
-		return [];
-	}
+    if (!horse) {
+        return [];
+    }
 
-	return [horse, ...flattenHorse(horse.dam), ...flattenHorse(horse.sire)];
+    return [horse, ...flattenHorse(horse.dam), ...flattenHorse(horse.sire)];
 }
 
 function indexScenarios() {
-	const scenariosData: Scenario[] = JSON.parse(fs.readFileSync(`${PATHS.webScrapper.scenarios}/scenarios.json`, "utf-8"));
+    const dataPath = `${PATHS.webScrapper.scenarios}/scenarios.json`;
+    if (!fs.existsSync(dataPath)) {
+        return null;
+    }
+    const scenariosData: Scenario[] = JSON.parse(fs.readFileSync(dataPath, "utf-8"));
 
-	for (const [index, scenario] of scenariosData.entries()) {
-		scenarioIdIndexes.set(scenario.name, `scenario-${index}`);
-	}
+    for (const [index, scenario] of scenariosData.entries()) {
+        scenarioIdIndexes.set(scenario.name, `scenario-${index}`);
+    }
 }
 
 function indexSupports() {
-	const supportsData: Support[] = JSON.parse(fs.readFileSync(`${PATHS.webScrapper.supports}/supports.json`, "utf-8"));
+    const dataPath = `${PATHS.webScrapper.supports}/supports.json`;
+    if (!fs.existsSync(dataPath)) {
+        return null;
+    }
+    const supportsData: Support[] = JSON.parse(fs.readFileSync(dataPath, "utf-8"));
 
-	supportsData.sort((a, b) => (a.names.jp > b.names.jp ? 1 : -1));
+    supportsData.sort((a, b) => (a.names.jp > b.names.jp ? 1 : -1));
 
-	for (const [index, support] of supportsData.entries()) {
-		supportsIdIndexes.set(support.cardIdentificator, `support-${index}`);
-	}
+    for (const [index, support] of supportsData.entries()) {
+        supportsIdIndexes.set(support.cardIdentificator, `support-${index}`);
+    }
 }

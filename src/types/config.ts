@@ -18,12 +18,15 @@ export type ImagesDownloaderConfig = {
 export type Config = {
 	customSectionsConfig: {
 		detailedSupportBonusesData: boolean;
+		forceTypesDictionaryCreation: boolean;
 	};
 	config: {
 		bestQualityImages: boolean;
+		convertImagesToWebp: boolean;
 		imageQuality: ImageQualities;
 		headless: boolean;
 		defaultTimeoutTime: number;
+		fileDownloadingAttempts: number;
 		errorsPrintLevels: ErrorLevel[] | "All";
 	};
 	webInformationScraper: {

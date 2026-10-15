@@ -13,67 +13,68 @@ import { scrapeGourmetGauntlet } from "./scrape_gourmet_gauntlet.js";
 import { scrapeHurtlingHurdles } from "./scrape_hurtling_hurdles.js";
 
 export async function scrapeSlapdashGrandPrix(page: Page): Promise<Result<SlapdashGrandPrix, Error>> {
-	try {
-		await page.goto(`${UMAMUSUME_WIKI_BASE_URL}/Slapdash_Grand_Prix`);
-		const introduction = await page.locator(SELECTORS.partyDashInfoFigure).innerText();
-		const portrait = (await getImage(page, page.locator("figure"), UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.gamemodes)) as BasicImageType;
-		const story = (await page.locator(SELECTORS.slapdashStoryParagraphs).allTextContents()).map((p) => p.replaceAll("\n", "").trim());
+    try {
+        await page.goto(`${UMAMUSUME_WIKI_BASE_URL}/Slapdash_Grand_Prix`);
+        const introduction = await page.locator(SELECTORS.partyDashInfoFigure).innerText();
 
-		const description = await page.locator(SELECTORS.gameplayParagraph).innerText();
-		const succesionOrder = await page.locator("ul").first().allTextContents();
-		const shufflingModes = await page.locator("ul + p").innerText();
+        const portrait = (await getImage(page.locator("figure"), undefined, RESOURCESPATHS.party_dash.gamemodes)) as BasicImageType;
+        const story = (await page.locator(SELECTORS.slapdashStoryParagraphs).allTextContents()).map((p) => p.replaceAll("\n", "").trim());
 
-		const scoringSystem = await basicTableScrapper<{
-			placing: number;
-			pointsGained: number;
-		}>(page.locator(".wikitable").nth(0), "empty");
+        const description = await page.locator(SELECTORS.gameplayParagraph).innerText();
+        const succesionOrder = await page.locator("ul").first().allTextContents();
+        const shufflingModes = await page.locator("ul + p").innerText();
 
-		const endingRewards = await page.locator(SELECTORS.endingRewardsParagraph).innerText();
+        const scoringSystem = await basicTableScrapper<{
+            placing: number;
+            pointsGained: number;
+        }>(page.locator(".wikitable").nth(0), "empty");
 
-		const individualAwards = await basicTableScrapper<{
-			award: string;
-			pointsGained: string;
-		}>(page.locator(".wikitable").nth(1), "empty");
+        const endingRewards = await page.locator(SELECTORS.endingRewardsParagraph).innerText();
 
-		console.log(chalk.cyan("[Main Event] Hurtling Hurdles"));
-		const hurtlingHurdlesResult = await scrapeHurtlingHurdles(page);
-		console.log(chalk.cyan("[Main Event] Blazing Baskets"));
-		const blazingBasketsResult = await scrapeBlazingBaskets(page);
-		console.log(chalk.cyan("[Main Event] Dodgeball Demolition"));
-		const dodgeballDemolitionResult = await scrapeDodgeballDemolition(page);
-		console.log(chalk.cyan("[Main Event] Gourmet Gauntlet"));
-		const gourmetGauntletResult = await scrapeGourmetGauntlet(page);
+        const individualAwards = await basicTableScrapper<{
+            award: string;
+            pointsGained: string;
+        }>(page.locator(".wikitable").nth(1), "empty");
 
-		return ok({
-			introduction,
-			story,
-			portrait,
-			gameplay: {
-				description,
-				succesionOrder,
-				shufflingModes,
-				scoringSystem,
-				endingRewards,
-				individualAwards
-			},
-			mainEvents: {
-				hurtlingHurdles: isOk(hurtlingHurdlesResult) ? hurtlingHurdlesResult.value : null,
-				blazingBaskets: isOk(blazingBasketsResult) ? blazingBasketsResult.value : null,
-				dodgeballDemolition: isOk(dodgeballDemolitionResult) ? dodgeballDemolitionResult.value : null,
-				gourmetGauntlet: isOk(gourmetGauntletResult) ? gourmetGauntletResult.value : null
-			}
-		});
-	} catch (err) {
-		if (err instanceof ReportError) {
-			printReportError(err);
-			addReportErrorToReport(err);
-			return error(err);
-		}
-		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_slapdash_grand_prix.ts", page.url(), err);
-			return error(err);
-		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_slapdash_grand_prix.ts", page.url(), Error(String(err)));
-		return error(parseError(err));
-	}
+        console.log(chalk.cyan("[Main Event] Hurtling Hurdles"));
+        const hurtlingHurdlesResult = await scrapeHurtlingHurdles(page);
+        console.log(chalk.cyan("[Main Event] Blazing Baskets"));
+        const blazingBasketsResult = await scrapeBlazingBaskets(page);
+        console.log(chalk.cyan("[Main Event] Dodgeball Demolition"));
+        const dodgeballDemolitionResult = await scrapeDodgeballDemolition(page);
+        console.log(chalk.cyan("[Main Event] Gourmet Gauntlet"));
+        const gourmetGauntletResult = await scrapeGourmetGauntlet(page);
+
+        return ok({
+            introduction,
+            story,
+            portrait,
+            gameplay: {
+                description,
+                succesionOrder,
+                shufflingModes,
+                scoringSystem,
+                endingRewards,
+                individualAwards
+            },
+            mainEvents: {
+                hurtlingHurdles: isOk(hurtlingHurdlesResult) ? hurtlingHurdlesResult.value : null,
+                blazingBaskets: isOk(blazingBasketsResult) ? blazingBasketsResult.value : null,
+                dodgeballDemolition: isOk(dodgeballDemolitionResult) ? dodgeballDemolitionResult.value : null,
+                gourmetGauntlet: isOk(gourmetGauntletResult) ? gourmetGauntletResult.value : null
+            }
+        });
+    } catch (err) {
+        if (err instanceof ReportError) {
+            printReportError(err);
+            addReportErrorToReport(err);
+            return error(err);
+        }
+        if (err instanceof Error) {
+addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_slapdash_grand_prix.ts", page.url(), err, "scrape_generic");
+            return error(err);
+        }
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_slapdash_grand_prix.ts", page.url(), Error(String(err)), "scrape_generic");
+        return error(parseError(err));
+    }
 }

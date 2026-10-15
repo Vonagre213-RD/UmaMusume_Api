@@ -59,7 +59,8 @@ export const createTableQueries: string[] = [
         id TEXT PRIMARY KEY,
         iconImageId TEXT NOT NULL,
         description TEXT NOT NULL,
-        cap INTEGER NOT NULL
+        cap INTEGER NOT NULL,
+        FOREIGN KEY (iconImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS teams (
         id TEXT PRIMARY KEY,
@@ -71,7 +72,8 @@ export const createTableQueries: string[] = [
         id TEXT PRIMARY KEY,
         portraitImageId TEXT NOT NULL,
         rarity TEXT NOT NULL,
-        type TEXT NOT NULL
+        type TEXT NOT NULL,
+        FOREIGN KEY (portraitImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS skill_names (
         id TEXT PRIMARY KEY,
@@ -83,7 +85,8 @@ export const createTableQueries: string[] = [
 	`CREATE TABLE IF NOT EXISTS epithets (
         id TEXT PRIMARY KEY,
         iconImageId TEXT NOT NULL,
-        rank TEXT NOT NULL
+        rank TEXT NOT NULL,
+        FOREIGN KEY (iconImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS party_dash_info_box_names (
         id TEXT PRIMARY KEY,
@@ -130,7 +133,8 @@ export const createTableQueries: string[] = [
 	`CREATE TABLE IF NOT EXISTS stories (
         id TEXT PRIMARY KEY,
         storyImageId TEXT,
-        sypnosis TEXT NOT NULL
+        sypnosis TEXT NOT NULL,
+        FOREIGN KEY (storyImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS races (
         id TEXT PRIMARY KEY,
@@ -144,7 +148,10 @@ export const createTableQueries: string[] = [
         gradeImageId TEXT NOT NULL,
         grade TEXT NOT NULL,
         direction TEXT NOT NULL,
-        raceNamesId TEXT NOT NULL
+        raceNamesId TEXT NOT NULL,
+        FOREIGN KEY (iconImageId) REFERENCES basic_images(id),
+        FOREIGN KEY (gradeImageId) REFERENCES basic_images(id),
+        FOREIGN KEY (raceNamesId) REFERENCES race_names(id)
     )`,
 
 	// Level 1 dependencies
@@ -225,7 +232,8 @@ export const createTableQueries: string[] = [
         name TEXT NOT NULL,
         characterSpriteImageId TEXT NOT NULL,
         biography TEXT NOT NULL,
-        FOREIGN KEY (teamId) REFERENCES teams(id)
+        FOREIGN KEY (teamId) REFERENCES teams(id),
+        FOREIGN KEY (characterSpriteImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS support_names (
         id TEXT PRIMARY KEY,
@@ -239,11 +247,6 @@ export const createTableQueries: string[] = [
         supportId TEXT NOT NULL,
         en TEXT NOT NULL,
         jp TEXT NOT NULL,
-        FOREIGN KEY (supportId) REFERENCES supports(id)
-    )`,
-	`CREATE TABLE IF NOT EXISTS support_skills (
-        id TEXT PRIMARY KEY,
-        supportId TEXT NOT NULL,
         FOREIGN KEY (supportId) REFERENCES supports(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS support_effect_levels (
@@ -271,7 +274,8 @@ export const createTableQueries: string[] = [
         baseCost INTEGER NOT NULL,
         activation TEXT NOT NULL,
         rarity TEXT NOT NULL,
-        FOREIGN KEY (skillNamingInformationId) REFERENCES skill_names(id)
+        FOREIGN KEY (skillNamingInformationId) REFERENCES skill_names(id),
+        FOREIGN KEY (iconImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS epithet_names (
         id TEXT PRIMARY KEY,
@@ -343,7 +347,9 @@ export const createTableQueries: string[] = [
         storyId TEXT NOT NULL,
         characterId TEXT NOT NULL,
         profileImageId TEXT NOT NULL,
-        FOREIGN KEY (storyId) REFERENCES stories(id)
+        FOREIGN KEY (storyId) REFERENCES stories(id),
+        FOREIGN KEY (characterId) REFERENCES characters(id),
+        FOREIGN KEY (profileImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS events_in_every_chapter (
         id TEXT PRIMARY KEY,
@@ -409,7 +415,8 @@ export const createTableQueries: string[] = [
         name TEXT NOT NULL,
         rank TEXT NOT NULL,
         statImageId TEXT NOT NULL,
-        FOREIGN KEY (teamMemberId) REFERENCES team_members(id)
+        FOREIGN KEY (teamMemberId) REFERENCES team_members(id),
+        FOREIGN KEY (statImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS team_member_skills (
         id TEXT PRIMARY KEY,
@@ -419,7 +426,8 @@ export const createTableQueries: string[] = [
         type TEXT,
         description TEXT NOT NULL,
         skillIconId TEXT NOT NULL,
-        FOREIGN KEY (teamMemberId) REFERENCES team_members(id)
+        FOREIGN KEY (teamMemberId) REFERENCES team_members(id),
+        FOREIGN KEY (skillIconId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS support_effect_levels (
         id TEXT PRIMARY KEY,
@@ -443,37 +451,43 @@ export const createTableQueries: string[] = [
         id TEXT PRIMARY KEY,
         skillId TEXT NOT NULL,
         characterId TEXT NOT NULL,
-        FOREIGN KEY (skillId) REFERENCES skills(id)
+        FOREIGN KEY (skillId) REFERENCES skills(id),
+        FOREIGN KEY (characterId) REFERENCES characters(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS skill_character_events (
         id TEXT PRIMARY KEY,
         skillId TEXT NOT NULL,
         characterId TEXT NOT NULL,
-        FOREIGN KEY (skillId) REFERENCES skills(id)
+        FOREIGN KEY (skillId) REFERENCES skills(id),
+        FOREIGN KEY (characterId) REFERENCES characters(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS skill_support_hints (
         id TEXT PRIMARY KEY,
         skillId TEXT NOT NULL,
         supportId TEXT NOT NULL,
-        FOREIGN KEY (skillId) REFERENCES skills(id)
+        FOREIGN KEY (skillId) REFERENCES skills(id),
+        FOREIGN KEY (supportId) REFERENCES supports(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS skill_support_events (
         id TEXT PRIMARY KEY,
         skillId TEXT NOT NULL,
         supportId TEXT NOT NULL,
-        FOREIGN KEY (skillId) REFERENCES skills(id)
+        FOREIGN KEY (skillId) REFERENCES skills(id),
+        FOREIGN KEY (supportId) REFERENCES supports(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS skill_scenarios (
         id TEXT PRIMARY KEY,
         skillId TEXT NOT NULL,
         scenarioId TEXT NOT NULL,
-        FOREIGN KEY (skillId) REFERENCES skills(id)
+        FOREIGN KEY (skillId) REFERENCES skills(id),
+        FOREIGN KEY (scenarioId) REFERENCES scenarios(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS skill_other_versions (
         id TEXT PRIMARY KEY,
         skillId TEXT NOT NULL,
         otherVersionSkillId TEXT NOT NULL,
-        FOREIGN KEY (skillId) REFERENCES skills(id)
+        FOREIGN KEY (skillId) REFERENCES skills(id),
+        FOREIGN KEY (otherVersionSkillId) REFERENCES skills(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS skill_evolutions (
         id TEXT PRIMARY KEY,
@@ -513,7 +527,8 @@ export const createTableQueries: string[] = [
         id TEXT PRIMARY KEY,
         transcriptId TEXT NOT NULL,
         prologueImageId TEXT,
-        FOREIGN KEY (transcriptId) REFERENCES story_transcripts(id)
+        FOREIGN KEY (transcriptId) REFERENCES story_transcripts(id),
+        FOREIGN KEY (prologueImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS story_transcript_line_characters (
         id TEXT PRIMARY KEY,
@@ -623,7 +638,8 @@ export const createTableQueries: string[] = [
     )`,
 
 	// Circular dependency: characters -> main_pages, gallery_pages, irl_pages
-	// Create characters without FK, then add after main_pages, gallery_pages, irl_pages
+	// FKs declared inline; the column ORDER lets us insert main_pages/gallery_pages/irl_pages first
+	// (relies on FK enforcement being OFF — the default in node:sqlite)
 	`CREATE TABLE IF NOT EXISTS characters (
         id TEXT PRIMARY KEY,
         name TEXT NOT NULL,
@@ -632,7 +648,10 @@ export const createTableQueries: string[] = [
         galleryPageId TEXT,
         irlPageId TEXT,
         partyDashCharacterId TEXT,
-        FOREIGN KEY (partyDashCharacterId) REFERENCES team_members(id)
+        FOREIGN KEY (partyDashCharacterId) REFERENCES team_members(id),
+        FOREIGN KEY (mainPageId) REFERENCES main_pages(id),
+        FOREIGN KEY (galleryPageId) REFERENCES gallery_pages(id),
+        FOREIGN KEY (irlPageId) REFERENCES irl_pages(id)
     )`,
 
 	// main_pages (needs biographies)
@@ -669,14 +688,16 @@ export const createTableQueries: string[] = [
         id TEXT PRIMARY KEY,
         relationshipEntryId TEXT NOT NULL,
         characterId TEXT NOT NULL,
-        FOREIGN KEY (relationshipEntryId) REFERENCES relationship_entries(id)
+        FOREIGN KEY (relationshipEntryId) REFERENCES relationship_entries(id),
+        FOREIGN KEY (characterId) REFERENCES characters(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS trivia_entries (
         id TEXT PRIMARY KEY,
         mainPageId TEXT,
         description TEXT NOT NULL,
         triviaEntryId TEXT,
-        FOREIGN KEY (mainPageId) REFERENCES main_pages(id)
+        FOREIGN KEY (mainPageId) REFERENCES main_pages(id),
+        FOREIGN KEY (triviaEntryId) REFERENCES trivia_entries(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS relationship_trivia_links (
         id TEXT PRIMARY KEY,
@@ -705,7 +726,8 @@ export const createTableQueries: string[] = [
         videoUrl TEXT NOT NULL,
         videoPath TEXT NOT NULL,
         portraitId TEXT NOT NULL,
-        FOREIGN KEY (mainPageId) REFERENCES main_pages(id)
+        FOREIGN KEY (mainPageId) REFERENCES main_pages(id),
+        FOREIGN KEY (portraitId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS names_in_other_languages (
         id TEXT PRIMARY KEY,
@@ -756,7 +778,8 @@ export const createTableQueries: string[] = [
         id TEXT PRIMARY KEY,
         sectionId TEXT NOT NULL,
         basicImageId TEXT NOT NULL,
-        FOREIGN KEY (sectionId) REFERENCES gallery_sections(id)
+        FOREIGN KEY (sectionId) REFERENCES gallery_sections(id),
+        FOREIGN KEY (basicImageId) REFERENCES basic_images(id)
     )`,
 
 	// infobox_images (needs character_info_boxes, basic_images)
@@ -764,11 +787,12 @@ export const createTableQueries: string[] = [
         id TEXT PRIMARY KEY,
         infoboxId TEXT NOT NULL,
         basicImageId TEXT NOT NULL,
-        FOREIGN KEY (infoboxId) REFERENCES character_info_boxes(id)
+        FOREIGN KEY (infoboxId) REFERENCES character_info_boxes(id),
+        FOREIGN KEY (basicImageId) REFERENCES basic_images(id)
     )`,
 
 	// irl_pages (needs irl_horse_quotes, racing_careers, horses, breeding_records, racehorse_info_boxes)
-	// Create without FK to racehorse_info_boxes, add later
+	// racehorse_info_boxes is created later; FK declared inline (relies on FK enforcement being OFF)
 	`CREATE TABLE IF NOT EXISTS irl_pages (
         id TEXT PRIMARY KEY,
         introduction TEXT,
@@ -781,7 +805,8 @@ export const createTableQueries: string[] = [
         FOREIGN KEY (quoteId) REFERENCES irl_horse_quotes(id),
         FOREIGN KEY (racingCareerId) REFERENCES racing_careers(id),
         FOREIGN KEY (horseId) REFERENCES horses(id),
-        FOREIGN KEY (breedingRecordId) REFERENCES breeding_records(id)
+        FOREIGN KEY (breedingRecordId) REFERENCES breeding_records(id),
+        FOREIGN KEY (infoboxId) REFERENCES racehorse_info_boxes(id)
     )`,
 
 	// irl_pages child tables
@@ -809,7 +834,8 @@ export const createTableQueries: string[] = [
         racingCareerId TEXT NOT NULL,
         basicImageId TEXT NOT NULL,
         caption TEXT NOT NULL,
-        FOREIGN KEY (racingCareerId) REFERENCES racing_careers(id)
+        FOREIGN KEY (racingCareerId) REFERENCES racing_careers(id),
+        FOREIGN KEY (basicImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS horse_irl_relationships (
         id TEXT PRIMARY KEY,
@@ -823,7 +849,8 @@ export const createTableQueries: string[] = [
         parentEntryId TEXT,
         name TEXT NOT NULL,
         relationshipType TEXT NOT NULL,
-        FOREIGN KEY (horseRelationshipId) REFERENCES horse_irl_relationships(id)
+        FOREIGN KEY (horseRelationshipId) REFERENCES horse_irl_relationships(id),
+        FOREIGN KEY (parentEntryId) REFERENCES horse_relationship_entries(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS race_record_entries (
         id TEXT PRIMARY KEY,
@@ -848,7 +875,8 @@ export const createTableQueries: string[] = [
         id TEXT PRIMARY KEY,
         racingRecordId TEXT NOT NULL,
         characterId TEXT NOT NULL,
-        FOREIGN KEY (racingRecordId) REFERENCES race_record_entries(id)
+        FOREIGN KEY (racingRecordId) REFERENCES race_record_entries(id),
+        FOREIGN KEY (characterId) REFERENCES characters(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS breeding_record_entries (
         id TEXT PRIMARY KEY,
@@ -938,7 +966,8 @@ export const createTableQueries: string[] = [
         irlPageId TEXT,
         description TEXT NOT NULL,
         triviaEntryId TEXT,
-        FOREIGN KEY (irlPageId) REFERENCES irl_pages(id)
+        FOREIGN KEY (irlPageId) REFERENCES irl_pages(id),
+        FOREIGN KEY (triviaEntryId) REFERENCES irl_trivia_entries(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS irl_page_categories (
         id TEXT PRIMARY KEY,
@@ -948,7 +977,7 @@ export const createTableQueries: string[] = [
     )`,
 
 	// Circular: racehorse_info_boxes <-> racehorse_profile_informations
-	// Create racehorse_profile_informations without FK, then add later
+	// FKs declared inline (relies on FK enforcement being OFF)
 	`CREATE TABLE IF NOT EXISTS racehorse_profile_informations (
         id TEXT PRIMARY KEY,
         infoboxId TEXT NOT NULL,
@@ -961,7 +990,9 @@ export const createTableQueries: string[] = [
         damsire TEXT,
         sex TEXT,
         color TEXT,
-        agency TEXT
+        agency TEXT,
+        FOREIGN KEY (infoboxId) REFERENCES racehorse_info_boxes(id),
+        FOREIGN KEY (silksImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS racehorse_info_boxes (
         id TEXT PRIMARY KEY,
@@ -982,7 +1013,8 @@ export const createTableQueries: string[] = [
         infoboxId TEXT NOT NULL,
         basicImageId TEXT NOT NULL,
         description TEXT,
-        FOREIGN KEY (infoboxId) REFERENCES racehorse_info_boxes(id)
+        FOREIGN KEY (infoboxId) REFERENCES racehorse_info_boxes(id),
+        FOREIGN KEY (basicImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS racehorse_race_records (
         id TEXT PRIMARY KEY,
@@ -1034,17 +1066,18 @@ export const createTableQueries: string[] = [
         FOREIGN KEY (trainerId) REFERENCES trainers(id)
     )`,
 
-	// Add FK to irl_pages for racehorse_info_boxes
-	// (Since SQLite doesn't support ADD CONSTRAINT, the FK is omitted here)
+	// irl_pages -> racehorse_info_boxes FK is declared inline in irl_pages (relies on FK enforcement being OFF)
 
 	// Circular: party_dash_main_pages <-> party_dash_info_boxes
-	// Create party_dash_main_pages without FK, then add later
+	// FKs declared inline (relies on FK enforcement being OFF)
 	`CREATE TABLE IF NOT EXISTS party_dash_main_pages (
         id TEXT PRIMARY KEY,
         introduction TEXT,
         about TEXT,
         gamePictureId TEXT,
-        infoboxId TEXT
+        infoboxId TEXT,
+        FOREIGN KEY (gamePictureId) REFERENCES basic_images(id),
+        FOREIGN KEY (infoboxId) REFERENCES party_dash_info_boxes(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS party_dash_info_boxes (
         id TEXT PRIMARY KEY,
@@ -1060,20 +1093,23 @@ export const createTableQueries: string[] = [
         id TEXT PRIMARY KEY,
         infoboxId TEXT NOT NULL,
         basicImageId TEXT NOT NULL,
-        FOREIGN KEY (infoboxId) REFERENCES party_dash_info_boxes(id)
+        FOREIGN KEY (infoboxId) REFERENCES party_dash_info_boxes(id),
+        FOREIGN KEY (basicImageId) REFERENCES basic_images(id)
     )`,
 
 	// Circular: races <-> race_names
 	// races and race_names are both defined above (races without FK to race_names)
 
 	// Circular: scenarios <-> scenario_stats_caps
-	// Create scenario_stats_caps without FK to scenarios, add later
+	// FKs declared inline (relies on FK enforcement being OFF)
 	`CREATE TABLE IF NOT EXISTS scenarios (
         id TEXT PRIMARY KEY,
         logoImageId TEXT NOT NULL,
         releaseDate TEXT NOT NULL,
         hasSecretEvents INTEGER NOT NULL,
-        statsCapId TEXT NOT NULL
+        statsCapId TEXT NOT NULL,
+        FOREIGN KEY (logoImageId) REFERENCES basic_images(id),
+        FOREIGN KEY (statsCapId) REFERENCES scenario_stats_caps(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS scenario_stats_caps (
         id TEXT PRIMARY KEY,
@@ -1100,8 +1136,12 @@ export const createTableQueries: string[] = [
         iconImageId TEXT,
         portraitImageId TEXT NOT NULL,
         howToPlayId TEXT NOT NULL,
+        galleryId TEXT,
         FOREIGN KEY (mainEventsId) REFERENCES main_events(id),
-        FOREIGN KEY (howToPlayId) REFERENCES how_to_plays(id)
+        FOREIGN KEY (howToPlayId) REFERENCES how_to_plays(id),
+        FOREIGN KEY (iconImageId) REFERENCES basic_images(id),
+        FOREIGN KEY (portraitImageId) REFERENCES basic_images(id),
+        FOREIGN KEY (galleryId) REFERENCES galleries(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS baskets (
         id TEXT PRIMARY KEY,
@@ -1111,8 +1151,12 @@ export const createTableQueries: string[] = [
         iconImageId TEXT,
         portraitImageId TEXT NOT NULL,
         howToPlayId TEXT NOT NULL,
+        galleryId TEXT,
         FOREIGN KEY (mainEventsId) REFERENCES main_events(id),
-        FOREIGN KEY (howToPlayId) REFERENCES how_to_plays(id)
+        FOREIGN KEY (howToPlayId) REFERENCES how_to_plays(id),
+        FOREIGN KEY (iconImageId) REFERENCES basic_images(id),
+        FOREIGN KEY (portraitImageId) REFERENCES basic_images(id),
+        FOREIGN KEY (galleryId) REFERENCES galleries(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS gauntlet (
         id TEXT PRIMARY KEY,
@@ -1122,8 +1166,12 @@ export const createTableQueries: string[] = [
         iconImageId TEXT,
         portraitImageId TEXT NOT NULL,
         howToPlayId TEXT NOT NULL,
+        galleryId TEXT,
         FOREIGN KEY (mainEventsId) REFERENCES main_events(id),
-        FOREIGN KEY (howToPlayId) REFERENCES how_to_plays(id)
+        FOREIGN KEY (howToPlayId) REFERENCES how_to_plays(id),
+        FOREIGN KEY (iconImageId) REFERENCES basic_images(id),
+        FOREIGN KEY (portraitImageId) REFERENCES basic_images(id),
+        FOREIGN KEY (galleryId) REFERENCES galleries(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS dodgeball (
         id TEXT PRIMARY KEY,
@@ -1133,8 +1181,12 @@ export const createTableQueries: string[] = [
         iconImageId TEXT,
         portraitImageId TEXT NOT NULL,
         howToPlayId TEXT NOT NULL,
+        galleryId TEXT,
         FOREIGN KEY (mainEventsId) REFERENCES main_events(id),
-        FOREIGN KEY (howToPlayId) REFERENCES how_to_plays(id)
+        FOREIGN KEY (howToPlayId) REFERENCES how_to_plays(id),
+        FOREIGN KEY (iconImageId) REFERENCES basic_images(id),
+        FOREIGN KEY (portraitImageId) REFERENCES basic_images(id),
+        FOREIGN KEY (galleryId) REFERENCES galleries(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS hurdle_items (
         id TEXT PRIMARY KEY,
@@ -1142,7 +1194,8 @@ export const createTableQueries: string[] = [
         iconImageId TEXT NOT NULL,
         itemName TEXT NOT NULL,
         effect TEXT NOT NULL,
-        FOREIGN KEY (hurtlingHurdlesId) REFERENCES hurdles(id)
+        FOREIGN KEY (hurtlingHurdlesId) REFERENCES hurdles(id),
+        FOREIGN KEY (iconImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS hurdle_stats (
         id TEXT PRIMARY KEY,
@@ -1164,7 +1217,8 @@ export const createTableQueries: string[] = [
         textureImageId TEXT NOT NULL,
         ballType TEXT NOT NULL,
         effect TEXT NOT NULL,
-        FOREIGN KEY (blazingBasketsId) REFERENCES baskets(id)
+        FOREIGN KEY (blazingBasketsId) REFERENCES baskets(id),
+        FOREIGN KEY (textureImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS basket_stats (
         id TEXT PRIMARY KEY,
@@ -1179,7 +1233,8 @@ export const createTableQueries: string[] = [
         iconImageId TEXT NOT NULL,
         name TEXT NOT NULL,
         effect TEXT NOT NULL,
-        FOREIGN KEY (gourmetGauntletId) REFERENCES gauntlet(id)
+        FOREIGN KEY (gourmetGauntletId) REFERENCES gauntlet(id),
+        FOREIGN KEY (iconImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS gauntlet_stats_sections (
         id TEXT PRIMARY KEY,
@@ -1200,7 +1255,8 @@ export const createTableQueries: string[] = [
         textureImageId TEXT NOT NULL,
         ballType TEXT NOT NULL,
         effect TEXT NOT NULL,
-        FOREIGN KEY (dodgeballDemolitionId) REFERENCES dodgeball(id)
+        FOREIGN KEY (dodgeballDemolitionId) REFERENCES dodgeball(id),
+        FOREIGN KEY (textureImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS dodgeball_stats (
         id TEXT PRIMARY KEY,
@@ -1225,17 +1281,27 @@ export const createTableQueries: string[] = [
         gameplayId TEXT,
         mainEventsId TEXT,
         FOREIGN KEY (gameplayId) REFERENCES gameplays(id),
-        FOREIGN KEY (mainEventsId) REFERENCES main_events(id)
+        FOREIGN KEY (mainEventsId) REFERENCES main_events(id),
+        FOREIGN KEY (portraitImageId) REFERENCES basic_images(id)
     )`,
+	// gamemodeId is polymorphic: it points to hurdles/baskets/gauntlet/dodgeball ids,
+	// so no single FOREIGN KEY can be declared for it.
 	`CREATE TABLE IF NOT EXISTS cameos (
         id TEXT PRIMARY KEY,
         gamemodeId TEXT NOT NULL,
         name TEXT NOT NULL
     )`,
+	// Each gamemode owns exactly one gallery (galleries.gamemodeId -> gamemodes, 1:1).
+	// The images that gallery shows are stored via the gallery_images junction.
+	`CREATE TABLE IF NOT EXISTS galleries (
+        id TEXT PRIMARY KEY
+    )`,
 	`CREATE TABLE IF NOT EXISTS gallery_images (
         id TEXT PRIMARY KEY,
-        gamemodeId TEXT NOT NULL,
-        basicImageId TEXT NOT NULL
+        galleryId TEXT NOT NULL,
+        basicImageId TEXT NOT NULL,
+        FOREIGN KEY (galleryId) REFERENCES galleries(id),
+        FOREIGN KEY (basicImageId) REFERENCES basic_images(id)
     )`,
 	`CREATE TABLE IF NOT EXISTS skill_special_scalings (
         id TEXT PRIMARY KEY,

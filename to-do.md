@@ -2,32 +2,33 @@
 
 # Things I have to do 
 
-* create a text cleaner function so I can control it from the config, like decide when to replace the brackets or keep them without messing out with the constants, but that's for later, i'm tired,
 
 
-* ## sections for the scraper to add: 
+
+~* ## sections for the scraper to add:~
+> we're going to use the network jsons of gametora database, this scrapper takes an awfully long amount of time, an hour each run, without counting the tons of bugs, (only gametora, official wiki data stays the same.
 
  - [X] Add Party dash
 
 
- - [X] skills (they betrayed me, gametora it's the goat)
+ - [ ] skills (they betrayed me, gametora it's the goat)
 
  - [X] Music
  > no need for an individual Scrapper section, the database relations normalization already give the songs all the important info
 
  >I would like to find a way to actually allow the users to download the music, but that seems hard, so I will leave it for last
 --
- - [X] Support cards 
+ - [ ] Support cards 
 
- - [X] Trainees
+ - [ ] Trainees
 
- - [X] Races
+ - [ ] Races
 
- - [X] Scenarios
+ - [ ] Scenarios
 
- - [X] Items
+ - [ ] Items
 
- - [X] Epithets
+ - [ ] Epithets
 
 * ## Sections for the parser
 

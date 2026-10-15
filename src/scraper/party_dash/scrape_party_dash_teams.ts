@@ -21,6 +21,7 @@ const format = `Team: {team} | Current Url: {current} | Progress: ${chalk.yellow
 const partyDashTeamsMultibar = new CentralizedMultiBar(cliProgres.Presets.shades_grey, format);
 
 export async function scrapePartyDashTeams(browser: Browser): Promise<Result<Team[], Error>> {
+	const currentUrl = `${UMAMUSUME_WIKI_BASE_URL}/Umamusume:_Pretty_Derby_%E2%80%93_Party_Dash`;
 	teamsTaskProcesor.changeMaxTasks(CONFIGURATION_DATA.webInformationScraper.partyDash.maxPages);
 	try {
 		const teamsTitlesCopy = [...teamsTitles];
@@ -60,10 +61,10 @@ export async function scrapePartyDashTeams(browser: Browser): Promise<Result<Tea
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_party_dash_teams.ts", "", err);
+addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_party_dash_teams.ts", currentUrl, err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_party_dash_teams.ts", "", Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_party_dash_teams.ts", currentUrl, Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }
@@ -126,10 +127,10 @@ async function getTeam(browser: Browser, teamTitle: string): Promise<void> {
 			return;
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_party_dash_teams.ts", page?.url() ?? teamTitle, err);
+addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_party_dash_teams.ts", page?.url() ?? teamTitle, err, "scrape_generic");
 			return;
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_party_dash_teams.ts", page?.url() ?? teamTitle, Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_party_dash_teams.ts", page?.url() ?? teamTitle, Error(String(err)), "scrape_generic");
 	} finally {
 		if (page) {
 			await page.close();

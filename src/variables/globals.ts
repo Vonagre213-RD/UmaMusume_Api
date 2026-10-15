@@ -4,6 +4,7 @@ import type { Character } from "../types/models/character.js";
 const UMAMUSUME_WIKI_BASE_URL = "https://umamusu.wiki";
 const GAMETORA_BASE_URL = "https://gametora.com";
 const GAMETORIA_MEDIA_BASE_URL = "https://media.gametora.com";
+const GAMETORA_IMAGES_MEDIA_URL = "https://media.gametora.com/umamusume/skills/icon/"
 
 const REGEX = {
     removeAllText: /[a-zA-Z: ()]/g,
@@ -51,7 +52,7 @@ const REGEX = {
     selectNumberedTriggerLabel: /Trigger [0-9].+/,
     selectTargetAfterColon: /.*: (.*)/,
     selectNameAfterLastSlash: /.*\/(.*)/,
-    selectImageExtensions: /\.(png|jpg|webp)/g,
+    selectImageExtensions: /\.(png|jpg|jpeg|webp)/g,
     selectWidthParameterValue: /&width=(.*)/,
     selectWidthParameterSuffix: /width=.*/,
     selectBreakTags: /<br>|<\/br>/,
@@ -85,7 +86,7 @@ const SELECTORS = {
     irlReferencesList: "div:has(h2#References) + div > ol",
 
     gallerySections: "div:has(h2):has(+ ul)",
-    sectionListItems: "+ ul > li",
+    sectionListItems: ":scope + ul > li",
 
     racing_careerMediaFigures: "//div[h2[@id='Racing_career']]/following::figure[preceding::h2[1][@id='Racing_career']]",
     racing_careerQuotes: "//div[h2[@id='Racing_career']]/following::blockquote[preceding::h2[1][@id='Racing_career']]",
@@ -267,6 +268,7 @@ const SELECTORS = {
 };
 
 export const errors = "./data/webScrapper/reports/errors.json";
+export const downloadedFilesList = "./data/temp/downloadedFilesList.json";
 const PATHS = {
     webScrapper: {
         data: "./data/webScrapper",
@@ -294,13 +296,15 @@ const PATHS = {
     },
     databasePaths: {
         queries: "./data/database",
-        database: "./data/database"
+        database: "./data/database",
+        tempData: "./data/temp"
     }
 };
 
-const BASERESOURCEPATH = "/resources/media";
+const BASERESOURCEPATH = "./resources/media";
+
 const RESOURCESPATHS = {
-    real_life: {
+   real_life: {
         silks: "/real_life/silks",
         infobox: "/real_life/infobox",
         racingCareer: "/real_life/racingCareer"
@@ -338,4 +342,4 @@ const FRANCHISES_DATA: {
 }[] = [];
 
 export const notAllowedDataBaseParserSections: string[] = [];
-export { BASERESOURCEPATH, FRANCHISES_DATA, FRANCHISES_URLS, GAMETORA_BASE_URL, GAMETORIA_MEDIA_BASE_URL, PATHS, REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL };
+export { BASERESOURCEPATH, FRANCHISES_DATA, FRANCHISES_URLS, GAMETORA_BASE_URL, GAMETORIA_MEDIA_BASE_URL, PATHS, REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL , GAMETORA_IMAGES_MEDIA_URL};

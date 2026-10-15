@@ -29,10 +29,10 @@ export async function scrapePartyDashMainPageInfobox(page: Page): Promise<Result
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_party_dash_main_page_infobox.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_party_dash_main_page_infobox.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_party_dash_main_page_infobox.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_party_dash_main_page_infobox.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

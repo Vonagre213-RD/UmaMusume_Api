@@ -10,7 +10,7 @@ export default async function scrapeHorseHonors(page: Page): Promise<Result<stri
 		const hasSection = await page.locator("div:has(h2#Honors)").locator(`//div[h2[@id='Honors']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
-			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseHonors.ts", "warning", page.url(), "section not found");
+			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseHonors.ts", "warning", page.url(), "section not found", "section_not_found");
 		}
 
 		const listElements = page.locator(SELECTORS.horseHonorsItems);
@@ -25,10 +25,10 @@ export default async function scrapeHorseHonors(page: Page): Promise<Result<stri
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseHonors.ts", page.url(), err);
+			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseHonors.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseHonors.ts", page.url(), Error(String(err)));
+		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseHonors.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

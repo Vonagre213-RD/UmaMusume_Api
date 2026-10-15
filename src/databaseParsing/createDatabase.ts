@@ -1,6 +1,5 @@
 import * as fs from "node:fs";
 import sqlite, { type DatabaseSync } from "node:sqlite";
-import chalk from "chalk";
 import type { ICharacterTables } from "../dataParser/character/characterTables.js";
 import type { IIrlPageTables } from "../dataParser/character/irlPage/irlPageTables.js";
 import type { TTeamMember } from "../types/dataParser/partyDash/teams/team.js";
@@ -14,6 +13,7 @@ export default function createDatabase() {
     const data: QueryType[] = JSON.parse(fs.readFileSync(`${PATHS.databasePaths.queries}/queries.json`, "utf8"));
 
     const database = new sqlite.DatabaseSync(`${PATHS.databasePaths.database}/database.sqlite`);
+    database.exec("PRAGMA foreign_keys = OFF;");
 
     for (const table of createTableQueries) {
         database.exec(table);
@@ -21,10 +21,6 @@ export default function createDatabase() {
 
     database.exec("BEGIN TRANSACTION")
     for (const query of data) {
-        console.log("[===============]")
-        console.log(`query string: ${query.query}`);
-        console.log(`queryData: ${query.values}`)
-        console.log("[===============]")
         database.prepare(query.query).run(...query.values);
     }
 

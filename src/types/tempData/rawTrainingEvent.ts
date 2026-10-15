@@ -1,0 +1,1 @@
+export type RawTrainingEvent = unknown[];

@@ -1,0 +1,94 @@
+{
+  "infobox": {
+    "title": "Umamusume: Pretty Derby – Party Dash",
+    "imageEntries": [
+      {
+        "name": "Umamusume: Pretty Derby – Party Dash_WW logo",
+        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogo.png&width=150",
+        "path": "./resources/media/main_page/infobox/WW_logo.png"
+      },
+      {
+        "name": "Umamusume: Pretty Derby – Party Dash_JP logo",
+        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoJP.png&width=150",
+        "path": "./resources/media/main_page/infobox/JP_logo.png"
+      },
+      {
+        "name": "Umamusume: Pretty Derby – Party Dash_TW logo",
+        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoTW.png&width=150",
+        "path": "./resources/media/main_page/infobox/TW_logo.png"
+      },
+      {
+        "name": "Umamusume: Pretty Derby – Party Dash_CN logo",
+        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoCN.png&width=150",
+        "path": "./resources/media/main_page/infobox/CN_logo.png"
+      },
+      {
+        "name": "Umamusume: Pretty Derby – Party Dash_KR logo",
+        "url": "https://umamusu.wiki/w/thumb.php?f=PartyDashLogoKR.png&width=150",
+        "path": "./resources/media/main_page/infobox/KR_logo.png"
+      }
+    ],
+    "names": {
+      "english": "Umamusume: Pretty Derby – Party Dash",
+      "kanji": "ウマ娘 プリティーダービー 熱血ハチャメチャ大感謝祭!",
+      "romaji": "Umamusume Puritī Dābī Nekketsu Hachamecha Daikanshasai!",
+      "chinese_traditional": "",
+      "traditional_chinese": "賽馬娘Pretty Derby 熱血喧鬧大感謝祭！",
+      "publisher": "Cygames",
+      "release": "August 30th, 2024",
+      "engine": "Proprietary (Modified BlazBlue Engine)"
+    },
+    "gameInformation": {
+      "developer": [
+        "Cygames",
+        "ARC SYSTEM WORKS"
+      ],
+      "publisher": "",
+      "platforms": [
+        "Windows (through Steam)",
+        "PlayStation 4/5",
+        "Nintendo Switch"
+      ],
+      "release": "",
+      "engine": ""
+    }
+  },
+  "introduction": "Umamusume: Pretty Derby – Party Dash (ウマ娘 プリティーダービー 熱血ハチャメチャ大感謝祭!, Umamusume Puritī Dābī Nekketsu Hachamecha Daikanshasai!) is a spin-off party video game produced by Cygames and ARC SYSTEM WORKS released on Steam, Nintendo Switch and PlayStation 4/5 in August 30th, 2024. The game was announced at a Nintendo Direct live stream on June 21st, 2023.",
+  "about": "Tracen Academy's time-honored Spring Fan Fest will play host to a very special event this time—the Slapdash Grand Prix. Pick a team from a pixelated roster of fan-favorite Umamusume, and conquer all four events to take home the trophy![1]",
+  "trivia": [
+    {
+      "description": "Each team has its own theme:",
+      "facts": [
+        {
+          "description": "Team Cosmos and Team Freesia consist of racehorses from 1996 to 1999, split in two.",
+          "facts": null
+        },
+        {
+          "description": "Team Rose consists of 2 separate families in real life: Symboli Rudolf and his sired horses, Tokai Teio and Tsurumaru Tsuyoshi, and Gold Ship and his damsire, Mejiro McQueen.",
+          "facts": null
+        },
+        {
+          "description": "Team Lily consists of mares who raced from 2002 to 2007.",
+          "facts": null
+        },
+        {
+          "description": "Team Iris consists of new characters featured in Season 3 of the main series anime.",
+          "facts": null
+        },
+        {
+          "description": "Team Germanium consists of characters featured in the Beginning of a New Era movie.",
+          "facts": null
+        },
+        {
+          "description": "Team Primrose consists of characters featured in the Star Blossom manga.",
+          "facts": null
+        }
+      ]
+    }
+  ],
+  "gamePicture": {
+    "name": "All the events in the game, pictured from the release trailer.",
+    "url": "https://umamusu.wiki/w/thumb.php?f=Umamusume_Pretty_Derby_%E2%80%93_Party_Dash_Reveal_Trailer_-_YouTube_-_0-0-07.jpeg&width=300",
+    "path": "./resources/media/party_dash/gamemodes/All_the_events_in_the_game__pictured_from_the_release_trailer_.jpeg"
+  }
+}

@@ -10,13 +10,13 @@ export default async function scrapeHorseBreedingCareer(page: Page): Promise<Res
 		const hasSection = await page.locator("div:has(h2#Breeding_career)").locator(`//div[h2[@id='Breeding_career']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
-			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseBreedingCareer.ts", "warning", page.url(), "section not found");
+			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseBreedingCareer.ts", "warning", page.url(), "section not found", "section_not_found");
 		}
 
 		const hasInformation = await page.locator(SELECTORS.breedingCareerInformation).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasInformation) {
-			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseBreedingCareer.ts", "warning", page.url(), "Horse breeding career doesn't has information");
+			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseBreedingCareer.ts", "warning", page.url(), "Horse breeding career doesn't has information", "section_not_found");
 		}
 
 		const rawTexts = await page.locator(SELECTORS.breedingCareerParagraphs).allTextContents();
@@ -31,10 +31,10 @@ export default async function scrapeHorseBreedingCareer(page: Page): Promise<Res
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseBreedingCareer.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseBreedingCareer.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseBreedingCareer.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseBreedingCareer.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

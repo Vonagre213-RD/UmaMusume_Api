@@ -11,7 +11,7 @@ export default async function scrapeMediaAppearances(page: Page): Promise<Result
 		const hasSection = await page.locator("div:has(h2#Media_Appearances)").locator(`//div[h2[@id='Media_Appearances']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
-			throw new ReportError("section not found", "src/scraper/main_page/scrapeMediaAppearances.ts", "warning", page.url(), "section not found");
+			throw new ReportError("section not found", "src/scraper/main_page/scrapeMediaAppearances.ts", "warning", page.url(), "section not found", "section_not_found");
 		}
 
 		const mediaAppearancesElements = await page.locator(SELECTORS.mediaAppearancesSections).all();
@@ -24,7 +24,7 @@ export default async function scrapeMediaAppearances(page: Page): Promise<Result
 			entries.push({ media: mediaName, appearances });
 		}
 		if (entries.length === 0) {
-			throw new ReportError("section not found", "src/scraper/main_page/scrapeMediaAppearances.ts", "warning", page.url(), "entries length was 0");
+			throw new ReportError("empty section", "src/scraper/main_page/scrapeMediaAppearances.ts", "warning", page.url(), "entries length was 0", "empty_section");
 		}
 
 		return ok(entries);
@@ -35,10 +35,10 @@ export default async function scrapeMediaAppearances(page: Page): Promise<Result
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeMediaAppearances.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeMediaAppearances.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeMediaAppearances.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeMediaAppearances.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

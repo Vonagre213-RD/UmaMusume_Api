@@ -26,15 +26,23 @@ export function parseMainEventBasicEsqueleton<T extends BaseMainEvent>(event: T,
 		insertToTable(gamemodesTables.tables.cameos, row.id, row);
 	}
 
+	let galleryId: string | null = null;
 	const gallery = event.gallery ?? [];
-	for (const image of gallery) {
-		const basicImageId = InsertImage(null, image.name, image.path, image.url);
-		const row = {
-			id: `gallery_image-${gamemodesTables.tables.galleryImages.rows.length}`,
-			gamemodeId,
-			basicImageId
+	if (gallery.length > 0) {
+		const galleryRow = {
+			id: `gallery-${gamemodesTables.tables.galleries.rows.length}`
 		};
-		insertToTable(gamemodesTables.tables.galleryImages, row.id, row);
+		galleryId = insertToTable(gamemodesTables.tables.galleries, galleryRow.id, galleryRow);
+
+		for (const image of gallery) {
+			const basicImageId = InsertImage(null, image.name, image.path, image.url);
+			const row = {
+				id: `gallery_image-${gamemodesTables.tables.galleryImages.rows.length}`,
+				galleryId,
+				basicImageId
+			};
+			insertToTable(gamemodesTables.tables.galleryImages, row.id, row);
+		}
 	}
 
 	return {
@@ -42,6 +50,7 @@ export function parseMainEventBasicEsqueleton<T extends BaseMainEvent>(event: T,
 		description: event.description,
 		iconImageId: event.icon ? InsertImage(null, event.icon.name, event.icon.path, event.icon.url) : null,
 		portraitImageId: InsertImage(null, event.portrait.name, event.portrait.path, event.portrait.url),
-		howToPlayId: parseHowToPlay(event.howToPlay)
+		howToPlayId: parseHowToPlay(event.howToPlay),
+		galleryId
 	};
 }

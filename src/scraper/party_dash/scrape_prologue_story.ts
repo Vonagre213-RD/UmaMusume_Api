@@ -32,10 +32,10 @@ export async function scrapePrologueStory(page: Page, url: string): Promise<Resu
             return error(err);
         }
         if (err instanceof Error) {
-            addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_prologue_story.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_prologue_story.ts", page.url(), err, "scrape_generic");
             return error(err);
         }
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_prologue_story.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_prologue_story.ts", page.url(), Error(String(err)), "scrape_generic");
         return error(parseError(err));
     }
 }
@@ -47,7 +47,7 @@ async function getCharacters(page: Page): Promise<{ characterName: string; profi
         charactersElements.map(async (element) => {
             const characterName = (await element.locator("a").getAttribute("href"))!.replaceAll("_", " ").replace("/", "");
 
-            const image = await getImage(page, element, UMAMUSUME_WIKI_BASE_URL, `${characterName}_Profile`, RESOURCESPATHS.game.characters);
+            const image = await getImage(element, `${characterName}_Profile`, RESOURCESPATHS.game.characters);
             return {
                 characterName,
                 profileImage: image!
@@ -61,13 +61,13 @@ async function getCharacters(page: Page): Promise<{ characterName: string; profi
 export async function getTranscript(page: Page, child: number): Promise<TranscriptEntry[]> {
     const dialoguesTable = page.locator(".wikitable").nth(child);
 
-    const rawTranscript = await dialoguesTable.evaluate((table, storyPaths) => {
+    const rawTranscript = await dialoguesTable.evaluate((table) => {
         function getRawImgData(element: HTMLElement) {
             const imgElement = element.querySelector("img");
             const anchorElement = element.querySelector("a");
             const imageAlt = imgElement!.getAttribute("alt");
 
-            const customPath = storyPaths;
+            const customPath = null;
             const fileHeight = imgElement!.getAttribute("data-file-height");
 
             let href = null;
@@ -75,7 +75,7 @@ export async function getTranscript(page: Page, child: number): Promise<Transcri
                 href = anchorElement.getAttribute("href");
             }
             const data = {
-                src: imgElement!.getAttribute("src"),
+                src: (imgElement as HTMLImageElement).currentSrc,
                 alt: imageAlt,
                 href: href,
                 fileHeight: fileHeight,
@@ -138,13 +138,13 @@ export async function getTranscript(page: Page, child: number): Promise<Transcri
         prologueTrasncript.push(currentEntry!);
 
         return prologueTrasncript;
-    }, RESOURCESPATHS.party_dash.stories);
+    });
 
     const transcript: TranscriptEntry[] = [];
 
     for (const rawEntry of rawTranscript!) {
         if (rawEntry.prologueImage) {
-            const parsedImage = await buildImageData(page, rawEntry.prologueImage, UMAMUSUME_WIKI_BASE_URL);
+            const parsedImage = await buildImageData(rawEntry.prologueImage);
 
             const parsedEntry: TranscriptEntry = {
                 prologueImage: parsedImage,

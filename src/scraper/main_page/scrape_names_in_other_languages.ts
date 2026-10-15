@@ -11,7 +11,7 @@ export async function scrapeNameInOtherLanguages(page: Page): Promise<Result<Nam
 		const hasSection = await page.locator("div:has(h2#Names_in_Other_Languages)").locator(`//div[h2[@id='Names_in_Other_Languages']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
-			throw new ReportError("section not found", "src/scraper/main_page/scrape_names_in_other_languages.ts", "warning", page.url(), "section not found");
+			throw new ReportError("section not found", "src/scraper/main_page/scrape_names_in_other_languages.ts", "warning", page.url(), "section not found", "section_not_found");
 		}
 
 		const discographyTable = page.locator(SELECTORS.namesInOtherLanguagesTable);
@@ -34,7 +34,7 @@ export async function scrapeNameInOtherLanguages(page: Page): Promise<Result<Nam
 		}
 
 		if (namesEntries.length === 0) {
-			throw new ReportError("section not found", "src/scraper/main_page/scrape_names_in_other_languages.ts", "warning", page.url(), "namesEntries length was 0");
+			throw new ReportError("empty section", "src/scraper/main_page/scrape_names_in_other_languages.ts", "warning", page.url(), "namesEntries length was 0", "empty_section");
 		}
 
 		return ok(namesEntries);
@@ -45,11 +45,11 @@ export async function scrapeNameInOtherLanguages(page: Page): Promise<Result<Nam
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeNameInOtherLanguages.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeNameInOtherLanguages.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
 
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeNameInOtherLanguages.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeNameInOtherLanguages.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

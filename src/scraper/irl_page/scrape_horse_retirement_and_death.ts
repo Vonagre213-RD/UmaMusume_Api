@@ -10,7 +10,7 @@ export default async function scrapeHorseRetirementAndDeath(page: Page): Promise
 		const hasSection = await page.locator("div:has(h2#Retirement_and_Death)").locator(`//div[h2[@id='Retirement_and_Death']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
-			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseRetirementAndDeath.ts", "warning", page.url(), "section not found");
+			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseRetirementAndDeath.ts", "warning", page.url(), "section not found", "section_not_found");
 		}
 
 		const paragraphs = await page.locator(SELECTORS.retirementParagraphs).allTextContents();
@@ -25,10 +25,10 @@ export default async function scrapeHorseRetirementAndDeath(page: Page): Promise
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRetirementAndDeath.ts", page.url(), err);
+			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRetirementAndDeath.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRetirementAndDeath.ts", page.url(), Error(String(err)));
+		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRetirementAndDeath.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

@@ -4,7 +4,7 @@ import type { BasicImageType } from "../../types/models/party_dash/shared_types.
 import type { ColumnWithHeaderAndSection } from "../../types/models/uma_main_page/column_with_header_and_section.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
+import { REGEX, RESOURCESPATHS, SELECTORS, } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import { createCharacterInfoboxPlaceholder } from "./create_character_infobox_placeholder.js";
 import { getImage } from "./get_image.js";
@@ -17,7 +17,7 @@ export async function scrapeCharacterInfobox(page: Page): Promise<Result<Charact
         const hasSection = await page.locator(SELECTORS.infoboxTableBody).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
         if (!hasSection) {
-            throw new ReportError("section not found", "src/scraper/helpers/scrape_character_infobox.ts", "warning", page.url(), "section not found");
+            throw new ReportError("section not found", "src/scraper/helpers/scrape_character_infobox.ts", "warning", page.url(), "section not found", "section_not_found");
         }
 
         const infoboxElement = page.locator(SELECTORS.infoboxTableBody);
@@ -37,11 +37,11 @@ export async function scrapeCharacterInfobox(page: Page): Promise<Result<Charact
             return error(err);
         }
         if (err instanceof Error) {
-            addErrorToReport(err.message, "warning", "src/scraper/helpers/scrape_character_infobox.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/helpers/scrape_character_infobox.ts", page.url(), err, "scrape_generic");
             return error(err);
         }
 
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/helpers/scrape_character_infobox.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/helpers/scrape_character_infobox.ts", page.url(), Error(String(err)), "scrape_generic");
         return error(parseError(err));
     }
 }
@@ -53,7 +53,7 @@ export async function scrapeCharacterInfoboxImages(page: Page): Promise<BasicIma
     for (const article of infobox) {
         const type = (await article.getAttribute("id"))!.match(REGEX.selectBeforeLastDash)![1];
 
-        const image = (await getImage(page, article, UMAMUSUME_WIKI_BASE_URL, type, RESOURCESPATHS.main_page.infobox)) as BasicImageType;
+        const image = (await getImage(article, type, RESOURCESPATHS.main_page.infobox)) as BasicImageType;
         image.name = `${umaName}_${image.name}`;
         characterInfoboxImages.push(image as BasicImageType);
     }

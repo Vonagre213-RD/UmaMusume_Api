@@ -11,21 +11,21 @@
         },
         {
           "id": "party_dash_team-1",
+          "name": "Team Primrose",
+          "teamStory": "Team Primrose is part of DLC Vol. 3, included in the Special Edition of the game and in the Team Bundle DLC. This team DLC was released on December 26, 2024.",
+          "description": "Team Primrose is part of DLC Vol. 3, included in the Special Edition of the game and in the Team Bundle DLC. This team DLC was released on December 26, 2024."
+        },
+        {
+          "id": "party_dash_team-2",
           "name": "Team Iris",
           "teamStory": "Team Iris is part of DLC Vol. 1, included in the Special Edition of the game and in the Team Bundle DLC. This team DLC was released on September 26, 2024.",
           "description": "Team Iris is part of DLC Vol. 1, included in the Special Edition of the game and in the Team Bundle DLC. This team DLC was released on September 26, 2024."
         },
         {
-          "id": "party_dash_team-2",
+          "id": "party_dash_team-3",
           "name": "Unlockable Umamusume",
           "teamStory": "The more you play, the more horse girls you can add to your roster!",
           "description": "The more you play, the more horse girls you can add to your roster!"
-        },
-        {
-          "id": "party_dash_team-3",
-          "name": "Team Primrose",
-          "teamStory": "Team Primrose is part of DLC Vol. 3, included in the Special Edition of the game and in the Team Bundle DLC. This team DLC was released on December 26, 2024.",
-          "description": "Team Primrose is part of DLC Vol. 3, included in the Special Edition of the game and in the Team Bundle DLC. This team DLC was released on December 26, 2024."
         },
         {
           "id": "party_dash_team-4",
@@ -62,35 +62,35 @@
           "id": "partyDash_Character-4",
           "teamId": "party_dash_team-0",
           "name": "Jungle Pocket",
-          "characterSpriteImageId": "basic_image-1067",
+          "characterSpriteImageId": "basic_image-8915",
           "biography": "A runner hailing from the streets who aims to one day be the greatest. Before becoming smitten with Fuji Kiseki's running and entering the world of official racing, she acted as a leader to her rowdy crew of friends, who can still be heard loudly cheering for her as she barrels down the turf."
         },
         {
           "id": "partyDash_Character-3",
           "teamId": "party_dash_team-0",
           "name": "Manhattan Cafe",
-          "characterSpriteImageId": "basic_image-1079",
+          "characterSpriteImageId": "basic_image-8927",
           "biography": "A mysterious girl who blends in with the shadows—and speaks with them. She can often be found all alone by the window, tracing odd patterns in the fog. According to her, however, she's never alone, but always with her \"friend\". She enjoys sipping a nice cup of coffee, as gulping it down too quickly hurts her stomach."
         },
         {
           "id": "partyDash_Character-2",
           "teamId": "party_dash_team-0",
           "name": "Agnes Tachyon",
-          "characterSpriteImageId": "basic_image-1086",
+          "characterSpriteImageId": "basic_image-8934",
           "biography": "Equal parts researcher and runner, Agnes Tachyon pursues the limits of speed with the power of science. She will stop at nothing to quench her thirst for knowledge, performing all manner of experiments on living subjects—unauthorized, dangerous experiments, at that. Her extreme tunnel vision means that without someone to support her, day-to-day necessities quickly fall to the wayside."
         },
         {
           "id": "partyDash_Character-1",
           "teamId": "party_dash_team-0",
           "name": "Dantsu Flame",
-          "characterSpriteImageId": "basic_image-1092",
+          "characterSpriteImageId": "basic_image-8940",
           "biography": "A kind soul who never turns down an invitation to help out. Though not too confident in her own abilities, she hopes to continue racing as long as she can, and isn't afraid to put in the effort to make that happen. She tends to go with the flow, which is a dangerous recipe when combined with classmates as colorful as hers."
         },
         {
           "id": "partyDash_Character-0",
           "teamId": "party_dash_team-0",
           "name": "Fuji Kiseki",
-          "characterSpriteImageId": "basic_image-1098",
+          "characterSpriteImageId": "basic_image-8946",
           "biography": "A dashing entertainer who never hesitates to take a young runner gently by the hand—including one of her many fangirls. You won't catch her flirting, but rather helping her dear ponies in her capacity as leader of Ritto Dormitory. As a runner, she hopes to captivate audiences just like her mother, a stage actress. Her ultimate stage: the Triple Crown."
         }
       ],
@@ -105,1400 +105,1400 @@
           "teamMemberId": "partyDash_Character-4",
           "name": "Speed",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-1",
           "teamMemberId": "partyDash_Character-4",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-2",
           "teamMemberId": "partyDash_Character-4",
           "name": "Power",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-3",
           "teamMemberId": "partyDash_Character-4",
           "name": "Guts",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-4",
           "teamMemberId": "partyDash_Character-4",
           "name": "Wit",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-5",
           "teamMemberId": "partyDash_Character-3",
           "name": "Speed",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-6",
           "teamMemberId": "partyDash_Character-3",
           "name": "Stamina",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-7",
           "teamMemberId": "partyDash_Character-3",
           "name": "Power",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-8",
           "teamMemberId": "partyDash_Character-3",
           "name": "Guts",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-9",
           "teamMemberId": "partyDash_Character-3",
           "name": "Wit",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-10",
           "teamMemberId": "partyDash_Character-2",
           "name": "Speed",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-11",
           "teamMemberId": "partyDash_Character-2",
           "name": "Stamina",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-12",
           "teamMemberId": "partyDash_Character-2",
           "name": "Power",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-13",
           "teamMemberId": "partyDash_Character-2",
           "name": "Guts",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-14",
           "teamMemberId": "partyDash_Character-2",
           "name": "Wit",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-15",
           "teamMemberId": "partyDash_Character-1",
           "name": "Speed",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-16",
           "teamMemberId": "partyDash_Character-1",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-17",
           "teamMemberId": "partyDash_Character-1",
           "name": "Power",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-18",
           "teamMemberId": "partyDash_Character-1",
           "name": "Guts",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-19",
           "teamMemberId": "partyDash_Character-1",
           "name": "Wit",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-20",
           "teamMemberId": "partyDash_Character-0",
           "name": "Speed",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-21",
           "teamMemberId": "partyDash_Character-0",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-22",
           "teamMemberId": "partyDash_Character-0",
           "name": "Power",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-23",
           "teamMemberId": "partyDash_Character-0",
           "name": "Guts",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-24",
           "teamMemberId": "partyDash_Character-0",
           "name": "Wit",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-25",
           "teamMemberId": "partyDash_Character-4",
           "name": "Speed",
-          "rank": "S",
-          "statImageId": "basic_image-1070"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-26",
           "teamMemberId": "partyDash_Character-4",
           "name": "Stamina",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "S",
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-27",
           "teamMemberId": "partyDash_Character-4",
           "name": "Power",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-28",
           "teamMemberId": "partyDash_Character-4",
           "name": "Guts",
-          "rank": "C",
-          "statImageId": "basic_image-1071"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-29",
           "teamMemberId": "partyDash_Character-4",
           "name": "Wit",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-30",
           "teamMemberId": "partyDash_Character-3",
           "name": "Speed",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-31",
           "teamMemberId": "partyDash_Character-3",
           "name": "Stamina",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "C",
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-32",
           "teamMemberId": "partyDash_Character-3",
           "name": "Power",
-          "rank": "C",
-          "statImageId": "basic_image-1071"
+          "rank": "S",
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-33",
           "teamMemberId": "partyDash_Character-3",
           "name": "Guts",
-          "rank": "S",
-          "statImageId": "basic_image-1070"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-34",
           "teamMemberId": "partyDash_Character-3",
           "name": "Wit",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-35",
           "teamMemberId": "partyDash_Character-2",
           "name": "Speed",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "C",
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-36",
           "teamMemberId": "partyDash_Character-2",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-37",
           "teamMemberId": "partyDash_Character-2",
           "name": "Power",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-38",
           "teamMemberId": "partyDash_Character-2",
           "name": "Guts",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "S",
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-39",
           "teamMemberId": "partyDash_Character-2",
           "name": "Wit",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-40",
           "teamMemberId": "partyDash_Character-1",
           "name": "Speed",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-41",
           "teamMemberId": "partyDash_Character-1",
           "name": "Stamina",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-42",
           "teamMemberId": "partyDash_Character-1",
           "name": "Power",
-          "rank": "S",
-          "statImageId": "basic_image-1070"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-43",
           "teamMemberId": "partyDash_Character-1",
           "name": "Guts",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-44",
           "teamMemberId": "partyDash_Character-1",
           "name": "Wit",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "S",
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-45",
           "teamMemberId": "partyDash_Character-0",
           "name": "Speed",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "S",
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-46",
           "teamMemberId": "partyDash_Character-0",
           "name": "Stamina",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-47",
           "teamMemberId": "partyDash_Character-0",
           "name": "Power",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-48",
           "teamMemberId": "partyDash_Character-0",
           "name": "Guts",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-49",
           "teamMemberId": "partyDash_Character-0",
           "name": "Wit",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "C",
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-50",
           "teamMemberId": "partyDash_Character-4",
           "name": "Speed",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "S",
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-51",
           "teamMemberId": "partyDash_Character-4",
           "name": "Stamina",
-          "rank": "S",
-          "statImageId": "basic_image-1070"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-52",
           "teamMemberId": "partyDash_Character-4",
           "name": "Power",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-53",
           "teamMemberId": "partyDash_Character-4",
           "name": "Guts",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-54",
           "teamMemberId": "partyDash_Character-4",
           "name": "Wit",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-55",
           "teamMemberId": "partyDash_Character-3",
           "name": "Speed",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-56",
           "teamMemberId": "partyDash_Character-3",
           "name": "Stamina",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-57",
           "teamMemberId": "partyDash_Character-3",
           "name": "Power",
-          "rank": "S",
-          "statImageId": "basic_image-1070"
+          "rank": "C",
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-58",
           "teamMemberId": "partyDash_Character-3",
           "name": "Guts",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "S",
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-59",
           "teamMemberId": "partyDash_Character-3",
           "name": "Wit",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-60",
           "teamMemberId": "partyDash_Character-2",
           "name": "Speed",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-61",
           "teamMemberId": "partyDash_Character-2",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-62",
           "teamMemberId": "partyDash_Character-2",
           "name": "Power",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-63",
           "teamMemberId": "partyDash_Character-2",
           "name": "Guts",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-64",
           "teamMemberId": "partyDash_Character-2",
           "name": "Wit",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-65",
           "teamMemberId": "partyDash_Character-1",
           "name": "Speed",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-66",
           "teamMemberId": "partyDash_Character-1",
           "name": "Stamina",
-          "rank": "S",
-          "statImageId": "basic_image-1070"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-67",
           "teamMemberId": "partyDash_Character-1",
           "name": "Power",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "S",
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-68",
           "teamMemberId": "partyDash_Character-1",
           "name": "Guts",
-          "rank": "C",
-          "statImageId": "basic_image-1071"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-69",
           "teamMemberId": "partyDash_Character-1",
           "name": "Wit",
-          "rank": "S",
-          "statImageId": "basic_image-1070"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-70",
           "teamMemberId": "partyDash_Character-0",
           "name": "Speed",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-71",
           "teamMemberId": "partyDash_Character-0",
           "name": "Stamina",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-72",
           "teamMemberId": "partyDash_Character-0",
           "name": "Power",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-73",
           "teamMemberId": "partyDash_Character-0",
           "name": "Guts",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-74",
           "teamMemberId": "partyDash_Character-0",
           "name": "Wit",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-75",
           "teamMemberId": "partyDash_Character-4",
           "name": "Speed",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-76",
           "teamMemberId": "partyDash_Character-4",
           "name": "Stamina",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-77",
           "teamMemberId": "partyDash_Character-4",
           "name": "Power",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-78",
           "teamMemberId": "partyDash_Character-4",
           "name": "Guts",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "C",
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-79",
           "teamMemberId": "partyDash_Character-4",
           "name": "Wit",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-80",
           "teamMemberId": "partyDash_Character-3",
           "name": "Speed",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-81",
           "teamMemberId": "partyDash_Character-3",
           "name": "Stamina",
-          "rank": "C",
-          "statImageId": "basic_image-1071"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-82",
           "teamMemberId": "partyDash_Character-3",
           "name": "Power",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-83",
           "teamMemberId": "partyDash_Character-3",
           "name": "Guts",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-84",
           "teamMemberId": "partyDash_Character-3",
           "name": "Wit",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-85",
           "teamMemberId": "partyDash_Character-2",
           "name": "Speed",
-          "rank": "C",
-          "statImageId": "basic_image-1071"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-86",
           "teamMemberId": "partyDash_Character-2",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-87",
           "teamMemberId": "partyDash_Character-2",
           "name": "Power",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-88",
           "teamMemberId": "partyDash_Character-2",
           "name": "Guts",
-          "rank": "S",
-          "statImageId": "basic_image-1070"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-89",
           "teamMemberId": "partyDash_Character-2",
           "name": "Wit",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-90",
           "teamMemberId": "partyDash_Character-1",
           "name": "Speed",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-91",
           "teamMemberId": "partyDash_Character-1",
           "name": "Stamina",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "S",
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-92",
           "teamMemberId": "partyDash_Character-1",
           "name": "Power",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-93",
           "teamMemberId": "partyDash_Character-1",
           "name": "Guts",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "C",
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-94",
           "teamMemberId": "partyDash_Character-1",
           "name": "Wit",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-95",
           "teamMemberId": "partyDash_Character-0",
           "name": "Speed",
-          "rank": "S",
-          "statImageId": "basic_image-1070"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-96",
           "teamMemberId": "partyDash_Character-0",
           "name": "Stamina",
-          "rank": "A",
-          "statImageId": "basic_image-1069"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-97",
           "teamMemberId": "partyDash_Character-0",
           "name": "Power",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-98",
           "teamMemberId": "partyDash_Character-0",
           "name": "Guts",
-          "rank": "B",
-          "statImageId": "basic_image-1068"
+          "rank": "A",
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-99",
           "teamMemberId": "partyDash_Character-0",
           "name": "Wit",
-          "rank": "C",
-          "statImageId": "basic_image-1071"
+          "rank": "B",
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-100",
           "teamMemberId": "partyDash_Character-4",
           "name": "Speed",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-101",
           "teamMemberId": "partyDash_Character-4",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-102",
           "teamMemberId": "partyDash_Character-4",
           "name": "Power",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-103",
           "teamMemberId": "partyDash_Character-4",
           "name": "Guts",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-104",
           "teamMemberId": "partyDash_Character-4",
           "name": "Wit",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-105",
           "teamMemberId": "partyDash_Character-3",
           "name": "Speed",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-106",
           "teamMemberId": "partyDash_Character-3",
           "name": "Stamina",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-107",
           "teamMemberId": "partyDash_Character-3",
           "name": "Power",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-108",
           "teamMemberId": "partyDash_Character-3",
           "name": "Guts",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-109",
           "teamMemberId": "partyDash_Character-3",
           "name": "Wit",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-110",
           "teamMemberId": "partyDash_Character-2",
           "name": "Speed",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-111",
           "teamMemberId": "partyDash_Character-2",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-112",
           "teamMemberId": "partyDash_Character-2",
           "name": "Power",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-113",
           "teamMemberId": "partyDash_Character-2",
           "name": "Guts",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-114",
           "teamMemberId": "partyDash_Character-2",
           "name": "Wit",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-115",
           "teamMemberId": "partyDash_Character-1",
           "name": "Speed",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-116",
           "teamMemberId": "partyDash_Character-1",
           "name": "Stamina",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-117",
           "teamMemberId": "partyDash_Character-1",
           "name": "Power",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-118",
           "teamMemberId": "partyDash_Character-1",
           "name": "Guts",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-119",
           "teamMemberId": "partyDash_Character-1",
           "name": "Wit",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-120",
           "teamMemberId": "partyDash_Character-0",
           "name": "Speed",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-121",
           "teamMemberId": "partyDash_Character-0",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-122",
           "teamMemberId": "partyDash_Character-0",
           "name": "Power",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-123",
           "teamMemberId": "partyDash_Character-0",
           "name": "Guts",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-124",
           "teamMemberId": "partyDash_Character-0",
           "name": "Wit",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-125",
           "teamMemberId": "partyDash_Character-4",
           "name": "Speed",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-126",
           "teamMemberId": "partyDash_Character-4",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-127",
           "teamMemberId": "partyDash_Character-4",
           "name": "Power",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-128",
           "teamMemberId": "partyDash_Character-4",
           "name": "Guts",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-129",
           "teamMemberId": "partyDash_Character-4",
           "name": "Wit",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-130",
           "teamMemberId": "partyDash_Character-3",
           "name": "Speed",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-131",
           "teamMemberId": "partyDash_Character-3",
           "name": "Stamina",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-132",
           "teamMemberId": "partyDash_Character-3",
           "name": "Power",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-133",
           "teamMemberId": "partyDash_Character-3",
           "name": "Guts",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-134",
           "teamMemberId": "partyDash_Character-3",
           "name": "Wit",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-135",
           "teamMemberId": "partyDash_Character-2",
           "name": "Speed",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-136",
           "teamMemberId": "partyDash_Character-2",
           "name": "Stamina",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-137",
           "teamMemberId": "partyDash_Character-2",
           "name": "Power",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-138",
           "teamMemberId": "partyDash_Character-2",
           "name": "Guts",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-139",
           "teamMemberId": "partyDash_Character-2",
           "name": "Wit",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-140",
           "teamMemberId": "partyDash_Character-1",
           "name": "Speed",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-141",
           "teamMemberId": "partyDash_Character-1",
           "name": "Stamina",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-142",
           "teamMemberId": "partyDash_Character-1",
           "name": "Power",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-143",
           "teamMemberId": "partyDash_Character-1",
           "name": "Guts",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-144",
           "teamMemberId": "partyDash_Character-1",
           "name": "Wit",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-145",
           "teamMemberId": "partyDash_Character-0",
           "name": "Speed",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-146",
           "teamMemberId": "partyDash_Character-0",
           "name": "Stamina",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-147",
           "teamMemberId": "partyDash_Character-0",
           "name": "Power",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-148",
           "teamMemberId": "partyDash_Character-0",
           "name": "Guts",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-149",
           "teamMemberId": "partyDash_Character-0",
           "name": "Wit",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-150",
           "teamMemberId": "partyDash_Character-4",
           "name": "Speed",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-151",
           "teamMemberId": "partyDash_Character-4",
           "name": "Stamina",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-152",
           "teamMemberId": "partyDash_Character-4",
           "name": "Power",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-153",
           "teamMemberId": "partyDash_Character-4",
           "name": "Guts",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-154",
           "teamMemberId": "partyDash_Character-4",
           "name": "Wit",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-155",
           "teamMemberId": "partyDash_Character-3",
           "name": "Speed",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-156",
           "teamMemberId": "partyDash_Character-3",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-157",
           "teamMemberId": "partyDash_Character-3",
           "name": "Power",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-158",
           "teamMemberId": "partyDash_Character-3",
           "name": "Guts",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-159",
           "teamMemberId": "partyDash_Character-3",
           "name": "Wit",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-160",
           "teamMemberId": "partyDash_Character-2",
           "name": "Speed",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-161",
           "teamMemberId": "partyDash_Character-2",
           "name": "Stamina",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-162",
           "teamMemberId": "partyDash_Character-2",
           "name": "Power",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-163",
           "teamMemberId": "partyDash_Character-2",
           "name": "Guts",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-164",
           "teamMemberId": "partyDash_Character-2",
           "name": "Wit",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-165",
           "teamMemberId": "partyDash_Character-1",
           "name": "Speed",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-166",
           "teamMemberId": "partyDash_Character-1",
           "name": "Stamina",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-167",
           "teamMemberId": "partyDash_Character-1",
           "name": "Power",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-168",
           "teamMemberId": "partyDash_Character-1",
           "name": "Guts",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-169",
           "teamMemberId": "partyDash_Character-1",
           "name": "Wit",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-170",
           "teamMemberId": "partyDash_Character-0",
           "name": "Speed",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-171",
           "teamMemberId": "partyDash_Character-0",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-172",
           "teamMemberId": "partyDash_Character-0",
           "name": "Power",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-173",
           "teamMemberId": "partyDash_Character-0",
           "name": "Guts",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-174",
           "teamMemberId": "partyDash_Character-0",
           "name": "Wit",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-175",
           "teamMemberId": "partyDash_Character-4",
           "name": "Speed",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-176",
           "teamMemberId": "partyDash_Character-4",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-177",
           "teamMemberId": "partyDash_Character-4",
           "name": "Power",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-178",
           "teamMemberId": "partyDash_Character-4",
           "name": "Guts",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-179",
           "teamMemberId": "partyDash_Character-4",
           "name": "Wit",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-180",
           "teamMemberId": "partyDash_Character-3",
           "name": "Speed",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-181",
           "teamMemberId": "partyDash_Character-3",
           "name": "Stamina",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-182",
           "teamMemberId": "partyDash_Character-3",
           "name": "Power",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-183",
           "teamMemberId": "partyDash_Character-3",
           "name": "Guts",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-184",
           "teamMemberId": "partyDash_Character-3",
           "name": "Wit",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-185",
           "teamMemberId": "partyDash_Character-2",
           "name": "Speed",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-186",
           "teamMemberId": "partyDash_Character-2",
           "name": "Stamina",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-187",
           "teamMemberId": "partyDash_Character-2",
           "name": "Power",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-188",
           "teamMemberId": "partyDash_Character-2",
           "name": "Guts",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-189",
           "teamMemberId": "partyDash_Character-2",
           "name": "Wit",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-190",
           "teamMemberId": "partyDash_Character-1",
           "name": "Speed",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-191",
           "teamMemberId": "partyDash_Character-1",
           "name": "Stamina",
           "rank": "C",
-          "statImageId": "basic_image-1071"
+          "statImageId": "basic_image-8919"
         },
         {
           "id": "team_member_stat-192",
           "teamMemberId": "partyDash_Character-1",
           "name": "Power",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-193",
           "teamMemberId": "partyDash_Character-1",
           "name": "Guts",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-194",
           "teamMemberId": "partyDash_Character-1",
           "name": "Wit",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-195",
           "teamMemberId": "partyDash_Character-0",
           "name": "Speed",
           "rank": "S",
-          "statImageId": "basic_image-1070"
+          "statImageId": "basic_image-8918"
         },
         {
           "id": "team_member_stat-196",
           "teamMemberId": "partyDash_Character-0",
           "name": "Stamina",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-197",
           "teamMemberId": "partyDash_Character-0",
           "name": "Power",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         },
         {
           "id": "team_member_stat-198",
           "teamMemberId": "partyDash_Character-0",
           "name": "Guts",
           "rank": "A",
-          "statImageId": "basic_image-1069"
+          "statImageId": "basic_image-8917"
         },
         {
           "id": "team_member_stat-199",
           "teamMemberId": "partyDash_Character-0",
           "name": "Wit",
           "rank": "B",
-          "statImageId": "basic_image-1068"
+          "statImageId": "basic_image-8916"
         }
       ],
       "index": {},
@@ -1514,7 +1514,7 @@
           "name": " The Lead's Mine!",
           "type": null,
           "description": "Jungle Pocket exhausts the stamina of opponents around her.",
-          "skillIconId": "basic_image-1072"
+          "skillIconId": "basic_image-8920"
         },
         {
           "id": "team_member_skill-1",
@@ -1523,7 +1523,7 @@
           "name": " Outta My Way!",
           "type": null,
           "description": "Jungle Pocket stuns opponents around her, causing them to drop the ball.",
-          "skillIconId": "basic_image-1073"
+          "skillIconId": "basic_image-8921"
         },
         {
           "id": "team_member_skill-2",
@@ -1532,7 +1532,7 @@
           "name": " Piercing Shot III",
           "type": "Ground Special",
           "description": "A shot that pierces through opponents!",
-          "skillIconId": "basic_image-1074"
+          "skillIconId": "basic_image-8922"
         },
         {
           "id": "team_member_skill-3",
@@ -1541,7 +1541,7 @@
           "name": " Nutty Shot I",
           "type": "Air Special",
           "description": "A shot that flies fast and straight!",
-          "skillIconId": "basic_image-1075"
+          "skillIconId": "basic_image-8923"
         },
         {
           "id": "team_member_skill-4",
@@ -1550,7 +1550,7 @@
           "name": " Batter Up!",
           "type": "Ultimate Shot",
           "description": "Jungle Pocket leaps to the top end of the court and throws vertical fastballs that damage opponents.",
-          "skillIconId": "basic_image-1076"
+          "skillIconId": "basic_image-8924"
         },
         {
           "id": "team_member_skill-5",
@@ -1559,7 +1559,7 @@
           "name": " Better Put a Cherry on Top!",
           "type": "Server Skill",
           "description": "Jungle Pocket transforms the dishes she's currently holding into pleasing parfaits (rainbow dishes).",
-          "skillIconId": "basic_image-1077"
+          "skillIconId": "basic_image-8925"
         },
         {
           "id": "team_member_skill-6",
@@ -1568,7 +1568,7 @@
           "name": " Wolf It All Down!",
           "type": "Eater Skill",
           "description": "For a brief period of time, all dishes Jungle Pocket eats will increase her eating speed.",
-          "skillIconId": "basic_image-1078"
+          "skillIconId": "basic_image-8926"
         },
         {
           "id": "team_member_skill-7",
@@ -1577,7 +1577,7 @@
           "name": " Chasing After You",
           "type": null,
           "description": "Manhattan Cafe slows opponents directly ahead of her.",
-          "skillIconId": "basic_image-1080"
+          "skillIconId": "basic_image-8928"
         },
         {
           "id": "team_member_skill-8",
@@ -1586,7 +1586,7 @@
           "name": " Shell of Silence",
           "type": null,
           "description": "Manhattan Cafe knocks back opponents around her who don't have the ball.",
-          "skillIconId": "basic_image-1081"
+          "skillIconId": "basic_image-8929"
         },
         {
           "id": "team_member_skill-9",
@@ -1595,7 +1595,7 @@
           "name": " Snake Shot I",
           "type": "Ground Special",
           "description": "A shot that slithers like a snake!",
-          "skillIconId": "basic_image-1082"
+          "skillIconId": "basic_image-8930"
         },
         {
           "id": "team_member_skill-10",
@@ -1604,7 +1604,7 @@
           "name": " Accel Shot II",
           "type": "Air Special",
           "description": "A shot that rapidly accelerates!",
-          "skillIconId": "basic_image-1083"
+          "skillIconId": "basic_image-8931"
         },
         {
           "id": "team_member_skill-11",
@@ -1613,7 +1613,7 @@
           "name": " Nightfall",
           "type": "Ultimate Shot",
           "description": "Manhattan Cafe throws balls that travel in six lines out from center court, damaging any opponents they hit.",
-          "skillIconId": "basic_image-1084"
+          "skillIconId": "basic_image-8932"
         },
         {
           "id": "team_member_skill-12",
@@ -1622,7 +1622,7 @@
           "name": " Unseen Protection",
           "type": "Server Skill",
           "description": "Manhattan Cafe resists the first effect caused by opponents' skills.",
-          "skillIconId": "basic_image-1081"
+          "skillIconId": "basic_image-8929"
         },
         {
           "id": "team_member_skill-13",
@@ -1631,7 +1631,7 @@
           "name": " A Cup of Coffee?",
           "type": "Eater Skill",
           "description": "Manhattan Cafe slows all opposing servers.",
-          "skillIconId": "basic_image-1085"
+          "skillIconId": "basic_image-8933"
         },
         {
           "id": "team_member_skill-14",
@@ -1640,7 +1640,7 @@
           "name": " Time Dilation",
           "type": null,
           "description": "Agnes Tachyon slows opponents around her.",
-          "skillIconId": "basic_image-1087"
+          "skillIconId": "basic_image-8935"
         },
         {
           "id": "team_member_skill-15",
@@ -1649,7 +1649,7 @@
           "name": " Photophobic Globule",
           "type": null,
           "description": "Agnes Tachyon lobs a flask that knocks back surrounding opponents where it lands.",
-          "skillIconId": "basic_image-1088"
+          "skillIconId": "basic_image-8936"
         },
         {
           "id": "team_member_skill-16",
@@ -1658,7 +1658,7 @@
           "name": " Warp Shot II",
           "type": "Ground Special",
           "description": "A shot that warps right to your target!",
-          "skillIconId": "basic_image-1089"
+          "skillIconId": "basic_image-8937"
         },
         {
           "id": "team_member_skill-17",
@@ -1667,7 +1667,7 @@
           "name": " Bomb Shot I",
           "type": "Air Special",
           "description": "A shot that explodes on contact!",
-          "skillIconId": "basic_image-1090"
+          "skillIconId": "basic_image-8938"
         },
         {
           "id": "team_member_skill-18",
@@ -1676,7 +1676,7 @@
           "name": " Cathodic Arc",
           "type": "Ultimate Shot",
           "description": "Agnes Tachyon throws a ball at each opponent's location that deal damage in an area where they land.",
-          "skillIconId": "basic_image-1091"
+          "skillIconId": "basic_image-8939"
         },
         {
           "id": "team_member_skill-19",
@@ -1685,7 +1685,7 @@
           "name": " Sucrose Reaction",
           "type": "Server Skill",
           "description": "Agnes Tachyon transforms the dishes she's currently holding into pleasing parfaits (rainbow dishes).",
-          "skillIconId": "basic_image-1077"
+          "skillIconId": "basic_image-8925"
         },
         {
           "id": "team_member_skill-20",
@@ -1694,7 +1694,7 @@
           "name": " A Cup of Tea?",
           "type": "Eater Skill",
           "description": "Agnes Tachyon slows all opposing servers.",
-          "skillIconId": "basic_image-1085"
+          "skillIconId": "basic_image-8933"
         },
         {
           "id": "team_member_skill-21",
@@ -1703,7 +1703,7 @@
           "name": " What a Main Character Sees",
           "type": null,
           "description": "Dantsu Flame surges ahead and stuns opponents directly behind her.",
-          "skillIconId": "basic_image-1093"
+          "skillIconId": "basic_image-8941"
         },
         {
           "id": "team_member_skill-22",
@@ -1712,7 +1712,7 @@
           "name": " Toward the Spotlight",
           "type": null,
           "description": "Dantsu Flame dashes forward, stunning opponents and stealing the ball.",
-          "skillIconId": "basic_image-1094"
+          "skillIconId": "basic_image-8942"
         },
         {
           "id": "team_member_skill-23",
@@ -1721,7 +1721,7 @@
           "name": " Seeking Shot I",
           "type": "Ground Special",
           "description": "A shot that chases down your target!",
-          "skillIconId": "basic_image-1095"
+          "skillIconId": "basic_image-8943"
         },
         {
           "id": "team_member_skill-24",
@@ -1730,7 +1730,7 @@
           "name": " Accel Shot I",
           "type": "Air Special",
           "description": "A shot that rapidly accelerates!",
-          "skillIconId": "basic_image-1083"
+          "skillIconId": "basic_image-8931"
         },
         {
           "id": "team_member_skill-25",
@@ -1739,7 +1739,7 @@
           "name": " Victory on My Mind",
           "type": "Ultimate Shot",
           "description": "Dantsu Flame blasts the entire court, damaging all opponents except those in the target area.",
-          "skillIconId": "basic_image-1096"
+          "skillIconId": "basic_image-8944"
         },
         {
           "id": "team_member_skill-26",
@@ -1748,7 +1748,7 @@
           "name": " To Center Stage!",
           "type": "Server Skill",
           "description": "Dantsu Flame performs a long dash, causing servers in her way to drop dishes.",
-          "skillIconId": "basic_image-1094"
+          "skillIconId": "basic_image-8942"
         },
         {
           "id": "team_member_skill-27",
@@ -1757,7 +1757,7 @@
           "name": " I Can Help!",
           "type": "Eater Skill",
           "description": "Dantsu Flame's server can use their server skill with no cooldown for a limited number of times.",
-          "skillIconId": "basic_image-1097"
+          "skillIconId": "basic_image-8945"
         },
         {
           "id": "team_member_skill-28",
@@ -1766,7 +1766,7 @@
           "name": " Captivating Spectacle",
           "type": null,
           "description": "Fuji Kiseki surges ahead and greatly slows opponents directly behind her.",
-          "skillIconId": "basic_image-1099"
+          "skillIconId": "basic_image-8947"
         },
         {
           "id": "team_member_skill-29",
@@ -1775,7 +1775,7 @@
           "name": " Temps Levé",
           "type": null,
           "description": "Fuji Kiseki leaps forward, stunning opponents around her where she lands.",
-          "skillIconId": "basic_image-1100"
+          "skillIconId": "basic_image-8948"
         },
         {
           "id": "team_member_skill-30",
@@ -1784,7 +1784,7 @@
           "name": " Split Shot II",
           "type": "Ground Special",
           "description": "A shot that splits one ball into three!",
-          "skillIconId": "basic_image-1101"
+          "skillIconId": "basic_image-8949"
         },
         {
           "id": "team_member_skill-31",
@@ -1793,7 +1793,7 @@
           "name": " Giant Shot I",
           "type": "Air Special",
           "description": "A shot that drops a giant ball on your target!",
-          "skillIconId": "basic_image-1102"
+          "skillIconId": "basic_image-8950"
         },
         {
           "id": "team_member_skill-32",
@@ -1802,7 +1802,7 @@
           "name": " Starlit Finale",
           "type": "Ultimate Shot",
           "description": "Fuji Kiseki lobs a ball high into the air that damages opponents within the target area where it lands.",
-          "skillIconId": "basic_image-1103"
+          "skillIconId": "basic_image-8951"
         },
         {
           "id": "team_member_skill-33",
@@ -1811,7 +1811,7 @@
           "name": " A Winged Surprise",
           "type": "Server Skill",
           "description": "Fuji Kiseki lobs a dove. If a server steps on it, they drop dishes and are stunned.",
-          "skillIconId": "basic_image-1104"
+          "skillIconId": "basic_image-8952"
         },
         {
           "id": "team_member_skill-34",
@@ -1820,952 +1820,952 @@
           "name": " Dazzling Illusion",
           "type": "Eater Skill",
           "description": "Fuji Kiseki drops a top hat, stunning all opposing servers and causing them to drop dishes.",
-          "skillIconId": "basic_image-1105"
+          "skillIconId": "basic_image-8953"
         },
         {
           "id": "team_member_skill-35",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Hurtling Hurdles",
-          "name": " Show of Strength",
+          "name": " Unfaltering Flower",
           "type": null,
-          "description": "Duramente slows opponents around her.",
-          "skillIconId": "basic_image-1107"
+          "description": "Sakura Laurel exhausts the stamina of opponents directly ahead of her.",
+          "skillIconId": "basic_image-8955"
         },
         {
           "id": "team_member_skill-36",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Blazing Baskets",
-          "name": " Gale Force",
+          "name": " A Blizzard of Blossoms!",
           "type": null,
-          "description": "Duramente dashes forward, stunning opponents and stealing the ball.",
-          "skillIconId": "basic_image-1094"
+          "description": "Sakura Laurel stuns opponents around her, causing them to drop the ball.",
+          "skillIconId": "basic_image-8956"
         },
         {
           "id": "team_member_skill-37",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Piercing Shot I",
+          "name": " Snake Shot I",
           "type": "Ground Special",
-          "description": "A shot that pierces through opponents!",
-          "skillIconId": "basic_image-1074"
+          "description": "A shot that slithers like a snake!",
+          "skillIconId": "basic_image-8930"
         },
         {
           "id": "team_member_skill-38",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Double Shot III",
+          "name": " Compressed Shot I",
           "type": "Air Special",
-          "description": "A shot that splits one ball into two!",
-          "skillIconId": "basic_image-1108"
+          "description": "A shot that uses a small, compressed ball!",
+          "skillIconId": "basic_image-8957"
         },
         {
           "id": "team_member_skill-39",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Blinding Impact",
+          "name": " In Full Bloom!",
           "type": "Ultimate Shot",
-          "description": "Duramente lobs a ball high into the air that damages opponents within the target area when it lands.",
-          "skillIconId": "basic_image-1103"
+          "description": "Sakura Laurel lobs a ball high into the air that damages opponents within the target area when it lands.",
+          "skillIconId": "basic_image-8951"
         },
         {
           "id": "team_member_skill-40",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Overwhelming Assault",
+          "name": " Early Blossom Gets the Win!",
           "type": "Server Skill",
-          "description": "Duramente performs a long dash, causing servers in her way to drop dishes.",
-          "skillIconId": "basic_image-1109"
+          "description": "Sakura Laurel gains movement speed.",
+          "skillIconId": "basic_image-8958"
         },
         {
           "id": "team_member_skill-41",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Battle Cry",
+          "name": " Bloom Brighter!",
           "type": "Eater Skill",
-          "description": "Duramente's server can use their server skill with no cooldown for a limited number of times.",
-          "skillIconId": "basic_image-1097"
+          "description": "Sakura Laurel's server can use their server skill with no cooldown for a limited number of times.",
+          "skillIconId": "basic_image-8945"
         },
         {
           "id": "team_member_skill-42",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Hurtling Hurdles",
-          "name": " Distinguished Goal",
+          "name": " ☆ Massively Marvelous Beam ★",
           "type": null,
-          "description": "Cheval Grand slows opponents directly ahead of her.",
-          "skillIconId": "basic_image-1080"
+          "description": "Marvelous Sunday slows opponents directly ahead of her.",
+          "skillIconId": "basic_image-8928"
         },
         {
           "id": "team_member_skill-43",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Blazing Baskets",
-          "name": " Forbidden Waters",
+          "name": " Marvelous ☆ Majestic ★ Explosion",
           "type": null,
-          "description": "Cheval Grand knocks back opponents around her who don't have the ball.",
-          "skillIconId": "basic_image-1081"
+          "description": "Marvelous Sunday lobs a marvelous flower that knocks back surrounding opponents where it lands.",
+          "skillIconId": "basic_image-8936"
         },
         {
           "id": "team_member_skill-44",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Snake Shot I",
+          "name": " Curve Shot III",
           "type": "Ground Special",
-          "description": "A shot that slithers like a snake!",
-          "skillIconId": "basic_image-1082"
+          "description": "A shot that curves toward your target!",
+          "skillIconId": "basic_image-8960"
         },
         {
           "id": "team_member_skill-45",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Fork Shot I",
+          "name": " Bomb Shot II",
           "type": "Air Special",
-          "description": "A shot that forks toward your target!",
-          "skillIconId": "basic_image-1111"
+          "description": "A shot that explodes upon contact!",
+          "skillIconId": "basic_image-8938"
         },
         {
           "id": "team_member_skill-46",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Dodgeball Demolition",
-          "name": " High Tide",
+          "name": " A World Bathed in Marvelous ☆",
           "type": "Ultimate Shot",
-          "description": "Cheval Grand blasts the entire court, damaging all opponents except those in the target area.",
-          "skillIconId": "basic_image-1096"
+          "description": "Marvelous Sunday blasts the entire court, damaging all opponents except those in the target area.",
+          "skillIconId": "basic_image-8944"
         },
         {
           "id": "team_member_skill-47",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Barrier Bubble",
+          "name": " ☆ Marvelous Burst ★",
           "type": "Server Skill",
-          "description": "Cheval Grand resists the first effect caused by opponents' skills.",
-          "skillIconId": "basic_image-1112"
+          "description": "Marvelous Sunday stuns servers around her, causing them to drop dishes.",
+          "skillIconId": "basic_image-8921"
         },
         {
           "id": "team_member_skill-48",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Feeding Frenzy!",
+          "name": " More ☆ Marvelous ★",
           "type": "Eater Skill",
-          "description": "For a brief period of time, all dishes Cheval Grand eats will increase her eating speed.",
-          "skillIconId": "basic_image-1078"
+          "description": "Marvelous Sunday's server can use their server skill with no cooldown for a limited number of times.",
+          "skillIconId": "basic_image-8945"
         },
         {
           "id": "team_member_skill-49",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Hurtling Hurdles",
-          "name": " Accelerando",
+          "name": " Clenched Fist of a Challenger",
           "type": null,
-          "description": "Sounds of Earth surges ahead and stuns opponents directly behind her.",
-          "skillIconId": "basic_image-1093"
+          "description": "Samson Big exhausts the stamina of opponents around her.",
+          "skillIconId": "basic_image-8920"
         },
         {
           "id": "team_member_skill-50",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Blazing Baskets",
-          "name": " Quick Quintet",
+          "name": " Jump! Big Impact!",
           "type": null,
-          "description": "Sounds of Earth fires 5 beams in a fan pattern that stun opponents.",
-          "skillIconId": "basic_image-1114"
+          "description": "Samson Big leaps forward, stunning opponents around her where she lands.",
+          "skillIconId": "basic_image-8948"
         },
         {
           "id": "team_member_skill-51",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Curve Shot II",
+          "name": " Seeking Shot II",
           "type": "Ground Special",
-          "description": "A shot that curves toward your target!",
-          "skillIconId": "basic_image-1115"
+          "description": "A shot that chases down your target!",
+          "skillIconId": "basic_image-8943"
         },
         {
           "id": "team_member_skill-52",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Drop Shot I",
+          "name": " Giant Shot I",
           "type": "Air Special",
-          "description": "A shot that drops the ball right on top of your target!",
-          "skillIconId": "basic_image-1116"
+          "description": "A shot that drops a giant ball on your target!",
+          "skillIconId": "basic_image-8950"
         },
         {
           "id": "team_member_skill-53",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Thunderous Notes",
+          "name": " I'm Gonna Make It Big!",
           "type": "Ultimate Shot",
-          "description": "Sounds of Earth throws balls at each opponent's location that deal damage in an area where they land.",
-          "skillIconId": "basic_image-1091"
+          "description": "Samson Big throws balls that travel in six lines out from center court, damaging any opponents they hit.",
+          "skillIconId": "basic_image-8932"
         },
         {
           "id": "team_member_skill-54",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Localized Pianissimo",
+          "name": " Big Change!",
           "type": "Server Skill",
-          "description": "Sounds of Earth leaves a circle on the ground around herself that slows opponents.",
-          "skillIconId": "basic_image-1117"
+          "description": "Samson Big transforms the dishes she's currently holding into pleasing parfaits (rainbow dishes).",
+          "skillIconId": "basic_image-8925"
         },
         {
           "id": "team_member_skill-55",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Concerto of the Earth",
+          "name": " Super Big Bulk!",
           "type": "Eater Skill",
-          "description": "Sounds of Earth drops a musical note, stunning all opposing servers and causing them to drop dishes.",
-          "skillIconId": "basic_image-1105"
+          "description": "For a brief period of time, all dishes Samson Big eats will increase her eating speed.",
+          "skillIconId": "basic_image-8926"
         },
         {
           "id": "team_member_skill-56",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Hurtling Hurdles",
-          "name": " I'm Confident!",
+          "name": " Spinning ☆ Sonic Boom",
           "type": null,
-          "description": "Satono Crown exhausts the stamina of opponents around her.",
-          "skillIconId": "basic_image-1072"
+          "description": "Mayano Top Gun surges ahead and greatly slows opponents directly behind her.",
+          "skillIconId": "basic_image-8947"
         },
         {
           "id": "team_member_skill-57",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Blazing Baskets",
-          "name": " Explosive Trick!",
+          "name": " Clear the Runway!",
           "type": null,
-          "description": "Satono Crown lobs a crown that knocks back surrounding opponents where it lands.",
-          "skillIconId": "basic_image-1088"
+          "description": "Mayano Top Gun dashes forward, stunning opponents and stealing the ball.",
+          "skillIconId": "basic_image-8942"
         },
         {
           "id": "team_member_skill-58",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Split Shot II",
+          "name": " Warp Shot I",
           "type": "Ground Special",
-          "description": "A shot that splits one ball into three!",
-          "skillIconId": "basic_image-1101"
+          "description": "A shot that warps right to your target!",
+          "skillIconId": "basic_image-8937"
         },
         {
           "id": "team_member_skill-59",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Nutty Shot I",
+          "name": " Drop Shot I",
           "type": "Air Special",
-          "description": "A shot that flies fast and straight!",
-          "skillIconId": "basic_image-1075"
+          "description": "A shot that drops the ball right on top of your target!",
+          "skillIconId": "basic_image-8963"
         },
         {
           "id": "team_member_skill-60",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Decisive Strike",
+          "name": " Shining ☆ Shot",
           "type": "Ultimate Shot",
-          "description": "Satono Crown leaps to the left end of the court and throws horizontal fastballs that damage opponents.",
-          "skillIconId": "basic_image-1119"
+          "description": "Mayano Top Gun leaps to the top end of the court and throws vertical fastballs that damage opponents.",
+          "skillIconId": "basic_image-8924"
         },
         {
           "id": "team_member_skill-61",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Head Start",
+          "name": " Vapor Cone ☆ Collision",
           "type": "Server Skill",
-          "description": "Satono Crown gains movement speed.",
-          "skillIconId": "basic_image-1120"
+          "description": "Mayano Top Gun stuns servers around her, causing them to drop dishes.",
+          "skillIconId": "basic_image-8921"
         },
         {
           "id": "team_member_skill-62",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Hidden Ace",
+          "name": " Crash Landing on Food ☆",
           "type": "Eater Skill",
-          "description": "Satono Crown's server can use their server skill with no cooldown for a limited number of times.",
-          "skillIconId": "basic_image-1097"
+          "description": "Mayano Top Gun drops a paper airplane, stunning all opposing servers and causing them to drop dishes.",
+          "skillIconId": "basic_image-8953"
         },
         {
           "id": "team_member_skill-63",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Hurtling Hurdles",
-          "name": " Ultimate Pressure",
+          "name": " Pulverizing Step",
           "type": null,
-          "description": "Royce and Royce exhausts the stamina of opponents directly ahead of her.",
-          "skillIconId": "basic_image-1122"
+          "description": "Narita Brian surges ahead and stuns opponents directly behind her.",
+          "skillIconId": "basic_image-8941"
         },
         {
           "id": "team_member_skill-64",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Blazing Baskets",
-          "name": " Ultimate Bravado",
+          "name": " Fangs Bared, Claws Sharpened",
           "type": null,
-          "description": "Royce and Royce stuns opponents around her, causing them to drop the ball.",
-          "skillIconId": "basic_image-1123"
+          "description": "Narita Brian fires 5 beams in a fan pattern that stun opponents.",
+          "skillIconId": "basic_image-8965"
         },
         {
           "id": "team_member_skill-65",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Warp Shot I",
+          "name": " Split Shot I",
           "type": "Ground Special",
-          "description": "A shot that warps right to your target!",
-          "skillIconId": "basic_image-1089"
+          "description": "A shot that splits one ball into three!",
+          "skillIconId": "basic_image-8949"
         },
         {
           "id": "team_member_skill-66",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Fork Shot III",
+          "name": " Double Shot II",
           "type": "Air Special",
-          "description": "A shot that forks toward your target!",
-          "skillIconId": "basic_image-1111"
+          "description": "A shot that splits one ball into two!",
+          "skillIconId": "basic_image-8966"
         },
         {
           "id": "team_member_skill-67",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Ultimate Surprise",
+          "name": " On the Hunt",
           "type": "Ultimate Shot",
-          "description": "Royce and Royce creates beams that traverse the court horizontally, damaging any opponents they touch.",
-          "skillIconId": "basic_image-1124"
+          "description": "Narita Brian creates beams that traverse the court horizontally, damaging any opponents they touch.",
+          "skillIconId": "basic_image-8967"
         },
         {
           "id": "team_member_skill-68",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Ultimate Prediction",
+          "name": " True Aim",
           "type": "Server Skill",
-          "description": "Royce and Royce resists the first effect caused by opponents' skills.",
-          "skillIconId": "basic_image-1112"
+          "description": "Narita Brian performs a long dash, causing servers in her way to drop dishes.",
+          "skillIconId": "basic_image-8968"
         },
         {
           "id": "team_member_skill-69",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Ultimate Performance",
+          "name": " Hunger Unleashed",
           "type": "Eater Skill",
-          "description": "For a brief period of time, all dishes Royce and Royce eats will increase her eating speed.",
-          "skillIconId": "basic_image-1078"
+          "description": "For a brief period of time, all dishes Narita Brian eats will increase her eating speed.",
+          "skillIconId": "basic_image-8926"
         },
         {
           "id": "team_member_skill-70",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Hurtling Hurdles",
-          "name": " To Protect My Freedom",
+          "name": " Show of Strength",
           "type": null,
-          "description": "Mr. C.B. exhausts the stamina of opponents around her.",
-          "skillIconId": "basic_image-1072"
+          "description": "Duramente slows opponents around her.",
+          "skillIconId": "basic_image-8970"
         },
         {
           "id": "team_member_skill-71",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Blazing Baskets",
-          "name": " Keep Up This Momentum",
+          "name": " Gale Force",
           "type": null,
-          "description": "Mr. C.B. leaps forward, stunning opponents around her where she lands.",
-          "skillIconId": "basic_image-1100"
+          "description": "Duramente dashes forward, stunning opponents and stealing the ball.",
+          "skillIconId": "basic_image-8942"
         },
         {
           "id": "team_member_skill-72",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Warp Shot I",
+          "name": " Piercing Shot I",
           "type": "Ground Special",
-          "description": "A shot that warps right to your target!",
-          "skillIconId": "basic_image-1089"
+          "description": "A shot that pierces through opponents!",
+          "skillIconId": "basic_image-8922"
         },
         {
           "id": "team_member_skill-73",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Giant Shot I",
+          "name": " Double Shot III",
           "type": "Air Special",
-          "description": "A shot that drops a giant ball on your target!",
-          "skillIconId": "basic_image-1102"
+          "description": "A shot that splits one ball into two!",
+          "skillIconId": "basic_image-8966"
         },
         {
           "id": "team_member_skill-74",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Dodgeball Demolition",
-          "name": " To Follow My Heart",
+          "name": " Blinding Impact",
           "type": "Ultimate Shot",
-          "description": "Mr. C.B. leaps to the top end of the court and throws vertical fastballs that damage opponents.",
-          "skillIconId": "basic_image-1076"
+          "description": "Duramente lobs a ball high into the air that damages opponents within the target area when it lands.",
+          "skillIconId": "basic_image-8951"
         },
         {
           "id": "team_member_skill-75",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Seize the Day",
+          "name": " Overwhelming Assault",
           "type": "Server Skill",
-          "description": "Mr. C.B. performs a long dash, causing servers in her way to drop dishes.",
-          "skillIconId": "basic_image-1109"
+          "description": "Duramente performs a long dash, causing servers in her way to drop dishes.",
+          "skillIconId": "basic_image-8968"
         },
         {
           "id": "team_member_skill-76",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Let's Make Things Interesting",
+          "name": " Battle Cry",
           "type": "Eater Skill",
-          "description": "Mr. C.B. drops her hat, stunning all opposing servers and causing them to drop dishes.",
-          "skillIconId": "basic_image-1105"
+          "description": "Duramente's server can use their server skill with no cooldown for a limited number of times.",
+          "skillIconId": "basic_image-8945"
         },
         {
           "id": "team_member_skill-77",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Hurtling Hurdles",
-          "name": " For My Team and My Home",
+          "name": " Distinguished Goal",
           "type": null,
-          "description": "Oguri Cap surges ahead and greatly slows opponents directly behind her.",
-          "skillIconId": "basic_image-1099"
+          "description": "Cheval Grand slows opponents directly ahead of her.",
+          "skillIconId": "basic_image-8928"
         },
         {
           "id": "team_member_skill-78",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Blazing Baskets",
-          "name": " For Those Who Believe in Me",
+          "name": " Forbidden Waters",
           "type": null,
-          "description": "Oguri Cap dashes forward, stunning opponents and stealing the ball.",
-          "skillIconId": "basic_image-1094"
+          "description": "Cheval Grand knocks back opponents around her who don't have the ball.",
+          "skillIconId": "basic_image-8929"
         },
         {
           "id": "team_member_skill-79",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Piercing Shot III",
+          "name": " Snake Shot I",
           "type": "Ground Special",
-          "description": "A shot that pierces through opponents.",
-          "skillIconId": "basic_image-1074"
+          "description": "A shot that slithers like a snake!",
+          "skillIconId": "basic_image-8930"
         },
         {
           "id": "team_member_skill-80",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Homing Shot",
+          "name": " Fork Shot I",
           "type": "Air Special",
-          "description": "A shot that changes form to home in on your target.",
-          "skillIconId": "basic_image-1127"
+          "description": "A shot that forks toward your target!",
+          "skillIconId": "basic_image-8972"
         },
         {
           "id": "team_member_skill-81",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Pulsating Palpitations",
+          "name": " High Tide",
           "type": "Ultimate Shot",
-          "description": "Oguri Cap throws balls at each opponent's location that deal damage in an area where they land.",
-          "skillIconId": "basic_image-1091"
+          "description": "Cheval Grand blasts the entire court, damaging all opponents except those in the target area.",
+          "skillIconId": "basic_image-8944"
         },
         {
           "id": "team_member_skill-82",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Leaping Delivery",
+          "name": " Barrier Bubble",
           "type": "Server Skill",
-          "description": "Oguri Cap performs a long dash, causing servers in her way to drop dishes.",
-          "skillIconId": "basic_image-1109"
+          "description": "Cheval Grand resists the first effect caused by opponents' skills.",
+          "skillIconId": "basic_image-8973"
         },
         {
           "id": "team_member_skill-83",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " The Beast Unleashed",
+          "name": " Feeding Frenzy!",
           "type": "Eater Skill",
-          "description": "For a brief period of time, all dishes Oguri Cap eats will increase her eating speed.",
-          "skillIconId": "basic_image-1078"
+          "description": "For a brief period of time, all dishes Cheval Grand eats will increase her eating speed.",
+          "skillIconId": "basic_image-8926"
         },
         {
           "id": "team_member_skill-84",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Hurtling Hurdles",
-          "name": " I'll Lead the Way!",
+          "name": " Accelerando",
           "type": null,
-          "description": "Kitasan Black surges ahead and stuns opponents directly behind her.",
-          "skillIconId": "basic_image-1093"
+          "description": "Sounds of Earth surges ahead and stuns opponents directly behind her.",
+          "skillIconId": "basic_image-8941"
         },
         {
           "id": "team_member_skill-85",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Blazing Baskets",
-          "name": " Watch This!",
+          "name": " Quick Quintet",
           "type": null,
-          "description": "Kitasan Black lobs a firework ball that knocks back surrounding opponents where it lands.",
-          "skillIconId": "basic_image-1088"
+          "description": "Sounds of Earth fires 5 beams in a fan pattern that stun opponents.",
+          "skillIconId": "basic_image-8965"
         },
         {
           "id": "team_member_skill-86",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Split Shot I",
+          "name": " Curve Shot II",
           "type": "Ground Special",
-          "description": "A shot that splits one ball into three!",
-          "skillIconId": "basic_image-1101"
+          "description": "A shot that curves toward your target!",
+          "skillIconId": "basic_image-8960"
         },
         {
           "id": "team_member_skill-87",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Accel Shot II",
+          "name": " Drop Shot I",
           "type": "Air Special",
-          "description": "A shot that rapidly accelerates!",
-          "skillIconId": "basic_image-1083"
+          "description": "A shot that drops the ball right on top of your target!",
+          "skillIconId": "basic_image-8963"
         },
         {
           "id": "team_member_skill-88",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Dodgeball Demolition",
-          "name": " One Strike",
+          "name": " Thunderous Notes",
           "type": "Ultimate Shot",
-          "description": "Kitasan Black leaps to the left end of the court and throws horizontal fastballs that damage opponents.",
-          "skillIconId": "basic_image-1119"
+          "description": "Sounds of Earth throws balls at each opponent's location that deal damage in an area where they land.",
+          "skillIconId": "basic_image-8939"
         },
         {
           "id": "team_member_skill-89",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Feel the Festival Music",
+          "name": " Localized Pianissimo",
           "type": "Server Skill",
-          "description": "Kitasan Black gains movement speed.",
-          "skillIconId": "basic_image-1120"
+          "description": "Sounds of Earth leaves a circle on the ground around herself that slows opponents.",
+          "skillIconId": "basic_image-8975"
         },
         {
           "id": "team_member_skill-90",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Festival Flame",
+          "name": " Concerto of the Earth",
           "type": "Eater Skill",
-          "description": "Kitasan Black's server can use their server skill a limited number of times with no cooldown.",
-          "skillIconId": "basic_image-1097"
+          "description": "Sounds of Earth drops a musical note, stunning all opposing servers and causing them to drop dishes.",
+          "skillIconId": "basic_image-8953"
         },
         {
           "id": "team_member_skill-91",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Hurtling Hurdles",
-          "name": " I'll Shine Like a Diamond",
+          "name": " I'm Confident!",
           "type": null,
-          "description": "Satono Diamond exhausts the stamina of opponents directly ahead of her.",
-          "skillIconId": "basic_image-1122"
+          "description": "Satono Crown exhausts the stamina of opponents around her.",
+          "skillIconId": "basic_image-8920"
         },
         {
           "id": "team_member_skill-92",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Blazing Baskets",
-          "name": " Diamonds Are Unbreakable",
+          "name": " Explosive Trick!",
           "type": null,
-          "description": "Satono Diamond knocks back opponents around her who don't have the ball.",
-          "skillIconId": "basic_image-1081"
+          "description": "Satono Crown lobs a crown that knocks back surrounding opponents where it lands.",
+          "skillIconId": "basic_image-8936"
         },
         {
           "id": "team_member_skill-93",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Curve Shot I",
+          "name": " Split Shot II",
           "type": "Ground Special",
-          "description": "A shot that curves toward your target!",
-          "skillIconId": "basic_image-1115"
+          "description": "A shot that splits one ball into three!",
+          "skillIconId": "basic_image-8949"
         },
         {
           "id": "team_member_skill-94",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Double Shot I",
+          "name": " Nutty Shot I",
           "type": "Air Special",
-          "description": "A shot that splits one ball into two!",
-          "skillIconId": "basic_image-1108"
+          "description": "A shot that flies fast and straight!",
+          "skillIconId": "basic_image-8923"
         },
         {
           "id": "team_member_skill-95",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Dodgeball Demolition",
-          "name": " I'll Smash Through Any Jinx!",
+          "name": " Decisive Strike",
           "type": "Ultimate Shot",
-          "description": "Satono Diamond throws balls that travel in six lines out from center court, damaging any opponents they hit.",
-          "skillIconId": "basic_image-1084"
+          "description": "Satono Crown leaps to the left end of the court and throws horizontal fastballs that damage opponents.",
+          "skillIconId": "basic_image-8977"
         },
         {
           "id": "team_member_skill-96",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " This Light Will Never Stop Shining!",
+          "name": " Head Start",
           "type": "Server Skill",
-          "description": "Satono Diamond resists the first effect caused by opponents' skills.",
-          "skillIconId": "basic_image-1112"
+          "description": "Satono Crown gains movement speed.",
+          "skillIconId": "basic_image-8958"
         },
         {
           "id": "team_member_skill-97",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " A Worthy Challenge!♪",
+          "name": " Hidden Ace",
           "type": "Eater Skill",
-          "description": "For a brief period of time, all dishes Satono Diamond eats will increase her eating speed.",
-          "skillIconId": "basic_image-1078"
+          "description": "Satono Crown's server can use their server skill with no cooldown for a limited number of times.",
+          "skillIconId": "basic_image-8945"
         },
         {
           "id": "team_member_skill-98",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Hurtling Hurdles",
-          "name": " I'm Going to Pass You",
+          "name": " Ultimate Pressure",
           "type": null,
-          "description": "Happy Meek slows opponents around her.",
-          "skillIconId": "basic_image-1107"
+          "description": "Royce and Royce exhausts the stamina of opponents directly ahead of her.",
+          "skillIconId": "basic_image-8955"
         },
         {
           "id": "team_member_skill-99",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Blazing Baskets",
-          "name": " Vroom, Vroom",
+          "name": " Ultimate Bravado",
           "type": null,
-          "description": "Happy Meek fires 5 beams in a fan pattern that stuns opponents.",
-          "skillIconId": "basic_image-1114"
+          "description": "Royce and Royce stuns opponents around her, causing them to drop the ball.",
+          "skillIconId": "basic_image-8956"
         },
         {
           "id": "team_member_skill-100",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Seeking Shot III",
+          "name": " Warp Shot I",
           "type": "Ground Special",
-          "description": "A shot that chases down your target.",
-          "skillIconId": "basic_image-1095"
+          "description": "A shot that warps right to your target!",
+          "skillIconId": "basic_image-8937"
         },
         {
           "id": "team_member_skill-101",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Fork Shot II",
+          "name": " Fork Shot III",
           "type": "Air Special",
           "description": "A shot that forks toward your target!",
-          "skillIconId": "basic_image-1111"
+          "skillIconId": "basic_image-8972"
         },
         {
           "id": "team_member_skill-102",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Here's a Zig-Zag",
+          "name": " Ultimate Surprise",
           "type": "Ultimate Shot",
-          "description": "Happy Meek throws a ball that bounces off the walls in a zig-zag pattern, damaging any opponents hit.",
-          "skillIconId": "basic_image-1131"
+          "description": "Royce and Royce creates beams that traverse the court horizontally, damaging any opponents they touch.",
+          "skillIconId": "basic_image-8967"
         },
         {
           "id": "team_member_skill-103",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " B-Barrier",
+          "name": " Ultimate Prediction",
           "type": "Server Skill",
-          "description": "Happy Meek resists the first effect caused by opponents' skills.",
-          "skillIconId": "basic_image-1112"
+          "description": "Royce and Royce resists the first effect caused by opponents' skills.",
+          "skillIconId": "basic_image-8973"
         },
         {
           "id": "team_member_skill-104",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Happy Thoughts",
+          "name": " Ultimate Performance",
           "type": "Eater Skill",
-          "description": "Happy Meek slows all opposing servers.",
-          "skillIconId": "basic_image-1085"
+          "description": "For a brief period of time, all dishes Royce and Royce eats will increase her eating speed.",
+          "skillIconId": "basic_image-8926"
         },
         {
           "id": "team_member_skill-105",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Hurtling Hurdles",
-          "name": " Unfaltering Flower",
+          "name": " To Protect My Freedom",
           "type": null,
-          "description": "Sakura Laurel exhausts the stamina of opponents directly ahead of her.",
-          "skillIconId": "basic_image-1122"
+          "description": "Mr. C.B. exhausts the stamina of opponents around her.",
+          "skillIconId": "basic_image-8920"
         },
         {
           "id": "team_member_skill-106",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Blazing Baskets",
-          "name": " A Blizzard of Blossoms!",
+          "name": " Keep Up This Momentum",
           "type": null,
-          "description": "Sakura Laurel stuns opponents around her, causing them to drop the ball.",
-          "skillIconId": "basic_image-1123"
+          "description": "Mr. C.B. leaps forward, stunning opponents around her where she lands.",
+          "skillIconId": "basic_image-8948"
         },
         {
           "id": "team_member_skill-107",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Snake Shot I",
+          "name": " Warp Shot I",
           "type": "Ground Special",
-          "description": "A shot that slithers like a snake!",
-          "skillIconId": "basic_image-1082"
+          "description": "A shot that warps right to your target!",
+          "skillIconId": "basic_image-8937"
         },
         {
           "id": "team_member_skill-108",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Compressed Shot I",
+          "name": " Giant Shot I",
           "type": "Air Special",
-          "description": "A shot that uses a small, compressed ball!",
-          "skillIconId": "basic_image-1133"
+          "description": "A shot that drops a giant ball on your target!",
+          "skillIconId": "basic_image-8950"
         },
         {
           "id": "team_member_skill-109",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Dodgeball Demolition",
-          "name": " In Full Bloom!",
+          "name": " To Follow My Heart",
           "type": "Ultimate Shot",
-          "description": "Sakura Laurel lobs a ball high into the air that damages opponents within the target area when it lands.",
-          "skillIconId": "basic_image-1103"
+          "description": "Mr. C.B. leaps to the top end of the court and throws vertical fastballs that damage opponents.",
+          "skillIconId": "basic_image-8924"
         },
         {
           "id": "team_member_skill-110",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Early Blossom Gets the Win!",
+          "name": " Seize the Day",
           "type": "Server Skill",
-          "description": "Sakura Laurel gains movement speed.",
-          "skillIconId": "basic_image-1120"
+          "description": "Mr. C.B. performs a long dash, causing servers in her way to drop dishes.",
+          "skillIconId": "basic_image-8968"
         },
         {
           "id": "team_member_skill-111",
           "teamMemberId": "partyDash_Character-4",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Bloom Brighter!",
+          "name": " Let's Make Things Interesting",
           "type": "Eater Skill",
-          "description": "Sakura Laurel's server can use their server skill with no cooldown for a limited number of times.",
-          "skillIconId": "basic_image-1097"
+          "description": "Mr. C.B. drops her hat, stunning all opposing servers and causing them to drop dishes.",
+          "skillIconId": "basic_image-8953"
         },
         {
           "id": "team_member_skill-112",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Hurtling Hurdles",
-          "name": " ☆ Massively Marvelous Beam ★",
+          "name": " For My Team and My Home",
           "type": null,
-          "description": "Marvelous Sunday slows opponents directly ahead of her.",
-          "skillIconId": "basic_image-1080"
+          "description": "Oguri Cap surges ahead and greatly slows opponents directly behind her.",
+          "skillIconId": "basic_image-8947"
         },
         {
           "id": "team_member_skill-113",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Blazing Baskets",
-          "name": " Marvelous ☆ Majestic ★ Explosion",
+          "name": " For Those Who Believe in Me",
           "type": null,
-          "description": "Marvelous Sunday lobs a marvelous flower that knocks back surrounding opponents where it lands.",
-          "skillIconId": "basic_image-1088"
+          "description": "Oguri Cap dashes forward, stunning opponents and stealing the ball.",
+          "skillIconId": "basic_image-8942"
         },
         {
           "id": "team_member_skill-114",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Curve Shot III",
+          "name": " Piercing Shot III",
           "type": "Ground Special",
-          "description": "A shot that curves toward your target!",
-          "skillIconId": "basic_image-1115"
+          "description": "A shot that pierces through opponents.",
+          "skillIconId": "basic_image-8922"
         },
         {
           "id": "team_member_skill-115",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Bomb Shot II",
+          "name": " Homing Shot",
           "type": "Air Special",
-          "description": "A shot that explodes upon contact!",
-          "skillIconId": "basic_image-1090"
+          "description": "A shot that changes form to home in on your target.",
+          "skillIconId": "basic_image-8981"
         },
         {
           "id": "team_member_skill-116",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Dodgeball Demolition",
-          "name": " A World Bathed in Marvelous ☆",
+          "name": " Pulsating Palpitations",
           "type": "Ultimate Shot",
-          "description": "Marvelous Sunday blasts the entire court, damaging all opponents except those in the target area.",
-          "skillIconId": "basic_image-1096"
+          "description": "Oguri Cap throws balls at each opponent's location that deal damage in an area where they land.",
+          "skillIconId": "basic_image-8939"
         },
         {
           "id": "team_member_skill-117",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " ☆ Marvelous Burst ★",
+          "name": " Leaping Delivery",
           "type": "Server Skill",
-          "description": "Marvelous Sunday stuns servers around her, causing them to drop dishes.",
-          "skillIconId": "basic_image-1073"
+          "description": "Oguri Cap performs a long dash, causing servers in her way to drop dishes.",
+          "skillIconId": "basic_image-8968"
         },
         {
           "id": "team_member_skill-118",
           "teamMemberId": "partyDash_Character-3",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " More ☆ Marvelous ★",
+          "name": " The Beast Unleashed",
           "type": "Eater Skill",
-          "description": "Marvelous Sunday's server can use their server skill with no cooldown for a limited number of times.",
-          "skillIconId": "basic_image-1097"
+          "description": "For a brief period of time, all dishes Oguri Cap eats will increase her eating speed.",
+          "skillIconId": "basic_image-8926"
         },
         {
           "id": "team_member_skill-119",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Hurtling Hurdles",
-          "name": " Clenched Fist of a Challenger",
+          "name": " I'll Lead the Way!",
           "type": null,
-          "description": "Samson Big exhausts the stamina of opponents around her.",
-          "skillIconId": "basic_image-1072"
+          "description": "Kitasan Black surges ahead and stuns opponents directly behind her.",
+          "skillIconId": "basic_image-8941"
         },
         {
           "id": "team_member_skill-120",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Blazing Baskets",
-          "name": " Jump! Big Impact!",
+          "name": " Watch This!",
           "type": null,
-          "description": "Samson Big leaps forward, stunning opponents around her where she lands.",
-          "skillIconId": "basic_image-1100"
+          "description": "Kitasan Black lobs a firework ball that knocks back surrounding opponents where it lands.",
+          "skillIconId": "basic_image-8936"
         },
         {
           "id": "team_member_skill-121",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Seeking Shot II",
+          "name": " Split Shot I",
           "type": "Ground Special",
-          "description": "A shot that chases down your target!",
-          "skillIconId": "basic_image-1095"
+          "description": "A shot that splits one ball into three!",
+          "skillIconId": "basic_image-8949"
         },
         {
           "id": "team_member_skill-122",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Giant Shot I",
+          "name": " Accel Shot II",
           "type": "Air Special",
-          "description": "A shot that drops a giant ball on your target!",
-          "skillIconId": "basic_image-1102"
+          "description": "A shot that rapidly accelerates!",
+          "skillIconId": "basic_image-8931"
         },
         {
           "id": "team_member_skill-123",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Dodgeball Demolition",
-          "name": " I'm Gonna Make It Big!",
+          "name": " One Strike",
           "type": "Ultimate Shot",
-          "description": "Samson Big throws balls that travel in six lines out from center court, damaging any opponents they hit.",
-          "skillIconId": "basic_image-1084"
+          "description": "Kitasan Black leaps to the left end of the court and throws horizontal fastballs that damage opponents.",
+          "skillIconId": "basic_image-8977"
         },
         {
           "id": "team_member_skill-124",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Big Change!",
+          "name": " Feel the Festival Music",
           "type": "Server Skill",
-          "description": "Samson Big transforms the dishes she's currently holding into pleasing parfaits (rainbow dishes).",
-          "skillIconId": "basic_image-1077"
+          "description": "Kitasan Black gains movement speed.",
+          "skillIconId": "basic_image-8958"
         },
         {
           "id": "team_member_skill-125",
           "teamMemberId": "partyDash_Character-2",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Super Big Bulk!",
+          "name": " Festival Flame",
           "type": "Eater Skill",
-          "description": "For a brief period of time, all dishes Samson Big eats will increase her eating speed.",
-          "skillIconId": "basic_image-1078"
+          "description": "Kitasan Black's server can use their server skill a limited number of times with no cooldown.",
+          "skillIconId": "basic_image-8945"
         },
         {
           "id": "team_member_skill-126",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Hurtling Hurdles",
-          "name": " Spinning ☆ Sonic Boom",
+          "name": " I'll Shine Like a Diamond",
           "type": null,
-          "description": "Mayano Top Gun surges ahead and greatly slows opponents directly behind her.",
-          "skillIconId": "basic_image-1099"
+          "description": "Satono Diamond exhausts the stamina of opponents directly ahead of her.",
+          "skillIconId": "basic_image-8955"
         },
         {
           "id": "team_member_skill-127",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Blazing Baskets",
-          "name": " Clear the Runway!",
+          "name": " Diamonds Are Unbreakable",
           "type": null,
-          "description": "Mayano Top Gun dashes forward, stunning opponents and stealing the ball.",
-          "skillIconId": "basic_image-1094"
+          "description": "Satono Diamond knocks back opponents around her who don't have the ball.",
+          "skillIconId": "basic_image-8929"
         },
         {
           "id": "team_member_skill-128",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Warp Shot I",
+          "name": " Curve Shot I",
           "type": "Ground Special",
-          "description": "A shot that warps right to your target!",
-          "skillIconId": "basic_image-1089"
+          "description": "A shot that curves toward your target!",
+          "skillIconId": "basic_image-8960"
         },
         {
           "id": "team_member_skill-129",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Drop Shot I",
+          "name": " Double Shot I",
           "type": "Air Special",
-          "description": "A shot that drops the ball right on top of your target!",
-          "skillIconId": "basic_image-1116"
+          "description": "A shot that splits one ball into two!",
+          "skillIconId": "basic_image-8966"
         },
         {
           "id": "team_member_skill-130",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Shining ☆ Shot",
+          "name": " I'll Smash Through Any Jinx!",
           "type": "Ultimate Shot",
-          "description": "Mayano Top Gun leaps to the top end of the court and throws vertical fastballs that damage opponents.",
-          "skillIconId": "basic_image-1076"
+          "description": "Satono Diamond throws balls that travel in six lines out from center court, damaging any opponents they hit.",
+          "skillIconId": "basic_image-8932"
         },
         {
           "id": "team_member_skill-131",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Vapor Cone ☆ Collision",
+          "name": " This Light Will Never Stop Shining!",
           "type": "Server Skill",
-          "description": "Mayano Top Gun stuns servers around her, causing them to drop dishes.",
-          "skillIconId": "basic_image-1073"
+          "description": "Satono Diamond resists the first effect caused by opponents' skills.",
+          "skillIconId": "basic_image-8973"
         },
         {
           "id": "team_member_skill-132",
           "teamMemberId": "partyDash_Character-1",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Crash Landing on Food ☆",
+          "name": " A Worthy Challenge!♪",
           "type": "Eater Skill",
-          "description": "Mayano Top Gun drops a paper airplane, stunning all opposing servers and causing them to drop dishes.",
-          "skillIconId": "basic_image-1105"
+          "description": "For a brief period of time, all dishes Satono Diamond eats will increase her eating speed.",
+          "skillIconId": "basic_image-8926"
         },
         {
           "id": "team_member_skill-133",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Hurtling Hurdles",
-          "name": " Pulverizing Step",
+          "name": " I'm Going to Pass You",
           "type": null,
-          "description": "Narita Brian surges ahead and stuns opponents directly behind her.",
-          "skillIconId": "basic_image-1093"
+          "description": "Happy Meek slows opponents around her.",
+          "skillIconId": "basic_image-8970"
         },
         {
           "id": "team_member_skill-134",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Blazing Baskets",
-          "name": " Fangs Bared, Claws Sharpened",
+          "name": " Vroom, Vroom",
           "type": null,
-          "description": "Narita Brian fires 5 beams in a fan pattern that stun opponents.",
-          "skillIconId": "basic_image-1114"
+          "description": "Happy Meek fires 5 beams in a fan pattern that stuns opponents.",
+          "skillIconId": "basic_image-8965"
         },
         {
           "id": "team_member_skill-135",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Split Shot I",
+          "name": " Seeking Shot III",
           "type": "Ground Special",
-          "description": "A shot that splits one ball into three!",
-          "skillIconId": "basic_image-1101"
+          "description": "A shot that chases down your target.",
+          "skillIconId": "basic_image-8943"
         },
         {
           "id": "team_member_skill-136",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Dodgeball Demolition",
-          "name": " Double Shot II",
+          "name": " Fork Shot II",
           "type": "Air Special",
-          "description": "A shot that splits one ball into two!",
-          "skillIconId": "basic_image-1108"
+          "description": "A shot that forks toward your target!",
+          "skillIconId": "basic_image-8972"
         },
         {
           "id": "team_member_skill-137",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Dodgeball Demolition",
-          "name": " On the Hunt",
+          "name": " Here's a Zig-Zag",
           "type": "Ultimate Shot",
-          "description": "Narita Brian creates beams that traverse the court horizontally, damaging any opponents they touch.",
-          "skillIconId": "basic_image-1124"
+          "description": "Happy Meek throws a ball that bounces off the walls in a zig-zag pattern, damaging any opponents hit.",
+          "skillIconId": "basic_image-8985"
         },
         {
           "id": "team_member_skill-138",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " True Aim",
+          "name": " B-Barrier",
           "type": "Server Skill",
-          "description": "Narita Brian performs a long dash, causing servers in her way to drop dishes.",
-          "skillIconId": "basic_image-1109"
+          "description": "Happy Meek resists the first effect caused by opponents' skills.",
+          "skillIconId": "basic_image-8973"
         },
         {
           "id": "team_member_skill-139",
           "teamMemberId": "partyDash_Character-0",
           "mainEvent": "Gourmet Gauntlet",
-          "name": " Hunger Unleashed",
+          "name": " Happy Thoughts",
           "type": "Eater Skill",
-          "description": "For a brief period of time, all dishes Narita Brian eats will increase her eating speed.",
-          "skillIconId": "basic_image-1078"
+          "description": "Happy Meek slows all opposing servers.",
+          "skillIconId": "basic_image-8933"
         },
         {
           "id": "team_member_skill-140",
@@ -2774,7 +2774,7 @@
           "name": " Show Me Everything... I'll Devour You All!",
           "type": null,
           "description": "Still in Love surges ahead and stuns opponents directly behind her.",
-          "skillIconId": "basic_image-1093"
+          "skillIconId": "basic_image-8941"
         },
         {
           "id": "team_member_skill-141",
@@ -2783,7 +2783,7 @@
           "name": " No One Else Can Have It",
           "type": null,
           "description": "Still in Love dashes forward, stunning opponents and stealing the ball.",
-          "skillIconId": "basic_image-1094"
+          "skillIconId": "basic_image-8942"
         },
         {
           "id": "team_member_skill-142",
@@ -2792,7 +2792,7 @@
           "name": " Curve Shot II",
           "type": "Ground Special",
           "description": "A shot that curves toward your target!",
-          "skillIconId": "basic_image-1115"
+          "skillIconId": "basic_image-8960"
         },
         {
           "id": "team_member_skill-143",
@@ -2801,7 +2801,7 @@
           "name": " Nutty Shot I",
           "type": "Air Special",
           "description": "A shot that flies fast and straight!",
-          "skillIconId": "basic_image-1075"
+          "skillIconId": "basic_image-8923"
         },
         {
           "id": "team_member_skill-144",
@@ -2810,7 +2810,7 @@
           "name": " You Can't Escape",
           "type": "Ultimate Shot",
           "description": "Still in Love throws balls that travel in six lines out from the center court, damaging any opponents they hit.",
-          "skillIconId": "basic_image-1084"
+          "skillIconId": "basic_image-8932"
         },
         {
           "id": "team_member_skill-145",
@@ -2819,7 +2819,7 @@
           "name": " Drown for Me",
           "type": "Server Skill",
           "description": "Still in Love leaves a circle on the ground around herself that slows opponents.",
-          "skillIconId": "basic_image-1117"
+          "skillIconId": "basic_image-8975"
         },
         {
           "id": "team_member_skill-146",
@@ -2828,7 +2828,7 @@
           "name": " Let's Get Carried Away",
           "type": "Eater Skill",
           "description": "Still in Love slows all opposing servers.",
-          "skillIconId": "basic_image-1085"
+          "skillIconId": "basic_image-8933"
         },
         {
           "id": "team_member_skill-147",
@@ -2837,7 +2837,7 @@
           "name": " Machan Is the Main Character",
           "type": null,
           "description": "Aston Machan slows opponents around her.",
-          "skillIconId": "basic_image-1107"
+          "skillIconId": "basic_image-8970"
         },
         {
           "id": "team_member_skill-148",
@@ -2846,7 +2846,7 @@
           "name": " Spread the Word: #Machan",
           "type": null,
           "description": "Aston Machan fires 5 beams in a fan pattern that stuns opponents.",
-          "skillIconId": "basic_image-1114"
+          "skillIconId": "basic_image-8965"
         },
         {
           "id": "team_member_skill-149",
@@ -2855,7 +2855,7 @@
           "name": " Piercing Shot II",
           "type": "Ground Special",
           "description": "A shot that pierces through opponents!",
-          "skillIconId": "basic_image-1074"
+          "skillIconId": "basic_image-8922"
         },
         {
           "id": "team_member_skill-150",
@@ -2864,7 +2864,7 @@
           "name": " Drop Shot I",
           "type": "Air Special",
           "description": "A shot that drops the ball right on top of your target!",
-          "skillIconId": "basic_image-1116"
+          "skillIconId": "basic_image-8963"
         },
         {
           "id": "team_member_skill-151",
@@ -2873,7 +2873,7 @@
           "name": " Machan Beam",
           "type": "Ultimate Shot",
           "description": "Aston Machan leaps to the left end of the court and throws horizontal fastballs that damage opponents.",
-          "skillIconId": "basic_image-1119"
+          "skillIconId": "basic_image-8977"
         },
         {
           "id": "team_member_skill-152",
@@ -2882,7 +2882,7 @@
           "name": " Cute, Aren't I?",
           "type": "Server Skill",
           "description": "Aston Machan lobs a Machan Doll. If a server steps on it, they drop dishes and are stunned.",
-          "skillIconId": "basic_image-1140"
+          "skillIconId": "basic_image-8988"
         },
         {
           "id": "team_member_skill-153",
@@ -2891,7 +2891,7 @@
           "name": " Look at Me, Okay?",
           "type": "Eater Skill",
           "description": "Aston Machan slows all opposing servers.",
-          "skillIconId": "basic_image-1085"
+          "skillIconId": "basic_image-8933"
         },
         {
           "id": "team_member_skill-154",
@@ -2900,7 +2900,7 @@
           "name": " Leave Them in the Dust—Tansy!☆",
           "type": null,
           "description": "Sweep Tosho exhausts the stamina of opponents around her.",
-          "skillIconId": "basic_image-1072"
+          "skillIconId": "basic_image-8920"
         },
         {
           "id": "team_member_skill-155",
@@ -2909,7 +2909,7 @@
           "name": " Ka-Boom—Physostegia!☆",
           "type": null,
           "description": "Sweep Tosho lobs a magical star that knocks back surrounding opponents where it lands.",
-          "skillIconId": "basic_image-1088"
+          "skillIconId": "basic_image-8936"
         },
         {
           "id": "team_member_skill-156",
@@ -2918,7 +2918,7 @@
           "name": " Warp Shot I",
           "type": "Ground Special",
           "description": "A shot that warps right to your target!",
-          "skillIconId": "basic_image-1089"
+          "skillIconId": "basic_image-8937"
         },
         {
           "id": "team_member_skill-157",
@@ -2927,7 +2927,7 @@
           "name": " Double Shot II",
           "type": "Air Special",
           "description": "A shot that splits one ball into two!",
-          "skillIconId": "basic_image-1108"
+          "skillIconId": "basic_image-8966"
         },
         {
           "id": "team_member_skill-158",
@@ -2936,7 +2936,7 @@
           "name": " Shock—Gloriosa!☆",
           "type": "Ultimate Shot",
           "description": "Sweep Tosho throws balls at each opponent's location that deal damage in an area where they land.",
-          "skillIconId": "basic_image-1091"
+          "skillIconId": "basic_image-8939"
         },
         {
           "id": "team_member_skill-159",
@@ -2945,7 +2945,7 @@
           "name": " Da-Dum—Althaea!☆",
           "type": "Server Skill",
           "description": "Sweep Tosho transforms the dishes she's currently holding into pleasing parfaits (rainbow dishes).",
-          "skillIconId": "basic_image-1077"
+          "skillIconId": "basic_image-8925"
         },
         {
           "id": "team_member_skill-160",
@@ -2954,7 +2954,7 @@
           "name": " Burst—Hypericum!☆",
           "type": "Eater Skill",
           "description": "Sweep Tosho drops a magical star, stunning all opposing servers and causing them to drop dishes.",
-          "skillIconId": "basic_image-1105"
+          "skillIconId": "basic_image-8953"
         },
         {
           "id": "team_member_skill-161",
@@ -2963,7 +2963,7 @@
           "name": " Stream of Coolness",
           "type": null,
           "description": "Vodka surges ahead and greatly slows opponents directly behind her.",
-          "skillIconId": "basic_image-1099"
+          "skillIconId": "basic_image-8947"
         },
         {
           "id": "team_member_skill-162",
@@ -2972,7 +2972,7 @@
           "name": " Front Flip Dive",
           "type": null,
           "description": "Vodka leaps forward, stunning opponents around her where she lands.",
-          "skillIconId": "basic_image-1100"
+          "skillIconId": "basic_image-8948"
         },
         {
           "id": "team_member_skill-163",
@@ -2981,7 +2981,7 @@
           "name": " Split Shot II",
           "type": "Ground Special",
           "description": "A shot that splits one ball into three!",
-          "skillIconId": "basic_image-1101"
+          "skillIconId": "basic_image-8949"
         },
         {
           "id": "team_member_skill-164",
@@ -2990,7 +2990,7 @@
           "name": " Fork Shot II",
           "type": "Air Special",
           "description": "A shot that forks toward your target!",
-          "skillIconId": "basic_image-1111"
+          "skillIconId": "basic_image-8972"
         },
         {
           "id": "team_member_skill-165",
@@ -2999,7 +2999,7 @@
           "name": " Winding Shot",
           "type": "Ultimate Shot",
           "description": "Vodka throws a ball that bounces off the walls in a zig-zag pattern, damaging any opponents hit.",
-          "skillIconId": "basic_image-1131"
+          "skillIconId": "basic_image-8985"
         },
         {
           "id": "team_member_skill-166",
@@ -3008,7 +3008,7 @@
           "name": " Drivin' in Top Gear",
           "type": "Server Skill",
           "description": "Vodka performs a long dash, causing servers in her way to drop dishes.",
-          "skillIconId": "basic_image-1109"
+          "skillIconId": "basic_image-8968"
         },
         {
           "id": "team_member_skill-167",
@@ -3017,7 +3017,7 @@
           "name": " Engines—Full Throttle",
           "type": "Eater Skill",
           "description": "For a brief period of time, all dishes Vodka eats will increase her eating speed.",
-          "skillIconId": "basic_image-1078"
+          "skillIconId": "basic_image-8926"
         },
         {
           "id": "team_member_skill-168",
@@ -3026,7 +3026,7 @@
           "name": " That No. 1 Spot Is Mine!",
           "type": null,
           "description": "Daiwa Scarlet slows opponents directly ahead of her.",
-          "skillIconId": "basic_image-1080"
+          "skillIconId": "basic_image-8928"
         },
         {
           "id": "team_member_skill-169",
@@ -3035,7 +3035,7 @@
           "name": " Clear the Way!",
           "type": null,
           "description": "Daiwa Scarlet stuns opponents around her, causing them to drop the ball.",
-          "skillIconId": "basic_image-1123"
+          "skillIconId": "basic_image-8956"
         },
         {
           "id": "team_member_skill-170",
@@ -3044,7 +3044,7 @@
           "name": " Seeking Shot I",
           "type": "Ground Special",
           "description": "A shot that chases down your target!",
-          "skillIconId": "basic_image-1095"
+          "skillIconId": "basic_image-8943"
         },
         {
           "id": "team_member_skill-171",
@@ -3053,7 +3053,7 @@
           "name": " Giant Shot I",
           "type": "Air Special",
           "description": "A shot that drops a giant ball on your target!",
-          "skillIconId": "basic_image-1102"
+          "skillIconId": "basic_image-8950"
         },
         {
           "id": "team_member_skill-172",
@@ -3062,7 +3062,7 @@
           "name": " A Perfect KO!",
           "type": "Ultimate Shot",
           "description": "Daiwa Scarlet blasts the entire court, damaging all opponents except those in the target area.",
-          "skillIconId": "basic_image-1096"
+          "skillIconId": "basic_image-8944"
         },
         {
           "id": "team_member_skill-173",
@@ -3071,7 +3071,7 @@
           "name": " This Isn't For You!",
           "type": "Server Skill",
           "description": "Daiwa Scarlet stuns servers around her, causing them to drop dishes.",
-          "skillIconId": "basic_image-1073"
+          "skillIconId": "basic_image-8921"
         },
         {
           "id": "team_member_skill-174",
@@ -3080,7 +3080,7 @@
           "name": " No Slacking Off!",
           "type": "Eater Skill",
           "description": "Daiwa Scarlet's server can use their server skill a limited number of times with no cooldown.",
-          "skillIconId": "basic_image-1097"
+          "skillIconId": "basic_image-8945"
         },
         {
           "id": "team_member_skill-175",
@@ -3089,7 +3089,7 @@
           "name": " Mighty Teio's Mighty Advance!",
           "type": null,
           "description": "Tokai Teio surges ahead and stuns opponents directly behind her.",
-          "skillIconId": "basic_image-1093"
+          "skillIconId": "basic_image-8941"
         },
         {
           "id": "team_member_skill-176",
@@ -3098,7 +3098,7 @@
           "name": " Mighty Teio's Mighty Leap!",
           "type": null,
           "description": "Tokai Teio leaps forward, stunning opponents around her where she lands.",
-          "skillIconId": "basic_image-1100"
+          "skillIconId": "basic_image-8948"
         },
         {
           "id": "team_member_skill-177",
@@ -3107,7 +3107,7 @@
           "name": " Curve Shot III",
           "type": "Ground Special",
           "description": "A shot that curves toward your target!",
-          "skillIconId": "basic_image-1115"
+          "skillIconId": "basic_image-8960"
         },
         {
           "id": "team_member_skill-178",
@@ -3116,7 +3116,7 @@
           "name": " Accel Shot I",
           "type": "Air Special",
           "description": "A shot that rapidly accelerates!",
-          "skillIconId": "basic_image-1083"
+          "skillIconId": "basic_image-8931"
         },
         {
           "id": "team_member_skill-179",
@@ -3125,7 +3125,7 @@
           "name": " Mighty Teio's Genius Shot!",
           "type": "Ultimate Shot",
           "description": "Tokai Teio throws a ball that bounces off the walls in a zig-zag pattern, damaging any opponents hit.",
-          "skillIconId": "basic_image-1131"
+          "skillIconId": "basic_image-8985"
         },
         {
           "id": "team_member_skill-180",
@@ -3134,7 +3134,7 @@
           "name": " Mighty Teio's Minute Delivery!",
           "type": "Server Skill",
           "description": "Tokai Teio performs a long dash, causing servers in her way to drop dishes.",
-          "skillIconId": "basic_image-1109"
+          "skillIconId": "basic_image-8968"
         },
         {
           "id": "team_member_skill-181",
@@ -3143,7 +3143,7 @@
           "name": " Mighty Teio's Maximum Gluttony!",
           "type": "Eater Skill",
           "description": "For a brief period of time, all dishes Tokai Teio eats will increase her eating speed.",
-          "skillIconId": "basic_image-1078"
+          "skillIconId": "basic_image-8926"
         },
         {
           "id": "team_member_skill-182",
@@ -3152,7 +3152,7 @@
           "name": " I'll Give This Everything I've Got!",
           "type": null,
           "description": "Tsurumaru Tsuyoshi slows opponents around her.",
-          "skillIconId": "basic_image-1107"
+          "skillIconId": "basic_image-8970"
         },
         {
           "id": "team_member_skill-183",
@@ -3161,7 +3161,7 @@
           "name": " Go Get 'Em , Tsuyoshi!",
           "type": null,
           "description": "Tsurumaru Tsuyoshi dashes forward, stunning opponents and stealing the ball.",
-          "skillIconId": "basic_image-1094"
+          "skillIconId": "basic_image-8942"
         },
         {
           "id": "team_member_skill-184",
@@ -3170,7 +3170,7 @@
           "name": " Seeking Shot III",
           "type": "Ground Special",
           "description": "A shot that chases down your target!",
-          "skillIconId": "basic_image-1095"
+          "skillIconId": "basic_image-8943"
         },
         {
           "id": "team_member_skill-185",
@@ -3179,7 +3179,7 @@
           "name": " Double Shot III",
           "type": "Air Special",
           "description": "A shot that splits one ball into two!",
-          "skillIconId": "basic_image-1108"
+          "skillIconId": "basic_image-8966"
         },
         {
           "id": "team_member_skill-186",
@@ -3188,7 +3188,7 @@
           "name": " Time for My Secret Weapon!",
           "type": "Ultimate Shot",
           "description": "Tsurumaru Tsuyoshi lobs a ball high into the air that damages opponents within the target area when it lands.",
-          "skillIconId": "basic_image-1103"
+          "skillIconId": "basic_image-8951"
         },
         {
           "id": "team_member_skill-187",
@@ -3197,7 +3197,7 @@
           "name": " Time to Dig In My Heels!",
           "type": "Server Skill",
           "description": "Tsurumaru Tsuyoshi resists the first effect caused by opponents' skills.",
-          "skillIconId": "basic_image-1112"
+          "skillIconId": "basic_image-8973"
         },
         {
           "id": "team_member_skill-188",
@@ -3206,7 +3206,7 @@
           "name": " Safety First!",
           "type": "Eater Skill",
           "description": "Tsurumaru Tsuyoshi slows all opposing servers.",
-          "skillIconId": "basic_image-1085"
+          "skillIconId": "basic_image-8933"
         },
         {
           "id": "team_member_skill-189",
@@ -3215,7 +3215,7 @@
           "name": " On Top of the World",
           "type": null,
           "description": "Symboli Rudolf surges ahead and greatly slows opponents directly behind her.",
-          "skillIconId": "basic_image-1099"
+          "skillIconId": "basic_image-8947"
         },
         {
           "id": "team_member_skill-190",
@@ -3224,7 +3224,7 @@
           "name": " Cut the Gordian Knot",
           "type": null,
           "description": "Symboli Rudolf stuns opponents around her, causing them to drop the ball.",
-          "skillIconId": "basic_image-1123"
+          "skillIconId": "basic_image-8956"
         },
         {
           "id": "team_member_skill-191",
@@ -3233,7 +3233,7 @@
           "name": " Split Shot III",
           "type": "Ground Special",
           "description": "A shot that splits one ball into three!",
-          "skillIconId": "basic_image-1101"
+          "skillIconId": "basic_image-8949"
         },
         {
           "id": "team_member_skill-192",
@@ -3242,7 +3242,7 @@
           "name": " Compressed Shot I",
           "type": "Air Special",
           "description": "A shot that uses a small, compressed ball!",
-          "skillIconId": "basic_image-1133"
+          "skillIconId": "basic_image-8957"
         },
         {
           "id": "team_member_skill-193",
@@ -3251,7 +3251,7 @@
           "name": " Unparalleled",
           "type": "Ultimate Shot",
           "description": "Symboli Rudolf leaps to the left end of the court and throws horizontal fastballs that damage opponents.",
-          "skillIconId": "basic_image-1119"
+          "skillIconId": "basic_image-8977"
         },
         {
           "id": "team_member_skill-194",
@@ -3260,7 +3260,7 @@
           "name": " Victory is Inevitable",
           "type": "Server Skill",
           "description": "Symboli Rudolf stuns servers around her, causing them to drop dishes.",
-          "skillIconId": "basic_image-1073"
+          "skillIconId": "basic_image-8921"
         },
         {
           "id": "team_member_skill-195",
@@ -3269,7 +3269,7 @@
           "name": " Give This Your All",
           "type": "Eater Skill",
           "description": "Symboli Rudolf's server can use their server skill a limited number of times with no cooldown.",
-          "skillIconId": "basic_image-1097"
+          "skillIconId": "basic_image-8945"
         },
         {
           "id": "team_member_skill-196",
@@ -3278,7 +3278,7 @@
           "name": " I Shall Lead the Pack!",
           "type": null,
           "description": "Mejiro McQueen exhausts the stamina of opponents around her.",
-          "skillIconId": "basic_image-1072"
+          "skillIconId": "basic_image-8920"
         },
         {
           "id": "team_member_skill-197",
@@ -3287,7 +3287,7 @@
           "name": " Victory Is in My Sights",
           "type": null,
           "description": "Mejiro McQueen knocks back opponents around her who don't have the ball.",
-          "skillIconId": "basic_image-1081"
+          "skillIconId": "basic_image-8929"
         },
         {
           "id": "team_member_skill-198",
@@ -3296,7 +3296,7 @@
           "name": " Piercing Shot I",
           "type": "Ground Special",
           "description": "A shot that pierces through opponents!",
-          "skillIconId": "basic_image-1074"
+          "skillIconId": "basic_image-8922"
         },
         {
           "id": "team_member_skill-199",
@@ -3305,7 +3305,7 @@
           "name": " Bomb Shot I",
           "type": "Air Special",
           "description": "A shot that explodes on contact!",
-          "skillIconId": "basic_image-1090"
+          "skillIconId": "basic_image-8938"
         },
         {
           "id": "team_member_skill-200",
@@ -3314,7 +3314,7 @@
           "name": " Witness My Fastball",
           "type": "Ultimate Shot",
           "description": "Mejiro McQueen leaps to the top end of the court and throws vertical fastballs that damage opponents.",
-          "skillIconId": "basic_image-1076"
+          "skillIconId": "basic_image-8924"
         },
         {
           "id": "team_member_skill-201",
@@ -3323,7 +3323,7 @@
           "name": " I Believe in Your Prowess",
           "type": "Server Skill",
           "description": "Mejiro McQueen transforms the dishes she's currently holding into pleasing parfaits (rainbow dishes).",
-          "skillIconId": "basic_image-1077"
+          "skillIconId": "basic_image-8925"
         },
         {
           "id": "team_member_skill-202",
@@ -3332,7 +3332,7 @@
           "name": " Time to Indulge...",
           "type": "Eater Skill",
           "description": "For a brief period of time, all dishes Mejiro McQueen eats will increase her eating speed.",
-          "skillIconId": "basic_image-1078"
+          "skillIconId": "basic_image-8926"
         },
         {
           "id": "team_member_skill-203",
@@ -3341,7 +3341,7 @@
           "name": " Get a Taste of This Golshi-Stamped Pie",
           "type": null,
           "description": "Gold Ship lobs irresistible pies that entice opponents to stop and take a bite, delaying them.",
-          "skillIconId": "basic_image-1149"
+          "skillIconId": "basic_image-8997"
         },
         {
           "id": "team_member_skill-204",
@@ -3350,7 +3350,7 @@
           "name": " Time to Start a Legend",
           "type": null,
           "description": "Gold Ship lobs a cupcake that knocks back surrounding opponents where it lands.",
-          "skillIconId": "basic_image-1088"
+          "skillIconId": "basic_image-8936"
         },
         {
           "id": "team_member_skill-205",
@@ -3359,7 +3359,7 @@
           "name": " Warp Shot II",
           "type": "Ground Special",
           "description": "A shot that warps right to your target!",
-          "skillIconId": "basic_image-1089"
+          "skillIconId": "basic_image-8937"
         },
         {
           "id": "team_member_skill-206",
@@ -3368,7 +3368,7 @@
           "name": " Fork Shot I",
           "type": "Air Special",
           "description": "A shot that forks toward your target!",
-          "skillIconId": "basic_image-1111"
+          "skillIconId": "basic_image-8972"
         },
         {
           "id": "team_member_skill-207",
@@ -3377,7 +3377,7 @@
           "name": " Life's Got Its Ups and Downs",
           "type": "Ultimate Shot",
           "description": "Gold Ship throws a ball that bounces off the walls in a zig-zag pattern, damaging any opponents hit.",
-          "skillIconId": "basic_image-1131"
+          "skillIconId": "basic_image-8985"
         },
         {
           "id": "team_member_skill-208",
@@ -3386,7 +3386,7 @@
           "name": " Slippery When Ripe",
           "type": "Server Skill",
           "description": "Gold Ship lobs a banana peel. If a server slips on it, they drop dishes and are stunned.",
-          "skillIconId": "basic_image-1140"
+          "skillIconId": "basic_image-8988"
         },
         {
           "id": "team_member_skill-209",
@@ -3395,7 +3395,7 @@
           "name": " Bowling Ball Attack",
           "type": "Eater Skill",
           "description": "Gold Ship drops a washbowl, stunning all opposing servers and causing them to drop dishes.",
-          "skillIconId": "basic_image-1105"
+          "skillIconId": "basic_image-8953"
         },
         {
           "id": "team_member_skill-210",
@@ -3404,7 +3404,7 @@
           "name": " Gate to Wire and Beyond",
           "type": null,
           "description": "Silence Suzuka surges ahead and stuns opponents directly behind her.",
-          "skillIconId": "basic_image-1093"
+          "skillIconId": "basic_image-8941"
         },
         {
           "id": "team_member_skill-211",
@@ -3413,7 +3413,7 @@
           "name": " Ride the Wind",
           "type": null,
           "description": "Silence Suzuka dashes forward, stunning opponents and stealing the ball.",
-          "skillIconId": "basic_image-1094"
+          "skillIconId": "basic_image-8942"
         },
         {
           "id": "team_member_skill-212",
@@ -3422,7 +3422,7 @@
           "name": " Warp Shot II",
           "type": "Ground Special",
           "description": "A shot that warps right to your target!",
-          "skillIconId": "basic_image-1089"
+          "skillIconId": "basic_image-8937"
         },
         {
           "id": "team_member_skill-213",
@@ -3431,7 +3431,7 @@
           "name": " Nutty Shot I",
           "type": "Air Special",
           "description": "A shot that flies fast and straight!",
-          "skillIconId": "basic_image-1075"
+          "skillIconId": "basic_image-8923"
         },
         {
           "id": "team_member_skill-214",
@@ -3440,7 +3440,7 @@
           "name": " Beyond the Speed of Sound",
           "type": "Ultimate Shot",
           "description": "Silence Suzuka lobs a ball high into the air that damages opponents within the target area when it lands.",
-          "skillIconId": "basic_image-1103"
+          "skillIconId": "basic_image-8951"
         },
         {
           "id": "team_member_skill-215",
@@ -3449,7 +3449,7 @@
           "name": " Speedy Delivery",
           "type": "Server Skill",
           "description": "Silence Suzuka gains movement speed.",
-          "skillIconId": "basic_image-1120"
+          "skillIconId": "basic_image-8958"
         },
         {
           "id": "team_member_skill-216",
@@ -3458,7 +3458,7 @@
           "name": " Shall We Work Together?",
           "type": "Eater Skill",
           "description": "Silence Suzuka's server can use their server skill a limited number of times with no cooldown.",
-          "skillIconId": "basic_image-1097"
+          "skillIconId": "basic_image-8945"
         },
         {
           "id": "team_member_skill-217",
@@ -3467,7 +3467,7 @@
           "name": " One More Opponent to Overtake",
           "type": null,
           "description": "Mejiro Dober exhausts the stamina of opponents around her.",
-          "skillIconId": "basic_image-1072"
+          "skillIconId": "basic_image-8920"
         },
         {
           "id": "team_member_skill-218",
@@ -3476,7 +3476,7 @@
           "name": " Don't Get In My Way!",
           "type": null,
           "description": "Mejiro Dober stuns opponents around her, causing them to drop the ball.",
-          "skillIconId": "basic_image-1123"
+          "skillIconId": "basic_image-8956"
         },
         {
           "id": "team_member_skill-219",
@@ -3485,7 +3485,7 @@
           "name": " Snake Shot I",
           "type": "Ground Special",
           "description": "A shot that slithers like a snake!",
-          "skillIconId": "basic_image-1082"
+          "skillIconId": "basic_image-8930"
         },
         {
           "id": "team_member_skill-220",
@@ -3494,7 +3494,7 @@
           "name": " Double Shot I",
           "type": "Air Special",
           "description": "A shot that splits one ball into two!",
-          "skillIconId": "basic_image-1108"
+          "skillIconId": "basic_image-8966"
         },
         {
           "id": "team_member_skill-221",
@@ -3503,7 +3503,7 @@
           "name": " Taste My Determination",
           "type": "Ultimate Shot",
           "description": "Mejiro Dober throws balls that travel in six lines out from center court, damaging any opponents they hit.",
-          "skillIconId": "basic_image-1084"
+          "skillIconId": "basic_image-8932"
         },
         {
           "id": "team_member_skill-222",
@@ -3512,7 +3512,7 @@
           "name": " This Is My Resolve",
           "type": "Server Skill",
           "description": "Mejiro Dober stuns servers around her, causing them to drop dishes.",
-          "skillIconId": "basic_image-1073"
+          "skillIconId": "basic_image-8921"
         },
         {
           "id": "team_member_skill-223",
@@ -3521,7 +3521,7 @@
           "name": " I'm Still in This!",
           "type": "Eater Skill",
           "description": "Mejiro Dober summons a dog, stunning all opposing servers and causing them to drop dishes.",
-          "skillIconId": "basic_image-1105"
+          "skillIconId": "basic_image-8953"
         },
         {
           "id": "team_member_skill-224",
@@ -3530,7 +3530,7 @@
           "name": " Tempest Trap",
           "type": null,
           "description": "Air Groove surges ahead and greatly shows opponents directly behind her.",
-          "skillIconId": "basic_image-1099"
+          "skillIconId": "basic_image-8947"
         },
         {
           "id": "team_member_skill-225",
@@ -3539,7 +3539,7 @@
           "name": " Approaching Azure",
           "type": null,
           "description": "Air Groove fires 5 beams in a fan pattern that stun opponents.",
-          "skillIconId": "basic_image-1114"
+          "skillIconId": "basic_image-8965"
         },
         {
           "id": "team_member_skill-226",
@@ -3548,7 +3548,7 @@
           "name": " Piercing Shot II",
           "type": "Ground Special",
           "description": "A shot that pierces through opponents.",
-          "skillIconId": "basic_image-1074"
+          "skillIconId": "basic_image-8922"
         },
         {
           "id": "team_member_skill-227",
@@ -3557,7 +3557,7 @@
           "name": " Fork Shot III",
           "type": "Air Special",
           "description": "A shot that forks toward your target.",
-          "skillIconId": "basic_image-1111"
+          "skillIconId": "basic_image-8972"
         },
         {
           "id": "team_member_skill-228",
@@ -3566,7 +3566,7 @@
           "name": " Absolute Azure Flame",
           "type": "Ultimate Shot",
           "description": "Air Groove blasts the entire court, damaging all opponents except those in the target area.",
-          "skillIconId": "basic_image-1096"
+          "skillIconId": "basic_image-8944"
         },
         {
           "id": "team_member_skill-229",
@@ -3575,7 +3575,7 @@
           "name": " Turbulent Tempest",
           "type": "Server Skill",
           "description": "Air Groove stuns servers around her, causing them to drop dishes.",
-          "skillIconId": "basic_image-1073"
+          "skillIconId": "basic_image-8921"
         },
         {
           "id": "team_member_skill-230",
@@ -3584,7 +3584,7 @@
           "name": " Blessing of the Empress",
           "type": "Eater Skill",
           "description": "Air Groove's server can use their server skill a limited number of times with no cooldown.",
-          "skillIconId": "basic_image-1097"
+          "skillIconId": "basic_image-8945"
         },
         {
           "id": "team_member_skill-231",
@@ -3593,7 +3593,7 @@
           "name": " Shall We Take It Easy?",
           "type": null,
           "description": "Mejiro Bright slows opponents directly ahead of her.",
-          "skillIconId": "basic_image-1080"
+          "skillIconId": "basic_image-8928"
         },
         {
           "id": "team_member_skill-232",
@@ -3602,7 +3602,7 @@
           "name": " Clearing Barrier",
           "type": null,
           "description": "Mejiro Bright knocks back opponents around her who don't have the ball.",
-          "skillIconId": "basic_image-1081"
+          "skillIconId": "basic_image-8929"
         },
         {
           "id": "team_member_skill-233",
@@ -3611,7 +3611,7 @@
           "name": " Seeking Shot I",
           "type": "Ground Special",
           "description": "A shot that chases down your target!",
-          "skillIconId": "basic_image-1095"
+          "skillIconId": "basic_image-8943"
         },
         {
           "id": "team_member_skill-234",
@@ -3620,7 +3620,7 @@
           "name": " Bomb Shot II",
           "type": "Air Special",
           "description": "A shot that explodes upon contact!",
-          "skillIconId": "basic_image-1090"
+          "skillIconId": "basic_image-8938"
         },
         {
           "id": "team_member_skill-235",
@@ -3629,7 +3629,7 @@
           "name": " Growing Beam",
           "type": "Ultimate Shot",
           "description": "Mejiro Bright leaps to the left end of the court and throws horizontal fastballs that damage opponents.",
-          "skillIconId": "basic_image-1119"
+          "skillIconId": "basic_image-8977"
         },
         {
           "id": "team_member_skill-236",
@@ -3638,7 +3638,7 @@
           "name": " Pleasant Power",
           "type": "Server Skill",
           "description": "Mejiro Bright leaves a circle on the ground around herself that slows opponents.",
-          "skillIconId": "basic_image-1117"
+          "skillIconId": "basic_image-8975"
         },
         {
           "id": "team_member_skill-237",
@@ -3647,7 +3647,7 @@
           "name": " Relaxation Time",
           "type": "Eater Skill",
           "description": "Mejiro Bright slows all opposing servers.",
-          "skillIconId": "basic_image-1085"
+          "skillIconId": "basic_image-8933"
         },
         {
           "id": "team_member_skill-238",
@@ -3656,7 +3656,7 @@
           "name": " Can't Lose With Fortune's Blessing",
           "type": null,
           "description": "Matikanefukukitaru slows opponents around her.",
-          "skillIconId": "basic_image-1107"
+          "skillIconId": "basic_image-8970"
         },
         {
           "id": "team_member_skill-239",
@@ -3665,7 +3665,7 @@
           "name": " Bom-Bom-Bomber Blessing",
           "type": null,
           "description": "Matikanefukukitaru lobs a lucky cat that knocks back surrounding opponents where it lands.",
-          "skillIconId": "basic_image-1088"
+          "skillIconId": "basic_image-8936"
         },
         {
           "id": "team_member_skill-240",
@@ -3674,7 +3674,7 @@
           "name": " Curve Shot I",
           "type": "Ground Special",
           "description": "A shot that curves toward your target!",
-          "skillIconId": "basic_image-1115"
+          "skillIconId": "basic_image-8960"
         },
         {
           "id": "team_member_skill-241",
@@ -3683,7 +3683,7 @@
           "name": " Homing Shot",
           "type": "Air Special",
           "description": "A shot that changes form to home in on your target!",
-          "skillIconId": "basic_image-1127"
+          "skillIconId": "basic_image-8981"
         },
         {
           "id": "team_member_skill-242",
@@ -3692,7 +3692,7 @@
           "name": " Grand Fortune—Pencil Rolling",
           "type": "Ultimate Shot",
           "description": "Matikanefukukitaru creates beams that traverse the court horizontally, damaging any opponents they touch.",
-          "skillIconId": "basic_image-1124"
+          "skillIconId": "basic_image-8967"
         },
         {
           "id": "team_member_skill-243",
@@ -3701,7 +3701,7 @@
           "name": " Hoiya! Great Misfortune to All",
           "type": "Server Skill",
           "description": "Matikanefukukitaru lobs a slip of great misfortune. If a server steps on it, they drop dishes and are stunned.",
-          "skillIconId": "basic_image-1104"
+          "skillIconId": "basic_image-8952"
         },
         {
           "id": "team_member_skill-244",
@@ -3710,7 +3710,7 @@
           "name": " Miss Nya Descends",
           "type": "Eater Skill",
           "description": "Matikanefukukitaru drops a lucky cat, stunning all opposing servers and causing them to drop dishes.",
-          "skillIconId": "basic_image-1105"
+          "skillIconId": "basic_image-8953"
         },
         {
           "id": "team_member_skill-245",
@@ -3719,7 +3719,7 @@
           "name": " Think You Can Hold On Longer than Me?!",
           "type": null,
           "description": "Special Week exhausts the stamina of opponents directly ahead of her.",
-          "skillIconId": "basic_image-1122"
+          "skillIconId": "basic_image-8955"
         },
         {
           "id": "team_member_skill-246",
@@ -3728,7 +3728,7 @@
           "name": " I Won't Give Up!",
           "type": null,
           "description": "Special Week stuns opponents around her, causing them to drop the ball.",
-          "skillIconId": "basic_image-1123"
+          "skillIconId": "basic_image-8956"
         },
         {
           "id": "team_member_skill-247",
@@ -3737,7 +3737,7 @@
           "name": " Seeking Shot II",
           "type": "Ground Special",
           "description": "A shot that chases down your target!",
-          "skillIconId": "basic_image-1095"
+          "skillIconId": "basic_image-8943"
         },
         {
           "id": "team_member_skill-248",
@@ -3746,7 +3746,7 @@
           "name": " Nutty Shot I",
           "type": "Air Special",
           "description": "A shot that flies fast and straight!",
-          "skillIconId": "basic_image-1075"
+          "skillIconId": "basic_image-8923"
         },
         {
           "id": "team_member_skill-249",
@@ -3755,7 +3755,7 @@
           "name": " A Straight Shot to My Dreams",
           "type": "Ultimate Shot",
           "description": "Special Week leaps to the left end of the court and throws horizontal fastballs that damage opponents.",
-          "skillIconId": "basic_image-1119"
+          "skillIconId": "basic_image-8977"
         },
         {
           "id": "team_member_skill-250",
@@ -3764,7 +3764,7 @@
           "name": " That Won't Work!",
           "type": "Server Skill",
           "description": "Special Week resists the first effect caused by opponents' skills.",
-          "skillIconId": "basic_image-1112"
+          "skillIconId": "basic_image-8973"
         },
         {
           "id": "team_member_skill-251",
@@ -3773,7 +3773,7 @@
           "name": " Pedal to the Gullet!",
           "type": "Eater Skill",
           "description": "For a brief period of time, all dishes Special Week eats will increase her eating speed.",
-          "skillIconId": "basic_image-1078"
+          "skillIconId": "basic_image-8926"
         },
         {
           "id": "team_member_skill-252",
@@ -3782,7 +3782,7 @@
           "name": " Pride Comes Before a Fall",
           "type": null,
           "description": "Grass Wonder exhausts the stamina of opponents around her.",
-          "skillIconId": "basic_image-1072"
+          "skillIconId": "basic_image-8920"
         },
         {
           "id": "team_member_skill-253",
@@ -3791,7 +3791,7 @@
           "name": " Never Fear, Never Falter",
           "type": null,
           "description": "Grass Wonder knocks back opponents around her who don't have the ball.",
-          "skillIconId": "basic_image-1081"
+          "skillIconId": "basic_image-8929"
         },
         {
           "id": "team_member_skill-254",
@@ -3800,7 +3800,7 @@
           "name": " Piercing Shot III",
           "type": "Ground Special",
           "description": "A shot that pierces through opponents!",
-          "skillIconId": "basic_image-1074"
+          "skillIconId": "basic_image-8922"
         },
         {
           "id": "team_member_skill-255",
@@ -3809,7 +3809,7 @@
           "name": " Accel Shot II",
           "type": "Air Special",
           "description": "A shot that rapidly accelerates!",
-          "skillIconId": "basic_image-1083"
+          "skillIconId": "basic_image-8931"
         },
         {
           "id": "team_member_skill-256",
@@ -3818,7 +3818,7 @@
           "name": " Out of the Frying Pan, into the Fire",
           "type": "Ultimate Shot",
           "description": "Grass Wonder creates beams that traverse the court horizontally, damaging any opponents they touch.",
-          "skillIconId": "basic_image-1124"
+          "skillIconId": "basic_image-8967"
         },
         {
           "id": "team_member_skill-257",
@@ -3827,7 +3827,7 @@
           "name": " Good Things Don't Last Forever",
           "type": "Server Skill",
           "description": "Grass Wonder leaves a circle on the ground around herself that slows opponents.",
-          "skillIconId": "basic_image-1117"
+          "skillIconId": "basic_image-8975"
         },
         {
           "id": "team_member_skill-258",
@@ -3836,7 +3836,7 @@
           "name": " Slow and Steady Now",
           "type": "Eater Skill",
           "description": "Grass Wonder slows all opposing servers.",
-          "skillIconId": "basic_image-1085"
+          "skillIconId": "basic_image-8933"
         },
         {
           "id": "team_member_skill-259",
@@ -3845,7 +3845,7 @@
           "name": " Preparations Complete",
           "type": null,
           "description": "Seiun Sky surges ahead and greatly slows opponents directly behind her.",
-          "skillIconId": "basic_image-1099"
+          "skillIconId": "basic_image-8947"
         },
         {
           "id": "team_member_skill-260",
@@ -3854,7 +3854,7 @@
           "name": " Wanna Take the Bait?",
           "type": null,
           "description": "Seiun Sky fires 5 beams in a fan pattern that stun opponents.",
-          "skillIconId": "basic_image-1114"
+          "skillIconId": "basic_image-8965"
         },
         {
           "id": "team_member_skill-261",
@@ -3863,7 +3863,7 @@
           "name": " Split Shot I",
           "type": "Ground Special",
           "description": "A shot that splits one ball into three!",
-          "skillIconId": "basic_image-1101"
+          "skillIconId": "basic_image-8949"
         },
         {
           "id": "team_member_skill-262",
@@ -3872,7 +3872,7 @@
           "name": " Drop Shot I",
           "type": "Air Special",
           "description": "A shot that drops the ball right on top of your target!",
-          "skillIconId": "basic_image-1116"
+          "skillIconId": "basic_image-8963"
         },
         {
           "id": "team_member_skill-263",
@@ -3881,7 +3881,7 @@
           "name": " A Sunny Day, a Big Catch",
           "type": "Ultimate Shot",
           "description": "Seiun Sky throws a ball at each opponent's location that deal damage in an area where they land.",
-          "skillIconId": "basic_image-1091"
+          "skillIconId": "basic_image-8939"
         },
         {
           "id": "team_member_skill-264",
@@ -3890,7 +3890,7 @@
           "name": " Match the Tide",
           "type": "Server Skill",
           "description": "Seiun Sky gains movement speed.",
-          "skillIconId": "basic_image-1120"
+          "skillIconId": "basic_image-8958"
         },
         {
           "id": "team_member_skill-265",
@@ -3899,7 +3899,7 @@
           "name": " Look What I Caught",
           "type": "Eater Skill",
           "description": "Seiun Sky drops a tuna, stunning all opposing servers and causing them to drop dishes.",
-          "skillIconId": "basic_image-1105"
+          "skillIconId": "basic_image-8953"
         },
         {
           "id": "team_member_skill-266",
@@ -3908,7 +3908,7 @@
           "name": " Enjoy the Second-Rate View from Behind!",
           "type": null,
           "description": "King Halo surges ahead and stuns opponents directly behind her.",
-          "skillIconId": "basic_image-1093"
+          "skillIconId": "basic_image-8941"
         },
         {
           "id": "team_member_skill-267",
@@ -3917,7 +3917,7 @@
           "name": " Clear the Way for Your King!",
           "type": null,
           "description": "King Halo dashes forward, stunning opponents and stealing the ball.",
-          "skillIconId": "basic_image-1094"
+          "skillIconId": "basic_image-8942"
         },
         {
           "id": "team_member_skill-268",
@@ -3926,7 +3926,7 @@
           "name": " Curve Shot II",
           "type": "Ground Special",
           "description": "A shot that curves toward your target!",
-          "skillIconId": "basic_image-1115"
+          "skillIconId": "basic_image-8960"
         },
         {
           "id": "team_member_skill-269",
@@ -3935,7 +3935,7 @@
           "name": " Compressed Shot I",
           "type": "Air Special",
           "description": "A shot that uses a small, compressed ball!",
-          "skillIconId": "basic_image-1133"
+          "skillIconId": "basic_image-8957"
         },
         {
           "id": "team_member_skill-270",
@@ -3944,7 +3944,7 @@
           "name": " Kneel Before My Power!",
           "type": "Ultimate Shot",
           "description": "King Halo lobs a ball high into the air that damages opponents within the target area when it lands.",
-          "skillIconId": "basic_image-1103"
+          "skillIconId": "basic_image-8951"
         },
         {
           "id": "team_member_skill-271",
@@ -3953,7 +3953,7 @@
           "name": " Behold My First-Rate Dash!",
           "type": "Server Skill",
           "description": "King Halo performs a long dash, causing servers in her way to drop dishes.",
-          "skillIconId": "basic_image-1109"
+          "skillIconId": "basic_image-8968"
         },
         {
           "id": "team_member_skill-272",
@@ -3962,7 +3962,7 @@
           "name": " Keep Working Hard for Me",
           "type": "Eater Skill",
           "description": "King Halo's server can use their server skill a limited number of times with no cooldown.",
-          "skillIconId": "basic_image-1097"
+          "skillIconId": "basic_image-8945"
         },
         {
           "id": "team_member_skill-273",
@@ -3971,7 +3971,7 @@
           "name": " Eat My Condor Dust!",
           "type": null,
           "description": "El Condor Pasa slows opponents around her.",
-          "skillIconId": "basic_image-1107"
+          "skillIconId": "basic_image-8970"
         },
         {
           "id": "team_member_skill-274",
@@ -3980,7 +3980,7 @@
           "name": " Condor Press!",
           "type": null,
           "description": "El Condor Pasa leaps forward, stunning opponents around her where she lands.",
-          "skillIconId": "basic_image-1100"
+          "skillIconId": "basic_image-8948"
         },
         {
           "id": "team_member_skill-275",
@@ -3989,7 +3989,7 @@
           "name": " Snake Shot I",
           "type": "Ground Special",
           "description": "A shot that slithers like a snake!",
-          "skillIconId": "basic_image-1082"
+          "skillIconId": "basic_image-8930"
         },
         {
           "id": "team_member_skill-276",
@@ -3998,7 +3998,7 @@
           "name": " Giant Shot I",
           "type": "Air Special",
           "description": "A shot that drops a giant ball on your target!",
-          "skillIconId": "basic_image-1102"
+          "skillIconId": "basic_image-8950"
         },
         {
           "id": "team_member_skill-277",
@@ -4007,7 +4007,7 @@
           "name": " Condor Shot!",
           "type": "Ultimate Shot",
           "description": "El Condor Pasa throws a ball that bounces off the walls in a zig-zag pattern, damaging any opponents hit.",
-          "skillIconId": "basic_image-1131"
+          "skillIconId": "basic_image-8985"
         },
         {
           "id": "team_member_skill-278",
@@ -4016,7 +4016,7 @@
           "name": " Condor Bomber!",
           "type": "Server Skill",
           "description": "El Condor Pasa stuns servers around her, causing them to drop dishes.",
-          "skillIconId": "basic_image-1073"
+          "skillIconId": "basic_image-8921"
         },
         {
           "id": "team_member_skill-279",
@@ -4025,7 +4025,7 @@
           "name": " Condor Drop!",
           "type": "Eater Skill",
           "description": "El Condor Pasa calls down a bird, stunning all opposing servers and causing them to drop dishes.",
-          "skillIconId": "basic_image-1105"
+          "skillIconId": "basic_image-8953"
         }
       ],
       "index": {},

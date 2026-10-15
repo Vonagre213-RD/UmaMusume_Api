@@ -11,7 +11,7 @@ export async function scrapeBiography(page: Page): Promise<Result<Biography_Entr
 		const hasSection = await page.locator("div:has(h2#Biography)").locator(`//div[h2[@id='Biography']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
-			throw new ReportError("section not found", "src/scraper/main_page/scrapeBiography.ts", "warning", page.url(), "section not found");
+			throw new ReportError("section not found", "src/scraper/main_page/scrapeBiography.ts", "warning", page.url(), "section not found", "section_not_found");
 		}
 
 		let quote: string | null = null;
@@ -55,10 +55,10 @@ export async function scrapeBiography(page: Page): Promise<Result<Biography_Entr
 						return error(err);
 					}
 					if (err instanceof Error) {
-						addErrorToReport(err.message, "warning", "src/scraper/scraper/scrapeBiography.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/scraper/scrapeBiography.ts", page.url(), err, "scrape_generic");
 						return error(err);
 					}
-					addErrorToReport(Error(String(err)).message, "warning", "src/scraper/scraper/scrapeBiography.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/scraper/scrapeBiography.ts", page.url(), Error(String(err)), "scrape_generic");
 					return error(parseError(err));
 				}
 			}
@@ -92,11 +92,11 @@ export async function scrapeBiography(page: Page): Promise<Result<Biography_Entr
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/scraper/scrapeBiography.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/scraper/scrapeBiography.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
 
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/scraper/scrapeBiography.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/scraper/scrapeBiography.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

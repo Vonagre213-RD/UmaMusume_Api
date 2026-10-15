@@ -33,7 +33,7 @@ export async function scrapePartyDashMainPage(page: Page): Promise<Result<PartyD
 			mainPage.trivia = trivia.value;
 		}
 
-		mainPage.gamePicture = (await getImage(page, page.locator("figure"), UMAMUSUME_WIKI_BASE_URL, "All the events in the game, pictured from the release trailer.", RESOURCESPATHS.party_dash.gamemodes)) as BasicImageType;
+		mainPage.gamePicture = (await getImage(page.locator("figure"), "All the events in the game, pictured from the release trailer.", RESOURCESPATHS.party_dash.gamemodes)) as BasicImageType;
 
 		await page.goto(`${UMAMUSUME_WIKI_BASE_URL}/Umamusume:_Pretty_Derby_%E2%80%93_Party_Dash`);
 
@@ -45,10 +45,10 @@ export async function scrapePartyDashMainPage(page: Page): Promise<Result<PartyD
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_party_dash_main_page.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_party_dash_main_page.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_party_dash_main_page.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_party_dash_main_page.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

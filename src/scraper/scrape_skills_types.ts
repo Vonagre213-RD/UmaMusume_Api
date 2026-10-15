@@ -36,7 +36,7 @@ export async function scrapeSkillsTypes(page: Page): Promise<Result<SkillsPage, 
 				const rows: SkillTableEntry[] = [];
 
 				for (const row of entry) {
-					const icons = await Promise.all([...row.icon].map(async (i) => await buildImageData(page, i, UMAMUSUME_WIKI_BASE_URL)));
+					const icons = await Promise.all([...row.icon].map(async (i) => await buildImageData(i)));
 
 					const newRow: SkillTableEntry = {
 						icon: icons as BasicImageType[],
@@ -73,10 +73,10 @@ export async function scrapeSkillsTypes(page: Page): Promise<Result<SkillsPage, 
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/scrape_skills_types.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/scrape_skills_types.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/scrape_skills_types.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/scrape_skills_types.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

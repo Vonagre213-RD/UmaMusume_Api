@@ -10,13 +10,13 @@ export default async function scrapeCategories(page: Page): Promise<Result<strin
 		const hasSection = await page.locator(SELECTORS.categoriesItems).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
-			throw new ReportError("section not found", "src/scraper/main_page/scrapeCategories.ts", "warning", page.url(), "section not found");
+			throw new ReportError("section not found", "src/scraper/main_page/scrapeCategories.ts", "warning", page.url(), "section not found", "section_not_found");
 		}
 
 		const categories = await page.locator(SELECTORS.categoriesItems).allTextContents();
 
 		if (categories.length === 0) {
-			throw new ReportError("section not found", "src/scraper/main_page/scrapeCategories.ts", "warning", page.url(), "categories length was 0");
+			throw new ReportError("empty section", "src/scraper/main_page/scrapeCategories.ts", "warning", page.url(), "categories length was 0", "empty_section");
 		}
 
 		return ok(categories);
@@ -27,10 +27,10 @@ export default async function scrapeCategories(page: Page): Promise<Result<strin
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/main_page/scrape_categories.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/main_page/scrape_categories.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/main_page/scrape_categories.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/main_page/scrape_categories.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

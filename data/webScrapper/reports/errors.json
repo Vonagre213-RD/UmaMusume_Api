@@ -1,214 +1,70 @@
 [
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Yayoi_Akikawa\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Yayoi_Akikawa\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "section_not_found",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Tazuna_Hayakawa\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Tazuna_Hayakawa\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "empty_section",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Special_Week\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Special_Week\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "element_not_found",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/El_Condor_Pasa\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/El_Condor_Pasa\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "page_navigation",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Grass_Wonder\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Grass_Wonder\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "tooltip_timeout",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Seiun_Sky\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Seiun_Sky\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "scrape_generic",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/King_Halo\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/King_Halo\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "image_download_http",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Aston_Machan\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Aston_Machan\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "image_download_write",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Daiwa_Scarlet\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Daiwa_Scarlet\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "image_convert",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Vodka\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Vodka\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "image_url_resolve",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Still_in_Love\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Still_in_Love\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "data_parse",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Sweep_Tosho\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Sweep_Tosho\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "data_insert",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Gold_Ship\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Gold_Ship\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "db_query",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Mejiro_McQueen\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Mejiro_McQueen\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "db_write",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Symboli_Rudolf\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Symboli_Rudolf\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "network_timeout",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Tokai_Teio\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Tokai_Teio\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
+    "sectionName": "network_request",
+    "errors": []
   },
   {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Tsurumaru_Tsuyoshi\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Tsurumaru_Tsuyoshi\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
-  },
-  {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Air_Groove\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Air_Groove\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
-  },
-  {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Silence_Suzuka\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Silence_Suzuka\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
-  },
-  {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Mejiro_Dober\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Mejiro_Dober\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
-  },
-  {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/Mejiro_Bright\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/Mejiro_Bright\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Prologue_(Party_Dash)",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
-  },
-  {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/File:Gourmet_Gauntlet_Eyecatch.jpg\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/File:Gourmet_Gauntlet_Eyecatch.jpg\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Party_Dash:Gourmet_Gauntlet",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
-  },
-  {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/File:Gourmet_Gauntlet_Introduction.png\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/File:Gourmet_Gauntlet_Introduction.png\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Party_Dash:Gourmet_Gauntlet",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
-  },
-  {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/File:Gourmet_Gauntlet_Start.png\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/File:Gourmet_Gauntlet_Start.png\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Party_Dash:Gourmet_Gauntlet",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
-  },
-  {
-    "message": "page.goto: net::ERR_ABORTED at https://umamusu.wiki/File:Gourmet_Gauntlet_Game.png\nCall log:\n\u001b[2m  - navigating to \"https://umamusu.wiki/File:Gourmet_Gauntlet_Game.png\", waiting until \"load\"\u001b[22m\n",
-    "level": "warning",
-    "url": "https://umamusu.wiki/Party_Dash:Gourmet_Gauntlet",
-    "module": "src/scraper/helpers/get_img_url_in_best_quality.ts",
-    "name": "Error"
-  },
-  {
-    "message": "fetch failed",
-    "level": "warning",
-    "url": "https://umamusu.wikiundefined",
-    "module": "src/imagesDownloader/imagesDownloader.ts",
-    "cause": {
-      "errno": -3008,
-      "code": "ENOTFOUND",
-      "syscall": "getaddrinfo",
-      "hostname": "umamusu.wikiundefined"
-    },
-    "name": "TypeError"
-  },
-  {
-    "message": "Failed to parse URL from 0.0",
-    "level": "warning",
-    "url": "0.0",
-    "module": "src/imagesDownloader/imagesDownloader.ts",
-    "cause": {
-      "code": "ERR_INVALID_URL",
-      "input": "0.0"
-    },
-    "name": "TypeError"
-  },
-  {
-    "message": "fetch failed",
-    "level": "warning",
-    "url": "https://umamusu.wikiundefined",
-    "module": "src/imagesDownloader/imagesDownloader.ts",
-    "cause": {
-      "errno": -3008,
-      "code": "ENOTFOUND",
-      "syscall": "getaddrinfo",
-      "hostname": "umamusu.wikiundefined"
-    },
-    "name": "TypeError"
+    "sectionName": "unknown",
+    "errors": []
   }
 ]

@@ -11,7 +11,7 @@ export default async function scrapeHorseQuote(page: Page): Promise<Result<IrlHo
 		const hasSection = await page.locator(SELECTORS.irlIntroductionParagraph).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
-			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseQuote.ts", "warning", page.url(), "section not found");
+			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseQuote.ts", "warning", page.url(), "section not found", "section_not_found");
 		}
 
 		const hasStilizedQuote = await page.locator(SELECTORS.irlQuoteContent).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
@@ -20,7 +20,7 @@ export default async function scrapeHorseQuote(page: Page): Promise<Result<IrlHo
 			const hasQuoteRawText = await page.locator(SELECTORS.quoteInfoboxBlockquote).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 			if (!hasQuoteRawText) {
-				throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseQuote.ts", "warning", page.url(), "Quote doesn't has raw text");
+				throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseQuote.ts", "warning", page.url(), "Quote doesn't has raw text", "section_not_found");
 			}
 
 			const quoteContentRawText = await page.locator(SELECTORS.quoteInfoboxBlockquote).textContent();
@@ -55,10 +55,10 @@ export default async function scrapeHorseQuote(page: Page): Promise<Result<IrlHo
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseQuote.ts", page.url(), err);
+			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseQuote.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseQuote.ts", page.url(), Error(String(err)));
+		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseQuote.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

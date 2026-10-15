@@ -1,9 +1,59 @@
 [
   {
     "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/14.png",
+      "name": "Beyond Dreams",
+      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/13.png",
+      "path": "./resources/media/game/scenarios/Beyond_Dreams.png"
+    },
+    "releaseDate": "2026-02-23",
+    "hasSecretEvents": false,
+    "scenarioLinks": [
+      "Espoir City",
+      "Loves Only You",
+      "Red Desire",
+      "Forever Young",
+      "Casino Drive",
+      "Marche Lorraine"
+    ],
+    "statsCap": {
+      "speed": 2100,
+      "stamina": 1700,
+      "power": 1700,
+      "guts": 1700,
+      "wit": 1800
+    },
+    "name": "Beyond Dreams"
+  },
+  {
+    "logo": {
+      "name": "Yukoma Hot Springs",
+      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/12.png",
+      "path": "./resources/media/game/scenarios/Yukoma_Hot_Springs.png"
+    },
+    "releaseDate": "2025-10-28",
+    "hasSecretEvents": true,
+    "scenarioLinks": [
+      "Tokai Teio",
+      "Mihono Bourbon",
+      "Transcend",
+      "Hokko Tarumae",
+      "Wonder Acute",
+      "Kiyoko Hoshina"
+    ],
+    "statsCap": {
+      "speed": 1900,
+      "stamina": 1800,
+      "power": 1700,
+      "guts": 1700,
+      "wit": 1400
+    },
+    "name": "Yukoma Hot Springs"
+  },
+  {
+    "logo": {
       "name": "Tracen-ken",
-      "path": "/game/scenarios/Tracen-ken.png"
+      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/14.png",
+      "path": "./resources/media/game/scenarios/Tracen-ken.png"
     },
     "releaseDate": "2026-06-28",
     "hasSecretEvents": true,
@@ -27,84 +77,33 @@
   },
   {
     "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/13.png",
-      "name": "Beyond Dreams",
-      "path": "/game/scenarios/Beyond_Dreams.png"
+      "name": "Run, Mecha Umamusume!",
+      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/9.png",
+      "path": "./resources/media/game/scenarios/Run__Mecha_Umamusume!.png"
     },
-    "releaseDate": "2026-02-23",
-    "hasSecretEvents": false,
-    "scenarioLinks": [
-      "Espoir City",
-      "Loves Only You",
-      "Red Desire",
-      "Forever Young",
-      "Casino Drive",
-      "Marche Lorraine"
-    ],
-    "statsCap": {
-      "speed": 2100,
-      "stamina": 1700,
-      "power": 1700,
-      "guts": 1700,
-      "wit": 1800
-    },
-    "name": "Beyond Dreams"
-  },
-  {
-    "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/12.png",
-      "name": "Yukoma Hot Springs",
-      "path": "/game/scenarios/Yukoma_Hot_Springs.png"
-    },
-    "releaseDate": "2025-10-28",
+    "releaseDate": "2024-10-28",
     "hasSecretEvents": true,
     "scenarioLinks": [
-      "Tokai Teio",
-      "Mihono Bourbon",
-      "Transcend",
-      "Hokko Tarumae",
-      "Wonder Acute",
-      "Kiyoko Hoshina"
+      "Biwa Hayahide",
+      "Narita Taishin",
+      "Air Shakur",
+      "Symboli Kris S",
+      "Tanino Gimlet"
     ],
     "statsCap": {
-      "speed": 1900,
-      "stamina": 1800,
-      "power": 1700,
-      "guts": 1700,
-      "wit": 1400
-    },
-    "name": "Yukoma Hot Springs"
-  },
-  {
-    "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/11.png",
-      "name": "Design Your Island",
-      "path": "/game/scenarios/Design_Your_Island.png"
-    },
-    "releaseDate": "2025-06-26",
-    "hasSecretEvents": true,
-    "scenarioLinks": [
-      "Tamamo Cross",
-      "Mejiro Ryan",
-      "Ines Fujin",
-      "Gold City",
-      "Sakura Chiyono O",
-      "Tucker Bryne"
-    ],
-    "statsCap": {
-      "speed": 1850,
+      "speed": 1750,
       "stamina": 1700,
-      "power": 1700,
-      "guts": 1600,
+      "power": 1500,
+      "guts": 1300,
       "wit": 1300
     },
-    "name": "Design Your Island"
+    "name": "Run, Mecha Umamusume!"
   },
   {
     "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/10.png",
       "name": "The Twinkle Legends",
-      "path": "/game/scenarios/The_Twinkle_Legends.png"
+      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/10.png",
+      "path": "./resources/media/game/scenarios/The_Twinkle_Legends.png"
     },
     "releaseDate": "2025-02-23",
     "hasSecretEvents": true,
@@ -127,58 +126,29 @@
   },
   {
     "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/9.png",
-      "name": "Run, Mecha Umamusume!",
-      "path": "/game/scenarios/Run,_Mecha_Umamusume!.png"
+      "name": "Grand Masters",
+      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/5.png",
+      "path": "./resources/media/game/scenarios/Grand_Masters.png"
     },
-    "releaseDate": "2024-10-28",
+    "releaseDate": "2023-02-23",
     "hasSecretEvents": true,
     "scenarioLinks": [
-      "Biwa Hayahide",
-      "Narita Taishin",
-      "Air Shakur",
-      "Symboli Kris S",
-      "Tanino Gimlet"
+      "Darley Arabian"
     ],
     "statsCap": {
-      "speed": 1750,
-      "stamina": 1700,
+      "speed": 1500,
+      "stamina": 1400,
       "power": 1500,
       "guts": 1300,
       "wit": 1300
     },
-    "name": "Run, Mecha Umamusume!"
+    "name": "Grand Masters"
   },
   {
     "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/8.png",
-      "name": "Great Food Festival",
-      "path": "/game/scenarios/Great_Food_Festival.png"
-    },
-    "releaseDate": "2024-06-25",
-    "hasSecretEvents": true,
-    "scenarioLinks": [
-      "Special Week",
-      "Hishi Akebono",
-      "Rice Shower",
-      "Nishino Flower",
-      "Katsuragi Ace",
-      "Yayoi Akikawa"
-    ],
-    "statsCap": {
-      "speed": 1750,
-      "stamina": 1000,
-      "power": 1700,
-      "guts": 1700,
-      "wit": 1350
-    },
-    "name": "Great Food Festival"
-  },
-  {
-    "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/7.png",
       "name": "U.A.F. Ready GO!",
-      "path": "/game/scenarios/U.A.F._Ready_GO!.png"
+      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/7.png",
+      "path": "./resources/media/game/scenarios/U_A_F__Ready_GO!.png"
     },
     "releaseDate": "2024-02-23",
     "hasSecretEvents": true,
@@ -201,79 +171,9 @@
   },
   {
     "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/6.png",
-      "name": "Project L'Arc",
-      "path": "/game/scenarios/Project_L'Arc.png"
-    },
-    "releaseDate": "2023-08-23",
-    "hasSecretEvents": false,
-    "scenarioLinks": [
-      "Gold Ship",
-      "El Condor Pasa",
-      "Manhattan Cafe",
-      "Nakayama Festa",
-      "Satono Diamond",
-      "Sirius Symboli",
-      "Tap Dance City",
-      "Orfevre",
-      "Blast Onepiece",
-      "Chrono Genesis",
-      "Kiseki",
-      "Victoire Pisa",
-      "Mei Satake"
-    ],
-    "statsCap": {
-      "speed": 1600,
-      "stamina": 1600,
-      "power": 1500,
-      "guts": 1500,
-      "wit": 1300
-    },
-    "name": "Project L'Arc"
-  },
-  {
-    "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/5.png",
-      "name": "Grand Masters",
-      "path": "/game/scenarios/Grand_Masters.png"
-    },
-    "releaseDate": "2023-02-23",
-    "hasSecretEvents": true,
-    "scenarioLinks": [
-      "Darley Arabian"
-    ],
-    "statsCap": {
-      "speed": 1500,
-      "stamina": 1400,
-      "power": 1500,
-      "guts": 1300,
-      "wit": 1300
-    },
-    "name": "Grand Masters"
-  },
-  {
-    "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/4.png",
-      "name": "Make a New Track",
-      "path": "/game/scenarios/Make_a_New_Track.png"
-    },
-    "releaseDate": "2022-02-23",
-    "hasSecretEvents": false,
-    "scenarioLinks": [],
-    "statsCap": {
-      "speed": 1200,
-      "stamina": 1900,
-      "power": 1200,
-      "guts": 1200,
-      "wit": 1500
-    },
-    "name": "Make a New Track"
-  },
-  {
-    "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/3.png",
       "name": "Grand Live",
-      "path": "/game/scenarios/Grand_Live.png"
+      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/3.png",
+      "path": "./resources/media/game/scenarios/Grand_Live.png"
     },
     "releaseDate": "2022-08-23",
     "hasSecretEvents": true,
@@ -295,9 +195,29 @@
   },
   {
     "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/2.png",
+      "name": "Ura Finals",
+      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/1.png",
+      "path": "./resources/media/game/scenarios/Ura_Finals.png"
+    },
+    "releaseDate": "2021-02-24",
+    "hasSecretEvents": true,
+    "scenarioLinks": [
+      "Aoi Kiryuin"
+    ],
+    "statsCap": {
+      "speed": 1400,
+      "stamina": 1400,
+      "power": 1400,
+      "guts": 1400,
+      "wit": 1400
+    },
+    "name": "Ura Finals"
+  },
+  {
+    "logo": {
       "name": "Aoharu Hai",
-      "path": "/game/scenarios/Aoharu_Hai.png"
+      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/2.png",
+      "path": "./resources/media/game/scenarios/Aoharu_Hai.png"
     },
     "releaseDate": "2021-08-29",
     "hasSecretEvents": true,
@@ -319,22 +239,45 @@
   },
   {
     "logo": {
-      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/1.png",
-      "name": "Ura Finals",
-      "path": "/game/scenarios/Ura_Finals.png"
+      "name": "Make a New Track",
+      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/4.png",
+      "path": "./resources/media/game/scenarios/Make_a_New_Track.png"
     },
-    "releaseDate": "2021-02-24",
+    "releaseDate": "2022-02-23",
+    "hasSecretEvents": false,
+    "scenarioLinks": [],
+    "statsCap": {
+      "speed": 1200,
+      "stamina": 1900,
+      "power": 1200,
+      "guts": 1200,
+      "wit": 1500
+    },
+    "name": "Make a New Track"
+  },
+  {
+    "logo": {
+      "name": "Design Your Island",
+      "url": "https://media.gametora.com/umamusume/scenarios/hero/thumb/11.png",
+      "path": "./resources/media/game/scenarios/Design_Your_Island.png"
+    },
+    "releaseDate": "2025-06-26",
     "hasSecretEvents": true,
     "scenarioLinks": [
-      "Aoi Kiryuin"
+      "Tamamo Cross",
+      "Mejiro Ryan",
+      "Ines Fujin",
+      "Gold City",
+      "Sakura Chiyono O",
+      "Tucker Bryne"
     ],
     "statsCap": {
-      "speed": 1400,
-      "stamina": 1400,
-      "power": 1400,
-      "guts": 1400,
-      "wit": 1400
+      "speed": 1850,
+      "stamina": 1700,
+      "power": 1700,
+      "guts": 1600,
+      "wit": 1300
     },
-    "name": "Ura Finals"
+    "name": "Design Your Island"
   }
 ]

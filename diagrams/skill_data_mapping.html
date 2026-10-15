@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UmaMusume — Skill Data Mapping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      /* Backgrounds */
+      --bg: linear-gradient(145deg, #080b14 0%, #0e1525 60%, #160e28 100%);
+      --card: rgba(17, 22, 40, 0.85);
+      --card-border: rgba(255, 255, 255, 0.07);
+      --code-bg: #06080f;
+
+      /* Text */
+      --text: #e8eaf6;
+      --muted: #8b92a9;
+      --dim: #505670;
+
+      /* Source file accent colors */
+      --skills-col: #06b6d4;
+      /* cyan  — skills.json         */
+      --charcard-col: #a855f7;
+      /* purple — character-cards.json */
+      --supcard-col: #10b981;
+      /* green  — support-cards.json   */
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Global overflow safety */
+    body {
+      overflow-x: hidden;
+    }
+
+    [class] {
+      min-width: 0;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: var(--bg);
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      padding: 2.5rem 2rem;
+    }
+
+    .page {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    /* ── Header ──────────────────────────────────────────────── */
+    header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    header .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #c084fc;
+      background: rgba(147, 51, 234, 0.15);
+      border: 1px solid rgba(147, 51, 234, 0.35);
+      padding: 0.3rem 1rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(90deg, #a78bfa, #ec4899, #38bdf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.6rem;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* ── Section titles ──────────────────────────────────────── */
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 1.25rem;
+    }
+
+    .section-label .num {
+      width: 2rem;
+      height: 2rem;
+      border-radius: 0.5rem;
+      background: rgba(147, 51, 234, 0.2);
+      border: 1px solid rgba(147, 51, 234, 0.35);
+      color: #c084fc;
+      font-size: 0.95rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ── Card shell ──────────────────────────────────────────── */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 1.25rem;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 8px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .sub-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    /* ── SOURCE FILE LEGEND ──────────────────────────────────── */
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+      padding: 1.1rem 1.4rem;
+      background: rgba(255, 255, 255, 0.025);
+      border-radius: 0.85rem;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.88rem;
+    }
+
+    .legend-dot {
+      width: 0.75rem;
+      height: 0.75rem;
+      border-radius: 50%;
+    }
+
+    .legend-item code {
+      font-size: 0.8rem;
+    }
+
+    /* ── SOURCE FILE TAGS ────────────────────────────────────── */
+    .src-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 0.3rem;
+      white-space: normal;
+      /* allow wrap on small screens */
+      word-break: break-word;
+    }
+
+    .src-tag.skills {
+      background: rgba(6, 182, 212, 0.13);
+      color: var(--skills-col);
+      border: 1px solid rgba(6, 182, 212, 0.25);
+    }
+
+    .src-tag.charcard {
+      background: rgba(168, 85, 247, 0.13);
+      color: var(--charcard-col);
+      border: 1px solid rgba(168, 85, 247, 0.25);
+    }
+
+    .src-tag.supcard {
+      background: rgba(16, 185, 129, 0.13);
+      color: var(--supcard-col);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+    }
+
+    /* ── MAPPING TABLE ───────────────────────────────────────── */
+    .map-grid {
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .map-row {
+      display: grid;
+      grid-template-columns: minmax(140px, 18%) 1fr 1fr;
+      gap: 1px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 0.65rem;
+      overflow: hidden;
+    }
+
+    /* Every direct grid child must not overflow its track */
+    .map-row>div {
+      min-width: 0;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+
+    /* Mobile fallback */
+    @media (max-width: 800px) {
+      .map-row {
+        grid-template-columns: 1fr;
+      }
+
+      .map-row>* {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+    }
+
+    .map-row>div {
+      background: rgba(10, 14, 26, 0.85);
+      padding: 0.85rem 1.1rem;
+    }
+
+    .map-row.header-row>div {
+      background: rgba(255, 255, 255, 0.03);
+      padding: 0.6rem 1.1rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+    }
+
+    /* Left accent stripe per property group */
+    .map-row.group-skills {
+      border-left: 3px solid var(--skills-col);
+    }
+
+    .map-row.group-charcard {
+      border-left: 3px solid var(--charcard-col);
+    }
+
+    .map-row.group-supcard {
+      border-left: 3px solid var(--supcard-col);
+    }
+
+    .map-row.group-mixed {
+      border-left: 3px solid var(--text);
+    }
+
+    .prop-name {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      justify-content: center;
+      overflow-wrap: break-word;
+      word-break: break-all;
+      /* break long identifiers like obtentionData.characters */
+    }
+
+    .prop-type {
+      font-size: 0.72rem;
+      color: var(--dim);
+    }
+
+    .map-source {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      justify-content: center;
+    }
+
+    .raw-field {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: #fcd34d;
+      overflow-wrap: break-word;
+      word-break: break-all;
+    }
+
+    .map-notes {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .map-notes b {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .map-notes ul {
+      padding-left: 1.1rem;
+      margin-top: 0.25rem;
+    }
+
+    .map-notes li {
+      margin-bottom: 0.2rem;
+    }
+
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      background: rgba(0, 0, 0, 0.35);
+      padding: 0.15rem 0.4rem;
+      border-radius: 0.25rem;
+      font-size: 0.82em;
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      overflow-wrap: break-word;
+      word-break: break-all;
+      /* prevent code spans from stretching their container */
+    }
+
+    /* ── OBTENTION JOIN DIAGRAM ──────────────────────────────── */
+    .join-diagram {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr;
+      gap: 0;
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .join-diagram {
+        grid-template-columns: 1fr;
+      }
+
+      .join-arrow {
+        display: none;
+      }
+    }
+
+    .join-box {
+      background: rgba(10, 14, 26, 0.9);
+      border-radius: 0.85rem;
+      padding: 1.25rem;
+    }
+
+    .join-box.skills-box {
+      border: 1.5px solid var(--skills-col);
+    }
+
+    .join-box.charcard-box {
+      border: 1.5px solid var(--charcard-col);
+    }
+
+    .join-box.supcard-box {
+      border: 1.5px solid var(--supcard-col);
+    }
+
+    .join-box.model-box {
+      border: 1.5px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .join-box h4 {
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+    }
+
+    .join-box ul {
+      font-size: 0.78rem;
+      color: var(--muted);
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .join-box ul li::before {
+      content: "→ ";
+      color: var(--dim);
+    }
+
+    .join-box ul li code {
+      font-size: 0.75rem;
+    }
+
+    .join-arrow {
+      text-align: center;
+      font-size: 1.5rem;
+      color: var(--dim);
+      padding: 0 0.5rem;
+    }
+
+    /* ── TRIGGER GROUP ANATOMY ───────────────────────────────── */
+    .anatomy-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 0.5rem;
+    }
+
+    @media (max-width: 800px) {
+      .anatomy-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .anatomy-side {
+      background: rgba(6, 8, 15, 0.9);
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .anatomy-side h4 {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+    }
+
+    .field-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    }
+
+    .field-line:last-child {
+      border-bottom: none;
+    }
+
+    .field-arrow {
+      color: var(--dim);
+      font-size: 0.9rem;
+      padding-top: 0.05rem;
+    }
+
+    .field-from {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: #fcd34d;
+      flex-shrink: 0;
+      width: 120px;
+      /* fixed width but no min-width overflow */
+      overflow-wrap: break-word;
+      word-break: break-all;
+    }
+
+    .field-to {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .field-to b {
+      color: var(--text);
+    }
+
+    /* formula highlight */
+    .formula {
+      background: rgba(147, 51, 234, 0.1);
+      border: 1px solid rgba(147, 51, 234, 0.25);
+      border-radius: 0.5rem;
+      padding: 0.65rem 1rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+      color: #c084fc;
+      margin-top: 0.75rem;
+    }
+
+    .formula span {
+      color: var(--muted);
+      font-family: 'Outfit', sans-serif;
+    }
+
+    /* ── FOOTER ──────────────────────────────────────────────── */
+    footer {
+      text-align: center;
+      margin-top: 3rem;
+      color: var(--dim);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <header>
+      <div class="eyebrow">Data Analysis · No Implementation</div>
+      <h1>Skill Data Mapping</h1>
+      <p>
+        How raw datamined JSON files join together and map to the
+        <code>Skill</code> TypeScript model in
+        <code>src/types/models/skills/skill.ts</code>.
+      </p>
+    </header>
+
+
+    <!-- ══════════════════════════════════════════════════════════
+       SECTION 1 — THREE SOURCE FILES
+  ══════════════════════════════════════════════════════════════ -->
+    <div class="card">
+      <div class="section-label">
+        <span class="num">1</span>
+        Source Files — Where the Data Lives
+      </div>
+      <p class="sub-label">
+        The <code>Skill</code> model is assembled from three files.
+        Each file is color-coded throughout this document.
+      </p>
+
+      <div class="join-diagram">
+
+        <!-- File A -->
+        <div class="join-box skills-box">
+          <h4><span class="src-tag skills">📁 skills.json</span></h4>
+          <ul>
+            <li>Skill names &amp; descriptions</li>
+            <li>Rarity, activation, cost</li>
+            <li>Icon ID</li>
+            <li><code>condition_groups[]</code> (timing + effects)</li>
+            <li>Evolution / parent relationships</li>
+            <li>Inherited <code>gene_version</code></li>
+          </ul>
+        </div>
+
+        <div class="join-arrow">+</div>
+
+        <!-- File B -->
+        <div class="join-box charcard-box">
+          <h4><span class="src-tag charcard">📁 character-cards.json</span></h4>
+          <ul>
+            <li>Which character can awaken this skill</li>
+            <li><code>skills_awakening[]</code></li>
+            <li><code>skills_event[]</code></li>
+            <li>Joined by <b>Skill ID match</b></li>
+          </ul>
+        </div>
+
+        <div class="join-arrow">+</div>
+
+        <!-- File C -->
+        <div class="join-box supcard-box">
+          <h4><span class="src-tag supcard">📁 support-cards.json</span></h4>
+          <ul>
+            <li>Which support card hints this skill</li>
+            <li><code>skills_hint[]</code></li>
+            <li><code>event_skills[]</code></li>
+            <li>Joined by <b>Skill ID match</b></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- color legend -->
+      <div class="legend" style="margin-top: 1.5rem; margin-bottom: 0;">
+        <div class="legend-item">
+          <div class="legend-dot" style="background: var(--skills-col);"></div>
+          <code>skills.json</code> — Core skill data
+        </div>
+        <div class="legend-item">
+          <div class="legend-dot" style="background: var(--charcard-col);"></div>
+          <code>character-cards.json</code> — Who can obtain it (character)
+        </div>
+        <div class="legend-item">
+          <div class="legend-dot" style="background: var(--supcard-col);"></div>
+          <code>support-cards.json</code> — Who can obtain it (support card)
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════════════════════
+       SECTION 2 — FIELD-BY-FIELD MAPPING
+  ══════════════════════════════════════════════════════════════ -->
+    <div class="card">
+      <div class="section-label">
+        <span class="num">2</span>
+        Field-by-Field Mapping — Skill to Raw JSON
+      </div>
+      <p class="sub-label">
+        Each row shows one property of the <code>Skill</code> model,
+        which source file it comes from (left stripe color), the raw JSON key, and any transformation needed.
+      </p>
+
+      <div class="map-grid">
+
+        <!-- Header row -->
+        <div class="map-row header-row">
+          <div>TypeScript Property</div>
+          <div>Source File + Raw JSON Key</div>
+          <div>How to Get the Value</div>
+        </div>
+
+        <!-- ── basicNamingInfo ── -->
+        <div class="map-row group-skills">
+          <div class="prop-name">
+            basicNamingInfo
+            <span class="prop-type">{ enName, jpName, jpDescription, enDescription }</span>
+          </div>
+          <div class="map-source">
+            <span class="src-tag skills">📁 skills.json</span>
+            <span class="raw-field">enname, jpname, jpdesc, endesc / desc_en</span>
+          </div>
+          <div class="map-notes">
+            <ul>
+              <li><b>enName</b>: <code>skill.enname ?? skill.name_en ?? null</code></li>
+              <li><b>jpName</b>: <code>skill.jpname ?? null</code></li>
+              <li><b>jpDescription</b>: <code>skill.jpdesc ?? ""</code></li>
+              <li><b>enDescription</b>: <code>skill.endesc ?? skill.desc_en ?? ""</code></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ── obtentionData.characters ── -->
+        <div class="map-row group-charcard">
+          <div class="prop-name">
+            obtentionData.characters
+            <span class="prop-type">string[] | null</span>
+          </div>
+          <div class="map-source">
+            <span class="src-tag charcard">📁 character-cards.json</span>
+            <span class="raw-field">card.skills_awakening[]</span>
+          </div>
+          <div class="map-notes">
+            Loop all character cards. If <code>card.skills_awakening</code> contains this Skill ID, add
+            <code>card.name_en</code> to the result array.
+          </div>
+        </div>
+
+        <!-- ── obtentionData.charactersEvent ── -->
+        <div class="map-row group-charcard">
+          <div class="prop-name">
+            obtentionData.charactersEvent
+            <span class="prop-type">string[] | null</span>
+          </div>
+          <div class="map-source">
+            <span class="src-tag charcard">📁 character-cards.json</span>
+            <span class="raw-field">card.skills_event[]</span>
+          </div>
+          <div class="map-notes">
+            Same as above but using <code>card.skills_event</code> instead of <code>skills_awakening</code>.
+          </div>
+        </div>
+
+        <!-- ── obtentionData.supportHints ── -->
+        <div class="map-row group-supcard">
+          <div class="prop-name">
+            obtentionData.supportHints
+            <span class="prop-type">string[] | null</span>
+          </div>
+          <div class="map-source">
+            <span class="src-tag supcard">📁 support-cards.json</span>
+            <span class="raw-field">card.skills_hint[]</span>
+          </div>
+          <div class="map-notes">
+            Loop all support cards. If <code>card.skills_hint</code> contains this Skill ID, add
+            <code>card.char_name</code> to the result array.
+          </div>
+        </div>
+
+        <!-- ── obtentionData.supportEvents ── -->
+        <div class="map-row group-supcard">
+          <div class="prop-name">
+            obtentionData.supportEvents
+            <span class="prop-type">string[] | null</span>
+          </div>
+          <div class="map-source">
+            <span class="src-tag supcard">📁 support-cards.json</span>
+            <span class="raw-field">card.event_skills[]</span>
+          </div>
+          <div class="map-notes">
+            Same pattern using <code>card.event_skills</code>.
+          </div>
+        </div>
+
+        <!-- ── variants.evolvedFrom ── -->
+        <div class="map-row group-skills">
+          <div class="prop-name">
+            variants.evolvedFrom
+            <span class="prop-type">string | null</span>
+          </div>
+          <div class="map-source">
+            <span class="src-tag skills">📁 skills.json</span>
+            <span class="raw-field">skill.parent_skills[0]</span>
+          </div>
+          <div class="map-notes">
+            If <code>skill.parent_skills</code> is present and non-empty, the first entry is the ID of the base
+            (non-evolved) skill this was evolved from.
+          </div>
+        </div>
+
+        <!-- ── variants.otherVersions ── -->
+        <div class="map-row group-skills">
+          <div class="prop-name">
+            variants.otherVersions
+            <span class="prop-type">string[] | null</span>
+          </div>
+          <div class="map-source">
+            <span class="src-tag skills">📁 skills.json</span>
+            <span class="raw-field">skill.gene_version.id</span>
+          </div>
+          <div class="map-notes">
+            <code>gene_version</code> is the inherited (white) version of the skill. Its <code>.id</code> is the "other
+            version" of the same skill.
+          </div>
+        </div>
+
+        <!-- ── triggersGroup ── -->
+        <div class="map-row group-skills">
+          <div class="prop-name">
+            triggersGroup[]
+            <span class="prop-type">TriggerGroup[]</span>
+          </div>
+          <div class="map-source">
+            <span class="src-tag skills">📁 skills.json</span>
+            <span class="raw-field">skill.condition_groups[]</span>
+          </div>
+          <div class="map-notes">
+            Each entry in <code>condition_groups</code> becomes one <code>TriggerGroup</code> object.
+            See Section 3 below for the full field breakdown.
+          </div>
+        </div>
+
+        <!-- ── baseCost ── -->
+        <div class="map-row group-skills">
+          <div class="prop-name">
+            baseCost
+            <span class="prop-type">number</span>
+          </div>
+          <div class="map-source">
+            <span class="src-tag skills">📁 skills.json</span>
+            <span class="raw-field">skill.cost</span>
+          </div>
+          <div class="map-notes">
+            Direct integer. Fallback: <code>skill.gene_version?.cost ?? 0</code>
+          </div>
+        </div>
+
+        <!-- ── activation ── -->
+        <div class="map-row group-skills">
+          <div class="prop-name">
+            activation
+            <span class="prop-type">string</span>
+          </div>
+          <div class="map-source">
+            <span class="src-tag skills">📁 skills.json</span>
+            <span class="raw-field">skill.activation</span>
+          </div>
+          <div class="map-notes">
+            Stored as a number (e.g. <code>0</code>, <code>1</code>). Stringify it.
+          </div>
+        </div>
+
+        <!-- ── rarity ── -->
+        <div class="map-row group-skills">
+          <div class="prop-name">
+            rarity
+            <span class="prop-type">string</span>
+          </div>
+          <div class="map-source">
+            <span class="src-tag skills">📁 skills.json</span>
+            <span class="raw-field">skill.rarity</span>
+          </div>
+          <div class="map-notes">
+            Stored as a number (e.g. <code>1</code>, <code>3</code>, <code>5</code>, <code>6</code> for evolved).
+            Stringify it.
+          </div>
+        </div>
+
+        <!-- ── icon ── -->
+        <div class="map-row group-skills">
+          <div class="prop-name">
+            icon
+            <span class="prop-type">BasicImageType | null</span>
+          </div>
+          <div class="map-source">
+            <span class="src-tag skills">📁 skills.json</span>
+            <span class="raw-field">skill.iconid</span>
+          </div>
+          <div class="map-notes">
+            Build image path from ID, e.g. <code>iconid: 20011</code> →
+            <code>"utx_ico_skill_20011.png"</code>
+          </div>
+        </div>
+
+      </div><!-- /map-grid -->
+    </div>
+
+
+    <!-- ══════════════════════════════════════════════════════════
+       SECTION 3 — condition_groups → TriggerGroup anatomy
+  ══════════════════════════════════════════════════════════════ -->
+    <div class="card">
+      <div class="section-label">
+        <span class="num">3</span>
+        <code style="font-size:1.1rem">condition_groups[]</code> → <code style="font-size:1.1rem">TriggerGroup</code>
+      </div>
+      <p class="sub-label">
+        All sourced from <span class="src-tag skills">📁 skills.json</span> → <code>skill.condition_groups[]</code>.
+        Each element of the array becomes one <code>TriggerGroup</code>.
+      </p>
+
+      <div class="anatomy-grid">
+
+        <!-- Left: Raw JSON layout -->
+        <div class="anatomy-side">
+          <h4>Raw JSON shape (one condition_group entry)</h4>
+
+          <div class="field-line">
+            <span class="field-from">condition</span>
+            <span class="field-to">String like <b>"is_last_straight==1"</b> — the trigger rule(s)</span>
+          </div>
+          <div class="field-line">
+            <span class="field-from">precondition</span>
+            <span class="field-to">String or null — extra conditions, e.g. position requirements</span>
+          </div>
+          <div class="field-line">
+            <span class="field-from">base_time</span>
+            <span class="field-to">Integer — raw duration (e.g. <b>18000</b>), divide by 10000 for seconds</span>
+          </div>
+          <div class="field-line">
+            <span class="field-from">cd</span>
+            <span class="field-to">Integer or absent — raw cooldown, divide by 10000 for seconds</span>
+          </div>
+          <div class="field-line">
+            <span class="field-from">effects[]</span>
+            <span class="field-to">Array of <code>{ type: number, value: number }</code> — numeric IDs for effect
+              names</span>
+          </div>
+        </div>
+
+        <!-- Right: TypeScript target -->
+        <div class="anatomy-side">
+          <h4>Maps to → TriggerGroup</h4>
+
+          <div class="field-line">
+            <div class="field-arrow">→</div>
+            <div>
+              <span class="field-from">conditions</span>
+              <div class="field-to">Split <code>condition</code> string on <code>&amp;</code>, then split each part into
+                <code>[key, operator, value]</code> → <b>string[][]</b></div>
+            </div>
+          </div>
+          <div class="field-line">
+            <div class="field-arrow">→</div>
+            <div>
+              <span class="field-from">preconditions</span>
+              <div class="field-to">Same parsing as conditions, or <b>null</b> if not present</div>
+            </div>
+          </div>
+          <div class="field-line">
+            <div class="field-arrow">→</div>
+            <div>
+              <span class="field-from">baseDuration</span>
+              <div class="field-to"><code>base_time === -1</code> → <b>"Infinite"</b>, otherwise
+                <code>base_time / 10000</code> = seconds</div>
+            </div>
+          </div>
+          <div class="field-line">
+            <div class="field-arrow">→</div>
+            <div>
+              <span class="field-from">baseCooldown</span>
+              <div class="field-to"><code>cd / 10000</code> = seconds, or <b>null</b> if absent</div>
+            </div>
+          </div>
+          <div class="field-line">
+            <div class="field-arrow">→</div>
+            <div>
+              <span class="field-from">effects[]</span>
+              <div class="field-to">Map <code>effect.type</code> → human-readable <code>name</code> via lookup, keep
+                <code>effect.value</code> as <code>amount</code></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Duration formula callout -->
+      <div class="formula">
+        ⏱&nbsp; <b>Duration formula:</b>&nbsp;&nbsp;
+        base_time <span>(int)</span> ÷ 10000 = <b>seconds</b>&nbsp;&nbsp;·&nbsp;&nbsp;
+        Example: 18000 ÷ 10000 = <b>1.8 s</b>&nbsp;&nbsp;·&nbsp;&nbsp;
+        base_time = -1 → <b>"Infinite"</b>
+      </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════════════════════════
+       SECTION 4 — EVOLUTION RELATIONSHIP
+  ══════════════════════════════════════════════════════════════ -->
+    <div class="card">
+      <div class="section-label">
+        <span class="num">4</span>
+        Evolution Relationship — How Skills Link to Each Other
+      </div>
+      <p class="sub-label">
+        All sourced from <span class="src-tag skills">📁 skills.json</span>.
+        Evolution is tracked in two directions so you can look up both ways.
+      </p>
+
+      <div class="anatomy-grid">
+
+        <div class="anatomy-side">
+          <h4>On the BASE skill (e.g. Speed Star)</h4>
+          <div class="field-line">
+            <span class="field-from">gene_version</span>
+            <span class="field-to">Nested object — the inherited (white) version of this skill.<br>
+              <code>gene_version.id</code> = the ID of the white version.</span>
+          </div>
+          <div class="field-line">
+            <span class="field-from">type / loc</span>
+            <span class="field-to">The skills that CAN evolve FROM this one are found by scanning all other skill
+              entries for <code>parent_skills</code> that contain this ID.</span>
+          </div>
+        </div>
+
+        <div class="anatomy-side">
+          <h4>On the EVOLVED skill (e.g. Royal Star)</h4>
+          <div class="field-line">
+            <span class="field-from">parent_skills[]</span>
+            <span class="field-to">Array of IDs — the base skill(s) this evolved from.<br>
+              → Maps to <code>variants.evolvedFrom</code></span>
+          </div>
+          <div class="field-line">
+            <span class="field-from">inherited</span>
+            <span class="field-to">Boolean flag. <code>true</code> = this skill was inherited (is a
+              gene_version).</span>
+          </div>
+          <div class="field-line">
+            <span class="field-from">rarity</span>
+            <span class="field-to">Higher rarity than base (e.g. base = 2, evolved = 6).</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Flow summary -->
+      <div style="margin-top:1.5rem; display:flex; align-items:center; gap:1rem; flex-wrap:wrap;">
+        <div
+          style="background:rgba(6,182,212,0.1); border:1.5px solid var(--skills-col); border-radius:0.65rem; padding:0.75rem 1.25rem; font-size:0.85rem;">
+          <b style="color:var(--skills-col)">Base Skill</b><br>
+          <span style="color:var(--muted)">e.g. Speed Star<br>id: 200581, rarity: 2</span>
+        </div>
+        <div style="font-size:1.4rem; color:var(--dim)">⟶</div>
+        <div
+          style="background:rgba(236,72,153,0.1); border:1.5px solid #ec4899; border-radius:0.65rem; padding:0.75rem 1.25rem; font-size:0.85rem;">
+          <b style="color:#f472b6">Evolved Skill</b><br>
+          <span style="color:var(--muted)">e.g. Royal Star (ロイヤルスター)<br>id: 102201111, rarity:
+            6<br><code>parent_skills: [200581]</code></span>
+        </div>
+        <div style="font-size:1.4rem; color:var(--dim)">+</div>
+        <div
+          style="background:rgba(255,255,255,0.03); border:1.5px solid rgba(255,255,255,0.12); border-radius:0.65rem; padding:0.75rem 1.25rem; font-size:0.85rem;">
+          <b>Inherited (White)</b><br>
+          <span style="color:var(--muted)">gene_version of base<br><code>inherited: true</code></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- How Effects Work -->
+    <div class="card" style="margin-bottom: 2rem;">
+      <div class="card-title">
+        <div class="icon" style="color: #f59e0b; background: rgba(245, 158, 11, 0.15);">⚡</div>
+        How Skill Effects Work
+      </div>
+      <div class="card-description">
+        Understanding how skill effects are structured in the raw JSON and how to map numeric IDs to their text representations.
+      </div>
+      
+      <!-- Effect Data Flow Diagram -->
+      <div style="background: rgba(9, 12, 21, 0.8); border-radius: 1rem; padding: 2rem; margin-bottom: 2rem; border: 1px solid rgba(255, 255, 255, 0.05);">
+        <div style="display: flex; flex-direction: column; gap: 1.5rem; align-items: center;">
+          
+          <!-- Row 1: Raw JSON -->
+          <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; justify-content: center;">
+            <div style="background: rgba(26, 26, 46, 0.9); border: 2px solid #4a4a6a; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 120px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">Skill Object</div>
+              <div style="color: #f3f4f6; font-weight: 600;">rawSkill</div>
+            </div>
+            
+            <div style="color: #6366f1; font-size: 1.5rem;">→</div>
+            
+            <div style="background: rgba(26, 26, 46, 0.9); border: 2px solid #4a4a6a; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 150px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">condition_groups[0]</div>
+              <div style="color: #f3f4f6; font-weight: 600;">effects[]</div>
+            </div>
+            
+            <div style="color: #6366f1; font-size: 1.5rem;">→</div>
+            
+            <div style="background: rgba(42, 15, 46, 0.9); border: 2px solid #ec4899; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 120px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">effects[0]</div>
+              <div style="color: #f3f4f6; font-weight: 600;">Effect Item</div>
+            </div>
+          </div>
+          
+          <!-- Row 2: Effect Data -->
+          <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; justify-content: center;">
+            <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 100px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">type</div>
+              <div style="color: #38bdf8; font-weight: 700; font-size: 1.2rem;">1</div>
+            </div>
+            
+            <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 100px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">value</div>
+              <div style="color: #38bdf8; font-weight: 700; font-size: 1.2rem;">3500</div>
+            </div>
+            
+            <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 100px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">target</div>
+              <div style="color: #38bdf8; font-weight: 700; font-size: 1.2rem;">0</div>
+            </div>
+          </div>
+          
+          <!-- Row 3: Mapping -->
+          <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; justify-content: center;">
+            <div style="color: #10b981; font-size: 1.5rem;">⬇️</div>
+          </div>
+          
+          <!-- Row 4: Text Mapping -->
+          <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; justify-content: center;">
+            <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 140px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">Type 1 → Text</div>
+              <div style="color: #34d399; font-weight: 700;">"Speed"</div>
+            </div>
+            
+            <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 140px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">Target 0 → Text</div>
+              <div style="color: #34d399; font-weight: 700;">"Self"</div>
+            </div>
+          </div>
+          
+          <!-- Row 5: Final Model -->
+          <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; justify-content: center;">
+            <div style="color: #9333ea; font-size: 1.5rem;">⬇️</div>
+          </div>
+          
+          <!-- Row 6: TypeScript Model -->
+          <div style="background: rgba(24, 24, 36, 0.9); border: 2px solid #9333ea; border-radius: 0.5rem; padding: 1.5rem; text-align: center; min-width: 300px;">
+            <div style="color: #c084fc; font-size: 0.9rem; margin-bottom: 1rem;">TypeScript Model Effect</div>
+            <div style="background: rgba(0, 0, 0, 0.3); border-radius: 0.3rem; padding: 1rem; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; text-align: left;">
+              <div style="color: #f472b6;">{</div>
+              <div style="padding-left: 1rem;">
+                <span style="color: #a5f3fc;">type</span>: <span style="color: #fcd34d;">"Speed"</span>,<br>
+                <span style="color: #a5f3fc;">value</span>: <span style="color: #fcd34d;">3500</span>,<br>
+                <span style="color: #a5f3fc;">target</span>: <span style="color: #fcd34d;">"Self"</span>
+              </div>
+              <div style="color: #f472b6;">}</div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+      
+      <!-- Effect Location Diagram -->
+      <div style="background: rgba(9, 12, 21, 0.8); border-radius: 1rem; padding: 2rem; margin-bottom: 2rem; border: 1px solid rgba(255, 255, 255, 0.05);">
+        <h4 style="margin-bottom: 1.5rem; color: var(--text-main); text-align: center;">📍 Effect Location in JSON Structure</h4>
+        <div style="display: flex; flex-direction: column; gap: 1rem; align-items: center;">
+          
+          <div style="display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; justify-content: center;">
+            <div style="background: rgba(26, 26, 46, 0.9); border: 2px solid #4a4a6a; border-radius: 0.5rem; padding: 0.75rem 1rem;">
+              <span style="color: #f3f4f6; font-weight: 600;">rawSkill</span>
+            </div>
+            <div style="color: #6366f1; font-size: 1.2rem;">.</div>
+            <div style="background: rgba(26, 26, 46, 0.9); border: 2px solid #4a4a6a; border-radius: 0.5rem; padding: 0.75rem 1rem;">
+              <span style="color: #f3f4f6; font-weight: 600;">condition_groups</span>
+            </div>
+            <div style="color: #6366f1; font-size: 1.2rem;">[</div>
+            <div style="background: rgba(26, 26, 46, 0.9); border: 2px solid #4a4a6a; border-radius: 0.5rem; padding: 0.75rem 1rem;">
+              <span style="color: #f3f4f6; font-weight: 600;">0</span>
+            </div>
+            <div style="color: #6366f1; font-size: 1.2rem;">]</div>
+            <div style="color: #6366f1; font-size: 1.2rem;">.</div>
+            <div style="background: rgba(42, 15, 46, 0.9); border: 2px solid #ec4899; border-radius: 0.5rem; padding: 0.75rem 1rem;">
+              <span style="color: #f3f4f6; font-weight: 600;">effects</span>
+            </div>
+            <div style="color: #6366f1; font-size: 1.2rem;">[]</div>
+          </div>
+          
+          <div style="color: #10b981; font-size: 1.2rem;">⬇️</div>
+          
+          <div style="background: rgba(42, 15, 46, 0.9); border: 2px solid #ec4899; border-radius: 0.5rem; padding: 1.5rem; min-width: 300px;">
+            <div style="color: #f472b6; font-size: 0.9rem; margin-bottom: 1rem;">Effect Object Structure</div>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;">
+              <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.3rem; padding: 0.75rem; text-align: center;">
+                <div style="color: #9ca3af; font-size: 0.75rem; margin-bottom: 0.25rem;">type</div>
+                <div style="color: #38bdf8; font-weight: 700;">Numeric ID</div>
+              </div>
+              <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.3rem; padding: 0.75rem; text-align: center;">
+                <div style="color: #9ca3af; font-size: 0.75rem; margin-bottom: 0.25rem;">value</div>
+                <div style="color: #38bdf8; font-weight: 700;">Number</div>
+              </div>
+              <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.3rem; padding: 0.75rem; text-align: center;">
+                <div style="color: #9ca3af; font-size: 0.75rem; margin-bottom: 0.25rem;">target</div>
+                <div style="color: #38bdf8; font-weight: 700;">Numeric ID</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Number to Text Mapping Diagram -->
+      <div style="background: rgba(9, 12, 21, 0.8); border-radius: 1rem; padding: 2rem; margin-bottom: 2rem; border: 1px solid rgba(255, 255, 255, 0.05);">
+        <h4 style="margin-bottom: 1.5rem; color: var(--text-main); text-align: center;">🔤 Number to Text Mapping</h4>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+          <!-- Effect Types -->
+          <div>
+            <div style="color: #f472b6; font-size: 0.9rem; margin-bottom: 1rem; text-align: center;">Effect Type IDs</div>
+            <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.3rem; padding: 0.5rem 0.75rem; min-width: 50px; text-align: center;">
+                  <span style="color: #38bdf8; font-weight: 700;">1</span>
+                </div>
+                <div style="color: #6366f1; font-size: 1.2rem;">→</div>
+                <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.3rem; padding: 0.5rem 0.75rem;">
+                  <span style="color: #34d399; font-weight: 600;">"Speed"</span>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.3rem; padding: 0.5rem 0.75rem; min-width: 50px; text-align: center;">
+                  <span style="color: #38bdf8; font-weight: 700;">2</span>
+                </div>
+                <div style="color: #6366f1; font-size: 1.2rem;">→</div>
+                <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.3rem; padding: 0.5rem 0.75rem;">
+                  <span style="color: #34d399; font-weight: 600;">"Stamina"</span>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.3rem; padding: 0.5rem 0.75rem; min-width: 50px; text-align: center;">
+                  <span style="color: #38bdf8; font-weight: 700;">3</span>
+                </div>
+                <div style="color: #6366f1; font-size: 1.2rem;">→</div>
+                <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.3rem; padding: 0.5rem 0.75rem;">
+                  <span style="color: #34d399; font-weight: 600;">"Power"</span>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.3rem; padding: 0.5rem 0.75rem; min-width: 50px; text-align: center;">
+                  <span style="color: #38bdf8; font-weight: 700;">4</span>
+                </div>
+                <div style="color: #6366f1; font-size: 1.2rem;">→</div>
+                <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.3rem; padding: 0.5rem 0.75rem;">
+                  <span style="color: #34d399; font-weight: 600;">"Guts"</span>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.3rem; padding: 0.5rem 0.75rem; min-width: 50px; text-align: center;">
+                  <span style="color: #38bdf8; font-weight: 700;">5</span>
+                </div>
+                <div style="color: #6366f1; font-size: 1.2rem;">→</div>
+                <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.3rem; padding: 0.5rem 0.75rem;">
+                  <span style="color: #34d399; font-weight: 600;">"Wisdom"</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Target Types -->
+          <div>
+            <div style="color: #f472b6; font-size: 0.9rem; margin-bottom: 1rem; text-align: center;">Target IDs</div>
+            <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.3rem; padding: 0.5rem 0.75rem; min-width: 50px; text-align: center;">
+                  <span style="color: #38bdf8; font-weight: 700;">0</span>
+                </div>
+                <div style="color: #6366f1; font-size: 1.2rem;">→</div>
+                <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.3rem; padding: 0.5rem 0.75rem;">
+                  <span style="color: #34d399; font-weight: 600;">"Self"</span>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.3rem; padding: 0.5rem 0.75rem; min-width: 50px; text-align: center;">
+                  <span style="color: #38bdf8; font-weight: 700;">1</span>
+                </div>
+                <div style="color: #6366f1; font-size: 1.2rem;">→</div>
+                <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.3rem; padding: 0.5rem 0.75rem;">
+                  <span style="color: #34d399; font-weight: 600;">"Team"</span>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.3rem; padding: 0.5rem 0.75rem; min-width: 50px; text-align: center;">
+                  <span style="color: #38bdf8; font-weight: 700;">2</span>
+                </div>
+                <div style="color: #6366f1; font-size: 1.2rem;">→</div>
+                <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.3rem; padding: 0.5rem 0.75rem;">
+                  <span style="color: #34d399; font-weight: 600;">"Front"</span>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.3rem; padding: 0.5rem 0.75rem; min-width: 50px; text-align: center;">
+                  <span style="color: #38bdf8; font-weight: 700;">3</span>
+                </div>
+                <div style="color: #6366f1; font-size: 1.2rem;">→</div>
+                <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.3rem; padding: 0.5rem 0.75rem;">
+                  <span style="color: #34d399; font-weight: 600;">"Back"</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Raw Data Example Diagram -->
+      <div style="background: rgba(9, 12, 21, 0.8); border-radius: 1rem; padding: 2rem; margin-bottom: 2rem; border: 1px solid rgba(255, 255, 255, 0.05);">
+        <h4 style="margin-bottom: 1.5rem; color: var(--text-main); text-align: center;">📊 Raw JSON Effect Data Structure</h4>
+        <div style="background: rgba(0, 0, 0, 0.4); border-radius: 0.5rem; padding: 1.5rem; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; max-width: 400px; margin: 0 auto;">
+          <div style="color: #f472b6;">{</div>
+          <div style="padding-left: 1rem;">
+            <span style="color: #a5f3fc;">"condition_groups"</span>: <span style="color: #f472b6;">[</span>
+          </div>
+          <div style="padding-left: 2rem;">
+            <span style="color: #f472b6;">{</span>
+          </div>
+          <div style="padding-left: 3rem;">
+            <span style="color: #a5f3fc;">"effects"</span>: <span style="color: #f472b6;">[</span>
+          </div>
+          <div style="padding-left: 4rem;">
+            <span style="color: #f472b6;">{</span>
+          </div>
+          <div style="padding-left: 5rem;">
+            <span style="color: #a5f3fc;">"type"</span>: <span style="color: #fcd34d;">1</span>, <span style="color: #6b7280; font-style: italic;">// Speed ID</span><br>
+            <span style="color: #a5f3fc;">"value"</span>: <span style="color: #fcd34d;">3500</span>, <span style="color: #6b7280; font-style: italic;">// Effect value</span><br>
+            <span style="color: #a5f3fc;">"target"</span>: <span style="color: #fcd34d;">0</span> <span style="color: #6b7280; font-style: italic;">// Self ID</span>
+          </div>
+          <div style="padding-left: 4rem;">
+            <span style="color: #f472b6;">}</span>
+          </div>
+          <div style="padding-left: 3rem;">
+            <span style="color: #f472b6;">]</span>
+          </div>
+          <div style="padding-left: 2rem;">
+            <span style="color: #f472b6;">}</span>
+          </div>
+          <div style="padding-left: 1rem;">
+            <span style="color: #f472b6;">]</span>
+          </div>
+          <div style="color: #f472b6;">}</div>
+        </div>
+      </div>
+      
+      <!-- Mapping Process Diagram -->
+      <div style="background: rgba(9, 12, 21, 0.8); border-radius: 1rem; padding: 2rem; margin-bottom: 2rem; border: 1px solid rgba(255, 255, 255, 0.05);">
+        <h4 style="margin-bottom: 1.5rem; color: var(--text-main); text-align: center;">🔗 Data Mapping Process</h4>
+        <div style="display: flex; flex-direction: column; gap: 1rem; align-items: center;">
+          
+          <!-- Step 1 -->
+          <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; justify-content: center;">
+            <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 120px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">Raw Type ID</div>
+              <div style="color: #38bdf8; font-weight: 700; font-size: 1.2rem;">1</div>
+            </div>
+            <div style="color: #9333ea; font-size: 1.2rem;">+</div>
+            <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 150px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">Type Mapping Table</div>
+              <div style="color: #34d399; font-weight: 600;">{1: "Speed", ...}</div>
+            </div>
+            <div style="color: #6366f1; font-size: 1.2rem;">=</div>
+            <div style="background: rgba(24, 24, 36, 0.9); border: 2px solid #9333ea; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 100px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">Result</div>
+              <div style="color: #c084fc; font-weight: 700;">"Speed"</div>
+            </div>
+          </div>
+          
+          <!-- Step 2 -->
+          <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; justify-content: center;">
+            <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 120px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">Raw Target ID</div>
+              <div style="color: #38bdf8; font-weight: 700; font-size: 1.2rem;">0</div>
+            </div>
+            <div style="color: #9333ea; font-size: 1.2rem;">+</div>
+            <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 150px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">Target Mapping Table</div>
+              <div style="color: #34d399; font-weight: 600;">{0: "Self", ...}</div>
+            </div>
+            <div style="color: #6366f1; font-size: 1.2rem;">=</div>
+            <div style="background: rgba(24, 24, 36, 0.9); border: 2px solid #9333ea; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 100px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">Result</div>
+              <div style="color: #c084fc; font-weight: 700;">"Self"</div>
+            </div>
+          </div>
+          
+          <!-- Step 3 -->
+          <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; justify-content: center;">
+            <div style="background: rgba(13, 35, 58, 0.9); border: 2px solid #06b6d4; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 120px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">Raw Value</div>
+              <div style="color: #38bdf8; font-weight: 700; font-size: 1.2rem;">3500</div>
+            </div>
+            <div style="color: #6366f1; font-size: 1.2rem;">→</div>
+            <div style="background: rgba(24, 24, 36, 0.9); border: 2px solid #9333ea; border-radius: 0.5rem; padding: 1rem; text-align: center; min-width: 100px;">
+              <div style="color: #9ca3af; font-size: 0.8rem; margin-bottom: 0.5rem;">Direct</div>
+              <div style="color: #c084fc; font-weight: 700;">3500</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Mapping Tables Location Diagram -->
+      <div style="background: rgba(9, 12, 21, 0.8); border-radius: 1rem; padding: 2rem; border: 1px solid rgba(255, 255, 255, 0.05);">
+        <h4 style="margin-bottom: 1.5rem; color: var(--text-main); text-align: center;">🎯 Mapping Tables Location</h4>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
+          <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.5rem; padding: 1rem;">
+            <div style="color: #34d399; font-weight: 600; margin-bottom: 0.5rem;">Skill Effect Values</div>
+            <div style="background: rgba(0, 0, 0, 0.3); border-radius: 0.3rem; padding: 0.5rem; font-family: 'JetBrains Mono', monospace; font-size: 0.8rem;">
+              data/temp/static/skill_effect_values.json
+            </div>
+            <div style="color: #9ca3af; font-size: 0.75rem; margin-top: 0.5rem;">Effect type IDs to possible values</div>
+          </div>
+          <div style="background: rgba(15, 29, 25, 0.9); border: 2px solid #10b981; border-radius: 0.5rem; padding: 1rem;">
+            <div style="color: #34d399; font-weight: 600; margin-bottom: 0.5rem;">Skill Conditions</div>
+            <div style="background: rgba(0, 0, 0, 0.3); border-radius: 0.3rem; padding: 0.5rem; font-family: 'JetBrains Mono', monospace; font-size: 0.8rem;">
+              data/temp/static/skill_conditions.json
+            </div>
+            <div style="color: #9ca3af; font-size: 0.75rem; margin-top: 0.5rem;">Condition names and descriptions</div>
+          </div>
+          <div style="background: rgba(245, 158, 11, 0.9); border: 2px solid #f59e0b; border-radius: 0.5rem; padding: 1rem;">
+            <div style="color: #fcd34d; font-weight: 600; margin-bottom: 0.5rem;">Effect Type Names</div>
+            <div style="background: rgba(0, 0, 0, 0.3); border-radius: 0.3rem; padding: 0.5rem; font-family: 'JetBrains Mono', monospace; font-size: 0.8rem;">
+              Not found in data files
+            </div>
+            <div style="color: #9ca3af; font-size: 0.75rem; margin-top: 0.5rem;">You need to research game wiki or code</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>UmaMusume API — Data Analysis Document</footer>
+  </div>
+</body>
+
+</html>

@@ -1,12 +1,15 @@
 {
     "customSectionsConfig": {
-        "detailedSupportBonusesData": false
+        "detailedSupportBonusesData": false,
+        "forceTypesDictionaryCreation": false
     },
     "config": {
-        "bestQualityImages": true,
+        "bestQualityImages": false,
+        "convertImagesToWebp": true,
         "imageQuality": "max",
         "headless":true,
         "defaultTimeoutTime": 120000,
+        "fileDownloadingAttempts": 3,
         "errorsPrintLevels": []
     },
     "webInformationScraper": {
@@ -17,11 +20,11 @@
             "maxPages": 5
         },
         "partyDash": {
-            "scrape": true,
+            "scrape": false,
             "maxPages": 5
         },
         "supports": {
-            "scrape": false,
+            "scrape": true,
             "maxPages": 5
         },
         "trainees": {
@@ -50,16 +53,16 @@
         }
     },
     "dataParser": {
-        "enabled": true
+        "enabled": false
     },
     "imagesDownloader": {
-        "enabled": true,
+        "enabled": false,
         "maxTasks": 5
     },
     "databaseCreator": {
-        "enabled": true,
+        "enabled": false,
         "franchiseMedia": {
-            "enabled": false
+            "enabled": true
         },
         "partyDash": {
             "enabled": true

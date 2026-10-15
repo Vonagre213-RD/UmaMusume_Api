@@ -4,7 +4,7 @@ import { insertToTable } from "./insertToTable.js";
 
 export default function InsertImage(customId: null | string, name: string, path: string, url: string) {
     const basicImages = basicImagesTable.tables.basicImages;
-    const match = basicImages.index.get(name);
+    const match = basicImages.index.get(url);
     if (match) {
         return match;
     }
@@ -12,9 +12,9 @@ export default function InsertImage(customId: null | string, name: string, path:
     const row: TBasicImage = {
         id: `basic_image-${customId ?? basicImages.rows.length}`,
         name,
-        path,
+        path: path.replaceAll(/[<>"|?*]/g, ""),
         url
     };
 
-    return insertToTable(basicImages, row.name, row);
+    return insertToTable(basicImages, row.url, row);
 }

@@ -18,7 +18,7 @@ export default async function scrapeHorseIntroduction(page: Page): Promise<Resul
 				return ok(introduction);
 			}
 
-			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseIntroduction.ts", "warning", page.url(), "section not found");
+			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseIntroduction.ts", "warning", page.url(), "section not found", "section_not_found");
 		}
 
 		const introduction = (await page.locator(SELECTORS.irlIntroductionParagraph).textContent())!.replaceAll(REGEX.selectBracketsAndTextInside, "").replaceAll("\n", "");
@@ -31,10 +31,10 @@ export default async function scrapeHorseIntroduction(page: Page): Promise<Resul
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseIntroduction.ts", page.url(), err);
+			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseIntroduction.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseIntroduction.ts", page.url(), Error(String(err)));
+		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseIntroduction.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

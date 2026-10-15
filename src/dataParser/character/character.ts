@@ -16,40 +16,40 @@ import { mainPageTables } from "./mainPage/mainPageTables.js";
 import { parseMainPage } from "./mainPage/parseMainPage.js";
 
 export const savedFranchisesData: {
-	franchise: FranchiseMedia;
-	characters: Character[];
+    franchise: FranchiseMedia;
+    characters: Character[];
 }[] = [];
 
 export default function parseCharacter() {
-	for (const media of FRANCHISE_MEDIA) {
-		const rawCharactersData = fs.readFileSync(`${PATHS.webScrapper.umasData}/${media}.json`, "utf8");
+    for (const media of FRANCHISE_MEDIA) {
+        const rawCharactersData = fs.readFileSync(`${PATHS.webScrapper.umasData}/${media}.json`, "utf8");
 
-		const characters = JSON.parse(rawCharactersData);
+        const characters = JSON.parse(rawCharactersData);
 
-		savedFranchisesData.push({ franchise: media, characters });
-	}
+        savedFranchisesData.push({ franchise: media, characters });
+    }
 
-	for (const franchise of savedFranchisesData) {
-		for (const character of franchise.characters) {
-			const characterId = charactersIdReference.get(character.name) ?? `character-${characterTables.tables.characters.rows.length}`;
+    for (const franchise of savedFranchisesData) {
+        for (const character of franchise.characters) {
+            const characterId = charactersIdReference.get(character.name) ?? `character-${characterTables.tables.characters.rows.length}`;
 
-			const parsedCharacter: TCharacter = {
-				id: characterId,
-				name: character.name,
-				franchise: franchise.franchise,
-				mainPageId: parseMainPage(character) ?? null,
-				galleryPageId: parseGallery(character) ?? null,
-				irlPageId: parseIrlPage(character) ?? null,
-				partyDashCharacterId: null
-			};
+            const parsedCharacter: TCharacter = {
+                id: characterId,
+                name: character.name,
+                franchise: franchise.franchise,
+                mainPageId: parseMainPage(character) ?? null,
+                galleryPageId: parseGallery(character) ?? null,
+                irlPageId: parseIrlPage(character) ?? null,
+                partyDashCharacterId: null
+            };
 
-			insertToTable(characterTables.tables.characters, characterId, parsedCharacter);
-		}
-	}
+            insertToTable(characterTables.tables.characters, characterId, parsedCharacter);
+        }
+    }
 
-	fs.writeFileSync(`${PATHS.parsedPaths.characters}/mainPage.json`, JSON.stringify(mainPageTables, null, 2));
-	fs.writeFileSync(`${PATHS.parsedPaths.basicImages}/basicImages.json`, JSON.stringify(basicImagesTable, null, 2));
-	fs.writeFileSync(`${PATHS.parsedPaths.characters}/galleryPage.json`, JSON.stringify(galleryPageTables, null, 2));
-	fs.writeFileSync(`${PATHS.parsedPaths.characters}/irlPage.json`, JSON.stringify(irlPageTables, null, 2));
-	fs.writeFileSync(`${PATHS.parsedPaths.characters}/characters.json`, JSON.stringify(characterTables, null, 2));
+    fs.writeFileSync(`${PATHS.parsedPaths.characters}/mainPage.json`, JSON.stringify(mainPageTables, null, 2));
+    fs.writeFileSync(`${PATHS.parsedPaths.basicImages}/basicImages.json`, JSON.stringify(basicImagesTable, null, 2));
+    fs.writeFileSync(`${PATHS.parsedPaths.characters}/galleryPage.json`, JSON.stringify(galleryPageTables, null, 2));
+    fs.writeFileSync(`${PATHS.parsedPaths.characters}/irlPage.json`, JSON.stringify(irlPageTables, null, 2));
+    fs.writeFileSync(`${PATHS.parsedPaths.characters}/characters.json`, JSON.stringify(characterTables, null, 2));
 }

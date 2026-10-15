@@ -3,7 +3,7 @@ import type { IrlHorseProfileInformation, RacehorseInfobox, RacehorseInfoboxImag
 import type { BasicImageType } from "../../types/models/party_dash/party_dash.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
+import { REGEX, RESOURCESPATHS, SELECTORS, } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import { createRacehorseInfoboxPlaceholder } from "../helpers/create_racehorse_infobox_placeholder.js";
 import { getImage } from "../helpers/get_image.js";
@@ -15,7 +15,7 @@ export async function scrapeHorseInfobox(page: Page): Promise<Result<RacehorseIn
         const hasSection = await page.locator(SELECTORS.infoboxTableBody).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
         if (!hasSection) {
-            throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseInfobox.ts", "warning", page.url(), "section not found");
+            throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseInfobox.ts", "warning", page.url(), "section not found", "section_not_found");
         }
 
         const infoboxElement = page.locator(SELECTORS.infoboxTableBody);
@@ -55,11 +55,11 @@ export async function scrapeHorseInfobox(page: Page): Promise<Result<RacehorseIn
             return error(err);
         }
         if (err instanceof Error) {
-            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseInfobox.ts", page.url(), err);
+            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseInfobox.ts", page.url(), err, "scrape_generic");
             return error(err);
         }
 
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseInfobox.ts", page.url(), Error(String(err)));
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseInfobox.ts", page.url(), Error(String(err)), "scrape_generic");
         return error(parseError(err));
     }
 }
@@ -119,7 +119,7 @@ async function getSilksData(page: Page): Promise<BasicImageType | null> {
 
     const silksElement = page.locator(SELECTORS.infoboxSilk);
 
-    return getImage(page, silksElement, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.real_life.silks);
+    return getImage(silksElement, undefined, RESOURCESPATHS.real_life.silks);
 }
 
 async function scrapeCharacterInfoboxImages(page: Page): Promise<RacehorseInfoboxImageEntry[]> {
@@ -145,7 +145,7 @@ async function scrapeCharacterInfoboxImages(page: Page): Promise<RacehorseInfobo
             }
         }
 
-        const image: BasicImageType = (await getImage(page, article, UMAMUSUME_WIKI_BASE_URL, type, RESOURCESPATHS.real_life.infobox)) as BasicImageType;
+        const image: BasicImageType = (await getImage(article, type, RESOURCESPATHS.real_life.infobox)) as BasicImageType;
         image.name = `${umaName}_${image.name}`;
 
         const infoboxImage: RacehorseInfoboxImageEntry = {

@@ -2,7 +2,7 @@ import type { Page } from "playwright";
 import type { RacingCareer, RacingCareerMedia, RacingCareerParagraph, RacingCareerQuotes } from "../../types/models/irl_page/irl_page.js";
 import { error, isOk, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
+import { REGEX, RESOURCESPATHS, SELECTORS, } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import { getImage } from "../helpers/get_image.js";
 import printReportError from "../helpers/print_report_error.js";
@@ -12,7 +12,7 @@ export default async function scrapeHorseRacingCareer(page: Page): Promise<Resul
         const hasSection = await page.locator("div:has(h2#Racing_career)").locator(`//div[h2[@id='Racing_career']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
         if (!hasSection) {
-            throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", "warning", page.url(), "section not found");
+            throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", "warning", page.url(), "section not found", "section_not_found");
         }
 
         const racing_careerParagraphs = await scrapeRacingCareerParagraphs(page);
@@ -31,10 +31,10 @@ export default async function scrapeHorseRacingCareer(page: Page): Promise<Resul
             return error(err);
         }
         if (err instanceof Error) {
-            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err);
+            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err, "scrape_generic");
             return error(err);
         }
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)));
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)), "scrape_generic");
         return error(parseError(err));
     }
 }
@@ -54,7 +54,7 @@ async function scrapeRacingCareerMedia(page: Page): Promise<Result<RacingCareerM
                 const imageCaption = await figure.locator("figcaption").textContent();
                 const imagePath = `${RESOURCESPATHS.real_life.racingCareer}`;
 
-                const imageData = await getImage(page, figure, UMAMUSUME_WIKI_BASE_URL, imageCaption!.replaceAll("_", ""), imagePath);
+                const imageData = await getImage(figure, imageCaption!.replaceAll("_", ""), imagePath);
 
                 return {
                     name: imageData?.name ?? "",
@@ -73,10 +73,10 @@ async function scrapeRacingCareerMedia(page: Page): Promise<Result<RacingCareerM
             return error(err);
         }
         if (err instanceof Error) {
-            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err);
+            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err, "scrape_generic");
             return error(err);
         }
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)));
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)), "scrape_generic");
         return error(parseError(err));
     }
 }
@@ -116,10 +116,10 @@ async function scrapeRacingCareerQuotes(page: Page): Promise<Result<RacingCareer
             return error(err);
         }
         if (err instanceof Error) {
-            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err);
+            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err, "scrape_generic");
             return error(err);
         }
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)));
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)), "scrape_generic");
         return error(parseError(err));
     }
 }
@@ -181,10 +181,10 @@ async function scrapeRacingCareerParagraphs(page: Page): Promise<Result<RacingCa
             return error(err);
         }
         if (err instanceof Error) {
-            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err);
+            addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), err, "scrape_generic");
             return error(err);
         }
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)));
+        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseRacingCareer.ts", page.url(), Error(String(err)), "scrape_generic");
         return error(parseError(err));
     }
 }

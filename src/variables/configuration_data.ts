@@ -4,27 +4,30 @@ export const FRANCHISE_MEDIA = ["Anime-exclusive", "Cinderella_Gray", "Star_Blos
 
 export const CONFIGURATION_DATA: Config = {
 	customSectionsConfig: {
-		detailedSupportBonusesData: false
+		detailedSupportBonusesData: true,
+		forceTypesDictionaryCreation: false
 	},
 	config: {
-		bestQualityImages: false,
+		bestQualityImages: true,
+		convertImagesToWebp: true,
 		imageQuality: "max",
 		headless: true,
 		defaultTimeoutTime: 60000,
+		fileDownloadingAttempts: 3,
 		errorsPrintLevels: "All"
 	},
 	webInformationScraper: {
 		enabled: true,
 		maxTasks: 4,
-		franchiseMedia: { scrape: true, maxPages: 3 },
-		partyDash: { scrape: true, maxPages: 3 },
+		franchiseMedia: { scrape: false, maxPages: 3 },
+		partyDash: { scrape: false, maxPages: 3 },
 		supports: { scrape: true, maxPages: 3 },
-		trainees: { scrape: true, maxPages: 3 },
-		items: { scrape: true, maxPages: 3 },
-		races: { scrape: true, maxPages: 3 },
-		scenarios: { scrape: true, maxPages: 3 },
-		epithets: { scrape: true, maxPages: 3 },
-		skills: { scrape: true, maxPages: 3 }
+		trainees: { scrape: false, maxPages: 3 },
+		items: { scrape: false, maxPages: 3 },
+		races: { scrape: false, maxPages: 3 },
+		scenarios: { scrape: false, maxPages: 3 },
+		epithets: { scrape: false, maxPages: 3 },
+		skills: { scrape: false, maxPages: 3 }
 	},
 	dataParser: {
 		enabled: true

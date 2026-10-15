@@ -12,7 +12,7 @@ export default async function scrapeHorseBreedingRecord(page: Page): Promise<Res
 		const has_breedingRecordsSection = await page.locator(SELECTORS.breedingRecordsSection).isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!has_breedingRecordsSection) {
-			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseBreedingRecords.ts", "warning", page.url(), "section not found");
+			throw new ReportError("section not found", "src/scraper/irl_page/scrapeHorseBreedingRecords.ts", "warning", page.url(), "section not found", "section_not_found");
 		}
 
 		const tableLocator = page.locator(SELECTORS.breedingRecordsTable);
@@ -42,10 +42,10 @@ export default async function scrapeHorseBreedingRecord(page: Page): Promise<Res
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseBreedingRecord.ts", page.url(), err);
+			addErrorToReport(err.message, "warning", "src/scraper/irl_page/scrapeHorseBreedingRecord.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseBreedingRecord.ts", page.url(), Error(String(err)));
+		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/irl_page/scrapeHorseBreedingRecord.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

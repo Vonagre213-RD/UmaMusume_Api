@@ -2,10 +2,11 @@ import type { Locator, Page } from "playwright";
 import type { BasicImageType, PartyDashCharacter, PartyDashSkill, PartyDashStat, StatRanks } from "../../types/models/party_dash/party_dash.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { CONFIGURATION_DATA } from "../../variables/configuration_data.js";
-import { PATHS, REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
+import { REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
 import printReportError from "../helpers/print_report_error.js";
 import { getImage } from "../helpers/get_image.js";
+import path from "node:path";
 
 export default async function scrapePartyDashCharacter(page: Page, url: string): Promise<Result<PartyDashCharacter>> {
     try {
@@ -30,10 +31,10 @@ export default async function scrapePartyDashCharacter(page: Page, url: string):
             return error(err);
         }
         if (err instanceof Error) {
-            addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_party_dash_character.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_party_dash_character.ts", page.url(), err, "scrape_generic");
             return error(err);
         }
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_party_dash_character.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_party_dash_character.ts", page.url(), Error(String(err)), "scrape_generic");
         return error(parseError(err));
     }
 }
@@ -45,7 +46,7 @@ async function getCharacterImage(page: Page): Promise<BasicImageType> {
     const characterImage: BasicImageType = {
         name: imageDescription,
         url: `${UMAMUSUME_WIKI_BASE_URL}${imageUrl}`,
-        path: `resources/party_dash/character/${imageDescription.replaceAll(" ", "_")}.png`
+        path: `resources/party_dash/character/${imageDescription.replaceAll(" ", "_")}`
     };
 
     return characterImage;
@@ -74,10 +75,11 @@ async function getStatsTable(page: Page): Promise<PartyDashStat[] | undefined> {
             const rank = imageUrl!.match(REGEX.selectRankImageName);
             const statName = tableHeaders[index];
 
+            const ext = path.extname(imageUrl!)
             const statImage = {
                 name: rank![0].replaceAll(".", ""),
                 url: `${UMAMUSUME_WIKI_BASE_URL}${imageUrl!}`,
-                path: `resources/game/stats/${rank![0]!}png`
+                path: `resources/game/stats/${rank![0]!}.${ext}`
             };
             return {
                 name: statName!.replaceAll("\n", "")!,
@@ -124,10 +126,10 @@ async function getCharacterSkills(page: Page): Promise<PartyDashSkill[] | null> 
     }
     return skills;
 
-    async function scrapeSkillDataFromElement(page: Page, element: Locator, gamemode: string, type?: string): Promise<PartyDashSkill> {
+    async function scrapeSkillDataFromElement(_page: Page, element: Locator, gamemode: string, type?: string): Promise<PartyDashSkill> {
         const name = await element.locator(".pds-background").innerText();
 
-        const skillIcon = await getImage(page, element, UMAMUSUME_WIKI_BASE_URL, name, RESOURCESPATHS.party_dash.characterSkills);
+        const skillIcon = await getImage(element, name, RESOURCESPATHS.party_dash.characterSkills);
 
         const description = await element.locator(".pds-lower").innerText();
 

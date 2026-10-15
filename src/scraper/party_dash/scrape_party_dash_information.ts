@@ -13,6 +13,7 @@ import { scrapePrologueStory } from "./scrape_prologue_story.js";
 import scrapeStory from "./scrape_story.js";
 
 export default async function scrapePartyDashInformation(browser: Browser) {
+    let currentUrl = "";
     try {
         console.log(chalk.cyan("[Start] Scraping Party Dash..."));
 
@@ -20,6 +21,7 @@ export default async function scrapePartyDashInformation(browser: Browser) {
             return;
         }
         const page = await browser.newPage();
+        currentUrl = page.url();
 
         console.log(chalk.cyan("[Party Dash] Scraping main page..."));
         const mainPage = await scrapePartyDashMainPage(page);
@@ -58,10 +60,10 @@ export default async function scrapePartyDashInformation(browser: Browser) {
             return;
         }
         if (err instanceof Error) {
-            addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_party_dash_information.ts", "", err);
+addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_party_dash_information.ts", currentUrl, err, "scrape_generic");
             return;
         }
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_party_dash_information.ts", "", Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_party_dash_information.ts", currentUrl, Error(String(err)), "scrape_generic");
     }
 }
 

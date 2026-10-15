@@ -12,7 +12,7 @@ export async function scrapeTrivia(page: Page): Promise<Result<TriviaEntry[], Er
 		const hasSection = await page.locator("div:has(h2#Trivia)").locator(`//div[h2[@id='Trivia']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
-			throw new ReportError("section not found", "src/scraper/main_page/scrapeTrivia.ts", "warning", page.url(), "section not found");
+			throw new ReportError("section not found", "src/scraper/main_page/scrapeTrivia.ts", "warning", page.url(), "section not found", "section_not_found");
 		}
 
 		const ulElement = page.locator(SELECTORS.triviaItems);
@@ -24,7 +24,7 @@ export async function scrapeTrivia(page: Page): Promise<Result<TriviaEntry[], Er
 			triviaEntries.push(...data);
 		}
 		if (triviaEntries.length === 0) {
-			throw new ReportError("section not found", "src/scraper/main_page/scrapeTrivia.ts", "warning", page.url(), "triviaEntries length was 0");
+			throw new ReportError("empty section", "src/scraper/main_page/scrapeTrivia.ts", "warning", page.url(), "triviaEntries length was 0", "empty_section");
 		}
 
 		return ok(triviaEntries);
@@ -35,11 +35,11 @@ export async function scrapeTrivia(page: Page): Promise<Result<TriviaEntry[], Er
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/main_page/scrapeTrivia.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/main_page/scrapeTrivia.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
 
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/main_page/scrapeTrivia.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/main_page/scrapeTrivia.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

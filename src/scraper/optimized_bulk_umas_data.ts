@@ -41,11 +41,11 @@ export default async function optimized_bulkScrapeUmasData(browser: Browser, fra
         if (err instanceof Error) {
             console.error(err);
 
-            addErrorToReport(err.message, "warning", "src/scraper/optimized_bulk_umas_data.ts", "No url", err);
+addErrorToReport(err.message, "warning", "src/scraper/optimized_bulk_umas_data.ts", "No url", err, "scrape_generic");
             return;
         }
         console.error(err);
-        addErrorToReport(Error(String(err)).message, "warning", "src/scraper/optimized_bulk_umas_data.ts", "No url", Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/optimized_bulk_umas_data.ts", "No url", Error(String(err)), "scrape_generic");
     } finally {
         if (mainPage) {
             await mainPage.close();

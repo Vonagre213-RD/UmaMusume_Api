@@ -1,9 +1,9 @@
 [
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Reminiscent",
@@ -19,39 +19,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
-    },
-    "names": {
-      "en": "National Star",
-      "jp": "全国区"
-    },
-    "conditions": [
-      "Win a graded race once in each of the 10 central race courses"
-    ],
-    "rank": "bronze"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
-      "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
-    },
-    "names": {
-      "en": "Gold Hunter",
-      "jp": "ゴールドハンター"
-    },
-    "conditions": [
-      "Win any two of the following: Kyoto Kimpai, Nakayama Kimpai, and Kinko Sho"
-    ],
-    "rank": "bronze"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
-      "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Straight Liner",
@@ -66,9 +36,39 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "National Star",
+      "jp": "全国区"
+    },
+    "conditions": [
+      "Win a graded race once in each of the 10 central race courses"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "name": "nickname_1",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Gold Hunter",
+      "jp": "ゴールドハンター"
+    },
+    "conditions": [
+      "Win any two of the following: Kyoto Kimpai, Nakayama Kimpai, and Kinko Sho"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "name": "nickname_1",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Jinx Breaker",
@@ -82,24 +82,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
-    },
-    "names": {
-      "en": "Miss Dolphin",
-      "jp": "ミス・ドルフィン"
-    },
-    "conditions": [
-      "Train stamina 35 times"
-    ],
-    "rank": "bronze"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
-      "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Unconventional Girl",
@@ -112,9 +97,24 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Miss Dolphin",
+      "jp": "ミス・ドルフィン"
+    },
+    "conditions": [
+      "Train stamina 35 times"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "name": "nickname_1",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Body of Steel",
@@ -127,9 +127,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Hard Work Genius",
@@ -142,40 +142,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
-    },
-    "names": {
-      "en": "Quiz King",
-      "jp": "クイズ王"
-    },
-    "conditions": [
-      "Reach wisdom training level 4"
-    ],
-    "rank": "bronze"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
-      "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
-    },
-    "names": {
-      "en": "Compatible Inheritance",
-      "jp": "お似合い継承"
-    },
-    "conditions": [
-      "Inherit memories from parents with 600 or more wisdom",
-      "Reach 600 or more wisdom"
-    ],
-    "rank": "bronze"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
-      "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Comical Inheritance",
@@ -189,9 +158,40 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Quiz King",
+      "jp": "クイズ王"
+    },
+    "conditions": [
+      "Reach wisdom training level 4"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "name": "nickname_1",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Compatible Inheritance",
+      "jp": "お似合い継承"
+    },
+    "conditions": [
+      "Inherit memories from parents with 600 or more wisdom",
+      "Reach 600 or more wisdom"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "name": "nickname_1",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Strong-Legged Girl",
@@ -206,9 +206,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Snow Queen",
@@ -221,9 +221,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Rainy Girl",
@@ -236,9 +236,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Miss Cloudy",
@@ -251,9 +251,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Victory Persistence",
@@ -266,24 +266,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
-    },
-    "names": {
-      "en": "Dirt Expert",
-      "jp": "ダート巧者"
-    },
-    "conditions": [
-      "Win 10 dirt races"
-    ],
-    "rank": "bronze"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
-      "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "No Questions Asked",
@@ -296,9 +281,24 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Dirt Expert",
+      "jp": "ダート巧者"
+    },
+    "conditions": [
+      "Win 10 dirt races"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "name": "nickname_1",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Bronze Collector",
@@ -311,9 +311,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Unpredictable",
@@ -327,9 +327,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Uncrowned King",
@@ -343,9 +343,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Hyoutan Girl",
@@ -359,9 +359,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Kikka Sho Memories",
@@ -375,9 +375,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Derby Memories",
@@ -391,9 +391,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Satsuki Sho Memories",
@@ -407,9 +407,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Oaks Memories",
@@ -423,24 +423,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
-    },
-    "names": {
-      "en": "Start of a Legend",
-      "jp": "伝説の始まり"
-    },
-    "conditions": [
-      "Win the Junior Make Debut with a difference of at least 7 lengths"
-    ],
-    "rank": "bronze"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
-      "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Oka Sho Memories",
@@ -454,9 +439,24 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Start of a Legend",
+      "jp": "伝説の始まり"
+    },
+    "conditions": [
+      "Win the Junior Make Debut with a difference of at least 7 lengths"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "name": "nickname_1",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Seasoned Girl",
@@ -471,9 +471,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Rampaging Girl",
@@ -486,9 +486,39 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Late Start Genius",
+      "jp": "出遅れの大器"
+    },
+    "conditions": [
+      "Win your first G1 race in the third year of training (Senior class)"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "name": "nickname_1",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Derby Girl",
+      "jp": "ダービーウマ娘"
+    },
+    "conditions": [
+      "Win the Tokyo Yushun (Japanese Derby)"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "name": "nickname_1",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Swift Front Runner",
@@ -502,39 +532,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
-    },
-    "names": {
-      "en": "Late Start Genius",
-      "jp": "出遅れの大器"
-    },
-    "conditions": [
-      "Win your first G1 race in the third year of training (Senior class)"
-    ],
-    "rank": "bronze"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
-      "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
-    },
-    "names": {
-      "en": "Derby Girl",
-      "jp": "ダービーウマ娘"
-    },
-    "conditions": [
-      "Win the Tokyo Yushun (Japanese Derby)"
-    ],
-    "rank": "bronze"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
-      "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Oaks Girl",
@@ -547,25 +547,24 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
-      "en": "Win Streak Girl",
-      "jp": "連勝ウマ娘"
+      "en": "Ambusher",
+      "jp": "伏兵"
     },
     "conditions": [
-      "Don't lose any race lower than Open (OP)",
-      "Win 5 graded races in a row"
+      "Win a graded race being the 6th to 9th most popular"
     ],
     "rank": "bronze"
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Wide Girl",
@@ -580,9 +579,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Win Streak Girl",
+      "jp": "連勝ウマ娘"
+    },
+    "conditions": [
+      "Don't lose any race lower than Open (OP)",
+      "Win 5 graded races in a row"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "name": "nickname_1",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Sense of Stability",
@@ -596,9 +611,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Sixth Sense",
@@ -613,9 +628,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Miss All Dirt",
@@ -630,9 +645,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Miss All Turf",
@@ -647,9 +662,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Typhoon Eyes",
@@ -662,9 +677,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "G2 Girl",
@@ -677,24 +692,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
-    },
-    "names": {
-      "en": "Ambusher",
-      "jp": "伏兵"
-    },
-    "conditions": [
-      "Win a graded race being the 6th to 9th most popular"
-    ],
-    "rank": "bronze"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
-      "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Big Prize Girl",
@@ -707,9 +707,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Make Debut",
@@ -722,43 +722,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
-    },
-    "names": {
-      "en": "Hokkaido Master",
-      "jp": "北海道マスター"
-    },
-    "conditions": [
-      "Make a New Track scenario only",
-      "Win three graded races that are held in either Sapporo or Hakodate",
-      "Reward: 2 random stats +5"
-    ],
-    "rank": "bronze"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
-      "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
-    },
-    "names": {
-      "en": "Tohoku Master",
-      "jp": "東北マスター"
-    },
-    "conditions": [
-      "Make a New Track scenario only",
-      "Win three graded races that are held in either Fukushima or Niigata",
-      "Reward: 2 random stats +5"
-    ],
-    "rank": "bronze"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
-      "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Veteran Horsegirl",
@@ -773,9 +739,43 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Hokkaido Master",
+      "jp": "北海道マスター"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win three graded races that are held in either Sapporo or Hakodate",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "name": "nickname_1",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Tohoku Master",
+      "jp": "東北マスター"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win three graded races that are held in either Fukushima or Niigata",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "name": "nickname_1",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Kanto Master",
@@ -790,9 +790,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "West Japan Master",
@@ -807,24 +807,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
-    },
-    "names": {
-      "en": "Regional Journey",
-      "jp": "地方巡りの旅"
-    },
-    "conditions": [
-      "Win at least one graded race at 4 or more local racegrounds each"
-    ],
-    "rank": "bronze"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
-      "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Kokura Master",
@@ -839,9 +824,24 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
+    },
+    "names": {
+      "en": "Regional Journey",
+      "jp": "地方巡りの旅"
+    },
+    "conditions": [
+      "Win at least one graded race at 4 or more local racegrounds each"
+    ],
+    "rank": "bronze"
+  },
+  {
+    "icon": {
+      "name": "nickname_1",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Regional Tourist",
@@ -854,9 +854,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Late-Night Show",
@@ -869,9 +869,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Sunset Horsegirl",
@@ -884,9 +884,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "Regional Reminiscence",
@@ -902,9 +902,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_1.png",
       "name": "nickname_1",
-      "path": "/game/epithets/nickname_1.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_1.png",
+      "path": "./resources/media/game/epithets/nickname_1.png"
     },
     "names": {
       "en": "自主トレウマ娘",
@@ -917,9 +917,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Team Connection",
@@ -934,9 +934,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Mutual Improvement",
@@ -951,9 +951,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Breadwinner",
@@ -968,9 +968,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "First Step to Glory",
@@ -984,9 +984,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Skillful Singer",
@@ -1001,9 +1001,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Heavenly Performer",
@@ -1018,9 +1018,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Descendant",
@@ -1034,25 +1034,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
-    },
-    "names": {
-      "en": "Compiler of Knowledge",
-      "jp": "知識の収集者"
-    },
-    "conditions": [
-      "Grand Masters scenario only",
-      "Obtain 60 Knowledge Fragments"
-    ],
-    "rank": "silver"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
-      "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "StarS",
@@ -1066,9 +1050,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Compiler of Knowledge",
+      "jp": "知識の収集者"
+    },
+    "conditions": [
+      "Grand Masters scenario only",
+      "Obtain 60 Knowledge Fragments"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "name": "nickname_2",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Overseas Race Specialist",
@@ -1082,9 +1082,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Good Counselor",
@@ -1099,25 +1099,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
-    },
-    "names": {
-      "en": "Link Master",
-      "jp": "リンクマスター"
-    },
-    "conditions": [
-      "U.A.F. Ready GO! scenario only",
-      "Perform a Link Training with 5 disciplines at the same time"
-    ],
-    "rank": "silver"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
-      "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Rebellious Phase",
@@ -1132,9 +1116,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Mutations",
@@ -1148,9 +1132,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Link Master",
+      "jp": "リンクマスター"
+    },
+    "conditions": [
+      "U.A.F. Ready GO! scenario only",
+      "Perform a Link Training with 5 disciplines at the same time"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "name": "nickname_2",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Unbeatable Lineage",
@@ -1166,9 +1166,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Elite Girl",
@@ -1183,9 +1183,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Powerful Girl",
@@ -1199,9 +1199,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Superhuman Girl",
@@ -1218,9 +1218,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Free Girl",
@@ -1236,9 +1236,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Good at Both Long and Short",
@@ -1252,9 +1252,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "All-Rounder",
@@ -1268,9 +1268,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Nitouryuu",
@@ -1284,9 +1284,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Strict Habit",
@@ -1300,9 +1300,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Skill Collector",
@@ -1315,9 +1315,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Fighting Spirit",
@@ -1330,9 +1330,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "King of Ooi",
@@ -1345,9 +1345,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Speed Star",
@@ -1363,24 +1363,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
-    },
-    "names": {
-      "en": "Unrefined Mile King",
-      "jp": "粗削りのマイル王"
-    },
-    "conditions": [
-      "Win the Yasuda Kinen (Classic)"
-    ],
-    "rank": "silver"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
-      "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Naniwabushi",
@@ -1396,9 +1381,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Irregular Double Crown",
@@ -1412,24 +1397,24 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
-      "en": "Speed Queen",
-      "jp": "スピードクイーン"
+      "en": "Unrefined Mile King",
+      "jp": "粗削りのマイル王"
     },
     "conditions": [
-      "Reach 1200 or more Speed"
+      "Win the Yasuda Kinen (Classic)"
     ],
     "rank": "silver"
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Young Top Star",
@@ -1442,9 +1427,24 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Speed Queen",
+      "jp": "スピードクイーン"
+    },
+    "conditions": [
+      "Reach 1200 or more Speed"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "name": "nickname_2",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Iron Girl",
@@ -1457,9 +1457,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Flawless",
@@ -1474,9 +1474,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Spring Senior Triple Crown",
@@ -1491,9 +1491,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Autumn Senior Triple Crown",
@@ -1508,9 +1508,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Triple Crown Girl",
@@ -1525,9 +1525,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Double Crown",
@@ -1540,9 +1540,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Triple Tiara",
@@ -1557,9 +1557,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Double Tiara",
@@ -1572,9 +1572,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Tenno Sho Series",
@@ -1588,9 +1588,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Year-End Champion",
@@ -1604,9 +1604,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Grand Prix II",
@@ -1621,9 +1621,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Silver Collector",
@@ -1636,9 +1636,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Turf Demon",
@@ -1651,9 +1651,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Turf Magician",
@@ -1667,9 +1667,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Yokozuna Wrestler",
@@ -1682,9 +1682,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Thoroughbred Stayer",
@@ -1697,9 +1697,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Monster of the New Era",
@@ -1712,9 +1712,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "G1 Girl",
@@ -1727,9 +1727,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Charismatic Horsegirl",
@@ -1746,9 +1746,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Virtuoso Sprinter",
@@ -1764,26 +1764,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
-    },
-    "names": {
-      "en": "Dirt G1 Monster",
-      "jp": "ダートGⅠ怪物"
-    },
-    "conditions": [
-      "Make a New Track scenario only",
-      "Win 4 dirt G1 races",
-      "Reward: 2 random stats +10"
-    ],
-    "rank": "silver"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
-      "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Dirt G1 Sovereign",
@@ -1798,9 +1781,26 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Dirt G1 Monster",
+      "jp": "ダートGⅠ怪物"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win 4 dirt G1 races",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "name": "nickname_2",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Dirt G1 Braver",
@@ -1815,9 +1815,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Lightspeed Sprinter",
@@ -1835,9 +1835,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Heroine",
@@ -1854,9 +1854,27 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Shield Champion",
+      "jp": "盾の覇者"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win the Tenno Sho (Spring)",
+      "Win the Tenno Sho (Autumn)",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "name": "nickname_2",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Spring Champion",
@@ -1873,27 +1891,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
-    },
-    "names": {
-      "en": "Shield Champion",
-      "jp": "盾の覇者"
-    },
-    "conditions": [
-      "Make a New Track scenario only",
-      "Win the Tenno Sho (Spring)",
-      "Win the Tenno Sho (Autumn)",
-      "Reward: 2 random stats +10"
-    ],
-    "rank": "silver"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
-      "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Autumn Champion",
@@ -1910,9 +1910,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Dirt Connoisseur",
@@ -1927,9 +1927,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Dirt Adept",
@@ -1944,9 +1944,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Core Distance Champion",
@@ -1961,43 +1961,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
-    },
-    "names": {
-      "en": "Dirt Sprinter",
-      "jp": "ダートスプリンター"
-    },
-    "conditions": [
-      "Make a New Track scenario only",
-      "Win the JBC Sprint twice",
-      "Reward: 2 random stats +10"
-    ],
-    "rank": "silver"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
-      "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
-    },
-    "names": {
-      "en": "Delicate Horsegirl",
-      "jp": "可憐なウマ娘"
-    },
-    "conditions": [
-      "Make a New Track scenario only",
-      "Win three races with 'Uma Musume Stakes' in their name",
-      "Reward: 2 random stats +5"
-    ],
-    "rank": "silver"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
-      "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Non-Core Distance Champion",
@@ -2012,9 +1978,26 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Dirt Sprinter",
+      "jp": "ダートスプリンター"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win the JBC Sprint twice",
+      "Reward: 2 random stats +10"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "name": "nickname_2",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Dirt Rising Star",
@@ -2031,9 +2014,26 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Delicate Horsegirl",
+      "jp": "可憐なウマ娘"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win three races with 'Uma Musume Stakes' in their name",
+      "Reward: 2 random stats +5"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "name": "nickname_2",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Junior Horsegirl",
@@ -2048,9 +2048,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Ms. Worldwide",
@@ -2065,9 +2065,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Famous Horsegirl",
@@ -2082,24 +2082,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
-    },
-    "names": {
-      "en": "Sand Specialist",
-      "jp": "砂のスペシャリスト"
-    },
-    "conditions": [
-      "Learn at least 5 skills that will only activate on dirt tracks"
-    ],
-    "rank": "silver"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
-      "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Expert Horsegirl",
@@ -2114,9 +2099,24 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Sand Specialist",
+      "jp": "砂のスペシャリスト"
+    },
+    "conditions": [
+      "Learn at least 5 skills that will only activate on dirt tracks"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "name": "nickname_2",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Kawasaki Iron Man",
@@ -2129,24 +2129,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
-    },
-    "names": {
-      "en": "Night Parade",
-      "jp": "ナイトパレード"
-    },
-    "conditions": [
-      "Win 5 races carried out at night"
-    ],
-    "rank": "silver"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
-      "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Nostalgic Horsegirl",
@@ -2159,9 +2144,55 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Night Parade",
+      "jp": "ナイトパレード"
+    },
+    "conditions": [
+      "Win 5 races carried out at night"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "name": "nickname_2",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Dirt Demon",
+      "jp": "ダートの鬼"
+    },
+    "conditions": [
+      "Win 15 dirt races"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "name": "nickname_2",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
+    },
+    "names": {
+      "en": "Queen of Both Terrains",
+      "jp": "二つのバ場の女王"
+    },
+    "conditions": [
+      "Win the Japanese Oaks",
+      "Win the Kanto Oaks"
+    ],
+    "rank": "silver"
+  },
+  {
+    "icon": {
+      "name": "nickname_2",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Sand Speed Star",
@@ -2177,40 +2208,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
-    },
-    "names": {
-      "en": "Dirt Demon",
-      "jp": "ダートの鬼"
-    },
-    "conditions": [
-      "Win 15 dirt races"
-    ],
-    "rank": "silver"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
-      "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
-    },
-    "names": {
-      "en": "Queen of Both Terrains",
-      "jp": "二つのバ場の女王"
-    },
-    "conditions": [
-      "Win the Japanese Oaks",
-      "Win the Kanto Oaks"
-    ],
-    "rank": "silver"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
-      "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Hero of the Dirt Mile",
@@ -2225,9 +2225,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Perfect Heroine of the Regionals",
@@ -2246,9 +2246,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Supreme Commander of Japan",
@@ -2265,9 +2265,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Dimensional Runaway",
@@ -2282,26 +2282,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Supercar",
-      "jp": "スーパーカー"
-    },
-    "conditions": [
-      "Maruzensky only",
-      "Win 8 consecutive races while being undefeated",
-      "Have an average win length difference of at least 7 lengths"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Sovereign",
@@ -2318,29 +2301,26 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
-      "en": "Idol Girl",
-      "jp": "アイドルウマ娘"
+      "en": "Supercar",
+      "jp": "スーパーカー"
     },
     "conditions": [
-      "Oguri Cap only",
-      "Participate in at least 6 G1 races while being the 1st popular",
-      "Win the Mile Championship",
-      "Win the Yasuda Kinen",
-      "Win the Arima Kinen",
-      "Earn a total of at least 240000 fans"
+      "Maruzensky only",
+      "Win 8 consecutive races while being undefeated",
+      "Have an average win length difference of at least 7 lengths"
     ],
     "rank": "gold"
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Beautiful Triple Crown Girl",
@@ -2358,9 +2338,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Unpredencented",
@@ -2375,9 +2355,29 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Idol Girl",
+      "jp": "アイドルウマ娘"
+    },
+    "conditions": [
+      "Oguri Cap only",
+      "Participate in at least 6 G1 races while being the 1st popular",
+      "Win the Mile Championship",
+      "Win the Yasuda Kinen",
+      "Win the Arima Kinen",
+      "Earn a total of at least 240000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Empress of Breaking Common Sense",
@@ -2391,26 +2391,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "The Strongest Miler",
-      "jp": "最強マイラー"
-    },
-    "conditions": [
-      "Taiki Shuttle only",
-      "Win 5 graded races, including the Unicorn Stakes and Yasuda Kinen, with one of them being in rainy weather",
-      "Win the Mile Championship with a difference of at least 5 lengths"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Miss Perfect",
@@ -2426,44 +2409,26 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
-      "en": "Amazoness",
-      "jp": "女傑"
+      "en": "The Strongest Miler",
+      "jp": "最強マイラー"
     },
     "conditions": [
-      "Hishi Amazon only",
-      "Without losing any races inbetween, win at least 6 graded races in which you are the most popular as a Chaser, and overtake 5 others on the last straight in at least 2 of them"
+      "Taiki Shuttle only",
+      "Win 5 graded races, including the Unicorn Stakes and Yasuda Kinen, with one of them being in rainy weather",
+      "Win the Mile Championship with a difference of at least 5 lengths"
     ],
     "rank": "gold"
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Great Actor",
-      "jp": "名優"
-    },
-    "conditions": [
-      "Mejiro McQueen only",
-      "Win the Kikuka Sho",
-      "Win the Tenno Sho (Spring)",
-      "Reach 1200 or more Stamina",
-      "Earn a total of at least 320000 fans"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Phoenix",
@@ -2480,25 +2445,44 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
-      "en": "Centurial Overlord",
-      "jp": "世紀末覇王"
+      "en": "Amazoness",
+      "jp": "女傑"
     },
     "conditions": [
-      "TM Opera O only",
-      "Without losing any races inbetween, win at least 8 races including the Tenno Sho (Spring), Takarazuka Kinen, Tenno Sho (Autumn), Japan Cup, and Arima Kinen"
+      "Hishi Amazon only",
+      "Without losing any races inbetween, win at least 6 graded races in which you are the most popular as a Chaser, and overtake 5 others on the last straight in at least 2 of them"
     ],
     "rank": "gold"
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Great Actor",
+      "jp": "名優"
+    },
+    "conditions": [
+      "Mejiro McQueen only",
+      "Win the Kikuka Sho",
+      "Win the Tenno Sho (Spring)",
+      "Reach 1200 or more Stamina",
+      "Earn a total of at least 320000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Strange Bird",
@@ -2515,9 +2499,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Centurial Overlord",
+      "jp": "世紀末覇王"
+    },
+    "conditions": [
+      "TM Opera O only",
+      "Without losing any races inbetween, win at least 8 races including the Tenno Sho (Spring), Takarazuka Kinen, Tenno Sho (Autumn), Japan Cup, and Arima Kinen"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Monster Who Fears No Shadow",
@@ -2534,9 +2534,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Emperor",
@@ -2553,28 +2553,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Empress",
-      "jp": "女帝"
-    },
-    "conditions": [
-      "Air Groove only",
-      "Inherit memories from a parent that won the Japanese Oaks",
-      "Earn a total of at least 320000 fans",
-      "Win the Japanese Oaks",
-      "Win the Tenno Sho (Autumn)"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Almighty Otaku Musume",
@@ -2593,9 +2574,28 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Empress",
+      "jp": "女帝"
+    },
+    "conditions": [
+      "Air Groove only",
+      "Inherit memories from a parent that won the Japanese Oaks",
+      "Earn a total of at least 320000 fans",
+      "Win the Japanese Oaks",
+      "Win the Tenno Sho (Autumn)"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Trickster",
@@ -2612,9 +2612,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "White Lightning",
@@ -2629,9 +2629,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Carefree Princess",
@@ -2646,28 +2646,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Shapeshifter",
-      "jp": "変幻自在"
-    },
-    "conditions": [
-      "Mayano Top Gun only",
-      "Win a G1 race as a Runner",
-      "Win a G1 race as a Leader",
-      "Win a G1 race as a Betweener",
-      "Win a G1 race as a Chaser"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Victory Seeker",
@@ -2686,9 +2667,28 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Shapeshifter",
+      "jp": "変幻自在"
+    },
+    "conditions": [
+      "Mayano Top Gun only",
+      "Win a G1 race as a Runner",
+      "Win a G1 race as a Leader",
+      "Win a G1 race as a Betweener",
+      "Win a G1 race as a Chaser"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Jet-Black Phantom",
@@ -2705,28 +2705,26 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
-      "en": "Colossal Horsegirl",
-      "jp": "超大型ウマ娘"
+      "en": "Child of the Hills",
+      "jp": "坂路の申し子"
     },
     "conditions": [
-      "Hishi Akebono only",
-      "Win the Yasuda Kinen",
-      "Win the Mile Championship",
-      "Win the Sprinters Stakes twice",
-      "Reach 1200 or more Power"
+      "Mihono Bourbon only",
+      "Win the Asahi Hai Futurity Stakes, Satsuki Sho, and Tokyo Yushun (Japanese Derby) while being undefeated and the most popular as a Runner",
+      "Reach 1200 or more Stamina"
     ],
     "rank": "gold"
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Beautiful and Powerful",
@@ -2744,26 +2742,28 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
-      "en": "Child of the Hills",
-      "jp": "坂路の申し子"
+      "en": "Colossal Horsegirl",
+      "jp": "超大型ウマ娘"
     },
     "conditions": [
-      "Mihono Bourbon only",
-      "Win the Asahi Hai Futurity Stakes, Satsuki Sho, and Tokyo Yushun (Japanese Derby) while being undefeated and the most popular as a Runner",
-      "Reach 1200 or more Stamina"
+      "Hishi Akebono only",
+      "Win the Yasuda Kinen",
+      "Win the Mile Championship",
+      "Win the Sprinters Stakes twice",
+      "Reach 1200 or more Power"
     ],
     "rank": "gold"
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Bonny Lass From Iwate",
@@ -2779,9 +2779,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Black Assassin",
@@ -2798,9 +2798,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Wind God",
@@ -2816,9 +2816,27 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "FTL Princess",
+      "jp": "超光速のプリンセス"
+    },
+    "conditions": [
+      "Agnes Tachyon only",
+      "Inherit memories from a parent with at least S rank",
+      "Win the Hopeful Stakes, Yayoi Sho, and Satsuki Sho without losing any other races",
+      "Reach 1200 or more Speed"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Sparkling First-Magnitude Star",
@@ -2835,27 +2853,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "FTL Princess",
-      "jp": "超光速のプリンセス"
-    },
-    "conditions": [
-      "Agnes Tachyon only",
-      "Inherit memories from a parent with at least S rank",
-      "Win the Hopeful Stakes, Yayoi Sho, and Satsuki Sho without losing any other races",
-      "Reach 1200 or more Speed"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Ruler From Ooi",
@@ -2869,9 +2869,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Bearer of the New Era",
@@ -2890,9 +2890,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Wall-Surmounting Genius",
@@ -2908,9 +2908,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Cutting Edge",
@@ -2926,9 +2926,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Glittering Maiden",
@@ -2943,9 +2943,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Precocious Princess",
@@ -2960,9 +2960,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Beauty of a Century",
@@ -2979,26 +2979,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "King of Dashing",
-      "jp": "驀進王"
-    },
-    "conditions": [
-      "Sakura Bakushin O only",
-      "Win 11 races with a length of 1400m or lower",
-      "Win the Sprinters Stakes (Senior) with a difference of at least 4 lengths while being the most popular"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Shining Like a Pearl",
@@ -3017,9 +3000,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Bitey Prankster Girl",
@@ -3035,9 +3018,26 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "King of Dashing",
+      "jp": "驀進王"
+    },
+    "conditions": [
+      "Sakura Bakushin O only",
+      "Win 11 races with a length of 1400m or lower",
+      "Win the Sprinters Stakes (Senior) with a difference of at least 4 lengths while being the most popular"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Selfish Magical Girl",
@@ -3052,25 +3052,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Falcon of Sand",
-      "jp": "砂のハヤブサ"
-    },
-    "conditions": [
-      "Smart Falcon only",
-      "Without losing any races inbetween, win at least 9 dirt graded races as a Runner, including the JBC Classic, Teio Sho, and Tokyo Daishoten"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "High-Speed Stayer",
@@ -3085,9 +3069,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Falcon of Sand",
+      "jp": "砂のハヤブサ"
+    },
+    "conditions": [
+      "Smart Falcon only",
+      "Without losing any races inbetween, win at least 9 dirt graded races as a Runner, including the JBC Classic, Teio Sho, and Tokyo Daishoten"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Grand Hero",
@@ -3102,28 +3102,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Thoroughbred Gambler",
-      "jp": "生粋のギャンブラー"
-    },
-    "conditions": [
-      "Nakayama Festa only",
-      "Win both the Takarazuka Kinen and the Japan Cup (Senior)",
-      "Succeed a training that has a failure rate of at least 30%",
-      "Never fail a training during the entire run",
-      "Complete the Career"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Competitive Gyaru",
@@ -3140,9 +3121,28 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Thoroughbred Gambler",
+      "jp": "生粋のギャンブラー"
+    },
+    "conditions": [
+      "Nakayama Festa only",
+      "Win both the Takarazuka Kinen and the Japan Cup (Senior)",
+      "Succeed a training that has a failure rate of at least 30%",
+      "Never fail a training during the entire run",
+      "Complete the Career"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Reversal Girl",
@@ -3158,25 +3158,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Haru Urara, Keep Fighting",
-      "jp": "ハルウララがんばる"
-    },
-    "conditions": [
-      "Haru Urara only",
-      "Earn a total of at least 550000 fans"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Little Genius",
@@ -3192,9 +3176,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Haru Urara, Keep Fighting",
+      "jp": "ハルウララがんばる"
+    },
+    "conditions": [
+      "Haru Urara only",
+      "Earn a total of at least 550000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Embodiment of Dreams",
@@ -3212,9 +3212,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Justice Biko",
@@ -3231,9 +3231,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Preacher of Marvelous",
@@ -3251,9 +3251,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Fortune Smiles on Those Who Smile",
@@ -3268,9 +3268,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Director of the Turf",
@@ -3286,9 +3286,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Indomitable Challenger",
@@ -3302,9 +3302,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Cool Beauty",
@@ -3323,9 +3323,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Beloved Supporting Actor",
@@ -3340,9 +3340,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "King of the Era",
@@ -3360,9 +3360,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Great Talents Mature Late",
@@ -3377,27 +3377,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Tumultuous Front Runner Horsegirl",
-      "jp": "波乱の逃げウマ娘"
-    },
-    "conditions": [
-      "Mejiro Palmer only",
-      "Raise your Runner aptitude to S",
-      "Win a G1 as a Runner while being 4th most popular or worse",
-      "Win the Tenno Sho (Spring), Takarazuka Kinen (Senior), Arima Kinen (Senior) as a Runner"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Iron Woman",
@@ -3414,9 +3396,27 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Tumultuous Front Runner Horsegirl",
+      "jp": "波乱の逃げウマ娘"
+    },
+    "conditions": [
+      "Mejiro Palmer only",
+      "Raise your Runner aptitude to S",
+      "Win a G1 as a Runner while being 4th most popular or worse",
+      "Win the Tenno Sho (Spring), Takarazuka Kinen (Senior), Arima Kinen (Senior) as a Runner"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Major Vibes Party Girl",
@@ -3434,9 +3434,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Turbo Escape Girl",
@@ -3451,9 +3451,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Wish-Fulfilling Gemstone",
@@ -3471,9 +3471,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Festival Horsegirl",
@@ -3488,9 +3488,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Flowering Sakura",
@@ -3505,9 +3505,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Alpha Canis Majoris",
@@ -3523,9 +3523,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Unbreakable Glass",
@@ -3541,9 +3541,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Dauntless and Decisive",
@@ -3559,9 +3559,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Full-Power Optimistic Tsuyoshi",
@@ -3580,9 +3580,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Laid-Back Stayer",
@@ -3598,27 +3598,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Beautiful Stayer",
-      "jp": "麗しのステイヤー"
-    },
-    "conditions": [
-      "Narita Top Road only",
-      "Win 4 G1 races with a length of 2400m or higher",
-      "Raise your Long-distance aptitude to S",
-      "Reach 1200 or more Stamina"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Late-Blooming Cherry Blossom",
@@ -3634,9 +3616,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Wind Incarnate",
@@ -3653,9 +3635,27 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Beautiful Stayer",
+      "jp": "麗しのステイヤー"
+    },
+    "conditions": [
+      "Narita Top Road only",
+      "Win 4 G1 races with a length of 2400m or higher",
+      "Raise your Long-distance aptitude to S",
+      "Reach 1200 or more Stamina"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Hero of Funabashi",
@@ -3670,9 +3670,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Pursuer of the Unknown",
@@ -3692,9 +3692,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "純情×反抗期ガール",
@@ -3708,28 +3708,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Jet-Black Emperor",
-      "jp": "漆黒の帝王"
-    },
-    "conditions": [
-      "Symboli Kris S only",
-      "Win the Tenno Sho (Autumn)",
-      "Win the Arima Kinen (Classic)",
-      "Win the Arima Kinen (Senior) with a lead of at least 9 horse lengths",
-      "Reach 1200 or more Power"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Sparkling Fu-chan",
@@ -3748,9 +3729,28 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Jet-Black Emperor",
+      "jp": "漆黒の帝王"
+    },
+    "conditions": [
+      "Symboli Kris S only",
+      "Win the Tenno Sho (Autumn)",
+      "Win the Arima Kinen (Classic)",
+      "Win the Arima Kinen (Senior) with a lead of at least 9 horse lengths",
+      "Reach 1200 or more Power"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "God of Aesthetic Destruction",
@@ -3765,9 +3765,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Brilliant Young Lady",
@@ -3783,9 +3783,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Femme Fatale",
@@ -3803,9 +3803,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Immortal Machan",
@@ -3821,9 +3821,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Magic Crown",
@@ -3844,9 +3844,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Grand Horsegirl",
@@ -3862,9 +3862,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "I Won't Give Up the Top",
@@ -3884,9 +3884,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Impish Horsegirl",
@@ -3904,9 +3904,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "幕開く限り何度でも",
@@ -3920,44 +3920,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Miracle Worker",
-      "jp": "奇跡の立役者"
-    },
-    "conditions": [
-      "K.S.Miracle only",
-      "Win the Sprinters Stakes",
-      "Reach 1200 or more Guts",
-      "Reach 1200 or more Speed",
-      "Earn a total of at least 320000 fans"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "堅忍の速匠",
-      "jp": "堅忍の速匠"
-    },
-    "conditions": [
-      "Believe only",
-      "セントウルS（クラシック）を4バ身差以上で勝利し、スプリンターズS、高松宮記念を勝利し、デュランダル、カルストンライトオにそれぞれ2回以上勝利する"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Strongest Howling Horsegirl",
@@ -3976,9 +3941,44 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Miracle Worker",
+      "jp": "奇跡の立役者"
+    },
+    "conditions": [
+      "K.S.Miracle only",
+      "Win the Sprinters Stakes",
+      "Reach 1200 or more Guts",
+      "Reach 1200 or more Speed",
+      "Earn a total of at least 320000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "堅忍の速匠",
+      "jp": "堅忍の速匠"
+    },
+    "conditions": [
+      "Believe only",
+      "セントウルS（クラシック）を4バ身差以上で勝利し、スプリンターズS、高松宮記念を勝利し、デュランダル、カルストンライトオにそれぞれ2回以上勝利する"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Turbulent Conquest",
@@ -3997,9 +3997,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "今でも愛してる",
@@ -4013,9 +4013,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Bringer of Victory",
@@ -4031,9 +4031,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Star of Tomakomai",
@@ -4048,9 +4048,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Veteran of Indomitable Perseverance",
@@ -4068,9 +4068,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Passionate Artist",
@@ -4087,9 +4087,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "最強の自己演出家",
@@ -4103,9 +4103,28 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "The World-Reigning Ace",
+      "jp": "世界制覇の大エース"
+    },
+    "conditions": [
+      "Katsuragi Ace only",
+      "Win the Tenno Sho (Autumn) (Senior)",
+      "Win the Japan Cup (Senior)",
+      "Win the Arima Kinen (Senior) having the Great Escape skill",
+      "Earn a total of at least 320000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Cosmicverse",
@@ -4126,28 +4145,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "The World-Reigning Ace",
-      "jp": "世界制覇の大エース"
-    },
-    "conditions": [
-      "Katsuragi Ace only",
-      "Win the Tenno Sho (Autumn) (Senior)",
-      "Win the Japan Cup (Senior)",
-      "Win the Arima Kinen (Senior) having the Great Escape skill",
-      "Earn a total of at least 320000 fans"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Laid-back Soothing Horsegirl",
@@ -4165,27 +4165,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Dream-Chasing Dancer",
-      "jp": "夢追う踊り子"
-    },
-    "conditions": [
-      "Tap Dance City only",
-      "Win the Takarazuka Kinen (Senior) as the most popular",
-      "Win the Japan Cup (Senior) with a lead of at least 9 horse lengths",
-      "Earn a total of at least 320000 fans"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Embodiment of Strength",
@@ -4202,9 +4184,46 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Dream-Chasing Dancer",
+      "jp": "夢追う踊り子"
+    },
+    "conditions": [
+      "Tap Dance City only",
+      "Win the Takarazuka Kinen (Senior) as the most popular",
+      "Win the Japan Cup (Senior) with a lead of at least 9 horse lengths",
+      "Earn a total of at least 320000 fans"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Budding Pioneer",
+      "jp": "開花する開拓者"
+    },
+    "conditions": [
+      "Rhein Kraft only",
+      "Win the Oka Sho",
+      "Win the NHK Mile Cup",
+      "Win the Queen Elizabeth II Cup (Senior)",
+      "Reach 1200 or more Guts"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Beauty from Venus",
@@ -4223,28 +4242,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Budding Pioneer",
-      "jp": "開花する開拓者"
-    },
-    "conditions": [
-      "Rhein Kraft only",
-      "Win the Oka Sho",
-      "Win the NHK Mile Cup",
-      "Win the Queen Elizabeth II Cup (Senior)",
-      "Reach 1200 or more Guts"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Fulfiller of Destiny",
@@ -4262,9 +4262,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Daring Queen",
@@ -4278,9 +4278,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "希望の贈り物",
@@ -4294,9 +4294,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "約束の絶景",
@@ -4310,9 +4310,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Golden Tyrant",
@@ -4331,9 +4331,29 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Unshakeable Lady",
+      "jp": "剛毅なる貴婦人"
+    },
+    "conditions": [
+      "Gentildonna only",
+      "Win the Oka Sho",
+      "Win the Japanese Oaks with a lead of at least 5 horse lengths",
+      "Win the Shuka Sho",
+      "Win the Japan Cup twice",
+      "Reach 1200 or more Power"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Indomitable Principal",
@@ -4353,29 +4373,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Unshakeable Lady",
-      "jp": "剛毅なる貴婦人"
-    },
-    "conditions": [
-      "Gentildonna only",
-      "Win the Oka Sho",
-      "Win the Japanese Oaks with a lead of at least 5 horse lengths",
-      "Win the Shuka Sho",
-      "Win the Japan Cup twice",
-      "Reach 1200 or more Power"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "孤高の女王",
@@ -4389,25 +4389,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Divine Speed Dragster",
-      "jp": "神速の直線番長"
-    },
-    "conditions": [
-      "Calstone Light O only",
-      "Win at least 9 graded short-distance races as a Runner, including winning the Ibis Summer Dash twice as well as winning the Sprinters Stakes with a lead of at least 4 horse lengths"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Witness of the Journey's End",
@@ -4424,9 +4408,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Divine Speed Dragster",
+      "jp": "神速の直線番長"
+    },
+    "conditions": [
+      "Calstone Light O only",
+      "Win at least 9 graded short-distance races as a Runner, including winning the Ibis Summer Dash twice as well as winning the Sprinters Stakes with a lead of at least 4 horse lengths"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Holy Sword",
@@ -4444,9 +4444,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Generational Spearhead",
@@ -4466,9 +4466,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "無比なる瞳",
+      "jp": "無比なる瞳"
+    },
+    "conditions": [
+      "Almond Eye only",
+      "桜花賞、オークス、秋華賞、ジャパンCに勝利し、全てのレースをやる気「絶好調」で出走し続けて育成を完了する"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Jet-Black Monster",
@@ -4483,25 +4499,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "無比なる瞳",
-      "jp": "無比なる瞳"
-    },
-    "conditions": [
-      "Almond Eye only",
-      "桜花賞、オークス、秋華賞、ジャパンCに勝利し、全てのレースをやる気「絶好調」で出走し続けて育成を完了する"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "気高き紫丁香花",
@@ -4515,9 +4515,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Absolute Queen of the Mile",
@@ -4532,9 +4532,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Spreading Love Through the World",
@@ -4552,9 +4552,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "創世の女帝",
@@ -4568,9 +4568,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "勝利に輝く花束",
@@ -4584,9 +4584,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "黄金の旅路",
@@ -4600,9 +4600,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "深紅の聖女",
@@ -4616,9 +4616,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "神業の軌跡",
@@ -4632,9 +4632,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "運命の寵児",
@@ -4648,25 +4648,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "盤上の支配者",
-      "jp": "盤上の支配者"
-    },
-    "conditions": [
-      "Rulership only",
-      "毎日杯、皐月賞、日本ダービー、菊花賞、宝塚記念、天皇賞（秋）、ジャパンC、有馬記念を勝利し、基礎能力[賢さ]が1200以上になる"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "希望を繋げて",
@@ -4680,9 +4664,57 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "薔薇一族の柱石",
+      "jp": "薔薇一族の柱石"
+    },
+    "conditions": [
+      "Rose Kingdom only",
+      "どちらかが育成でGⅠ未勝利の継承ウマ娘から想いを継承し、朝日杯FS、ジャパンC（クラシック級）を勝利し、ファン数が480000人以上になる"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "盤上の支配者",
+      "jp": "盤上の支配者"
+    },
+    "conditions": [
+      "Rulership only",
+      "毎日杯、皐月賞、日本ダービー、菊花賞、宝塚記念、天皇賞（秋）、ジャパンC、有馬記念を勝利し、基礎能力[賢さ]が1200以上になる"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "不撓不屈の胡蝶蘭",
+      "jp": "不撓不屈の胡蝶蘭"
+    },
+    "conditions": [
+      "Phalaenopsis only",
+      "桜花賞、オークス、秋華賞、エリザベス女王杯（シニア級）を勝利し、基礎能力[根性]が1200以上になる"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Witness to a Legend",
@@ -4696,9 +4728,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Team Bonds",
@@ -4713,9 +4745,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Individually and as a Team",
@@ -4731,9 +4763,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Aoharu Spirit Explosion",
@@ -4747,9 +4779,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Stemming a Generation",
@@ -4764,9 +4796,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Merchandise Power",
@@ -4781,9 +4813,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Climax King",
@@ -4798,9 +4830,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Glory of Victory",
@@ -4814,9 +4846,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Legendary Reenactment",
@@ -4830,9 +4862,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Key to Success",
@@ -4846,26 +4878,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "King of Dance",
-      "jp": "King of Dance"
-    },
-    "conditions": [
-      "Grand Live scenario only",
-      "Gather a total of 300 or more Dance tokens",
-      "Complete the Career"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Passionate Horsegirl",
@@ -4880,9 +4895,26 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "King of Dance",
+      "jp": "King of Dance"
+    },
+    "conditions": [
+      "Grand Live scenario only",
+      "Gather a total of 300 or more Dance tokens",
+      "Complete the Career"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Godly Singing Voice",
@@ -4897,9 +4929,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Visual Kei",
@@ -4914,9 +4946,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Mentalist",
@@ -4931,9 +4963,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Inheritor of Wisdom",
@@ -4947,9 +4979,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Inheritor of Individuality",
@@ -4963,9 +4995,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Conveyor of Feelings",
@@ -4979,25 +5011,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Eclipsing the Legends",
-      "jp": "出藍の誉れ"
-    },
-    "conditions": [
-      "Grand Masters scenario only",
-      "Win the GUR, WBC, SWBC and Grand Masters race"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Evangelist of Strength",
@@ -5011,9 +5027,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Eclipsing the Legends",
+      "jp": "出藍の誉れ"
+    },
+    "conditions": [
+      "Grand Masters scenario only",
+      "Win the GUR, WBC, SWBC and Grand Masters race"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "GM Champion",
@@ -5027,9 +5059,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Honed Potential",
@@ -5043,9 +5075,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Prix de l'Arc Horsegirl",
@@ -5058,9 +5090,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Opener of the World's Greatest Gate",
@@ -5074,9 +5106,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "L'Arc Representative",
@@ -5090,9 +5122,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Assignment Ace",
@@ -5106,9 +5138,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Connecting the World",
@@ -5124,25 +5156,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Top Athlete",
-      "jp": "一流アスリート"
-    },
-    "conditions": [
-      "U.A.F. Ready GO! scenario only",
-      "Achieve overall victory in the U.A.F. Showdown"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Strongest Athlete",
@@ -5156,9 +5172,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Top Athlete",
+      "jp": "一流アスリート"
+    },
+    "conditions": [
+      "U.A.F. Ready GO! scenario only",
+      "Achieve overall victory in the U.A.F. Showdown"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Multi-Athlete",
@@ -5173,9 +5205,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Burning Umamusume",
@@ -5190,9 +5222,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Food Supporter",
@@ -5206,9 +5238,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Chef Horsegirl",
@@ -5222,9 +5254,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Food and Vegetable Guru",
@@ -5238,9 +5270,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Bringer of Flavor",
@@ -5254,25 +5286,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Skilled Farmer Horsegirl",
-      "jp": "熟練農家ウマ娘"
-    },
-    "conditions": [
-      "Great Food Festival scenario only",
-      "Complete the Career having raised the total level of your fields to at least level 21"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Carrot Master",
@@ -5286,9 +5302,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Skilled Farmer Horsegirl",
+      "jp": "熟練農家ウマ娘"
+    },
+    "conditions": [
+      "Great Food Festival scenario only",
+      "Complete the Career having raised the total level of your fields to at least level 21"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Garlic Master",
@@ -5302,9 +5334,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Potato Master",
@@ -5318,9 +5350,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Chili Pepper Master",
@@ -5334,9 +5366,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Strawberry Master",
@@ -5350,9 +5382,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Mecha Gear Collector",
@@ -5366,25 +5398,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Genius Engineer",
-      "jp": "天才エンジニア"
-    },
-    "conditions": [
-      "Run, Mecha Umamusume! scenario only",
-      "Succeed in all Upgrade Exams with an S rank"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Tuning Girl",
@@ -5398,9 +5414,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Genius Engineer",
+      "jp": "天才エンジニア"
+    },
+    "conditions": [
+      "Run, Mecha Umamusume! scenario only",
+      "Succeed in all Upgrade Exams with an S rank"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Brilliant Engineer",
@@ -5414,26 +5446,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Mecha Uma Master",
-      "jp": "メカウマスター"
-    },
-    "conditions": [
-      "Run, Mecha Umamusume! scenario only",
-      "Raise the total Research Level to at least 2500",
-      "Complete the Career"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Overdriver",
@@ -5448,9 +5463,26 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Mecha Uma Master",
+      "jp": "メカウマスター"
+    },
+    "conditions": [
+      "Run, Mecha Umamusume! scenario only",
+      "Raise the total Research Level to at least 2500",
+      "Complete the Career"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Favorite Pupil of the Legends",
@@ -5465,9 +5497,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "Master of Knowledge",
@@ -5481,9 +5513,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Legend Connecting to the Future",
@@ -5497,9 +5529,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Era-illuminating Evening Star",
@@ -5513,9 +5545,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "One Who Commands Cheers",
@@ -5529,9 +5561,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Unshakeable Authority",
@@ -5546,9 +5578,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Insatiable Challenger",
@@ -5563,9 +5595,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Irresistible Charm",
@@ -5580,9 +5612,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "島トレ通ウマ娘",
@@ -5596,9 +5628,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "建設計画リーダー",
@@ -5612,25 +5644,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "絆を束ねるウマ娘",
-      "jp": "絆を束ねるウマ娘"
-    },
-    "conditions": [
-      "Design Your Island scenario only",
-      "5人以上のウマ娘と同時に島友情トレーニングを実行する※無人島へようこそ-DESIGN YOUR ISLAND-限定"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "無人島の開拓者",
@@ -5644,9 +5660,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "絆を束ねるウマ娘",
+      "jp": "絆を束ねるウマ娘"
+    },
+    "conditions": [
+      "Design Your Island scenario only",
+      "5人以上のウマ娘と同時に島友情トレーニングを実行する※無人島へようこそ-DESIGN YOUR ISLAND-限定"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "スピード施設の匠",
@@ -5660,9 +5692,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "スタミナ施設の匠",
@@ -5676,9 +5708,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "パワー施設の匠",
@@ -5692,9 +5724,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "根性施設の匠",
@@ -5708,25 +5740,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "海の家の匠",
-      "jp": "海の家の匠"
-    },
-    "conditions": [
-      "Design Your Island scenario only",
-      "お手製海の家をLvMAXにして育成を完了する※無人島へようこそ-DESIGN YOUR ISLAND-限定"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "賢さ施設の匠",
@@ -5740,9 +5756,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "海の家の匠",
+      "jp": "海の家の匠"
+    },
+    "conditions": [
+      "Design Your Island scenario only",
+      "お手製海の家をLvMAXにして育成を完了する※無人島へようこそ-DESIGN YOUR ISLAND-限定"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "温泉マニア",
@@ -5756,9 +5788,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "温泉郷アンバサダー",
@@ -5772,9 +5804,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "至福のひととき",
@@ -5788,9 +5820,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "秘湯伝説の探求者",
@@ -5804,9 +5836,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "掘削職人",
@@ -5820,9 +5852,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "湧き出る活力",
@@ -5836,9 +5868,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "夢へのステップ",
@@ -5852,9 +5884,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "夢の結晶",
@@ -5868,9 +5900,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Umazing!",
@@ -5884,9 +5916,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "6つ星の絆",
@@ -5900,9 +5932,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "疾走する情熱",
@@ -5916,25 +5948,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "技術への自負",
-      "jp": "技術への自負"
-    },
-    "conditions": [
-      "Beyond Dreams scenario only",
-      "テクニックをLvMAXにして育成を完了する※Beyond Dreams 共に前へ、共に光を限定"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "常識を覆す心",
@@ -5948,9 +5964,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "技術への自負",
+      "jp": "技術への自負"
+    },
+    "conditions": [
+      "Beyond Dreams scenario only",
+      "テクニックをLvMAXにして育成を完了する※Beyond Dreams 共に前へ、共に光を限定"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "ラーメン職人",
@@ -5964,9 +5996,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_2.png",
       "name": "nickname_2",
-      "path": "/game/epithets/nickname_2.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_2.png",
+      "path": "./resources/media/game/epithets/nickname_2.png"
     },
     "names": {
       "en": "味付け上手",
@@ -5980,9 +6012,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "おいしい恩返し",
@@ -5996,9 +6028,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "麺茹での達人",
@@ -6012,9 +6044,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "スープ炊きの達人",
@@ -6028,25 +6060,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "具材仕込みの達人",
-      "jp": "具材仕込みの達人"
-    },
-    "conditions": [
-      "Tracen-ken scenario only",
-      "トッピングのコツを50個獲得する※らっしゃい！トレセン軒！ ～恩返し、始めました～限定"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Hot Springs Girl",
@@ -6060,9 +6076,25 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "具材仕込みの達人",
+      "jp": "具材仕込みの達人"
+    },
+    "conditions": [
+      "Tracen-ken scenario only",
+      "トッピングのコツを50個獲得する※らっしゃい！トレセン軒！ ～恩返し、始めました～限定"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Tenacious Spirit",
@@ -6076,9 +6108,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Fixer",
@@ -6092,9 +6124,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Next Era Engine",
@@ -6108,9 +6140,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Long Live Muscles",
@@ -6124,9 +6156,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Golden Boots",
@@ -6140,9 +6172,24 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Will of Steel",
+      "jp": "鋼のメンタル"
+    },
+    "conditions": [
+      "Win 5 G1 races with a Mood level of Bad or worse"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Great Sprinter",
@@ -6157,24 +6204,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Will of Steel",
-      "jp": "鋼のメンタル"
-    },
-    "conditions": [
-      "Win 5 G1 races with a Mood level of Bad or worse"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Mile's Favorite",
@@ -6191,9 +6223,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Mile Queen",
@@ -6206,9 +6238,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Skill Master",
@@ -6221,9 +6253,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Limitless Stamina",
@@ -6237,9 +6269,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Jack of All Trades",
@@ -6252,9 +6284,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Star of the Era",
@@ -6268,9 +6300,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Everyone's Girl",
@@ -6283,9 +6315,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "True Queen's Spirit",
@@ -6299,9 +6331,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "True King's Spirit",
@@ -6315,9 +6347,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Queen's Spirit",
@@ -6333,9 +6365,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "King's Spirit",
@@ -6351,9 +6383,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Unbeatable Girl",
@@ -6368,9 +6400,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Dawn of a New Era",
@@ -6383,9 +6415,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Record Holder",
@@ -6398,9 +6430,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "G1 Hunter",
@@ -6413,9 +6445,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "One and Only",
@@ -6431,9 +6463,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Legendary Diva",
@@ -6448,9 +6480,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "F・Champion",
@@ -6463,9 +6495,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Legendary Horsegirl",
@@ -6481,9 +6513,28 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Highspeed Miler",
+      "jp": "高速マイラー"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win the NHK Mile Cup",
+      "Win the Yasuda Kinen",
+      "Win the Mile Championship",
+      "Reward: 2 random stats +15"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Divine Speed Miler",
@@ -6503,9 +6554,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Best Horsegirl",
@@ -6521,28 +6572,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Highspeed Miler",
-      "jp": "高速マイラー"
-    },
-    "conditions": [
-      "Make a New Track scenario only",
-      "Win the NHK Mile Cup",
-      "Win the Yasuda Kinen",
-      "Win the Mile Championship",
-      "Reward: 2 random stats +15"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Wonderful Horsegirl",
@@ -6558,26 +6590,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Dirt G1 Champion",
-      "jp": "ダートGⅠ覇者"
-    },
-    "conditions": [
-      "Make a New Track scenario only",
-      "Win 9 dirt G1 races",
-      "Reward: Recommendation hint +1"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Queen Horsegirl",
@@ -6595,9 +6610,26 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Dirt G1 Champion",
+      "jp": "ダートGⅠ覇者"
+    },
+    "conditions": [
+      "Make a New Track scenario only",
+      "Win 9 dirt G1 races",
+      "Reward: Recommendation hint +1"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Princess Horsegirl",
@@ -6613,9 +6645,24 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
+    },
+    "names": {
+      "en": "Sand Transcendent",
+      "jp": "砂上の超越者"
+    },
+    "conditions": [
+      "Win 12 dirt G1s"
+    ],
+    "rank": "gold"
+  },
+  {
+    "icon": {
+      "name": "nickname_3",
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Dirt Master",
@@ -6630,24 +6677,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
-    },
-    "names": {
-      "en": "Sand Transcendent",
-      "jp": "砂上の超越者"
-    },
-    "conditions": [
-      "Win 12 dirt G1s"
-    ],
-    "rank": "gold"
-  },
-  {
-    "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
-      "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "Sand's Favorite",
@@ -6660,9 +6692,9 @@
   },
   {
     "icon": {
-      "url": "https://media.gametora.com/images/umamusume/icons/nickname_3.png",
       "name": "nickname_3",
-      "path": "/game/epithets/nickname_3.png"
+      "url": "https://gametora.com/images/umamusume/icons/nickname_3.png",
+      "path": "./resources/media/game/epithets/nickname_3.png"
     },
     "names": {
       "en": "SUPER HERO",

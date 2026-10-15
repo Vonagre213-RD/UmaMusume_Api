@@ -11,7 +11,7 @@ export async function scrapeSongDiscography(page: Page): Promise<Result<SongDisc
 		const hasSection = await page.locator("div:has(h2#Song_Discography)").locator(`//div[h2[@id='Song_Discography']]/following-sibling::*[not(h2)][1]`).first().isVisible({ timeout: CONFIGURATION_DATA.config.defaultTimeoutTime });
 
 		if (!hasSection) {
-			throw new ReportError("section not found", "src/scraper/main_page/scrapeSongDiscography.ts", "warning", page.url(), "section not found");
+			throw new ReportError("section not found", "src/scraper/main_page/scrapeSongDiscography.ts", "warning", page.url(), "section not found", "section_not_found");
 		}
 
 		const discographyTable = page.locator(SELECTORS.songDiscographyTable);
@@ -36,7 +36,7 @@ export async function scrapeSongDiscography(page: Page): Promise<Result<SongDisc
 		}
 
 		if (discographyEntries.length === 0) {
-			throw new ReportError("section not found", "src/scraper/main_page/scrapeSongDiscography.ts", "warning", page.url(), "discographyEntries length was 0");
+			throw new ReportError("empty section", "src/scraper/main_page/scrapeSongDiscography.ts", "warning", page.url(), "discographyEntries length was 0", "empty_section");
 		}
 
 		return ok(discographyEntries);
@@ -47,11 +47,11 @@ export async function scrapeSongDiscography(page: Page): Promise<Result<SongDisc
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeSongDiscography.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/uma_page/scrapeSongDiscography.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
 
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeSongDiscography.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/uma_page/scrapeSongDiscography.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }

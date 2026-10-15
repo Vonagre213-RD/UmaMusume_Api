@@ -1,0 +1,1140 @@
+[
+  {
+    "sypnosis": "The long-awaited Spring Fan Fest is about to begin! This year, the Slapdash Grand Prix makes its debut! What's that, you ask? Only the most exciting team battle between Umamusume--so don't miss it!",
+    "transcript": [
+      {
+        "prologueImage": null,
+        "dialogues": []
+      },
+      {
+        "prologueImage": {
+          "name": "Party_Dash_Prologue_1",
+          "url": "https://umamusu.wiki/w/images/9/9b/Party_Dash_Prologue_1.png",
+          "path": "./resources/media./resources/media/defaultPath/Party_Dash_Prologue_1.png"
+        },
+        "dialogues": [
+          {
+            "dialogue": "Umamusume. They are born to run",
+            "speaker": null
+          },
+          {
+            "dialogue": "They inherit otherworldly names, and are inspired by dreams most dramatic and wonderful",
+            "speaker": null
+          },
+          {
+            "dialogue": "Now, they run even forward. That, is their destiny",
+            "speaker": null
+          },
+          {
+            "dialogue": "No one knows how the races that lie in their futures will end.",
+            "speaker": null
+          },
+          {
+            "dialogue": "Even so, they continue to run, aiming only toward the goal in front of them.",
+            "speaker": null
+          },
+          {
+            "dialogue": "And now, a new chapter unfolds!.",
+            "speaker": null
+          }
+        ]
+      },
+      {
+        "prologueImage": {
+          "name": "Party_Dash_Prologue_2",
+          "url": "https://umamusu.wiki/w/images/2/23/Party_Dash_Prologue_2.png",
+          "path": "./resources/media./resources/media/defaultPath/Party_Dash_Prologue_2.png"
+        },
+        "dialogues": [
+          {
+            "dialogue": "Give heed! I hereby officially commence the Spring Fan Fest!",
+            "speaker": "Yayoi Akikawa"
+          },
+          {
+            "dialogue": "Thank you all for gathering here today to hear about the Spring Fan Fest!. We have a very special event prepared for this year!",
+            "speaker": "Tazuna Hayakawa"
+          },
+          {
+            "dialogue": "Steel yourselves for the Slapdash Grand Prix!",
+            "speaker": "Tazuna Hayakawa"
+          },
+          {
+            "dialogue": "Teams will have the opportunity to compete in four exciting events, namely Blazing Baskets, Dodgeball Demolition, Gourmet Gauntlet, and Hurtling Hurdles",
+            "speaker": "Tazuna Hayakawa"
+          }
+        ]
+      },
+      {
+        "prologueImage": {
+          "name": "Party_Dash_Prologue_3",
+          "url": "https://umamusu.wiki/w/images/0/07/Party_Dash_Prologue_3.png",
+          "path": "./resources/media./resources/media/defaultPath/Party_Dash_Prologue_3.png"
+        },
+        "dialogues": [
+          {
+            "dialogue": "In Blazing Baskets, a representative from each team will compete in a four-person battle. Outmaneuver and outsmart your opponents in a frantic duel for dunks!",
+            "speaker": "Tazuna Hayakawa"
+          }
+        ]
+      },
+      {
+        "prologueImage": {
+          "name": "Party_Dash_Prologue_4",
+          "url": "https://umamusu.wiki/w/images/d/de/Party_Dash_Prologue_4.png",
+          "path": "./resources/media./resources/media/defaultPath/Party_Dash_Prologue_4.png"
+        },
+        "dialogues": [
+          {
+            "dialogue": "Dodgeball Demolition will also see a member from each of the four teams engage in a four-person free-for-all. Turbocharge those tosses, but do please avoid aiming for the head.",
+            "speaker": "Tazuna Hayakawa"
+          }
+        ]
+      },
+      {
+        "prologueImage": {
+          "name": "Party_Dash_Prologue_5",
+          "url": "https://umamusu.wiki/w/images/e/ef/Party_Dash_Prologue_5.png",
+          "path": "./resources/media./resources/media/defaultPath/Party_Dash_Prologue_5.png"
+        },
+        "dialogues": [
+          {
+            "dialogue": "Server and eater must work in tandem to see the most delicacies devoured in the Gourmet Gauntlet!",
+            "speaker": "Tazuna Hayakawa"
+          }
+        ]
+      },
+      {
+        "prologueImage": {
+          "name": "Party_Dash_Prologue_6",
+          "url": "https://umamusu.wiki/w/images/8/85/Party_Dash_Prologue_6.png",
+          "path": "./resources/media./resources/media/defaultPath/Party_Dash_Prologue_6.png"
+        },
+        "dialogues": [
+          {
+            "dialogue": "Finally, hit the town, but not the obstacles, in Hurtling Hurdles! The course begins on the academy grounds, and winds its way throughout the city streets before looping back.",
+            "speaker": "Tazuna Hayakawa"
+          },
+          {
+            "dialogue": "Once all of the events have concluded, the team with the highest conbined score will be crowned champions--an honor only achievable through team cooperation!",
+            "speaker": "Tazuna Hayakawa"
+          },
+          {
+            "dialogue": "Fair and square! And as you all have been made aware, the teams have already been decided via lottery!",
+            "speaker": "Yayoi Akikawa"
+          }
+        ]
+      },
+      {
+        "prologueImage": {
+          "name": "Party_Dash_Prologue_7",
+          "url": "https://umamusu.wiki/w/images/3/32/Party_Dash_Prologue_7.png",
+          "path": "./resources/media./resources/media/defaultPath/Party_Dash_Prologue_7.png"
+        },
+        "dialogues": [
+          {
+            "dialogue": "Special Week leads Team Cosmos!",
+            "speaker": "Yayoi Akikawa"
+          },
+          {
+            "dialogue": "That's me! I know that most of the time we run as rivals, but let's put all that aside to work together and win this thing!",
+            "speaker": "Special Week"
+          },
+          {
+            "dialogue": "Hehe, harmony over strife is certainly the way. Everyone here inspires an immerse amount of confidence.",
+            "speaker": "Grass Wonder"
+          }
+        ]
+      },
+      {
+        "prologueImage": {
+          "name": "Party_Dash_Prologue_8",
+          "url": "https://umamusu.wiki/w/images/b/b5/Party_Dash_Prologue_8.png",
+          "path": "./resources/media./resources/media/defaultPath/Party_Dash_Prologue_8.png"
+        },
+        "dialogues": [
+          {
+            "dialogue": "Team Freesia is led by Air Groove!",
+            "speaker": "Yayoi Akikawa"
+          },
+          {
+            "dialogue": "No matter what challenges--or any difficulties that may stand in our way--there is not a single member on Team Freesia too fainthearted to rise to the occasion. Victory will be ours!",
+            "speaker": "Air Groove"
+          },
+          {
+            "dialogue": "Yes. I wish to never give up my position in the lead.",
+            "speaker": "Silence Suzuka"
+          }
+        ]
+      },
+      {
+        "prologueImage": {
+          "name": "Party_Dash_Prologue_9",
+          "url": "https://umamusu.wiki/w/images/e/e0/Party_Dash_Prologue_9.png",
+          "path": "./resources/media./resources/media/defaultPath/Party_Dash_Prologue_9.png"
+        },
+        "dialogues": [
+          {
+            "dialogue": "The next team is... What's this? A team name change application has been filed? Marked for rewied! But, for now!",
+            "speaker": "Yayoi Akikawa"
+          },
+          {
+            "dialogue": "Symboli Rudolf presides over Team Rose!",
+            "speaker": "Yayoi Akikawa"
+          },
+          {
+            "dialogue": "As you have heard, we will need to stand in solidarity to succeed. As long as we proceed with dauntless spirit, all shall witness the majesty of Team Rose",
+            "speaker": "Symboli Rudolf"
+          },
+          {
+            "dialogue": "As a member of the prestigious Mejiro family, you can count on me to act in way most becoming of my repute.",
+            "speaker": "Mejiro McQueen"
+          }
+        ]
+      },
+      {
+        "prologueImage": {
+          "name": "Party_Dash_Prologue_10",
+          "url": "https://umamusu.wiki/w/images/8/89/Party_Dash_Prologue_10.png",
+          "path": "./resources/media./resources/media/defaultPath/Party_Dash_Prologue_10.png"
+        },
+        "dialogues": [
+          {
+            "dialogue": "Daiwa Scarlet stands at the head of Team Lily!",
+            "speaker": "Yayoi Akikawa"
+          },
+          {
+            "dialogue": "Feel free to bring it on! We'll show you what it means to be number one!",
+            "speaker": "Daiwa Scarlet"
+          },
+          {
+            "dialogue": "So hot... The fire in everyone's eyes... I can practically feel the singe of their passions raging forth...",
+            "speaker": "Still in Love"
+          },
+          {
+            "dialogue": "Ahh, I mustn't! I can't led myself be taken by strife... Yet I must enter the fray to win... No, but...",
+            "speaker": "Still in Love"
+          }
+        ]
+      },
+      {
+        "prologueImage": {
+          "name": "Party_Dash_Prologue_11",
+          "url": "https://umamusu.wiki/w/images/0/0a/Party_Dash_Prologue_11.png",
+          "path": "./resources/media./resources/media/defaultPath/Party_Dash_Prologue_11.png"
+        },
+        "dialogues": [
+          {
+            "dialogue": "Esteemed friends! This may not be the racing that you are used to, but that does not mean that glory is not on the line!",
+            "speaker": "Yayoi Akikawa"
+          },
+          {
+            "dialogue": "Be jubilant! Combine your strengths and revel in everything the Grand Prix has to offer! I look forward to seeing you all bask in splendor!",
+            "speaker": "Yayoi Akikawa"
+          },
+          {
+            "dialogue": "And with that said--everyone, please begin your preparations for the Spring Fan Fest Slapdash Grand Prix!",
+            "speaker": "Tazuna Hayakawa"
+          }
+        ]
+      }
+    ],
+    "characters": [
+      {
+        "characterName": "Yayoi Akikawa",
+        "profileImage": {
+          "name": "Yayoi Akikawa_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Yayoi_Akikawa_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Yayoi_Akikawa_Profile.png"
+        }
+      },
+      {
+        "characterName": "Tazuna Hayakawa",
+        "profileImage": {
+          "name": "Tazuna Hayakawa_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Tazuna_Hayakawa_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Tazuna_Hayakawa_Profile.png"
+        }
+      },
+      {
+        "characterName": "Special Week",
+        "profileImage": {
+          "name": "Special Week_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Special_Week_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Special_Week_Profile.png"
+        }
+      },
+      {
+        "characterName": "El Condor Pasa",
+        "profileImage": {
+          "name": "El Condor Pasa_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=El_Condor_Pasa_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/El_Condor_Pasa_Profile.png"
+        }
+      },
+      {
+        "characterName": "Grass Wonder",
+        "profileImage": {
+          "name": "Grass Wonder_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Grass_Wonder_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Grass_Wonder_Profile.png"
+        }
+      },
+      {
+        "characterName": "Seiun Sky",
+        "profileImage": {
+          "name": "Seiun Sky_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Seiun_Sky_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Seiun_Sky_Profile.png"
+        }
+      },
+      {
+        "characterName": "King Halo",
+        "profileImage": {
+          "name": "King Halo_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=King_Halo_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/King_Halo_Profile.png"
+        }
+      },
+      {
+        "characterName": "Aston Machan",
+        "profileImage": {
+          "name": "Aston Machan_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Aston_Machan_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Aston_Machan_Profile.png"
+        }
+      },
+      {
+        "characterName": "Daiwa Scarlet",
+        "profileImage": {
+          "name": "Daiwa Scarlet_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Daiwa_Scarlet_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Daiwa_Scarlet_Profile.png"
+        }
+      },
+      {
+        "characterName": "Vodka",
+        "profileImage": {
+          "name": "Vodka_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Vodka_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Vodka_Profile.png"
+        }
+      },
+      {
+        "characterName": "Still in Love",
+        "profileImage": {
+          "name": "Still in Love_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Still_in_Love_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Still_in_Love_Profile.png"
+        }
+      },
+      {
+        "characterName": "Sweep Tosho",
+        "profileImage": {
+          "name": "Sweep Tosho_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Sweep_Tosho_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Sweep_Tosho_Profile.png"
+        }
+      },
+      {
+        "characterName": "Gold Ship",
+        "profileImage": {
+          "name": "Gold Ship_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Gold_Ship_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Gold_Ship_Profile.png"
+        }
+      },
+      {
+        "characterName": "Mejiro McQueen",
+        "profileImage": {
+          "name": "Mejiro McQueen_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Mejiro_McQueen_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Mejiro_McQueen_Profile.png"
+        }
+      },
+      {
+        "characterName": "Symboli Rudolf",
+        "profileImage": {
+          "name": "Symboli Rudolf_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Symboli_Rudolf_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Symboli_Rudolf_Profile.png"
+        }
+      },
+      {
+        "characterName": "Tokai Teio",
+        "profileImage": {
+          "name": "Tokai Teio_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Tokai_Teio_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Tokai_Teio_Profile.png"
+        }
+      },
+      {
+        "characterName": "Tsurumaru Tsuyoshi",
+        "profileImage": {
+          "name": "Tsurumaru Tsuyoshi_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Tsurumaru_Tsuyoshi_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Tsurumaru_Tsuyoshi_Profile.png"
+        }
+      },
+      {
+        "characterName": "Air Groove",
+        "profileImage": {
+          "name": "Air Groove_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Air_Groove_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Air_Groove_Profile.png"
+        }
+      },
+      {
+        "characterName": "Silence Suzuka",
+        "profileImage": {
+          "name": "Silence Suzuka_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Silence_Suzuka_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Silence_Suzuka_Profile.png"
+        }
+      },
+      {
+        "characterName": "Mejiro Dober",
+        "profileImage": {
+          "name": "Mejiro Dober_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Mejiro_Dober_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Mejiro_Dober_Profile.png"
+        }
+      },
+      {
+        "characterName": "Mejiro Bright",
+        "profileImage": {
+          "name": "Mejiro Bright_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Mejiro_Bright_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Mejiro_Bright_Profile.png"
+        }
+      },
+      {
+        "characterName": "Matikanefukukitaru",
+        "profileImage": {
+          "name": "Matikanefukukitaru_Profile",
+          "url": "https://umamusu.wiki/w/thumb.php?f=Matikanefukukitaru_%28Icon%29.png&width=50",
+          "path": "./resources/media/game/characters/Matikanefukukitaru_Profile.png"
+        }
+      }
+    ],
+    "lines": [
+      {
+        "characters": [
+          "Yayoi Akikawa",
+          " Tazuna Hayakawa"
+        ],
+        "amountOfDialogues": 9
+      },
+      {
+        "characters": [
+          "Still in Love"
+        ],
+        "amountOfDialogues": 2
+      },
+      {
+        "characters": [
+          "Grass Wonder",
+          " Special Week",
+          " Air Groove",
+          " Silence Suzuka",
+          " Symboli Rudolf",
+          " Mejiro McQueen",
+          " Daiwa Scarlet"
+        ],
+        "amountOfDialogues": 1
+      },
+      {
+        "characters": [
+          "El Condor Pasa",
+          " Seiun Sky",
+          " King Halo",
+          " Mejiro Dober",
+          " Mejiro Bright",
+          " Matikanefukukitaru",
+          " Gold Ship",
+          " Tsurumaru Tsuyoshi",
+          " Tokai Teio",
+          " Sweep Tosho",
+          " Vodka",
+          " Aston Machan"
+        ],
+        "amountOfDialogues": 0
+      }
+    ],
+    "categories": [
+      "Transcript"
+    ]
+  },
+  {
+    "sypnosis": "The members of Team Freesia assemble together to discuss their overall strategy for tackling the Slapdash Grand Prix, but it becomes quickly apparent that not everyone is on the same page. Will the team be able to come together as one in order to claim victory?",
+    "transcript": null,
+    "episodes": [
+      {
+        "episode": 1,
+        "name": "Fretful Freesias",
+        "text": null
+      },
+      {
+        "episode": 2,
+        "name": "Foggy Roads",
+        "text": null
+      },
+      {
+        "episode": 3,
+        "name": "A Major Mejiro Maneuver",
+        "text": null
+      },
+      {
+        "episode": 4,
+        "name": "The Empress Looms Tall",
+        "text": null
+      },
+      {
+        "episode": 5,
+        "name": "Tailwinds",
+        "text": null
+      },
+      {
+        "episode": 6,
+        "name": "Even Heaven has a Triple Points Day",
+        "text": null
+      },
+      {
+        "episode": 7,
+        "name": "One for All, All for One",
+        "text": null
+      }
+    ],
+    "chapters": [
+      {
+        "chapter": 1,
+        "characters": [
+          "Silence Suzuka",
+          "Air Groove",
+          "Mejiro Bright",
+          "Matikanefukukitaru",
+          "Mejiro Dober"
+        ]
+      },
+      {
+        "chapter": 2,
+        "characters": [
+          "Silence Suzuka",
+          "Air Groove",
+          "Mejiro Bright",
+          "Matikanefukukitaru",
+          "Mejiro Dober",
+          "Special Week",
+          "Seiun Sky",
+          "Satono Diamond",
+          "Kitazan Black"
+        ]
+      },
+      {
+        "chapter": 3,
+        "characters": [
+          "Silence Suzuka",
+          "Air Groove",
+          "Mejiro Bright",
+          "Matikanefukukitaru",
+          "Mejiro Dober",
+          "Mejiro McQueen"
+        ]
+      },
+      {
+        "chapter": 4,
+        "characters": [
+          "Silence Suzuka",
+          "Air Groove",
+          "Mejiro Bright",
+          "Matikanefukukitaru",
+          "Mejiro Dober"
+        ]
+      },
+      {
+        "chapter": 5,
+        "characters": [
+          "Silence Suzuka",
+          "Air Groove",
+          "Mejiro Bright",
+          "Matikanefukukitaru",
+          "Mejiro Dober",
+          "King Halo",
+          "Special Week",
+          "Seiun Sky",
+          "El Condor Pasa",
+          "Grass Wonder"
+        ]
+      },
+      {
+        "chapter": 6,
+        "characters": [
+          "Silence Suzuka",
+          "Air Groove",
+          "Mejiro Bright",
+          "Matikanefukukitaru",
+          "Mejiro Dober"
+        ]
+      },
+      {
+        "chapter": 7,
+        "characters": [
+          "Silence Suzuka",
+          "Air Groove",
+          "Mejiro Bright",
+          "Matikanefukukitaru",
+          "Mejiro Dober",
+          "Team Cosmos",
+          "Team Lily",
+          "Team Rose"
+        ]
+      }
+    ],
+    "eventsInEveryChapter": [
+      {
+        "chapter": "Chapter 1",
+        "event": "Dodgeball Demolition",
+        "characterOfThePlayer": "Anyone in Team Freesia",
+        "characterOfTheNPC": "Anyone in Team Freesia (except for the character that the player chooses)",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 2",
+        "event": "Gourmet Gauntlet",
+        "characterOfThePlayer": "Server Silence Suzuka, Eater Anyone in Team Freesia except for Suzuka",
+        "characterOfTheNPC": "Server Seiun Sky, Eater Special Week / Server Kitasan Black, Eater Satono Diamond",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 3",
+        "event": "Dodgeball Demolition",
+        "characterOfThePlayer": "Mejiro Dober",
+        "characterOfTheNPC": "Air Groove, Mejiro McQueen and Matikanefukukitaru",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 4",
+        "event": "Blazing Baskets",
+        "characterOfThePlayer": "Mejiro Dober, Mejiro Bright or Matikanefukukitaru",
+        "characterOfTheNPC": "Air Groove",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 5",
+        "event": "Hurtling Hurdles",
+        "characterOfThePlayer": "Silence Suzuka",
+        "characterOfTheNPC": "King Halo, Grass Wonder or Seiun Sky",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 6",
+        "event": "Dodgeball Demolition",
+        "characterOfThePlayer": "Anyone in Team Freesia",
+        "characterOfTheNPC": "One member of all of the other teams",
+        "difficulty": "Normal"
+      },
+      {
+        "chapter": "Chapter 7",
+        "event": "Slapdash Grand Prix",
+        "characterOfThePlayer": "Anyone in Team Freesia (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
+        "characterOfTheNPC": "One member of all of the other teams",
+        "difficulty": "Normal"
+      }
+    ],
+    "rewards": [
+      {
+        "chapter": "Chapter 1",
+        "matchCompletion": "X160 Fans /X320 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 2",
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 3",
+        "matchCompletion": "X270 Fans /X530 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 4",
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 5",
+        "matchCompletion": "X190 Fans /X370 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 6",
+        "matchCompletion": "X250 Fans /X470 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 7",
+        "matchCompletion": "X2.150 Fans /X4.180 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X4.000 Fans /X14.000 Tracen Points/Unlock Satono Diamond"
+      }
+    ],
+    "storyImage": null,
+    "transcriptLines": null
+  },
+  {
+    "sypnosis": "As foretold in the prophecies of yore, the four Great Generals have come together under the banner of the Golshi Realm to... form an athletic team? In a valiant display of leadership, Symboli Rudolf faces the first of their challenges: a Hurtling Hurdles scrimmage.",
+    "transcript": null,
+    "episodes": [
+      {
+        "episode": 1,
+        "name": "The Gathering of the Four Generals",
+        "text": null
+      },
+      {
+        "episode": 2,
+        "name": "There's No \"I\" in Basketball",
+        "text": null
+      },
+      {
+        "episode": 3,
+        "name": "Always Looking Out for You",
+        "text": null
+      },
+      {
+        "episode": 4,
+        "name": "Duel Demolition",
+        "text": null
+      },
+      {
+        "episode": 5,
+        "name": "Show 'Em Those Guts!",
+        "text": null
+      },
+      {
+        "episode": 6,
+        "name": "A Team in Top Form",
+        "text": null
+      },
+      {
+        "episode": 7,
+        "name": "A Slapdash Jaunt",
+        "text": null
+      }
+    ],
+    "chapters": [
+      {
+        "chapter": 1,
+        "characters": [
+          "Symboli Rudolf",
+          "Tokai Teio",
+          "Tsurumaru Tsuyoshi",
+          "Mejiro McQueen",
+          "Gold Ship"
+        ]
+      },
+      {
+        "chapter": 2,
+        "characters": [
+          "Symboli Rudolf",
+          "Tokai Teio",
+          "Tsurumaru Tsuyoshi",
+          "Mejiro McQueen",
+          "Gold Ship",
+          "King Halo",
+          "Seiun Sky"
+        ]
+      },
+      {
+        "chapter": 3,
+        "characters": [
+          "Symboli Rudolf",
+          "Tokai Teio",
+          "Tsurumaru Tsuyoshi",
+          "Mejiro McQueen",
+          "Gold Ship"
+        ]
+      },
+      {
+        "chapter": 4,
+        "characters": [
+          "Symboli Rudolf",
+          "Tokai Teio",
+          "Tsurumaru Tsuyoshi",
+          "Mejiro McQueen",
+          "Gold Ship"
+        ]
+      },
+      {
+        "chapter": 5,
+        "characters": [
+          "Symboli Rudolf",
+          "Tokai Teio",
+          "Tsurumaru Tsuyoshi",
+          "Mejiro McQueen",
+          "Gold Ship"
+        ]
+      },
+      {
+        "chapter": 6,
+        "characters": [
+          "Symboli Rudolf",
+          "Tokai Teio",
+          "Tsurumaru Tsuyoshi",
+          "Mejiro McQueen",
+          "Gold Ship"
+        ]
+      },
+      {
+        "chapter": 7,
+        "characters": [
+          "Symboli Rudolf",
+          "Tokai Teio",
+          "Tsurumaru Tsuyoshi",
+          "Mejiro McQueen",
+          "Gold Ship"
+        ]
+      }
+    ],
+    "eventsInEveryChapter": [
+      {
+        "chapter": "Chapter 1",
+        "event": "Hurtling Hurdles",
+        "characterOfThePlayer": "Symboli Rudolf",
+        "characterOfTheNPC": "Anyone in Team Freesia",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 2",
+        "event": "Blazing Baskets",
+        "characterOfThePlayer": "Tokai Teio or Tsurumaru Tsuyoshi",
+        "characterOfTheNPC": "King Halo or Seiun Sky",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 3",
+        "event": "Hurtling Hurdles",
+        "characterOfThePlayer": "Mejiro McQueen or Gold Ship",
+        "characterOfTheNPC": "Anyone in Team Cosmos and anyone in Team Lily",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 4",
+        "event": "Dodgeball Demolition",
+        "characterOfThePlayer": "Tokai Teio or Tsurumaru Tsuyoshi",
+        "characterOfTheNPC": "Symboli Rudolf",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 5",
+        "event": "Gourmet Gauntlet",
+        "characterOfThePlayer": "Server Tokai Teio or Mejiro McQueen, Eater Tsurumaru Tsuyoshi",
+        "characterOfTheNPC": "Anyone in Team Freesia and anyone in Team Lily",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 6",
+        "event": "Hurtling Hurdles",
+        "characterOfThePlayer": "Anyone in Team Rose except for Tsurumaru Tsuyoshi",
+        "characterOfTheNPC": "One member of all of the other teams",
+        "difficulty": "Normal"
+      },
+      {
+        "chapter": "Chapter 7",
+        "event": "Slapdash Grand Prix",
+        "characterOfThePlayer": "Anyone in Team Rose (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
+        "characterOfTheNPC": "One member of all of the other teams",
+        "difficulty": "Normal"
+      }
+    ],
+    "rewards": [
+      {
+        "chapter": "Chapter 1",
+        "matchCompletion": "X160 Fans /X320 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 2",
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 3",
+        "matchCompletion": "X270 Fans /X530 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 4",
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 5",
+        "matchCompletion": "X190 Fans /X370 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 6",
+        "matchCompletion": "X250 Fans /X470 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 7",
+        "matchCompletion": "X2.150 Fans /X4.180 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X4.000 Fans /X14.000 Tracen Points/Unlock Mr. C.B."
+      }
+    ],
+    "storyImage": {
+      "name": "A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending",
+      "url": "https://umamusu.wiki/w/thumb.php?f=A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending.png&width=400",
+      "path": "./resources/media/party_dash/stories/A_Band_of_Heroes_Must_Band_Together_Party_Dash_Ending.png"
+    },
+    "transcriptLines": null
+  },
+  {
+    "sypnosis": "Five members have been chosen to represent Team Lily in the Slapdash Grand Prix. They may have vastly different motives, but they all share the same goal—victory! To win, they'll need to train, and first up is Blazing Baskets.",
+    "transcript": null,
+    "episodes": [
+      {
+        "episode": 1,
+        "name": "(Un)balance in All Things",
+        "text": null
+      },
+      {
+        "episode": 2,
+        "name": "It's Not Cool to Go Alone",
+        "text": null
+      },
+      {
+        "episode": 3,
+        "name": "Magical Girl Meets Mascot ☆",
+        "text": null
+      },
+      {
+        "episode": 4,
+        "name": "Still a Secret",
+        "text": null
+      },
+      {
+        "episode": 5,
+        "name": "One, Two, Three - Team",
+        "text": null
+      },
+      {
+        "episode": 6,
+        "name": "Those We Wish to Fight",
+        "text": null
+      },
+      {
+        "episode": 7,
+        "name": "Blooming Dreams, Blossoming Lilies",
+        "text": null
+      }
+    ],
+    "chapters": [
+      {
+        "chapter": 1,
+        "characters": [
+          "Aston Machan",
+          "Sweep Tosho",
+          "Daiwa Scarlet",
+          "Vodka",
+          "",
+          "Still in Love"
+        ]
+      },
+      {
+        "chapter": 2,
+        "characters": [
+          "Aston Machan",
+          "Sweep Tosho",
+          "Daiwa Scarlet",
+          "Vodka",
+          "Still in Love",
+          "Symboli Rudolf",
+          "Mejiro Dober",
+          "Special Week",
+          "Tokai Teio",
+          "Air Groove",
+          "",
+          "Grass Wonder"
+        ]
+      },
+      {
+        "chapter": 3,
+        "characters": [
+          "Aston Machan",
+          "Sweep Tosho",
+          "Daiwa Scarlet",
+          "Vodka",
+          "Still in Love",
+          "Gold Ship",
+          "Matikanefukukitaru",
+          "",
+          "El Condor Pasa"
+        ]
+      },
+      {
+        "chapter": 4,
+        "characters": [
+          "Aston Machan",
+          "Sweep Tosho",
+          "Daiwa Scarlet",
+          "Vodka",
+          "Still in Love",
+          "",
+          "Kitasan Black"
+        ]
+      },
+      {
+        "chapter": 5,
+        "characters": [
+          "Aston Machan",
+          "Sweep Tosho",
+          "Still in Love",
+          "Vodka",
+          "",
+          "Daiwa Scarlet"
+        ]
+      },
+      {
+        "chapter": 6,
+        "characters": [
+          "Aston Machan",
+          "Sweep Tosho",
+          "Still in Love",
+          "Vodka",
+          "Daiwa Scarlet",
+          "Mejiro McQueen",
+          "Tokai Teio",
+          "Grass Wonder",
+          "Special Week",
+          "Mejiro Bright",
+          "",
+          "Mejiro Dober"
+        ]
+      },
+      {
+        "chapter": 7,
+        "characters": [
+          "Aston Machan",
+          "Sweep Tosho",
+          "Still in Love",
+          "Vodka",
+          "Daiwa Scarlet",
+          "",
+          "Kitasan Black"
+        ]
+      }
+    ],
+    "eventsInEveryChapter": [
+      {
+        "chapter": "Chapter 1",
+        "event": "Blazing Baskets",
+        "characterOfThePlayer": "Anyone in Team Lily",
+        "characterOfTheNPC": "Two other members of Team Lily",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 2",
+        "event": "Gourmet Gauntlet",
+        "characterOfThePlayer": "Daiwa Scarlet and Vodka",
+        "characterOfTheNPC": "Eater: Symboli Rudolf, Mejiro Dober and Special Week Server: Tokai Teio, Air Groove and Grass Wonder",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 3",
+        "event": "Blazing Baskets",
+        "characterOfThePlayer": "Sweep Tosho or Aston Machan",
+        "characterOfTheNPC": "Matikanefukukitaru, Gold Ship and El Condor Pasa",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 4",
+        "event": "Hurtling Hurdles",
+        "characterOfThePlayer": "Still in Love",
+        "characterOfTheNPC": "Sweep Tosho, Aston Machan and Kitasan Black",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 5",
+        "event": "Dodgeball Demolition",
+        "characterOfThePlayer": "Aston Machan, Still in Love, or Sweep Tosho",
+        "characterOfTheNPC": "Daiwa Scarlet and Vodka",
+        "difficulty": "Maiden"
+      },
+      {
+        "chapter": "Chapter 6",
+        "event": "Blazing Baskets",
+        "characterOfThePlayer": "Anyone in Team Lily",
+        "characterOfTheNPC": "Three other members of Team Lily",
+        "difficulty": "Normal"
+      },
+      {
+        "chapter": "Chapter 7",
+        "event": "Slapdash Grand Prix",
+        "characterOfThePlayer": "Anyone in Team Lily (After using a character in an event, their mood will decrease to awful unless they are the eater in Gourmet Gauntlet)",
+        "characterOfTheNPC": "One member of all of the other teams",
+        "difficulty": "Normal"
+      }
+    ],
+    "rewards": [
+      {
+        "chapter": "Chapter 1",
+        "matchCompletion": "X160 Fans /X320 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 2",
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 3",
+        "matchCompletion": "X270 Fans /X530 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 4",
+        "matchCompletion": "X240 Fans /X450 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 5",
+        "matchCompletion": "X190 Fans /X370 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 6",
+        "matchCompletion": "X250 Fans /X470 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points",
+        "matchCompletionFirstTIme": "X1.000 Fans /X3.500 Tracen Points"
+      },
+      {
+        "chapter": "Chapter 7",
+        "matchCompletion": "X2.150 Fans /X4.180 Tracen Points",
+        "storyCompletionFirstTime": "X200 Fans /X500 Tracen Points/X1 Scout Ticket",
+        "matchCompletionFirstTIme": "X4.000 Fans /X14.000 Tracen Points/Unlock Kitasan Black"
+      }
+    ],
+    "storyImage": null,
+    "transcriptLines": null
+  }
+]

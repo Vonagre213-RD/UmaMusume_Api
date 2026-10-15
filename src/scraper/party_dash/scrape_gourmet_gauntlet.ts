@@ -30,10 +30,10 @@ export async function scrapeGourmetGauntlet(page: Page): Promise<Result<GourmetG
 			return error(err);
 		}
 		if (err instanceof Error) {
-			addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_gourmet_gauntlet.ts", page.url(), err);
+addErrorToReport(err.message, "warning", "src/scraper/party_dash/scrape_gourmet_gauntlet.ts", page.url(), err, "scrape_generic");
 			return error(err);
 		}
-		addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_gourmet_gauntlet.ts", page.url(), Error(String(err)));
+addErrorToReport(Error(String(err)).message, "warning", "src/scraper/party_dash/scrape_gourmet_gauntlet.ts", page.url(), Error(String(err)), "scrape_generic");
 		return error(parseError(err));
 	}
 }
@@ -41,7 +41,7 @@ export async function scrapeGourmetGauntlet(page: Page): Promise<Result<GourmetG
 async function getIcon(page: Page): Promise<BasicImageType | null> {
 	await page.goto(`${UMAMUSUME_WIKI_BASE_URL}/Party_Dash`);
 	const iconElement = page.locator(SELECTORS.gourmetGauntletIcon);
-	const image = await getImage(page, iconElement, UMAMUSUME_WIKI_BASE_URL, undefined, RESOURCESPATHS.party_dash.gamemodes);
+	const image = await getImage(iconElement, undefined, RESOURCESPATHS.party_dash.gamemodes);
 	return image;
 }
 
@@ -52,7 +52,7 @@ async function getSpecialDishes(page: Page): Promise<{ icon: BasicImageType; nam
 	const dishes: { icon: BasicImageType; name: string; effect: string }[] = [];
 
 	for (const raw of rawDishes) {
-		const icon = await buildImageData(page, raw.icon, UMAMUSUME_WIKI_BASE_URL);
+		const icon = await buildImageData(raw.icon);
 		if (!icon) {
 			continue;
 		}
