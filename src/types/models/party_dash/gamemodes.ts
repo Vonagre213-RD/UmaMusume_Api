@@ -76,17 +76,17 @@ export type BlazingBaskets = BasicMainEventEsqueleton & {
 		name: string;
 		effect: string;
 	}[];
-	ballTypes: ballTypeEntry[];
+	ballTypes: BallTypeEntry[];
 	stats: MainEventsStats[];
 };
 
-export type ballTypeEntry = {
+export type BallTypeEntry = {
 	texture: BasicImageType;
 	ballType: string;
 	effect: string;
 };
 
-export type ballTypeEntryRawExtractedData = {
+export type BallTypeEntryRawExtractedData = {
 	texture: RawDomImgData;
 	ballType: string;
 	effect: string;
@@ -105,6 +105,6 @@ export type GourmetGauntlet = BasicMainEventEsqueleton & {
 };
 
 export type DodgeballDemolition = BasicMainEventEsqueleton & {
-	ballTypes: ballTypeEntry[];
+	ballTypes: BallTypeEntry[];
 	stats: MainEventsStats[];
 };

@@ -7,7 +7,7 @@ import { skillTables } from "./skillTables.js";
 export function parseSkillSupportHints(skill: Skill): void {
 	if (!skill.obtentionData.supportHints) return;
 
-	for (const support of skill.obtentionData.supportHints) {
+	/* for (const support of skill.obtentionData.supportHints) {
 		const supportId = supportsIdIndexes.get(support);
 
 		if (!supportId) continue;
@@ -19,5 +19,5 @@ export function parseSkillSupportHints(skill: Skill): void {
 		};
 
 		insertToTable(skillTables.tables.skillSupportHints, row.id, row);
-	}
+	} */
 }

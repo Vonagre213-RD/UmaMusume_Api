@@ -1,7 +1,7 @@
 import type { Skill, } from "../../types/models/skills/skill.js";
 import type { RawSkill } from "../../types/tempData/rawSkill.js";
 import { GAMETORA_IMAGES_MEDIA_URL, RESOURCESPATHS } from "../../variables/globals.js";
-import { type availabilityCheckerType, webScrappingIndexes } from "../../variables/WebScrappingIndexes.js";
+import { type AvailabilityCheckerType, webScrappingIndexes } from "../../variables/WebScrappingIndexes.js";
 import createWebScrappingIndex from "../index/createWebScrappingIndex.js";
 import { gameTemporalData } from "../../variables/gameTemporalData.js";
 
@@ -18,6 +18,8 @@ export default async function getSkillData() {
 
     const d = gameTemporalData.skills.map((rawSkill) => {
         const skill: Skill = {
+            skillId: rawSkill?.id ?? 0,
+            tid: rawSkill?.tid ?? "",
             icon: {
                 name: skillName,
                 url: `${GAMETORA_IMAGES_MEDIA_URL}${rawSkill!.id}.png`,
@@ -49,7 +51,7 @@ export default async function getSkillData() {
         return skill;
     });
 
-    console.log(d)
+    return d;
 }
 
 export function getRawSkillName(rawSkill: RawSkill | undefined | null): string {
@@ -119,7 +121,7 @@ function parseSkillObtentionData(rawSkill: RawSkill) {
     return obtentionData;
 }
 
-function filterIdsByRegion(availabilityChecker: availabilityCheckerType, ids: number[] | undefined) {
+function filterIdsByRegion(availabilityChecker: AvailabilityCheckerType, ids: number[] | undefined) {
     const en: number[] = [];
     const jp: number[] = [];
     const ko: number[] = [];

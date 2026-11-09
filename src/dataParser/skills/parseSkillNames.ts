@@ -3,8 +3,8 @@ import type { Skill } from "../../types/models/skills/skill.js";
 import { insertToTable } from "../helpers/insertToTable.js";
 import { skillTables } from "./skillTables.js";
 
-export function parseSkillNames(skill: Skill): string {
-	const row: TSkillName = {
+export function parseSkillNames(skill: Skill)/* : string */ {
+	/* const row: TSkillName = {
 		id: `skill_name-${skillTables.tables.skillNames.rows.length}`,
 		en: skill.basicNamingInfo.enName,
 		jp: skill.basicNamingInfo.jpName,
@@ -12,5 +12,5 @@ export function parseSkillNames(skill: Skill): string {
 		jpDescription: skill.basicNamingInfo.jpDescription
 	};
 
-	return insertToTable(skillTables.tables.skillNames, row.id, row);
+	return insertToTable(skillTables.tables.skillNames, row.id, row); */
 }

@@ -7,7 +7,7 @@ import { skillTables } from "./skillTables.js";
 export function parseSkillCharacters(skill: Skill): void {
 	if (!skill.obtentionData.characters) return;
 
-	for (const character of skill.obtentionData.characters) {
+	/* for (const character of skill.obtentionData.characters) {
 		const characterId = traineeIdReference.get(character);
 
 		if (!characterId) continue;
@@ -19,5 +19,5 @@ export function parseSkillCharacters(skill: Skill): void {
 		};
 
 		insertToTable(skillTables.tables.skillCharacters, row.id, row);
-	}
+	} */
 }

@@ -15,7 +15,7 @@ export function parseSupportEvents(support: Support): void {
 
 		const sectionId = insertToTable(supportTables.tables.supportEventSections, sectionRow.id, sectionRow);
 
-		for (const chainEventLevel of section.chainEvents) {
+		/* for (const chainEventLevel of section.chainEvents) {
 			const levelRow = {
 				id: `support_chain_event_level-${supportTables.tables.supportChainEventLevels.rows.length}`,
 				eventSectionId: sectionId,
@@ -68,6 +68,6 @@ export function parseSupportEvents(support: Support): void {
 					}
 				}
 			}
-		}
+		} */
 	}
 }

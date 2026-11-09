@@ -5,6 +5,8 @@ const UMAMUSUME_WIKI_BASE_URL = "https://umamusu.wiki";
 const GAMETORA_BASE_URL = "https://gametora.com";
 const GAMETORIA_MEDIA_BASE_URL = "https://media.gametora.com";
 const GAMETORA_IMAGES_MEDIA_URL = "https://media.gametora.com/umamusume/skills/icon/"
+const GAMETORA_SUPPORT_IMAGES_MEDIA_URL = "https://media.gametora.com/umamusume/supports/full/small/";
+const GAMETORA_SUPPORT_FULL_IMAGES_MEDIA_URL = "https://media.gametora.com/umamusume/supports/full/";
 
 const REGEX = {
     removeAllText: /[a-zA-Z: ()]/g,
@@ -304,7 +306,7 @@ const PATHS = {
 const BASERESOURCEPATH = "./resources/media";
 
 const RESOURCESPATHS = {
-   real_life: {
+    real_life: {
         silks: "/real_life/silks",
         infobox: "/real_life/infobox",
         racingCareer: "/real_life/racingCareer"
@@ -342,4 +344,4 @@ const FRANCHISES_DATA: {
 }[] = [];
 
 export const notAllowedDataBaseParserSections: string[] = [];
-export { BASERESOURCEPATH, FRANCHISES_DATA, FRANCHISES_URLS, GAMETORA_BASE_URL, GAMETORIA_MEDIA_BASE_URL, PATHS, REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL , GAMETORA_IMAGES_MEDIA_URL};
+export { BASERESOURCEPATH, FRANCHISES_DATA, FRANCHISES_URLS, GAMETORA_BASE_URL, GAMETORIA_MEDIA_BASE_URL, GAMETORA_SUPPORT_FULL_IMAGES_MEDIA_URL, GAMETORA_SUPPORT_IMAGES_MEDIA_URL, PATHS, REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL, GAMETORA_IMAGES_MEDIA_URL };

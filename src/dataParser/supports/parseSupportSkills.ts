@@ -1,10 +1,11 @@
-import type { TSupportEventSkill, TSupportHintSkill } from "../../types/dataParser/supports/support.js";
+// import type { TSupportEventSkill, TSupportHintSkill } from "../../types/dataParser/supports/support.js";
 import type { Support } from "../../types/supports/support.js";
-import { enToJpSkillName, skillsIdIndexes } from "../dataIndexing/dataIndexing.js";
-import { insertToTable } from "../helpers/insertToTable.js";
-import { supportTables } from "./supportTables.js";
+// import { enToJpSkillName, skillsIdIndexes } from "../dataIndexing/dataIndexing.js";
+// import { insertToTable } from "../helpers/insertToTable.js";
+// import { supportTables } from "./supportTables.js";
 
-export function parseSupportSkills(support: Support): void {
+export function parseSupportSkills(_support: Support): void {
+	/*
 	if (support.skills.hint) {
 		for (const skill of support.skills.hint) {
 			const jpName = enToJpSkillName.get(skill) ?? skill;
@@ -42,4 +43,5 @@ export function parseSupportSkills(support: Support): void {
 			insertToTable(supportTables.tables.supportEventSkills, parsedSupportEventsSkill.id, parsedSupportEventsSkill);
 		}
 	}
+	*/
 }

@@ -36,7 +36,7 @@ export interface RawCharacterCard {
     skills_awakening_en?: number[];
     skills_awakening_ko?: number[];
     skills_awakening_zh_tw?: number[];
-    skills_event?: Array<number | string>;
+    skills_event?: (number | string)[];
     skills_innate?: number[];
     skills_unique?: number[];
     skills_evo?: RawCharacterCardEvoSkill[];

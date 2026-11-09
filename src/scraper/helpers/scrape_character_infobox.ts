@@ -110,6 +110,6 @@ function updateCharacterInfobox(infobox: CharacterInfoBox, row: ColumnWithHeader
         return;
     }
 
-    type availableSections = Exclude<"names" | "profile" | "voice", "">;
-    infobox[row.section as availableSections]![row.header as string] = row.columnData;
+    type AvailableSections = Exclude<"names" | "profile" | "voice", "">;
+    infobox[row.section as AvailableSections]![row.header as string] = row.columnData;
 }

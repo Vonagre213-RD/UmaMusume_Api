@@ -1,8 +1,9 @@
 import type { PossibleEvolution, SpecialScaling, TriggerGroup } from "../types/models/skills/skill.js";
 import type { RawScenario } from "../types/tempData/rawScenario.js";
 import type { RawSkill } from "../types/tempData/rawSkill.js";
+import type { RawSupportEffect } from "../types/tempData/rawSupportEffect.js";
 
-export type availabilityCheckerType = {
+export type AvailabilityCheckerType = {
     en: Map<number, number>;
     jp: Map<number, number>;
     ko: Map<number, number>;
@@ -12,8 +13,8 @@ export type availabilityCheckerType = {
 
 
 export type WebScrappingIndexes = {
-    characterCardRegionsAvalability: availabilityCheckerType;
-    supportCardRegionsAvalability: availabilityCheckerType;
+    characterCardRegionsAvalability: AvailabilityCheckerType;
+    supportCardRegionsAvalability: AvailabilityCheckerType;
     skillRegionIndex: {
         en: Map<number, number>;
         jp: Map<number, number>;
@@ -32,6 +33,7 @@ export type WebScrappingIndexes = {
     skillsEvolutionsIndex: Map<number, PossibleEvolution[]>
     skillsSpecialScalingIndex:Map<number, SpecialScaling>
     scenariosIndex: Map<number, RawScenario>
+    supportEffectsIndex: Map<number, RawSupportEffect>;
 };
 
 export const webScrappingIndexes: WebScrappingIndexes = {
@@ -64,5 +66,6 @@ export const webScrappingIndexes: WebScrappingIndexes = {
     skillsEffectsIndex: new Map(),
     skillsEvolutionsIndex: new Map(),
     skillsSpecialScalingIndex: new Map(),
-    scenariosIndex: new Map()
+    scenariosIndex: new Map(),
+    supportEffectsIndex: new Map()
 };

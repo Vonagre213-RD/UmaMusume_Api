@@ -23,7 +23,7 @@ export default async function mapEffectTypes(rawSkills: RawSkill[]) {
         skillEffectsQuickIndex.set(e.skillId, e.effects);
 
         e.effects.forEach((effect) => {
-            webScrappingIndexes.skillsSpecialScalingIndex.set(e.skillId, effect.specialScaling);
+            /* webScrappingIndexes.skillsSpecialScalingIndex.set(e.skillId, effect.specialScaling); */
         });
     });
 

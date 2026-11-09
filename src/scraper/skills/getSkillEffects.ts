@@ -135,12 +135,12 @@ async function getTriggerGroupEffects(page: Page, triggerGroupLocator: Locator):
             specialScaling = await getSpecialScaling(page, effectElement);
         }
 
-        effects.push({
+        /* effects.push({
             name: effectTexts[1]!.replaceAll(REGEX.selectEffectNumberedPrefix, "").replaceAll(/Increase|Stat Up|Decrease|Stat Down/g, "").trim()!,
             amount: amount,
             target: target ?? null,
             specialScaling: specialScaling
-        });
+        }); */
     }
 
     return effects;

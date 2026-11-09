@@ -14,7 +14,7 @@ import { parseSkillTriggerGroups } from "./parseSkillTriggerGroups.js";
 import { skillTables } from "./skillTables.js";
 
 export function parseSkill(skill: Skill): void {
-	const skillNameId = parseSkillNames(skill);
+	/* const skillNameId = parseSkillNames(skill);
 
 	const row: TSkill = {
 		id: `skill-${skillTables.tables.skills.rows.length}`,
@@ -23,7 +23,7 @@ export function parseSkill(skill: Skill): void {
 		baseCost: skill.baseCost,
 		activation: skill.activation,
 		rarity: skill.rarity
-	};
+	}; */
 
 	parseSkillCharacters(skill);
 	parseSkillCharacterEvents(skill);
@@ -34,5 +34,5 @@ export function parseSkill(skill: Skill): void {
 	parseSkillEvolutions(skill);
 	parseSkillTriggerGroups(skill);
 
-	insertToTable(skillTables.tables.skills, row.id, row);
+	/* insertToTable(skillTables.tables.skills, row.id, row); */
 }

@@ -21,8 +21,8 @@ export function parseSupportEffects(support: Support): void {
 					id: `support_effect-${supportTables.tables.supportEffects.rows.length}`,
 					effectLevelId: parsedEffectLevel.id,
 					unlockedAt: effect.unlockedAt,
-					name: effect.name,
-					value: effect.value
+					name: effect.names.en || effect.names.enEon,
+					value: effect.values.amount
 				};
 
 				insertToTable(supportTables.tables.supportEffects, parsedEffect.id, parsedEffect);

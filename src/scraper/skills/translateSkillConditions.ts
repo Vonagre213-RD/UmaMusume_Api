@@ -12,7 +12,6 @@ export function translateSkillEvoConditions(evoCond: (string | number)[][][]) {
     for (const orConditions of evoCond) {
         const text = orConditions[0];
 
-        console.log(text)
         if (!text) return null;
         for (const andConditions of orConditions) {
 

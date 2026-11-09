@@ -19,12 +19,19 @@ export default async function createWebScrappingIndex() {
     });
 
     indexScenarios();
+    indexSupportEffects();
     await mapEffectTypes(gameTemporalData.skills);
 }
 
 function indexScenarios() {
     gameTemporalData.scenarios.forEach((scenario) => {
         webScrappingIndexes.scenariosIndex.set(scenario.id, scenario);
+    });
+}
+
+export function indexSupportEffects() {
+    gameTemporalData.supportEffects.forEach((supportEffect) => {
+        webScrappingIndexes.supportEffectsIndex.set(supportEffect.id, supportEffect);
     });
 }
 
@@ -82,3 +89,5 @@ function indexCharAvailability(char: RawCharacterCard) {
         webScrappingIndexes.characterCardRegionsAvalability.tw.set(char.card_id, char.char_id);
     }
 }
+
+

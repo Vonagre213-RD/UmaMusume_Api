@@ -11,8 +11,8 @@ export type {
 export type {
 	BasicMainEventEsqueleton,
 	BlazingBaskets,
-	ballTypeEntry,
-	ballTypeEntryRawExtractedData,
+	BallTypeEntry,
+	BallTypeEntryRawExtractedData,
 	DodgeballDemolition,
 	Gamemodes,
 	GourmetGauntlet,

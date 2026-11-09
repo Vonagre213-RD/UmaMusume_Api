@@ -1,5 +1,5 @@
 import type { Page } from "playwright";
-import type { BasicImageType, BlazingBaskets, ballTypeEntry, ballTypeEntryRawExtractedData, MainEventsStats } from "../../types/models/party_dash/party_dash.js";
+import type { BasicImageType, BlazingBaskets, BallTypeEntry, BallTypeEntryRawExtractedData, MainEventsStats } from "../../types/models/party_dash/party_dash.js";
 import { error, ok, parseError, type Result } from "../../types/result.js";
 import { RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL } from "../../variables/globals.js";
 import { addErrorToReport, addReportErrorToReport, ReportError } from "../../variables/report.js";
@@ -52,11 +52,11 @@ async function getFieldEffects(page: Page): Promise<{ name: string; effect: stri
 	return await basicTableScrapper<{ name: string; effect: string }>(fieldEffectsTableElement, "empty", ["name", "effect"]);
 }
 
-async function getBallTypes(page: Page): Promise<ballTypeEntry[]> {
+async function getBallTypes(page: Page): Promise<BallTypeEntry[]> {
 	const ballTypesTableElement = page.locator(SELECTORS.ballTypesTable);
-	const rawBallTypes = await basicTableScrapper<ballTypeEntryRawExtractedData>(ballTypesTableElement, "empty", ["texture", "ballType", "effect"], undefined, undefined, RESOURCESPATHS.party_dash.gamemodes);
+	const rawBallTypes = await basicTableScrapper<BallTypeEntryRawExtractedData>(ballTypesTableElement, "empty", ["texture", "ballType", "effect"], undefined, undefined, RESOURCESPATHS.party_dash.gamemodes);
 
-	const ballTypes: ballTypeEntry[] = [];
+	const ballTypes: BallTypeEntry[] = [];
 
 	for (const raw of rawBallTypes) {
 		const texture = await buildImageData(raw.texture);

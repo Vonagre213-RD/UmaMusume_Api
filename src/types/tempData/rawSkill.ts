@@ -57,7 +57,7 @@ export interface RawSkill {
     gene_version?: RawSkillGeneVersion;
     versions?: number[];
     evo?: number | boolean;
-    evo_cond?: Array<Array<Array<Array<number | null | string> | number | string>>>;
+    evo_cond?: ((number | null | string)[] | number | string)[][][];
     pre_evo?: RawSkillPreEvo;
     unreleased?: boolean;
     loc?: number;

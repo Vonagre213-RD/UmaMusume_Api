@@ -2,12 +2,11 @@ import "./helpers/mapPrototypes.js";
 import * as fs from "node:fs/promises";
 import chalk from "chalk";
 import { initialize } from "./scraper/helpers/initialize.js";
-import { testScrapeSkill } from "./scraper/skills/test_scrape_skill.js";
 import { webInformationScrapper } from "./scraper/web_information_scrapper.js";
 import { CONFIGURATION_DATA } from "./variables/configuration_data.js";
 import { errors } from "./variables/globals.js";
 import { errorsReport, printErrorsAmount } from "./variables/report.js";
-import server from "./server/server.js";
+import loadTemporalData from "./helpers/loadTemporalData.js";
 
 async function main(): Promise<void> {
     const test = false;
@@ -17,7 +16,7 @@ async function main(): Promise<void> {
     if (!test) {
         if (CONFIGURATION_DATA.webInformationScraper.enabled) {
             console.log(chalk.cyan("[Start] Scraping web information data..."));
-             await webInformationScrapper();
+            await webInformationScrapper();
             console.log(chalk.cyan("[Done] Scraping web information data..."));
         }
 
@@ -39,11 +38,11 @@ async function main(): Promise<void> {
             console.log(chalk.cyan("[Done] Downloading images complete."));
         }
 
-        server();
+        //        server();
     } else {
         //        await scrapeScenarioInformation();
         //        await testScrapeTrainee()
-        await testScrapeSkill();
+        await loadTemporalData();
         //        await testScrapeSupport();
         //        await testScrapeUma("/Oguri_Cap", "./j.json");
     }
@@ -51,7 +50,7 @@ async function main(): Promise<void> {
     await fs.writeFile(errors, JSON.stringify(errorsReport, null, 2));
     console.log(chalk.green("[Done] Error report saved."));
 
-    printErrorsAmount();
+    //    printErrorsAmount();
     console.log(chalk.green.bold("\n[Finished] All done."));
 }
 

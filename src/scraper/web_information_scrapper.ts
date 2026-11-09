@@ -1,8 +1,11 @@
+import * as fs from "node:fs/promises";
 import { chromium, type Browser } from "playwright";
 import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
+import { PATHS } from "../variables/globals.js";
 import bulkScrapeMainFranchises from "./main_page/Bulk_Scrape_Franchises.js";
 import scrapePartyDashInformation from "./party_dash/scrape_party_dash_information.js";
 import loadTemporalData from "../helpers/loadTemporalData.js";
+import getSkillData from "./skills/getSkillData.js";
 import getSupportData from "./supports/getSupportData.js";
 
 // no async functions, because they're pretty heavy and it would just destroy the pc, ot the internet making everything slower or directly not work, also it would destroy de console.log() and bar,to faster scrapping just add more pages to each if your internet it's good enough and pc can handle it
@@ -26,7 +29,14 @@ export async function webInformationScrapper(): Promise<void> {
     //       await downloadGametoraData();
     await loadTemporalData();
 
-    //    await getSkillData();
-    await getSupportData();
+    const scrapedData = [
+        { path: `${PATHS.webScrapper.supports}/supports.json`, data: await getSupportData() },
+        { path: `${PATHS.webScrapper.skills}/skills.json`, data: await getSkillData() }
+    ];
+
+    for (const entry of scrapedData) {
+        await fs.writeFile(entry.path, JSON.stringify(entry.data, null, 2));
+    }
+
     await webInformationScrapperBrowser.close();
 }

@@ -19,7 +19,6 @@ export default function server() {
 
             return res.status(201).json(rows);
         } catch (err) {
-            console.log("aa")
             return res.status(401).json(error(err));
         }
     });

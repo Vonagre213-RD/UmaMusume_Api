@@ -74,6 +74,4 @@ function _recursiveDataJoiner(database: DatabaseSync, joinQueryData: JoinQueryDa
     const _data = [];
 
     const tableData = joinTables(database, joinQueryData);
-
-    console.log(tableData)
 }

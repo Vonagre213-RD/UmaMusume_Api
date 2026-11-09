@@ -1,7 +1,7 @@
 export interface RawTnewchar {
     card_specific:    RawCardSpecific[];
     char:             string;
-    character_events: Array<string[] | RawCardSpecific>;
+    character_events: (string[] | RawCardSpecific)[];
     dance:            string[];
     eat:              string;
     fs:               string;

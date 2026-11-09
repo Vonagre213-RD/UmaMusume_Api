@@ -40,7 +40,7 @@ export interface RawRl {
     races?:          number;
     record?:         string;
     wins?:           number;
-    earnings_other?: Array<Array<number | string>>;
+    earnings_other?: (number | string)[][];
 }
 
 export type RawCountry = "jp" | "us" | "ie" | "ca";
