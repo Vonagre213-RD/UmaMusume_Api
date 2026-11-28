@@ -20,15 +20,15 @@ async function main(): Promise<void> {
             console.log(chalk.cyan("[Done] Scraping web information data..."));
         }
 
-        if (CONFIGURATION_DATA.dataParser.enabled) {
-            console.log(chalk.cyan("[Start] Parsing data..."));
-            //webDataParser();
-            console.log(chalk.cyan("[Done] Parsing data complete."));
-        }
+        // if (CONFIGURATION_DATA.dataParser.enabled) {
+        //     console.log(chalk.cyan("[Start] Parsing data..."));
+        //     //webDataParser();
+        //     console.log(chalk.cyan("[Done] Parsing data complete."));
+        // }
 
         if (CONFIGURATION_DATA.databaseCreator.enabled) {
             console.log(chalk.cyan("[Start] Creating database..."));
-            //  databaseParser();
+           //   databaseParser();
             console.log(chalk.cyan("[Done] Database created."));
         }
 

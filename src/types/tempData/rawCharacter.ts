@@ -7,9 +7,9 @@ export interface RawCharacter {
     birth_month:     number;
     birth_year?:     number;
     char_id:         number;
-    en_name:         string;
+    name_en:         string;
     height:          number;
-    jp_name:         string;
+    name_ja:         string;
     name_ko?:        string;
     name_tw?:        string;
     playable?:       boolean;

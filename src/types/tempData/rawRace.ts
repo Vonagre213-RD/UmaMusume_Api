@@ -11,9 +11,9 @@ export interface RawRace {
     id:                  number;
     list_ura:            string[];
     name_en:             string;
-    name_jp:             string;
+    name_ja:             string;
     name_ko:             string;
-    name_tw:             string;
+    name_zh_tw:          string;
     race_id:             number;
     season:              number;
     terrain:             number;

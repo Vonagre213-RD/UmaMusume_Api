@@ -14,6 +14,7 @@ export const temporalDataFiles: TemporalDataFile[] = [
     { filePath: "characters_extended.json", name: "charactersExtended" },
     { filePath: "downloadedFilesList.json", name: "downloadedFilesList" },
     { filePath: "events.json", name: "events" },
+    { filePath: "evolutions.json", name: "evolutions" },
     { filePath: "factors.json", name: "factors" },
     { filePath: "gametoraUmamusumeFileNames.json", name: "gametoraFileNames" },
     { filePath: "items.json", name: "items" },

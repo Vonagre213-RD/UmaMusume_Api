@@ -1,14 +1,14 @@
 import type { Item } from "../../types/items/item.js";
-import { insertToTable } from "../helpers/insertToTable.js";
-import { itemTables } from "./itemsTables.js";
+// import { insertToTable } from "../helpers/insertToTable.js";
+// import { itemTables } from "./itemsTables.js";
 
 export function parseItemNames(item: Item): void {
-	const row = {
+	/* const row = {
 		id: `item_name-${itemTables.tables.itemNames.rows.length}`,
 		itemTableId: `item-${item.id}`,
-		en: item.names.en,
-		jp: item.names.jp
+		en: item.namingInformation.enGlName ?? item.namingInformation.enName,
+		jp: item.namingInformation.jpName
 	};
 
-	insertToTable(itemTables.tables.itemNames, row.id, row);
+	insertToTable(itemTables.tables.itemNames, row.id, row); */
 }

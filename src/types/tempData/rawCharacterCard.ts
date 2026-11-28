@@ -21,7 +21,7 @@ export interface RawCharacterCard {
     url_name?: string;
     obtained?: string;
     rarity?: number;
-    version?: number;
+    version?: string;
     release?: string;
     release_en?: string;
     release_ko?: string;

@@ -108,7 +108,7 @@ function indexSkills() {
     }
     const skillsData: Skill[] = JSON.parse(fs.readFileSync(dataPath, "utf-8"));
 
-    skillsData.sort((a, b) => ((a.basicNamingInfo.jpName ?? "") > (b.basicNamingInfo.jpName ?? "") ? 1 : -1));
+    /* skillsData.sort((a, b) => ((a.basicNamingInfo.jpName ?? "") > (b.basicNamingInfo.jpName ?? "") ? 1 : -1));
 
     for (const [index, skill] of skillsData.entries()) {
         const name = skill.basicNamingInfo.jpName as string;
@@ -119,7 +119,7 @@ function indexSkills() {
         if (skill.basicNamingInfo.enName) {
             enToJpSkillName.set(skill.basicNamingInfo.enName, name);
         }
-    }
+    } */
 }
 
 function indexHorses(franchisesData: { franchise: FranchiseMedia; characters: Character[] }[]) {

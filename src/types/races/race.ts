@@ -14,5 +14,5 @@ export interface Race {
 	distance: number | "varies";
 	gradeImage: BasicImageType;
 	grade: string;
-	direction: "left" | "right" | "varies";
+	direction: "left" | "right" | "straight" | "varies";
 }

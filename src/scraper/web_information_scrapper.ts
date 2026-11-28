@@ -7,6 +7,10 @@ import scrapePartyDashInformation from "./party_dash/scrape_party_dash_informati
 import loadTemporalData from "../helpers/loadTemporalData.js";
 import getSkillData from "./skills/getSkillData.js";
 import getSupportData from "./supports/getSupportData.js";
+import getTraineeData from "./trainees/getTraineeData.js";
+import getEpithetData from "./epithets/getEpithetData.js";
+import getRaceData from "./races/getRaceData.js";
+import downloadGametoraData from "./downloadGametoraData.js";
 
 // no async functions, because they're pretty heavy and it would just destroy the pc, ot the internet making everything slower or directly not work, also it would destroy de console.log() and bar,to faster scrapping just add more pages to each if your internet it's good enough and pc can handle it
 
@@ -26,12 +30,17 @@ export async function webInformationScrapper(): Promise<void> {
         await scrapePartyDashInformation(webInformationScrapperBrowser);
     }
 
-    //       await downloadGametoraData();
+    // await downloadGametoraData();
     await loadTemporalData();
+
+    await getSkillData()
 
     const scrapedData = [
         { path: `${PATHS.webScrapper.supports}/supports.json`, data: await getSupportData() },
-        { path: `${PATHS.webScrapper.skills}/skills.json`, data: await getSkillData() }
+        { path: `${PATHS.webScrapper.skills}/skills.json`, data: await getSkillData() },
+        { path: `${PATHS.webScrapper.trainees}/trainees.json`, data: getTraineeData() },
+        { path: `${PATHS.webScrapper.epithets}/epithets.json`, data: getEpithetData() },
+        { path: `${PATHS.webScrapper.races}/races.json`, data: getRaceData() }
     ];
 
     for (const entry of scrapedData) {

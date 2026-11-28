@@ -48,14 +48,16 @@ export type Skill = {
     skillId: number;
     tid: string;
     icon: BasicImageType | null;
-    basicNamingInfo: {
+    names: {
         jpName: string | null;
-        jpDescription: string | null;
         enName: string | null;
-        enDescription: string | null;
         koName: string | null;
-        koDescription: string | null;
         twName: string | null;
+    };
+    description: {
+        jpDescription: string | null;
+        enDescription: string | null;
+        koDescription: string | null;
         twDescription: string | null;
     };
     obtentionData: {

@@ -22,9 +22,9 @@ export interface RawDetail {
     grade:               number;
     group:               number;
     name_en:             string;
-    name_jp:             string;
+    name_ja:             string;
     name_ko:             string;
-    name_tw:             string;
+    name_zh_tw:          string;
     terrain:             number;
     track:               number;
     course_id?:          number;

@@ -9,6 +9,7 @@ import type { RawDbFilesCardTalentLevelUpgradeItem, RawDbFilesCardTalentUpgrade,
 import type { RawDictChoiceText, RawDictEventReward, RawDictTrainingEventNames, RawDictTrainingEventNamesById, RawDictTrainingEventPair } from "../types/tempData/rawDict.js";
 import type { RawDownloadedFilesList } from "../types/tempData/rawDownloadedFilesList.js";
 import type { RawEventChampionsMeeting, RawEventLegendRace, RawEventStoryEvent, RawEventStoryEventsBingo, RawEventStoryEventsReward } from "../types/tempData/rawEvent.js";
+import type { RawEvolutionEntry } from "../types/tempData/rawEvolution.js";
 import type { RawFactor } from "../types/tempData/rawFactor.js";
 import type { RawForesightModel, RawForesightPredictedRelease, RawForesightTimeline } from "../types/tempData/rawForesight.js";
 import type { RawGachaCharBanner, RawGachaCharStandard, RawGachaSpecial, RawGachaSupportBanner, RawGachaSupportStandard, RawGachaYearsByServer } from "../types/tempData/rawGacha.js";
@@ -69,6 +70,7 @@ export type GameTemporalData = {
     charactersExtended: RawCharacterExtended[];
     downloadedFilesList: RawDownloadedFilesList[];
     events: unknown;
+    evolutions: RawEvolutionEntry[];
     factors: RawFactor;
     gametoraFileNames: unknown;
     items: RawItem[];
@@ -337,6 +339,7 @@ export const gameTemporalData: GameTemporalData = {
     charactersExtended: [],
     downloadedFilesList: [],
     events: [],
+    evolutions: [],
     factors: {} as RawFactor,
     gametoraFileNames: {},
     items: [],

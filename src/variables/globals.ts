@@ -7,6 +7,12 @@ const GAMETORIA_MEDIA_BASE_URL = "https://media.gametora.com";
 const GAMETORA_IMAGES_MEDIA_URL = "https://media.gametora.com/umamusume/skills/icon/"
 const GAMETORA_SUPPORT_IMAGES_MEDIA_URL = "https://media.gametora.com/umamusume/supports/full/small/";
 const GAMETORA_SUPPORT_FULL_IMAGES_MEDIA_URL = "https://media.gametora.com/umamusume/supports/full/";
+const GAMETORA_TRAINEE_CARD_IMAGES_URL = "https://gametora.com/images/umamusume/characters/chara_stand_";
+const GAMETORA_TRAINEE_AVATAR_IMAGES_URL = "https://media.gametora.com/umamusume/characters/portrait/trainee/256/";
+const GAMETORA_ITEM_ICON_IMAGES_URL = "https://gametora.com/images/umamusume/items/item_icon_";
+const GAMETORA_EPITHET_ICON_IMAGES_URL = "https://gametora.com/images/umamusume/icons/nickname_";
+const GAMETORA_RACE_BANNER_IMAGES_URL = "https://media.gametora.com/umamusume/races/banners/";
+const GAMETORA_RACE_GRADE_RIBBONS_URL = "https://media.gametora.com/images/umamusume/race_ribbons/";
 
 const REGEX = {
     removeAllText: /[a-zA-Z: ()]/g,
@@ -344,4 +350,4 @@ const FRANCHISES_DATA: {
 }[] = [];
 
 export const notAllowedDataBaseParserSections: string[] = [];
-export { BASERESOURCEPATH, FRANCHISES_DATA, FRANCHISES_URLS, GAMETORA_BASE_URL, GAMETORIA_MEDIA_BASE_URL, GAMETORA_SUPPORT_FULL_IMAGES_MEDIA_URL, GAMETORA_SUPPORT_IMAGES_MEDIA_URL, PATHS, REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL, GAMETORA_IMAGES_MEDIA_URL };
+export { BASERESOURCEPATH, FRANCHISES_DATA, FRANCHISES_URLS, GAMETORA_BASE_URL, GAMETORIA_MEDIA_BASE_URL, GAMETORA_SUPPORT_FULL_IMAGES_MEDIA_URL, GAMETORA_SUPPORT_IMAGES_MEDIA_URL, GAMETORA_TRAINEE_AVATAR_IMAGES_URL, GAMETORA_TRAINEE_CARD_IMAGES_URL, GAMETORA_ITEM_ICON_IMAGES_URL, GAMETORA_EPITHET_ICON_IMAGES_URL, GAMETORA_RACE_BANNER_IMAGES_URL, GAMETORA_RACE_GRADE_RIBBONS_URL, PATHS, REGEX, RESOURCESPATHS, SELECTORS, UMAMUSUME_WIKI_BASE_URL, GAMETORA_IMAGES_MEDIA_URL };

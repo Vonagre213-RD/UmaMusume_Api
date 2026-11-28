@@ -1,4 +1,6 @@
 import type { SupportEventsSection } from "../../supports/support.js";
+import type { RawEvolutionEntry } from "../../tempData/rawEvolution.js";
+import type { RawRace } from "../../tempData/rawUraObjective.js";
 import type { BasicImageType } from "../party_dash/shared_types.js";
 
 export interface Trainee {
@@ -7,17 +9,57 @@ export interface Trainee {
 		variantName: string;
 		trainee: string;
 		portrait: BasicImageType;
+		avatar: BasicImageType;
 		stars: number;
+	};
+	charId?: number | undefined;
+	cardId?: number | undefined;
+	urlName?: string | undefined;
+	tid?: string | undefined;
+	costume?: number | undefined;
+	premium?: boolean | undefined;
+	previewId?: number | undefined;
+	talentGroup?: number | undefined;
+	obtained?: string | undefined;
+	eventStatuses: {
+		jp: number[];
+		en: number[] | null;
+		ko: number[] | null;
+		tw: number[] | null;
+	};
+	release: {
+		jp: string;
+		en: string | null;
+		ko: string | null;
+		tw: string | null;
+	};
+	names: {
+		enName: string;
+		jpName: string;
+		koName: string | null;
+		twName: string | null;
+	};
+	titles: {
+		enTitle: string;
+		enGlTitle: string | null;
+		jpTitle: string;
+		koTitle: string | null;
+		twTitle: string | null;
 	};
 	aptitudes: AptitudesTable;
 	initialStats: InitialStatsBoonsTable;
-	epithet: string;
+	epithet: number | null;
+	objId?: number | undefined;
+	evolutions?: RawEvolutionEntry | undefined;
 	skills: {
-		awakeningsSkills: AwakeningSkill[];
-		evolutionSkill: EvolutionSkill[];
-		uniqueSkill: string;
-		innateSkills: string[];
-		eventSkills: string[];
+		awakeningsSkills: number[];
+		awakeningsSkillsEn?: number[] | undefined;
+		awakeningsSkillsKo?: number[] | undefined;
+		awakeningsSkillsTw?: number[] | undefined;
+		evolutionSkill: number[];
+		uniqueSkills: number[];
+		innateSkills: number[];
+		eventSkills: number[];
 	};
 	objectives: Objective[];
 	trainingEvents: SupportEventsSection[];
@@ -65,22 +107,19 @@ export type InitialStatsBoonsEntry = {
 	guts: number;
 };
 
-export type AwakeningSkill = {
-	level: number;
-	name: string;
-	items: string[];
-};
-
-export type EvolutionSkill = {
-	conditions: string[];
-	evolvesFrom: string;
-	skillName: string;
-};
-
 export type Objective = {
-	goal: string;
-	type: string;
+	goal: number;
+	type: number;
 	order: number;
+	condValue: number;
+	condValue2: number;
+	raceChoice: number;
+	raceChoiceDetails: number;
+	raceType: number;
+	targetType: number;
+	turn: number;
+	raceIds: number[];
+	races?: RawRace[] | undefined;
 };
 
 export function createAptitudesTablePlaceholder(): AptitudesTable {

@@ -54,7 +54,8 @@ export default async function getSupportData() {
             rareStuff: rawSupport.rare_stuff ?? [],
             skills: {
                 hintSkillIds: rawSupport.hints?.hint_skills ?? [],
-                eventSkillIds: rawSupport.event_skills ?? []
+                eventSkillIds: rawSupport.event_skills ?? [],
+                eventSkillIdsEn: rawSupport.event_skills_en
             },
             supportEffects: getSupportEffects(rawSupport),
             stats: getSupportStats(rawSupport),

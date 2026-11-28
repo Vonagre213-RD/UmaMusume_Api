@@ -20,6 +20,7 @@ export interface RawCourse {
     straights:       RawStraight[];
     terrain:         number;
     terrainChanges:  RawTerrainChange[];
+    tight_track:     number;
     turn:            number;
 }
 

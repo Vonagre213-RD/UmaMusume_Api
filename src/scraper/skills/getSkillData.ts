@@ -1,22 +1,20 @@
-import type { Skill, } from "../../types/models/skills/skill.js";
-import type { RawSkill } from "../../types/tempData/rawSkill.js";
+import type { Skill, TriggerGroup } from "../../types/models/skills/skill.js";
+import type { RawSkill, RawSkillEffect } from "../../types/tempData/rawSkill.js";
 import { GAMETORA_IMAGES_MEDIA_URL, RESOURCESPATHS } from "../../variables/globals.js";
 import { type AvailabilityCheckerType, webScrappingIndexes } from "../../variables/WebScrappingIndexes.js";
 import createWebScrappingIndex from "../index/createWebScrappingIndex.js";
 import { gameTemporalData } from "../../variables/gameTemporalData.js";
+import { getStartReactionTimeEffectName, SKILL_EFFECT_NEGATIVE_TYPE_NAMES, SKILL_EFFECT_TARGET_NAMES, SKILL_EFFECT_TYPE_NAMES, SKILL_EFFECT_VALUE_DIVISOR } from "../../variables/skillEffectCodes.js";
 
 export default async function getSkillData() {
-    const rawSkill = gameTemporalData.skills.find((s) => s.id === 202991);
-
     await createWebScrappingIndex();
 
     if (!gameTemporalData.skills) {
         return null;
     }
 
-    const skillName = getRawSkillName(rawSkill);
-
     const d = gameTemporalData.skills.map((rawSkill) => {
+        const skillName = getRawSkillName(rawSkill);
         const skill: Skill = {
             skillId: rawSkill?.id ?? 0,
             tid: rawSkill?.tid ?? "",
@@ -25,14 +23,16 @@ export default async function getSkillData() {
                 url: `${GAMETORA_IMAGES_MEDIA_URL}${rawSkill!.id}.png`,
                 path: `${RESOURCESPATHS.game.skills}/${skillName}.png`
             },
-            basicNamingInfo: {
+            names: {
                 enName: rawSkill?.name_en ?? "",
-                enDescription: rawSkill?.desc_en ?? "",
                 jpName: rawSkill?.jpname ?? "",
-                jpDescription: rawSkill?.jpdesc ?? "",
                 koName: rawSkill?.name_ko ?? "",
+                twName: rawSkill?.name_tw ?? ""
+            },
+            description: {
+                enDescription: rawSkill?.desc_en ?? "",
+                jpDescription: rawSkill?.jpdesc ?? "",
                 koDescription: rawSkill?.desc_ko ?? ""!,
-                twName: rawSkill?.name_tw ?? "",
                 twDescription: rawSkill?.desc_tw ?? ""
             },
             variants: {
@@ -44,7 +44,7 @@ export default async function getSkillData() {
             rarity: rawSkill?.rarity ?? 0,
             baseCost: rawSkill?.cost ?? 0,
             activation: rawSkill?.activation ?? 0,
-            triggersGroup: parseConditionsGroup(rawSkill!) ?? [],
+            triggersGroup: parseConditionsGroup(rawSkill!),
             scenarios: getScenarios(rawSkill!)
         };
 
@@ -98,17 +98,48 @@ function getScenarios(skill: RawSkill) {
     return names.length > 0 ? names : null;
 }
 
-function parseConditionsGroup(rawSkill: RawSkill) {
-    if (rawSkill.condition_groups && rawSkill.id) {
-        rawSkill.condition_groups?.map((conditionGroup) => {
-            return {
-                conditions: conditionGroup.condition ? conditionGroup.condition.split("@").map((row) => row.split("&").map((text) => text.replaceAll("\n", ""))) : null,
-                preconditions: conditionGroup.precondition ? conditionGroup.precondition.split("@").map((row) => row.split("&").map((text) => text.replaceAll("\n", ""))) : null,
-                effects: webScrappingIndexes.skillsEffectsIndex.get(rawSkill.id!) ?? [],
-                baseDuration: (conditionGroup.base_time ?? 0) / 10000
-            };
-        });
+function parseConditionsGroup(rawSkill: RawSkill): TriggerGroup[] {
+    if (!rawSkill.condition_groups) {
+        return [];
     }
+
+    return rawSkill.condition_groups.map((conditionGroup) => {
+        return {
+            conditions: conditionGroup.condition ? conditionGroup.condition.split("@").map((row) => row.split("&").map((text) => text.replaceAll("\n", ""))) : null,
+            preconditions: conditionGroup.precondition ? conditionGroup.precondition.split("@").map((row) => row.split("&").map((text) => text.replaceAll("\n", ""))) : null,
+            effects: (conditionGroup.effects ?? []).map((effect) => buildSkillEffect(rawSkill, effect)),
+            baseDuration: (conditionGroup.base_time ?? 0) / 10000,
+            baseCooldown: conditionGroup.cd ? conditionGroup.cd / 10000 : null
+        };
+    });
+}
+
+function buildSkillEffect(rawSkill: RawSkill, rawEffect: RawSkillEffect) {
+    let target: string | null = null;
+
+    if (rawEffect.target !== undefined) {
+        target = SKILL_EFFECT_TARGET_NAMES.get(`${rawEffect.target}|${rawEffect.target_details}`) ?? null;
+    }
+
+    return {
+        name: getEffectName(rawSkill, rawEffect),
+        amount: rawEffect.value / SKILL_EFFECT_VALUE_DIVISOR,
+        target: target,
+        targetDetails: null,
+        specialScaling: null
+    };
+}
+
+function getEffectName(rawSkill: RawSkill, rawEffect: RawSkillEffect): string {
+    if (rawEffect.type === 10) {
+        return getStartReactionTimeEffectName(rawSkill.desc_en || rawSkill.endesc || "", rawSkill.jpdesc || "");
+    }
+
+    if (rawEffect.value < 0) {
+        return SKILL_EFFECT_NEGATIVE_TYPE_NAMES.get(rawEffect.type) ?? SKILL_EFFECT_TYPE_NAMES.get(rawEffect.type) ?? "Unknown Effect";
+    }
+
+    return SKILL_EFFECT_TYPE_NAMES.get(rawEffect.type) ?? "Unknown Effect";
 }
 function parseSkillObtentionData(rawSkill: RawSkill) {
     const obtentionData = {

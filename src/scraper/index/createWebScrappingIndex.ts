@@ -3,7 +3,6 @@ import type { RawSkill } from "../../types/tempData/rawSkill.js";
 import type { RawSupportCard } from "../../types/tempData/rawSupportCard.js";
 import { gameTemporalData } from "../../variables/gameTemporalData.js";
 import { webScrappingIndexes } from "../../variables/WebScrappingIndexes.js";
-import mapEffectTypes from "../helpers/mapEffectsTypes.js";
 import { getRawSkillName } from "../skills/getSkillData.js";
 
 export default async function createWebScrappingIndex() {
@@ -20,7 +19,6 @@ export default async function createWebScrappingIndex() {
 
     indexScenarios();
     indexSupportEffects();
-    await mapEffectTypes(gameTemporalData.skills);
 }
 
 function indexScenarios() {

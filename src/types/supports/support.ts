@@ -33,6 +33,7 @@ export interface Support {
     skills: {
         hintSkillIds: number[];
         eventSkillIds: number[];
+        eventSkillIdsEn?: number[] | undefined;
     };
     supportEffects: SupportEffectLevel[];
     stats: StatGainBlock[] | null;
