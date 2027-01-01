@@ -4,18 +4,25 @@ import type { Epithet } from "../../types/epithets/epithet.js";
 import { PATHS } from "../../variables/globals.js";
 import InsertImage from "../helpers/insertImage.js";
 import { insertToTable } from "../helpers/insertToTable.js";
-import { epithetTables } from "./epithetTables.js";
+import { epithetTables } from "../../variables/dataParserTables/epithets/epithetTables.js";
 import { parseEpithetConditions } from "./parseEpithetConditions.js";
 import { parseEpithetNames } from "./parseEpithetNames.js";
 
 export function parseEpithets(): void {
-	const epithets: Epithet[] = JSON.parse(fs.readFileSync(`${PATHS.webScrapper.epithets}/epithets.json`, "utf-8"));
+	const filePath = `${PATHS.webScrapper.epithets}/epithets.json`;
+	if (!fs.existsSync(filePath)) return;
+
+	const epithets: Epithet[] = JSON.parse(fs.readFileSync(filePath, "utf-8"));
 
 	for (const epithet of epithets) {
 		const parsedEpithet: TEpithet = {
 			id: `epithet-${epithetTables.tables.epithets.rows.length}`,
+			epithetId: epithet.id,
 			iconImageId: InsertImage(null, epithet.icon.name, epithet.icon.path, epithet.icon.url),
-			rank: epithet.rank
+			dispOrder: epithet.dispOrder,
+			rank: epithet.rank,
+			char: epithet.char ?? null,
+			scenario: epithet.scenario ?? null
 		};
 
 		parseEpithetNames(epithet);

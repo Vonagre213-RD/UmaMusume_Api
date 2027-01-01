@@ -37,6 +37,9 @@ export async function initialize(): Promise<void> {
             if (parsedData.webInformationScraper) {
                 CONFIGURATION_DATA.webInformationScraper = parsedData.webInformationScraper;
             }
+            if (parsedData.dataParser) {
+                CONFIGURATION_DATA.dataParser = parsedData.dataParser;
+            }
             if (parsedData.databaseCreator) {
                 CONFIGURATION_DATA.databaseCreator = parsedData.databaseCreator;
                 const keys = Object.keys(parsedData.databaseCreator);

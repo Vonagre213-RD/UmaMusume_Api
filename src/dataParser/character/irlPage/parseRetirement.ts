@@ -1,6 +1,6 @@
 import type { TRetirement } from "../../../types/dataParser/character/irlPage/retirement.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { irlPageTables } from "./irlPageTables.js";
+import { irlPageTables } from "../../../variables/dataParserTables/character/irlPageTables.js";
 
 export function parseRetirement(list: string[]): void {
 	for (const content of list) {

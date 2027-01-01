@@ -1,7 +1,7 @@
 import type { TTriviaEntry } from "../../types/dataParser/character/mainPage/trivia.js";
 import type { CharacterMainPage, TriviaEntry } from "../../types/models/character.js";
 import type { IrlPage } from "../../types/models/irl_page/irl_page.js";
-import { mainPageTables } from "../character/mainPage/mainPageTables.js";
+import { mainPageTables } from "../../variables/dataParserTables/character/mainPageTables.js";
 import { insertToTable } from "./insertToTable.js";
 
 export function parseTrivia(page: CharacterMainPage | IrlPage): void {

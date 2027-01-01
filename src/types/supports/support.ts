@@ -88,7 +88,7 @@ export type SupportEffectLevel = {
 };
 
 export interface SupportEventReward {
-    type: string;
+    type: string | null;
     value?: string | number;
     skillId?: number;
     targetCardId?: number;
@@ -199,7 +199,7 @@ export type ParsedFlag =
 export interface SupportEvent {
     id: number;
     rawEventId: number;
-    storyId: number | string;
+    storyId: number;
     names: SupportEventNames;
     hasChoices: boolean;
     choices: SupportEventChoice[];

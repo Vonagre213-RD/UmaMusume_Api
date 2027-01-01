@@ -19,8 +19,11 @@ export type Config = {
 	customSectionsConfig: {
 		detailedSupportBonusesData: boolean;
 		forceTypesDictionaryCreation: boolean;
+		serverPort: number;
 	};
 	config: {
+		onlyServer: boolean;
+		updateGametoraData: boolean;
 		bestQualityImages: boolean;
 		convertImagesToWebp: boolean;
 		imageQuality: ImageQualities;

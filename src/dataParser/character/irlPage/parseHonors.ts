@@ -1,6 +1,6 @@
 import type { THonor } from "../../../types/dataParser/character/irlPage/honors.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { irlPageTables } from "./irlPageTables.js";
+import { irlPageTables } from "../../../variables/dataParserTables/character/irlPageTables.js";
 
 export function parseHonors(list: string[]): void {
 	for (const content of list) {

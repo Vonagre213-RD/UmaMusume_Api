@@ -2,7 +2,7 @@ import type { TStudentIntroduction } from "../../../types/dataParser/character/m
 import type { CharacterMainPage } from "../../../types/models/character.js";
 import InsertImage from "../../helpers/insertImage.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { mainPageTables } from "./mainPageTables.js";
+import { mainPageTables } from "../../../variables/dataParserTables/character/mainPageTables.js";
 
 export function parseStudentIntroduction(mainPage: CharacterMainPage): void {
 	if (mainPage.studentIntroduction) {
@@ -11,7 +11,7 @@ export function parseStudentIntroduction(mainPage: CharacterMainPage): void {
 				mainPageId: `main_page-${mainPageTables.tables.mainPages.rows.length}`,
 				region: studentIntroduction.region,
 				videoUrl: studentIntroduction.videoUrl,
-				portraitId: InsertImage(null, studentIntroduction.portrait.name, studentIntroduction.portrait.path, studentIntroduction.portrait.url),
+				portraitImageId: InsertImage(null, studentIntroduction.portrait.name, studentIntroduction.portrait.path, studentIntroduction.portrait.url),
 				videoTitle: studentIntroduction.videoTitle,
 				videoPath: studentIntroduction.videoPath,
 				id: `student_introduction-${mainPageTables.tables.studentIntroductions.rows.length}`

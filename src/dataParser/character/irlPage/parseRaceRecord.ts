@@ -1,8 +1,7 @@
-import type { TRaceRecordEntry, TRaceRecordEntry_Character } from "../../../types/dataParser/character/irlPage/raceRecord.js";
+import type { TRaceRecordEntry, TRaceRecordEntry_OtherUmamusume } from "../../../types/dataParser/character/irlPage/raceRecord.js";
 import type { RaceRecordEntry } from "../../../types/models/irl_page/race_record.js";
-import { charactersIdReference } from "../../dataIndexing/dataIndexing.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { irlPageTables } from "./irlPageTables.js";
+import { irlPageTables } from "../../../variables/dataParserTables/character/irlPageTables.js";
 
 export function parseRaceRecord(raceRecord: RaceRecordEntry[]): void {
     for (const entry of raceRecord) {
@@ -31,19 +30,13 @@ export function parseRaceRecord(raceRecord: RaceRecordEntry[]): void {
             continue;
         }
         for (const otherUma of entry.otherUmamusume) {
-
-            const umaId = charactersIdReference.get(otherUma === 'Mr. C. B.'? "Mr. C.B." : otherUma);
-
-            if (!umaId) {
-                throw Error(otherUma);
-            }
-            const raceRecordEntry_Character: TRaceRecordEntry_Character = {
-                id: `raceRecordEntry_Character-${irlPageTables.tables.raceRecordEntry_Characters.rows.length}`,
-                characterId: umaId,
-                racingRecordId: row.id
+            const raceRecordEntryOther: TRaceRecordEntry_OtherUmamusume = {
+                id: `race_record_entry_other_umamusume-${irlPageTables.tables.raceRecordEntry_OtherUmamusume.rows.length}`,
+                raceRecordEntryId: row.id,
+                characterName: otherUma
             };
 
-            insertToTable(irlPageTables.tables.raceRecordEntry_Characters, raceRecordEntry_Character.id, raceRecordEntry_Character);
+            insertToTable(irlPageTables.tables.raceRecordEntry_OtherUmamusume, raceRecordEntryOther.id, raceRecordEntryOther);
         }
     }
 }

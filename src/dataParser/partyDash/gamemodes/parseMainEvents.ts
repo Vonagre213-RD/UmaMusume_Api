@@ -1,6 +1,6 @@
 import type { MainEvents } from "../../../types/models/party_dash/gamemodes.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { gamemodesTables } from "./gamemodesTables.js";
+import { gamemodesTables } from "../../../variables/dataParserTables/partyDash/gamemodesTables.js";
 import { parseBlazingBaskets } from "./parseBlazingBaskets.js";
 import { parseDodgeballDemolition } from "./parseDodgeballDemolition.js";
 import { parseGourmetGauntlet } from "./parseGourmetGauntlet.js";

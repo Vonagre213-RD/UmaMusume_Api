@@ -3,7 +3,7 @@ import type { Character } from "../../../types/models/character.js";
 import { charactersIdReference } from "../../dataIndexing/dataIndexing.js";
 import InsertImage from "../../helpers/insertImage.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { galleryPageTables } from "./galleryPageTables.js";
+import { galleryPageTables } from "../../../variables/dataParserTables/character/galleryPageTables.js";
 
 export function parseGallery(character: Character): string | null {
 	if (!character.gallery_page) {

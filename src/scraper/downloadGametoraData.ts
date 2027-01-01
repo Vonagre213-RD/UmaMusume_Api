@@ -3,6 +3,7 @@ import { addErrorToReport, addReportErrorToReport, ReportError } from "../variab
 import printReportError from "./helpers/print_report_error.js";
 import * as fs from "node:fs";
 import { PATHS, downloadedFilesList } from "../variables/globals.js";
+import { CONFIGURATION_DATA } from "../variables/configuration_data.js";
 import path from "node:path";
 import { downloadFile } from "./helpers/download_file.js";
 
@@ -33,11 +34,16 @@ export default async function downloadGametoraData() {
 async function downloadDatabaseFiles(databaseFileNames: Record<string, string>): Promise<void> {
     const paths = []
     for (const [key, values] of Object.entries(databaseFileNames)) {
+        const folderName = path.dirname(key).replaceAll(" ", "_");
+        const folderPath = `${PATHS.databasePaths.tempData}/${folderName}`;
+        
+        if (!CONFIGURATION_DATA.config.updateGametoraData && fs.existsSync(folderPath)) {
+            continue
+        }
         const url = `https://gametora.com/data/umamusume/${key}.${values}.json`;
 
         try {
-            const folderName = path.dirname(key).replaceAll(" ", "_");
-            const folderPath = `${PATHS.databasePaths.tempData}/${folderName}`;
+            
 
             if (!fs.existsSync(folderPath)) {
                 try {

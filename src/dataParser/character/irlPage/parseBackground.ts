@@ -1,6 +1,6 @@
 import type { TBackground } from "../../../types/dataParser/character/irlPage/background.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { irlPageTables } from "./irlPageTables.js";
+import { irlPageTables } from "../../../variables/dataParserTables/character/irlPageTables.js";
 
 export function parseBackground(list: string[]): void {
 	for (const content of list) {

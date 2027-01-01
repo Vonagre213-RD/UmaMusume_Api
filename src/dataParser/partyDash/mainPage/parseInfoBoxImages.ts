@@ -2,7 +2,7 @@ import type { TPartyDashInfoBoxImage } from "../../../types/dataParser/partyDash
 import type { BasicImageType } from "../../../types/models/party_dash/shared_types.js";
 import InsertImage from "../../helpers/insertImage.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { partyDashMainPageTables } from "./mainPageTables.js";
+import { partyDashMainPageTables } from "../../../variables/dataParserTables/partyDash/mainPageTables.js";
 
 export function parsePartyDashInfoBoxImages(imageEntries: BasicImageType[], infoboxId: string): void {
 	for (const image of imageEntries) {

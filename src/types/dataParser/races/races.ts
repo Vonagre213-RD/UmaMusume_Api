@@ -10,7 +10,7 @@ export type TRace = {
 	distance: number | "varies";
 	gradeImageId: string;
 	grade: string;
-	direction: "left" | "right" | "varies";
+	direction: "left" | "right" | "straight" | "varies";
 	raceNamesId: string;
 };
 

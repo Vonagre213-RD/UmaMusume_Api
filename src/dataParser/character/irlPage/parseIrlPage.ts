@@ -1,7 +1,7 @@
 import type { TIrlPage } from "../../../types/dataParser/character/irlPage/irlPage.js";
 import type { Character } from "../../../types/models/character.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { irlPageTables } from "./irlPageTables.js";
+import { irlPageTables } from "../../../variables/dataParserTables/character/irlPageTables.js";
 import { parseBackground } from "./parseBackground.js";
 import { parseBreedingCareer } from "./parseBreedingCareer.js";
 import { parseBreedingRecord } from "./parseBreedingRecord.js";
@@ -20,13 +20,14 @@ import { parseRetirement } from "./parseRetirement.js";
 import { parseRetirementAndBreedingCareer } from "./parseRetirementAndBreedingCareer.js";
 import { parseTriviaIrl } from "./parseTriviaIrl.js";
 
-export function parseIrlPage(character: Character): string | null {
+export function parseIrlPage(character: Character, characterId: string): string | null {
     if (!character.irl_page) {
         return null;
     }
 
     const parsedIrlPage: TIrlPage = {
         id: `irl_page-${irlPageTables.tables.irlPages.rows.length}`,
+        characterId,
         introduction: null,
         nameOrigin: null,
         quoteId: null,

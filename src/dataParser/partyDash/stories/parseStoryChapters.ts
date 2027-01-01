@@ -2,7 +2,7 @@ import type { TStoryChapter, TStoryChapterCharacter } from "../../../types/dataP
 import type { Chapter } from "../../../types/models/party_dash/story.js";
 import { charactersIdReference, partyDashTeamsCharactersId } from "../../dataIndexing/dataIndexing.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { storyTables } from "./storyTables.js";
+import { storyTables } from "../../../variables/dataParserTables/partyDash/storyTables.js";
 
 export function parseStoryChapters(chapters: Chapter[]): void {
 	const storyId = `story-${storyTables.tables.stories.rows.length}`;
@@ -33,7 +33,7 @@ export function parseStoryChapters(chapters: Chapter[]): void {
 					const parsedCharacter: TStoryChapterCharacter = {
 						id: `story_chapter_character-${storyTables.tables.storyChapterCharacters.rows.length}`,
 						chapterId: parsedChapter.id,
-						characterId: member
+						characterName: member
 					};
 					insertToTable(storyTables.tables.storyChapterCharacters, parsedCharacter.id, parsedCharacter);
 				}
@@ -43,7 +43,7 @@ export function parseStoryChapters(chapters: Chapter[]): void {
 			const parsedCharacter: TStoryChapterCharacter = {
 				id: `story_chapter_character-${storyTables.tables.storyChapterCharacters.rows.length}`,
 				chapterId: parsedChapter.id,
-				characterId
+				characterName: characterId ?? character
 			};
 
 			insertToTable(storyTables.tables.storyChapterCharacters, parsedCharacter.id, parsedCharacter);

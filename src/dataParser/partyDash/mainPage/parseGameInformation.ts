@@ -1,11 +1,12 @@
 import type { TPartyDashDeveloper, TPartyDashGameInformation, TPartyDashPlatform } from "../../../types/dataParser/partyDash/mainPage/mainPage.js";
 import type { InfoboxGameInformation } from "../../../types/models/party_dash/main_page.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { partyDashMainPageTables } from "./mainPageTables.js";
+import { partyDashMainPageTables } from "../../../variables/dataParserTables/partyDash/mainPageTables.js";
 
-export function parsePartyDashGameInformation(gameInformation: InfoboxGameInformation): string {
+export function parsePartyDashGameInformation(gameInformation: InfoboxGameInformation, infoboxId: string): string {
 	const parsedGameInformation: TPartyDashGameInformation = {
 		id: `party_dash_game_information-${partyDashMainPageTables.tables.partyDashGameInformations.rows.length}`,
+		infoboxId,
 		publisher: gameInformation.publisher,
 		release: gameInformation.release,
 		engine: gameInformation.engine

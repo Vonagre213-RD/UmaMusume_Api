@@ -1,27 +1,27 @@
-import type { TStoryDialogue, TStoryTranscript, TStoryTranscriptEntry } from "../../../types/dataParser/partyDash/stories/story.js";
+import type { TStoryDialogue, TStoryTranscriptBlock, TStoryTranscriptEntry } from "../../../types/dataParser/partyDash/stories/story.js";
 import type { StoryTranscriptBlock } from "../../../types/models/party_dash/story.js";
 import { charactersIdReference } from "../../dataIndexing/dataIndexing.js";
 import InsertImage from "../../helpers/insertImage.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { storyTables } from "./storyTables.js";
+import { storyTables } from "../../../variables/dataParserTables/partyDash/storyTables.js";
 
 export function parseStoryTranscript(transcript: StoryTranscriptBlock[]): void {
 	const storyId = `story-${storyTables.tables.stories.rows.length}`;
 
 	for (const transcriptBlock of transcript) {
-		const parsedTranscript: TStoryTranscript = {
-			id: `story_transcript-${storyTables.tables.storyTranscripts.rows.length}`,
+		const parsedTranscript: TStoryTranscriptBlock = {
+			id: `story_transcript_block-${storyTables.tables.storyTranscriptBlocks.rows.length}`,
 			storyId,
 			title: transcriptBlock.title,
 			chapter: transcriptBlock.chapter
 		};
 
-		insertToTable(storyTables.tables.storyTranscripts, parsedTranscript.id, parsedTranscript);
+		insertToTable(storyTables.tables.storyTranscriptBlocks, parsedTranscript.id, parsedTranscript);
 
 		for (const entry of transcriptBlock.transcript) {
 			const parsedEntry: TStoryTranscriptEntry = {
 				id: `story_transcript_entry-${storyTables.tables.storyTranscriptEntries.rows.length}`,
-				transcriptId: parsedTranscript.id,
+				transcriptBlockId: parsedTranscript.id,
 				prologueImageId: entry.prologueImage ? InsertImage(null, entry.prologueImage.name, entry.prologueImage.path, entry.prologueImage.url) : null
 			};
 

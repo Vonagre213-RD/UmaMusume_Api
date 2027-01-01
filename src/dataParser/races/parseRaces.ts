@@ -5,10 +5,13 @@ import { PATHS } from "../../variables/globals.js";
 import InsertImage from "../helpers/insertImage.js";
 import { insertToTable } from "../helpers/insertToTable.js";
 import { parseRaceNames } from "./parseRaceNames.js";
-import { raceTables } from "./raceTables.js";
+import { raceTables } from "../../variables/dataParserTables/races/raceTables.js";
 
 export function parseRaces(): void {
-	const races: Race[] = JSON.parse(fs.readFileSync(`${PATHS.webScrapper.races}/races.json`, "utf-8"));
+	const filePath = `${PATHS.webScrapper.races}/races.json`;
+	if (!fs.existsSync(filePath)) return;
+
+	const races: Race[] = JSON.parse(fs.readFileSync(filePath, "utf-8"));
 
 	for (const race of races) {
 		const parsedRace: TRace = {

@@ -1,9 +1,12 @@
 {
     "customSectionsConfig": {
         "detailedSupportBonusesData": false,
-        "forceTypesDictionaryCreation": false
+        "forceTypesDictionaryCreation": false,
+        "serverPort": 4208
     },
     "config": {
+        "onlyServer": true,
+        "updateGametoraData": false,
         "bestQualityImages": false,
         "convertImagesToWebp": true,
         "imageQuality": "max",
@@ -16,11 +19,11 @@
         "enabled":true,
         "maxTasks": 1,
         "franchiseMedia": {
-            "scrape": false,
+            "scrape": true,
             "maxPages": 5
         },
         "partyDash": {
-            "scrape": false,
+            "scrape": true,
             "maxPages": 5
         },
         "supports": {
@@ -28,39 +31,39 @@
             "maxPages": 5
         },
         "trainees": {
-            "scrape": false,
+            "scrape": true,
             "maxPages": 5
         },
         "items": {
-            "scrape": false,
+            "scrape": true,
             "maxPages": 5
         },
         "races": {
-            "scrape": false,
+            "scrape": true,
             "maxPages": 5
         },
         "scenarios": {
-            "scrape": false,
+            "scrape": true,
             "maxPages": 5
         },
         "epithets": {
-            "scrape": false,
+            "scrape": true,
             "maxPages": 3
         },
         "skills": {
-            "scrape": false,
+            "scrape": true,
             "maxPages": 5
         }
     },
     "dataParser": {
-        "enabled": false
+        "enabled":true
     },
     "imagesDownloader": {
-        "enabled": false,
+        "enabled": true,
         "maxTasks": 5
     },
     "databaseCreator": {
-        "enabled": false,
+        "enabled": true,
         "franchiseMedia": {
             "enabled": true
         },

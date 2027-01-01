@@ -1,6 +1,7 @@
 // one to one (TScenarioStatsCap)
 export type TScenario = {
 	id: string;
+	name: string;
 	logoImageId: string;
 	releaseDate: string;
 	hasSecretEvents: boolean;

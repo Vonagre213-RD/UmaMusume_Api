@@ -144,7 +144,7 @@ const SELECTORS = {
     relationshipSubItems: "+ ul > li",
 
     videoEmbedLink: "a.embedvideo-loader__link",
-    tabberPanel: "article.tabber__panel",
+    tabberPanel: ".tabber__panel",
     pageHeading: "h1#firstHeading",
     referenceText: ".reference-text",
     irlQuoteContent: ".irl-horse-quote-content",
@@ -300,6 +300,7 @@ const PATHS = {
         scenarios: "./data/parsedData/scenarios",
         epithets: "./data/parsedData/epithets",
         skills: "./data/parsedData/skills",
+        trainees: "./data/parsedData/trainees",
         basicImages: "./data/parsedData/images"
     },
     databasePaths: {

@@ -1,14 +1,15 @@
-import type { TBiography, TBiographyBackground, TWikitable_Entry, TWikitableDescription } from "../../../types/dataParser/character/mainPage/biography.js";
+import type { TBiography, TBiographyBackground, TWikitableEntry, TWikitableDescription } from "../../../types/dataParser/character/mainPage/biography.js";
 import type { TIntroduction, TIntroductionDescriptionParagraph } from "../../../types/dataParser/character/mainPage/introduction.js";
 import type { TMainPage } from "../../../types/dataParser/character/mainPage/mainPage.js";
 import type { CharacterMainPage } from "../../../types/models/character.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { mainPageTables } from "./mainPageTables.js";
+import { mainPageTables } from "../../../variables/dataParserTables/character/mainPageTables.js";
 
 export function parseBiography(mainPage: CharacterMainPage, parsedMainPage: Partial<TMainPage>): void {
 	if (mainPage.biography) {
 		const biography: Partial<TBiography> = {
 			id: `biography-${mainPageTables.tables.biographies.rows.length}`,
+			mainPageId: parsedMainPage.id!,
 			quote: mainPage.biography.quote
 		};
 
@@ -43,7 +44,7 @@ export function parseBiography(mainPage: CharacterMainPage, parsedMainPage: Part
 
 		if (mainPage.biography.wikitable) {
 			for (const wikitableEntry of mainPage.biography.wikitable) {
-				const twikitableEntry: TWikitable_Entry = {
+				const twikitableEntry: TWikitableEntry = {
 					id: `wikitable_entry-${mainPageTables.tables.wikitableEntries.rows.length}`,
 					biographyId: biography.id!,
 					trait: wikitableEntry.trait

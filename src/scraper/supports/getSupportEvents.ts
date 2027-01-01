@@ -91,7 +91,7 @@ export function parseTupleEvent(tuple: RawEventTuple): ChainEvent {
         hasChoices: choices.some((choice) => choice.rawChoiceId !== 28),
         choices: choices,
         rawEventId: tuple[0],
-        storyId: tuple[2],
+        storyId: Number(tuple[2]),
         flags: parseEventFlags(tuple)
     };
     return event;

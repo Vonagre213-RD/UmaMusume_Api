@@ -4,7 +4,7 @@ import type { CharacterInfoBox, InfoboxNames } from "../../../types/models/uma_m
 import { charactersIdReference } from "../../dataIndexing/dataIndexing.js";
 import InsertImage from "../../helpers/insertImage.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { mainPageTables } from "./mainPageTables.js";
+import { mainPageTables } from "../../../variables/dataParserTables/character/mainPageTables.js";
 
 export function parseInfobox(characterName: string, mainPage: CharacterMainPage): void {
 	if (mainPage.infobox) {

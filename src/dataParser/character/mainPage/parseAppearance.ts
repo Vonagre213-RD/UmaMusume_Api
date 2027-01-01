@@ -1,7 +1,7 @@
 import type { TAppearanceParagraph } from "../../../types/dataParser/character/mainPage/appearance.js";
 import type { CharacterMainPage } from "../../../types/models/character.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { mainPageTables } from "./mainPageTables.js";
+import { mainPageTables } from "../../../variables/dataParserTables/character/mainPageTables.js";
 
 export function parseAppearance(mainPage: CharacterMainPage): void {
 	if (mainPage.appearance) {

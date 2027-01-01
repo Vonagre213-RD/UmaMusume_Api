@@ -1,6 +1,7 @@
 // one to one (TCharacter)
 export type TIrlPage = {
 	id: string;
+	characterId: string;
 	introduction: string | null;
 	nameOrigin: string | null;
 	quoteId: string | null;

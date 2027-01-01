@@ -4,7 +4,7 @@ import { insertToTable } from "../helpers/insertToTable.js";
 import { parseSkillTriggerGroupConditions } from "./parseSkillTriggerGroupConditions.js";
 import { parseSkillTriggerGroupEffects } from "./parseSkillTriggerGroupEffects.js";
 import { parseSkillTriggerGroupPreconditions } from "./parseSkillTriggerGroupPreconditions.js";
-import { skillTables } from "./skillTables.js";
+import { skillTables } from "../../variables/dataParserTables/skills/skillTables.js";
 
 export function parseSkillTriggerGroups(skill: Skill): void {
 	for (const triggerGroup of skill.triggersGroup) {

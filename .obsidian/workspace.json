@@ -11,10 +11,17 @@
             "id": "2267ddcb5b5b4f74",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "to-do.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "to-do"
             }
           }
         ]
@@ -182,5 +189,21 @@
     }
   },
   "active": "2267ddcb5b5b4f74",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "dist/types/database/filterTables.d.ts.map",
+    "dist/types/database/filterTables.d.ts",
+    "dist/types/database/parseTableToObject.d.ts",
+    "README.md",
+    "dist/server/helpers/getIncomingFieldKey.js",
+    "src/types/database/query.ts",
+    "src/types/database/filterTables.ts",
+    "src/types/database/parseTableToObject.ts",
+    "public/images/UmaMusumePrettyWiki.png",
+    "public/images/image.png",
+    "public/images/gametoraLogo.png",
+    "public/images",
+    "public",
+    "dist/server/helpers/getIncomingFieldKey.js.map",
+    "src/server/helpers/getIncomingFieldKey.ts"
+  ]
 }

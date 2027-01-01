@@ -1,9 +1,30 @@
-// one to one (TSupportName, TSupportReleaseDate, TSupportEffectLevel)
+// one to one (TSupportName, TSupportTitle, TSupportReleaseDate, TSupportEffectLevel)
 export type TSupport = {
 	id: string;
+	supportId: number;
+	charId: number;
+	tid: string;
 	portraitImageId: string;
+	fullPortraitImageId: string;
 	rarity: string;
 	type: string;
+	obtainedMethod: string;
+	uniqueDescription: string | null;
+	uniqueLevel: number | null;
+	uniqueEffects: string | null;
+	rareStuff: string;
+	character: string;
+	cardIdentificator: string;
+};
+
+// one to one (TSupport)
+export type TSupportTitle = {
+	id: string;
+	supportId: string;
+	en: string;
+	jp: string;
+	ko: string;
+	tw: string;
 };
 
 // one to one (TSupport)
@@ -12,6 +33,8 @@ export type TSupportName = {
 	supportId: string;
 	en: string;
 	jp: string;
+	ko: string;
+	tw: string;
 };
 
 // one to one (TSupport)
@@ -20,6 +43,8 @@ export type TSupportReleaseDate = {
 	supportId: string;
 	en: string;
 	jp: string;
+	ko: string;
+	tw: string;
 };
 
 // many to one(TSupport), many to one(TSkills)
@@ -47,9 +72,25 @@ export type TSupportEffectLevel = {
 export type TSupportEffect = {
 	id: string;
 	effectLevelId: string;
+	effectId: number;
 	unlockedAt: number;
 	name: string;
+	enName: string;
+	enEonName: string;
+	jpName: string;
+	koName: string;
+	twName: string;
+	enDescription: string;
+	enEonDescription: string;
+	jpDescription: string;
+	koDescription: string;
+	twDescription: string;
 	value: number;
+	symbol: string | null;
+	calc: string | null;
+	inactive: boolean;
+	noValue: boolean;
+	note: string;
 };
 
 // many to one (TSupport)
@@ -75,41 +116,36 @@ export type TSupportEventSection = {
 };
 
 // many to one (TSupportEventSection)
-export type TSupportChainEventLevel = {
+export type TSupportEvent = {
 	id: string;
 	eventSectionId: string;
-	level: number;
+	eventId: number;
+	rawEventId: number;
+	storyId: number;
+	jaName: string;
+	enName: string | null;
+	koName: string | null;
+	zhTwName: string | null;
+	hasChoices: boolean;
+	flags: string;
 };
 
-// many to one (TSupportChainEventLevel)
-export type TSupportChainEvent = {
-	id: string;
-	chainEventLevelId: string;
-	name: string;
-	level: number | "random";
-	conditions: string;
-	showsAt: string;
-	scenarioLink: string | null;
-};
-
-// many to one (TSupportChainEvent)
+// many to one (TSupportEvent)
 export type TSupportEventChoice = {
 	id: string;
-	chainEventId: string;
-	position: string;
+	supportEventId: string;
+	rawChoiceId: number;
+	choiceIndex: number;
+	optionText: string;
 };
 
 // many to one (TSupportEventChoice)
-export type TSupportEventOutcome = {
+export type TSupportEventReward = {
 	id: string;
 	eventChoiceId: string;
-	note: string;
-};
-
-// many to one (TSupportEventOutcome)
-export type TSupportEventOutcomeBonus = {
-	id: string;
-	outcomeId: string;
-	name: string;
-	bonusValues: string;
+	type: string | null;
+	value: string | null;
+	skillId: number | null;
+	targetCardId: number | null;
+	rawRewardId: number | null;
 };

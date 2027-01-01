@@ -1,6 +1,6 @@
 import type { SlapdashGrandPrixGameplaySection } from "../../../types/models/party_dash/gamemodes.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { gamemodesTables } from "./gamemodesTables.js";
+import { gamemodesTables } from "../../../variables/dataParserTables/partyDash/gamemodesTables.js";
 import { parseIndividualAwards } from "./parseIndividualAwards.js";
 import { parseScoringSystem } from "./parseScoringSystem.js";
 import { parseSuccessionOrder } from "./parseSuccessionOrder.js";

@@ -1,6 +1,6 @@
 import type { Race } from "../../types/races/race.js";
 import { insertToTable } from "../helpers/insertToTable.js";
-import { raceTables } from "./raceTables.js";
+import { raceTables } from "../../variables/dataParserTables/races/raceTables.js";
 
 export function parseRaceNames(race: Race): string {
 	const row = {

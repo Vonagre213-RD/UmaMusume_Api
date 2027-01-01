@@ -5,9 +5,12 @@ export const FRANCHISE_MEDIA = ["Anime-exclusive", "Cinderella_Gray", "Star_Blos
 export const CONFIGURATION_DATA: Config = {
 	customSectionsConfig: {
 		detailedSupportBonusesData: true,
-		forceTypesDictionaryCreation: false
+		forceTypesDictionaryCreation: false,
+		serverPort: 4208
 	},
 	config: {
+		onlyServer: false,
+		updateGametoraData: false,
 		bestQualityImages: true,
 		convertImagesToWebp: true,
 		imageQuality: "max",

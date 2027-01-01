@@ -2,7 +2,7 @@ import type { TIrlTriviaEntry } from "../../../types/dataParser/character/irlPag
 import type { IrlPage } from "../../../types/models/irl_page/irl_page.js";
 import type { TriviaEntry } from "../../../types/models/uma_main_page/trivia.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { irlPageTables } from "./irlPageTables.js";
+import { irlPageTables } from "../../../variables/dataParserTables/character/irlPageTables.js";
 
 export function parseTriviaIrl(page: IrlPage): void {
 	if (page.trivia) {

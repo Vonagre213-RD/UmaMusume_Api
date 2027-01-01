@@ -1,8 +1,8 @@
 import type { TBreedingRecord, TBreedingRecord_Owner, TBreedingRecord_Trainer, TBreedingRecordEntry } from "../../../types/dataParser/character/irlPage/breedingRecord.js";
-import type { TOwner, TTrainer } from "../../../types/dataParser/character/irlPage/infobox.js";
+import type { TRacehorseOwner, TRacehorseTrainer } from "../../../types/dataParser/character/irlPage/infobox.js";
 import type { BreedingRecord } from "../../../types/models/irl_page/breeding_record.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { irlPageTables } from "./irlPageTables.js";
+import { irlPageTables } from "../../../variables/dataParserTables/character/irlPageTables.js";
 
 export function parseBreedingRecord(breedingRecord: BreedingRecord): string {
 	const parsedBreedingRecord: TBreedingRecord = {
@@ -32,12 +32,13 @@ export function parseBreedingRecord(breedingRecord: BreedingRecord): string {
 
 		if (breedingRecordEntry.owner) {
 			for (const owner of breedingRecordEntry.owner) {
-				const parsedOwner: TOwner = {
-					id: `owner-${irlPageTables.tables.owners.rows.length}`,
+				const parsedOwner: TRacehorseOwner = {
+					id: `racehorse_owner-${irlPageTables.tables.racehorseOwners.rows.length}`,
+					profileId: parsedBreedingRecordEntry.id,
 					name: owner
 				};
 
-				const id = insertToTable(irlPageTables.tables.owners, owner, parsedOwner);
+				const id = insertToTable(irlPageTables.tables.racehorseOwners, owner, parsedOwner);
 
 				const parsedBreedingRecordOwner: TBreedingRecord_Owner = {
 					id: `breedingRecord_Owner-${irlPageTables.tables.breedingRecordOwners.rows.length}`,
@@ -51,12 +52,13 @@ export function parseBreedingRecord(breedingRecord: BreedingRecord): string {
 
 		if (breedingRecordEntry.trainer) {
 			for (const trainer of breedingRecordEntry.trainer) {
-				const parsedTrainer: TTrainer = {
-					id: `trainer-${irlPageTables.tables.trainers.rows.length}`,
+				const parsedTrainer: TRacehorseTrainer = {
+					id: `racehorse_trainer-${irlPageTables.tables.racehorseTrainers.rows.length}`,
+					profileId: parsedBreedingRecordEntry.id,
 					name: trainer
 				};
 
-				const id = insertToTable(irlPageTables.tables.trainers, trainer, parsedTrainer);
+				const id = insertToTable(irlPageTables.tables.racehorseTrainers, trainer, parsedTrainer);
 
 				const parsedBreedingRecordTrainer: TBreedingRecord_Trainer = {
 					id: `breedingRecord_Trainer-${irlPageTables.tables.breedingRecordTrainers.rows.length}`,

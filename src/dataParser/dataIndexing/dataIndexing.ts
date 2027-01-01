@@ -10,7 +10,7 @@ import type { Scenario } from "../../types/scenarios/scenario.js";
 import type { Support } from "../../types/supports/support.js";
 import { FRANCHISE_MEDIA } from "../../variables/configuration_data.js";
 import { PATHS } from "../../variables/globals.js";
-import { irlPageTables } from "../character/irlPage/irlPageTables.js";
+import { irlPageTables } from "../../variables/dataParserTables/character/irlPageTables.js";
 import { insertToTable } from "../helpers/insertToTable.js";
 
 export const charactersIdReference = new Map<string, string>();
@@ -108,18 +108,19 @@ function indexSkills() {
     }
     const skillsData: Skill[] = JSON.parse(fs.readFileSync(dataPath, "utf-8"));
 
-    /* skillsData.sort((a, b) => ((a.basicNamingInfo.jpName ?? "") > (b.basicNamingInfo.jpName ?? "") ? 1 : -1));
-
     for (const [index, skill] of skillsData.entries()) {
-        const name = skill.basicNamingInfo.jpName as string;
         const id = `skill-${index}`;
 
-        skillsIdIndexes.set(name, id);
+        skillsIdIndexes.set(String(skill.skillId), id);
 
-        if (skill.basicNamingInfo.enName) {
-            enToJpSkillName.set(skill.basicNamingInfo.enName, name);
+        if (skill.names.jpName) {
+            skillsIdIndexes.set(skill.names.jpName, id);
         }
-    } */
+
+        if (skill.names.enName && skill.names.jpName) {
+            enToJpSkillName.set(skill.names.enName, skill.names.jpName);
+        }
+    }
 }
 
 function indexHorses(franchisesData: { franchise: FranchiseMedia; characters: Character[] }[]) {

@@ -1,5 +1,5 @@
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { gamemodesTables } from "./gamemodesTables.js";
+import { gamemodesTables } from "../../../variables/dataParserTables/partyDash/gamemodesTables.js";
 
 export function parseSuccessionOrder(entries: string[], gameplayId: string): void {
 	for (const content of entries) {

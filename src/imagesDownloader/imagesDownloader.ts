@@ -43,18 +43,20 @@ async function downloadImage(image: BasicImageType) {
 
         if (!isOk(res)) {
             addImageToReport("error", image);
+            imagesMultiBar.incrementBar("imagesBar", 1);
             return;
         }
 
         const pathExt = path.extname(image.path);
         if (CONFIGURATION_DATA.config.convertImagesToWebp && !forbbidenExts.includes(pathExt) && fs.existsSync(image.path)) {
-            //    convertToWebp(image.path)
+            convertToWebp(image.path);
         }
 
         addImageToReport("success", image);
         imagesMultiBar.incrementBar("imagesBar", 1);
     } catch (err) {
         addImageToReport("error", image);
+        imagesMultiBar.incrementBar("imagesBar", 1);
         if (err instanceof ReportError) {
             printReportError(err);
             addReportErrorToReport(err);
@@ -68,7 +70,7 @@ async function downloadImage(image: BasicImageType) {
     }
 }
 
-function _convertToWebp(imagePath: string) {
+function convertToWebp(imagePath: string) {
     const convertedPath = `${imagePath.replaceAll(path.extname(imagePath), "")}.webp`;
     sharp(imagePath)
         .webp({ quality: 100 })
@@ -77,13 +79,22 @@ function _convertToWebp(imagePath: string) {
                 addErrorToReport(err.message, "warning", "src/imagesDownloader/imagesDownloader.ts", imagePath, err, "image_convert");
                 return;
             }
+            try {
+                fs.unlinkSync(imagePath);
+            } catch (delErr) {
+                const reportErr = delErr instanceof Error ? delErr : Error(String(delErr));
+                addErrorToReport(reportErr.message, "warning", "src/imagesDownloader/imagesDownloader.ts", imagePath, reportErr, "image_convert");
+            }
         });
 }
 
 function extractDataBaseImages() {
     const database = new sqlite.DatabaseSync(`${PATHS.databasePaths.database}/database.sqlite`);
+    try {
+        const data: BasicImageType[] = database.prepare("select name, url, path from basic_images").all() as BasicImageType[];
 
-    const data: BasicImageType[] = database.prepare("select name, url, path from basic_images").all() as BasicImageType[];
-
-    return data;
+        return data;
+    } finally {
+        database.close();
+    }
 }

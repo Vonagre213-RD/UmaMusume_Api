@@ -1,7 +1,7 @@
 import type { TPageCategory } from "../../types/dataParser/character/mainPage/categories.js";
 import type { CharacterMainPage } from "../../types/models/character.js";
 import type { IrlPage } from "../../types/models/irl_page/irl_page.js";
-import { mainPageTables } from "../character/mainPage/mainPageTables.js";
+import { mainPageTables } from "../../variables/dataParserTables/character/mainPageTables.js";
 import { insertToTable } from "./insertToTable.js";
 
 export function parsePageCategories(page: CharacterMainPage | IrlPage): void {

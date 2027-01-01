@@ -1,4 +1,4 @@
-// many to one(TMainPage)
+// many to one (TMainPage) — one per region/language
 export type TStudentIntroduction = {
 	id: string;
 	mainPageId: string;
@@ -6,5 +6,5 @@ export type TStudentIntroduction = {
 	videoTitle: string;
 	videoUrl: string;
 	videoPath: string;
-	portraitId: string;
+	portraitImageId: string; // FK -> TBasicImage
 };

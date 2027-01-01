@@ -1,6 +1,6 @@
 import type { Scenario } from "../../types/scenarios/scenario.js";
 import { insertToTable } from "../helpers/insertToTable.js";
-import { scenarioTables } from "./scenarioTables.js";
+import { scenarioTables } from "../../variables/dataParserTables/scenarios/scenarioTables.js";
 
 export function parseScenarioStatsCap(scenario: Scenario): string {
 	const row = {

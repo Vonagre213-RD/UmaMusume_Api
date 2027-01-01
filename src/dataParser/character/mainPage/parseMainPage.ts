@@ -3,7 +3,7 @@ import type { Character } from "../../../types/models/character.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
 import { parsePageCategories } from "../../helpers/parsePageCategories.js";
 import { parseTrivia } from "../../helpers/parseTrivia.js";
-import { mainPageTables } from "./mainPageTables.js";
+import { mainPageTables } from "../../../variables/dataParserTables/character/mainPageTables.js";
 import { parseAppearance } from "./parseAppearance.js";
 import { parseBiography } from "./parseBiography.js";
 import { parseBriefIntroduction } from "./parseBriefIntroduction.js";

@@ -2,11 +2,12 @@ import type { TRacingCareer, TRacingCareerMedia, TRacingCareerParagraph, TRacing
 import type { RacingCareer } from "../../../types/models/irl_page/racing_career.js";
 import InsertImage from "../../helpers/insertImage.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { irlPageTables } from "./irlPageTables.js";
+import { irlPageTables } from "../../../variables/dataParserTables/character/irlPageTables.js";
 
 export function parseRacingCareer(racingCareer: RacingCareer): string {
 	const parsedRacingCareer: TRacingCareer = {
-		id: `racing_career-${irlPageTables.tables.racingCareers.rows.length}`
+		id: `racing_career-${irlPageTables.tables.racingCareers.rows.length}`,
+		irlPageId: `irl_page-${irlPageTables.tables.irlPages.rows.length}`
 	};
 
 	insertToTable(irlPageTables.tables.racingCareers, parsedRacingCareer.id, parsedRacingCareer);

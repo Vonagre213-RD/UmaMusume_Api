@@ -1,7 +1,7 @@
 import type { TEventInEveryChapter } from "../../../types/dataParser/partyDash/stories/story.js";
 import type { EventsInEveryChapterEntry } from "../../../types/models/party_dash/events.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { storyTables } from "./storyTables.js";
+import { storyTables } from "../../../variables/dataParserTables/partyDash/storyTables.js";
 
 export function parseStoryEventsInEveryChapter(eventsInEveryChapter: EventsInEveryChapterEntry[]): void {
 	const storyId = `story-${storyTables.tables.stories.rows.length}`;

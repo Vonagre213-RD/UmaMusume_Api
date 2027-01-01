@@ -9,21 +9,23 @@ import { parseStoryImage } from "./parseStoryImage.js";
 import { parseStoryRewards } from "./parseStoryRewards.js";
 import { parseStoryTranscript } from "./parseStoryTranscript.js";
 import { parseStoryTranscriptLines } from "./parseStoryTranscriptLines.js";
-import { storyTables } from "./storyTables.js";
+import { storyTables } from "../../../variables/dataParserTables/partyDash/storyTables.js";
 
-export function parsePartyDashStories(stories: (Story | PrologueStory)[]): void {
+export function parsePartyDashStories(stories: (Story | PrologueStory)[], partyDashId: string): string | null {
+	let prologueStoryId: string | null = null;
+
 	for (const story of stories) {
-		const parsedStory: TStory = {
-			id: `story-${storyTables.tables.stories.rows.length}`,
-			storyImageId: null,
-			sypnosis: story.sypnosis
-		};
-
 		if (storyIsPrologue(story)) {
-			parsePrologueStory(story);
-			insertToTable(storyTables.tables.stories, parsedStory.id, parsedStory);
+			prologueStoryId = parsePrologueStory(story, partyDashId);
 			continue;
 		}
+
+		const parsedStory: TStory = {
+			id: `story-${storyTables.tables.stories.rows.length}`,
+			partyDashId,
+			storyImageId: null,
+			synopsis: story.sypnosis
+		};
 
 		if (story.storyImage) {
 			parsedStory.storyImageId = parseStoryImage(story.storyImage);
@@ -50,6 +52,8 @@ export function parsePartyDashStories(stories: (Story | PrologueStory)[]): void 
 
 		insertToTable(storyTables.tables.stories, parsedStory.id, parsedStory);
 	}
+
+	return prologueStoryId;
 }
 
 function storyIsPrologue(story: Story | PrologueStory): story is PrologueStory {

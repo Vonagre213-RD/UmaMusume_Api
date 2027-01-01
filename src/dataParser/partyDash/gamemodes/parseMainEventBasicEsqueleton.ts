@@ -2,7 +2,7 @@ import type { HowToPlaySection } from "../../../types/models/party_dash/gamemode
 import type { BasicImageType } from "../../../types/models/party_dash/shared_types.js";
 import InsertImage from "../../helpers/insertImage.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { gamemodesTables } from "./gamemodesTables.js";
+import { gamemodesTables } from "../../../variables/dataParserTables/partyDash/gamemodesTables.js";
 import { parseHowToPlay } from "./parseHowToPlay.js";
 
 export type BaseMainEvent = {
@@ -20,7 +20,7 @@ export function parseMainEventBasicEsqueleton<T extends BaseMainEvent>(event: T,
 	for (const name of cameos) {
 		const row = {
 			id: `cameo-${gamemodesTables.tables.cameos.rows.length}`,
-			gamemodeId,
+			eventId: gamemodeId,
 			name
 		};
 		insertToTable(gamemodesTables.tables.cameos, row.id, row);

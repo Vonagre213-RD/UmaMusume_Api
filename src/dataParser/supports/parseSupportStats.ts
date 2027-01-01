@@ -1,7 +1,7 @@
 import type { TSupportStatGain, TSupportStatGainBlock } from "../../types/dataParser/supports/support.js";
 import type { Support } from "../../types/supports/support.js";
 import { insertToTable } from "../helpers/insertToTable.js";
-import { supportTables } from "./supportTables.js";
+import { supportTables } from "../../variables/dataParserTables/supports/supportTables.js";
 
 export function parseSupportStats(support: Support): void {
 	const id = `support-${supportTables.tables.supports.rows.length}`;

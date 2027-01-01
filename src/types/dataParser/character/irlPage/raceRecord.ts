@@ -1,4 +1,4 @@
-// many to one(TIrlPage)
+// many to one (TIrlPage)
 export type TRaceRecordEntry = {
 	id: string;
 	irlPageId: string;
@@ -18,9 +18,9 @@ export type TRaceRecordEntry = {
 	winnerRunnerUp: string;
 };
 
-// many to many(TRaceRecordEntry, TCharacter)
-export type TRaceRecordEntry_Character = {
+// many to many (TRaceRecordEntry, TCharacter) — other Umamusume present in the race
+export type TRaceRecordEntry_OtherUmamusume = {
 	id: string;
-	racingRecordId: string;
-	characterId: string;
+	raceRecordEntryId: string;
+	characterName: string; // name as scraped; may not FK to TCharacter
 };

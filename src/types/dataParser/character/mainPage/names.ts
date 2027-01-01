@@ -1,4 +1,4 @@
-// many to one(TMainPage)
+// many to one (TMainPage)
 export type TNameInOtherLanguage = {
 	id: string;
 	mainPageId: string;
@@ -7,7 +7,7 @@ export type TNameInOtherLanguage = {
 	meaning: string;
 };
 
-// many to one(TNameInOtherLanguage)
+// many to one (TNameInOtherLanguage)
 export type TNameNote = {
 	id: string;
 	nameInOtherLanguageId: string;

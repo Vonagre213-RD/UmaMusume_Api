@@ -1,6 +1,6 @@
 import type { TExternalReference } from "../../../types/dataParser/character/irlPage/externalReferences.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { irlPageTables } from "./irlPageTables.js";
+import { irlPageTables } from "../../../variables/dataParserTables/character/irlPageTables.js";
 
 export function parseExternalReferences(list: string[]): void {
 	for (const content of list) {

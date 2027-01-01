@@ -1,7 +1,7 @@
 import type { DodgeballDemolition } from "../../../types/models/party_dash/gamemodes.js";
 import InsertImage from "../../helpers/insertImage.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { gamemodesTables } from "./gamemodesTables.js";
+import { gamemodesTables } from "../../../variables/dataParserTables/partyDash/gamemodesTables.js";
 import { parseMainEventBasicEsqueleton } from "./parseMainEventBasicEsqueleton.js";
 
 export function parseDodgeballDemolition(event: DodgeballDemolition, mainEventsId: string): void {

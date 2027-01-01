@@ -3,7 +3,7 @@ import type { PartyDashCharacter } from "../../../types/models/party_dash/charac
 import { partyDashCharactersIdIndexes } from "../../dataIndexing/dataIndexing.js";
 import InsertImage from "../../helpers/insertImage.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { partyDashTeamTables } from "./teamTables.js";
+import { partyDashTeamTables } from "../../../variables/dataParserTables/partyDash/teamTables.js";
 
 export function parseTeamMembers(members: PartyDashCharacter[]): void {
 	const teamId = `party_dash_team-${partyDashTeamTables.tables.teams.rows.length}`;

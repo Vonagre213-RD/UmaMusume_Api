@@ -2,7 +2,7 @@ import type { THorseIrlRelationship, THorseRelationshipEntry } from "../../../ty
 import type { HorseIrlRelationship } from "../../../types/models/irl_page/horse_irl_relationship.js";
 import type { HorseRelationshipEntry } from "../../../types/models/irl_page/horse_relationship_entry.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { irlPageTables } from "./irlPageTables.js";
+import { irlPageTables } from "../../../variables/dataParserTables/character/irlPageTables.js";
 
 export function parseRelationships(relationships: HorseIrlRelationship[]): void {
 	for (const relationship of relationships) {
@@ -26,7 +26,7 @@ function parseHorseRelationshipEntry(entry: HorseRelationshipEntry, horseRelatio
 		horseRelationshipId,
 		parentEntryId: parentId,
 		name: entry.name,
-		relationshipType: entry.relationshipType
+		relationshipType: entry.relationshipType ?? null
 	};
 
 	insertToTable(irlPageTables.tables.horseRelationshipEntries, TEntry.id, TEntry);

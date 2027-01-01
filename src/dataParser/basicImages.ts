@@ -1,5 +1,5 @@
 import type { TBasicImage } from "../types/dataParser/basicImage.js";
-import type { TTable, TTablesContainer } from "./character/mainPage/tables.js";
+import type { TTable, TTablesContainer } from "../variables/dataParserTables/tableTypes.js";
 
 export type BasicImagesContainer = TTablesContainer & {
 	tables: {

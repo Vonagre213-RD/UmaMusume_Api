@@ -1,6 +1,7 @@
 // many to one (TPartyDash)
 export type TTeam = {
 	id: string;
+	partyDashId: string;
 	name: string;
 	teamStory: string | null;
 	description: string;
@@ -10,9 +11,9 @@ export type TTeam = {
 export type TTeamMember = {
 	id: string;
 	teamId: string;
-	characterSpriteImageId: string;
 	name: string;
 	biography: string;
+	characterSpriteImageId: string; // FK -> TBasicImage
 };
 
 // many to one (TTeamMember) and one to one (TBasicImage)
@@ -21,7 +22,7 @@ export type TTeamMemberStat = {
 	teamMemberId: string;
 	name: string;
 	rank: string;
-	statImageId: string;
+	statImageId: string; // FK -> TBasicImage
 };
 
 // many to one (TTeamMember) and one to one (TBasicImage)
@@ -32,5 +33,5 @@ export type TTeamMemberSkill = {
 	name: string;
 	type: string | null;
 	description: string;
-	skillIconId: string;
+	skillIconId: string; // FK -> TBasicImage
 };

@@ -1,6 +1,6 @@
 import type { TBreedingCareer } from "../../../types/dataParser/character/irlPage/breedingCareer.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { irlPageTables } from "./irlPageTables.js";
+import { irlPageTables } from "../../../variables/dataParserTables/character/irlPageTables.js";
 
 export function parseBreedingCareer(list: string[]): void {
 	for (const content of list) {

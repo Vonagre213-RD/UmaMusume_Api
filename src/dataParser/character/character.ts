@@ -7,12 +7,12 @@ import { PATHS } from "../../variables/globals.js";
 import { basicImagesTable } from "../basicImages.js";
 import { charactersIdReference } from "../dataIndexing/dataIndexing.js";
 import { insertToTable } from "../helpers/insertToTable.js";
-import { characterTables } from "./characterTables.js";
-import { galleryPageTables } from "./galleryPage/galleryPageTables.js";
+import { characterTables } from "../../variables/dataParserTables/character/characterTables.js";
+import { galleryPageTables } from "../../variables/dataParserTables/character/galleryPageTables.js";
 import { parseGallery } from "./galleryPage/parseGallery.js";
-import { irlPageTables } from "./irlPage/irlPageTables.js";
+import { irlPageTables } from "../../variables/dataParserTables/character/irlPageTables.js";
 import { parseIrlPage } from "./irlPage/parseIrlPage.js";
-import { mainPageTables } from "./mainPage/mainPageTables.js";
+import { mainPageTables } from "../../variables/dataParserTables/character/mainPageTables.js";
 import { parseMainPage } from "./mainPage/parseMainPage.js";
 
 export const savedFranchisesData: {
@@ -22,7 +22,11 @@ export const savedFranchisesData: {
 
 export default function parseCharacter() {
     for (const media of FRANCHISE_MEDIA) {
-        const rawCharactersData = fs.readFileSync(`${PATHS.webScrapper.umasData}/${media}.json`, "utf8");
+        const dataPath = `${PATHS.webScrapper.umasData}/${media}.json`;
+        if (!fs.existsSync(dataPath)) {
+            continue;
+        }
+        const rawCharactersData = fs.readFileSync(dataPath, "utf8");
 
         const characters = JSON.parse(rawCharactersData);
 
@@ -39,7 +43,7 @@ export default function parseCharacter() {
                 franchise: franchise.franchise,
                 mainPageId: parseMainPage(character) ?? null,
                 galleryPageId: parseGallery(character) ?? null,
-                irlPageId: parseIrlPage(character) ?? null,
+                irlPageId: parseIrlPage(character, characterId) ?? null,
                 partyDashCharacterId: null
             };
 

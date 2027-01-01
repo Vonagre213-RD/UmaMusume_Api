@@ -1,73 +1,62 @@
+import type { TSupportEvent, TSupportEventChoice, TSupportEventReward, TSupportEventSection } from "../../types/dataParser/supports/support.js";
 import type { Support } from "../../types/supports/support.js";
 import { insertToTable } from "../helpers/insertToTable.js";
-import { supportTables } from "./supportTables.js";
+import { supportTables } from "../../variables/dataParserTables/supports/supportTables.js";
 
-//DA SUPPER LOOPS NESTS
 export function parseSupportEvents(support: Support): void {
-	const id = `support-${supportTables.tables.supports.rows.length}`;
+	const supportId = `support-${supportTables.tables.supports.rows.length}`;
 
 	for (const section of support.events) {
-		const sectionRow = {
+		const sectionRow: TSupportEventSection = {
 			id: `support_event_section-${supportTables.tables.supportEventSections.rows.length}`,
-			supportId: id,
+			supportId,
 			name: section.name
 		};
 
 		const sectionId = insertToTable(supportTables.tables.supportEventSections, sectionRow.id, sectionRow);
 
-		/* for (const chainEventLevel of section.chainEvents) {
-			const levelRow = {
-				id: `support_chain_event_level-${supportTables.tables.supportChainEventLevels.rows.length}`,
+		for (const event of section.events) {
+			const eventRow: TSupportEvent = {
+				id: `support_event-${supportTables.tables.supportEvents.rows.length}`,
 				eventSectionId: sectionId,
-				level: chainEventLevel.level
+				eventId: event.id,
+				rawEventId: event.rawEventId,
+				storyId: event.storyId,
+				jaName: event.names.ja,
+				enName: event.names.en,
+				koName: event.names.ko,
+				zhTwName: event.names.zh_tw,
+				hasChoices: event.hasChoices,
+				flags: JSON.stringify(event.flags)
 			};
 
-			const levelId = insertToTable(supportTables.tables.supportChainEventLevels, levelRow.id, levelRow);
+			const supportEventId = insertToTable(supportTables.tables.supportEvents, eventRow.id, eventRow);
 
-			for (const chainEvent of chainEventLevel.events) {
-				const eventRow = {
-					id: `support_chain_event-${supportTables.tables.supportChainEvents.rows.length}`,
-					chainEventLevelId: levelId,
-					name: chainEvent.name,
-					level: chainEvent.level,
-					conditions: JSON.stringify(chainEvent.conditions),
-					showsAt: JSON.stringify(chainEvent.showsAt),
-					scenarioLink: chainEvent.scenarioLink
+			for (const choice of event.choices) {
+				const choiceRow: TSupportEventChoice = {
+					id: `support_event_choice-${supportTables.tables.supportEventChoices.rows.length}`,
+					supportEventId,
+					rawChoiceId: choice.rawChoiceId,
+					choiceIndex: choice.choiceIndex,
+					optionText: choice.optionText
 				};
 
-				const eventId = insertToTable(supportTables.tables.supportChainEvents, eventRow.id, eventRow);
+				const eventChoiceId = insertToTable(supportTables.tables.supportEventChoices, choiceRow.id, choiceRow);
 
-				for (const choice of chainEvent.choices) {
-					const choiceRow = {
-						id: `support_event_choice-${supportTables.tables.supportEventChoices.rows.length}`,
-						chainEventId: eventId,
-						position: choice.position
+				for (const reward of choice.rewards) {
+					const rewardRow: TSupportEventReward = {
+						id: `support_event_reward-${supportTables.tables.supportEventRewards.rows.length}`,
+						eventChoiceId,
+						type: reward.type ?? null,
+						value: reward.value !== undefined ? String(reward.value) : null,
+						skillId: reward.skillId ?? null,
+						targetCardId: reward.targetCardId ?? null,
+						rawRewardId: reward.rawRewardId ?? null
 					};
 
-					const choiceId = insertToTable(supportTables.tables.supportEventChoices, choiceRow.id, choiceRow);
-
-					for (const outcome of choice.outcomes) {
-						const outcomeRow = {
-							id: `support_event_outcome-${supportTables.tables.supportEventOutcomes.rows.length}`,
-							eventChoiceId: choiceId,
-							note: outcome.note
-						};
-
-						const outcomeId = insertToTable(supportTables.tables.supportEventOutcomes, outcomeRow.id, outcomeRow);
-
-						for (const bonus of outcome.bonuses) {
-							const bonusRow = {
-								id: `support_event_outcome_bonus-${supportTables.tables.supportEventOutcomeBonuses.rows.length}`,
-								outcomeId,
-								name: bonus.name,
-								bonusValues: JSON.stringify(bonus.values)
-							};
-
-							insertToTable(supportTables.tables.supportEventOutcomeBonuses, bonusRow.id, bonusRow);
-						}
-					}
+					insertToTable(supportTables.tables.supportEventRewards, rewardRow.id, rewardRow);
 				}
 			}
-		} */
+		}
 	}
 }

@@ -1,34 +1,30 @@
-
+## Current Version: 1.0
 
 # Things I have to do 
 
 
-
-
-~* ## sections for the scraper to add:~
-> we're going to use the network jsons of gametora database, this scrapper takes an awfully long amount of time, an hour each run, without counting the tons of bugs, (only gametora, official wiki data stays the same.
+~ ## sections for the scraper to add:~
 
  - [X] Add Party dash
 
 
- - [ ] skills (they betrayed me, gametora it's the goat)
+ - [X] skills 
 
- - [X] Music
- > no need for an individual Scrapper section, the database relations normalization already give the songs all the important info
+ - [] Music
 
  >I would like to find a way to actually allow the users to download the music, but that seems hard, so I will leave it for last
---
- - [ ] Support cards 
+ > Will stay for another version
+ - [X] Support cards 
 
- - [ ] Trainees
+ - [X] Trainees
 
- - [ ] Races
+ - [X] Races
 
- - [ ] Scenarios
+ - [X] Scenarios
 
- - [ ] Items
+ - [X] Items
 
- - [ ] Epithets
+ - [X] Epithets
 
 * ## Sections for the parser
 
@@ -48,7 +44,7 @@
 
  - [X] skills 
 
- - [X] Music
+ - [ ] Music
 
  * ## Sections for the databaseCreator
 
@@ -60,19 +56,15 @@
 
  - [X] horse parents updater
 
- - [X] characters partyDash section updater
+ - [x] characters partyDash section updater
 
 * ## other code things to add:
 
 - [X] better progress messages
 
 - [X] allow the user to select the level of quality in config
-  > I forgot it was alredy there lol
 
-- [X] after finishing the scrapper add biome to the project(I will probabbly have to configure nvim for this thing **cries**)
-    > finally added, no needed to config at all, but, I really don't need this
-    > I infact need comfy, why is it putting everything in vertical!?!?!?
-    > forgot I fixed it, then needed because destrucuring arrays with races it's pretty...not visually pleasant
+- [X] after finishing the scrapper add biome to the project
 
 - [X] add for the config what it will scrap
 
@@ -83,10 +75,13 @@
 - [X] create a proper task processor way via a class
 
 - [X] make more reutilizable functions
-    > I'm on it
+
 
 - [ ] make the bars of items, races and epithets have the names ot that item
+    > No longer using the normal scraper, will be for the other version
 
 - [X] update support scrapping so it works with multiple stat gain and tells at which level it unlocks
+
+- [ ] Make this open a local website that works as playground and better explanation, it will be local (this it's too heavy and I certainly have no money to pay a dedicated server)
 
 

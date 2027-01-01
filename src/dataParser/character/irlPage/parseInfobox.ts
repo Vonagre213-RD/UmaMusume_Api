@@ -1,44 +1,43 @@
 import type {
-	TOwner,
 	TRacehorseEarnings,
-	TRacehorseExternal,
+	TRacehorseExternalLinks,
 	TRacehorseExternalOther,
 	TRacehorseInfoBox,
-	TRacehorseInfoBox_Owner,
-	TRacehorseInfoBox_Trainer,
 	TRacehorseInfoBoxImage,
 	TRacehorseInfoBoxNames,
 	TRacehorseMayorWin,
+	TRacehorseOwner,
 	TRacehorseProfileInformation,
 	TRacehorseRaceRecord,
-	TTrainer
+	TRacehorseTrainer
 } from "../../../types/dataParser/character/irlPage/infobox.js";
 import type { Earnings, IrlExternalTypes, IrlHorseProfileInformation, RacehorseInfobox, RacehorseInfoboxImageEntry, RaceRecord } from "../../../types/models/irl_page/racehorse_infobox.js";
 import type { BasicImageType } from "../../../types/models/party_dash/party_dash.js";
 import InsertImage from "../../helpers/insertImage.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { irlPageTables } from "./irlPageTables.js";
+import { irlPageTables } from "../../../variables/dataParserTables/character/irlPageTables.js";
 
 export function parseInfobox(infobox: RacehorseInfobox): string {
 	const parsedInfobox: TRacehorseInfoBox = {
 		id: `racehorse_infobox-${irlPageTables.tables.racehorseInfoBoxes.rows.length}`,
+		irlPageId: `irl_page-${irlPageTables.tables.irlPages.rows.length}`,
 		umaName: infobox.umaName ?? null,
 		title: infobox.title ?? null,
 		namesId: null,
-		profileId: null
+		profileId: null,
+		externalLinksId: null
 	};
 
-	parsedInfobox.namesId = parseNames(infobox.names);
-	parsedInfobox.profileId = parseProfile(infobox.profileInformation, parsedInfobox.id);
-
-	insertToTable(irlPageTables.tables.racehorseInfoBoxes, parsedInfobox.id, parsedInfobox);
+	parsedInfobox.namesId = parseNames(infobox.names, parsedInfobox.id);
+	const profileId = parseProfile(infobox.profileInformation, parsedInfobox.id);
+	parsedInfobox.profileId = profileId;
 
 	if (infobox.profileInformation.race_record) {
-		parseRaceRecord(infobox.profileInformation.race_record, parsedInfobox.id);
+		parseRaceRecord(infobox.profileInformation.race_record, profileId);
 	}
 
 	if (infobox.profileInformation.earnings) {
-		parseEarnings(infobox.profileInformation.earnings, parsedInfobox.id);
+		parseEarnings(infobox.profileInformation.earnings, profileId);
 	}
 
 	if (infobox.infoboxImages) {
@@ -46,29 +45,32 @@ export function parseInfobox(infobox: RacehorseInfobox): string {
 	}
 
 	if (infobox.externalLinks) {
-		parseExternal(infobox.externalLinks, parsedInfobox.id);
+		parsedInfobox.externalLinksId = parseExternal(infobox.externalLinks, parsedInfobox.id);
 	}
 
 	if (infobox.profileInformation.owner) {
-		parseOwners(infobox.profileInformation.owner, parsedInfobox.id);
+		parseOwners(infobox.profileInformation.owner, profileId);
 	}
 
 	if (infobox.profileInformation.trainer) {
-		parseTrainers(infobox.profileInformation.trainer, parsedInfobox.id);
+		parseTrainers(infobox.profileInformation.trainer, profileId);
 	}
 
 	if (infobox.profileInformation.mayorWins) {
-		parseMayorWins(infobox.profileInformation.mayorWins, parsedInfobox.id);
+		parseMayorWins(infobox.profileInformation.mayorWins, profileId);
 	}
+
+	insertToTable(irlPageTables.tables.racehorseInfoBoxes, parsedInfobox.id, parsedInfobox);
 
 	return parsedInfobox.id;
 }
 
-function parseNames(names: RacehorseInfobox["names"]): string {
+function parseNames(names: RacehorseInfobox["names"], infoboxId: string): string {
 	const namesId = `racehorse_infobox_names-${irlPageTables.tables.racehorseInfoBoxNames.rows.length}`;
 
 	const namesRow: TRacehorseInfoBoxNames = {
 		id: namesId,
+		infoboxId,
 		romaji: names?.romaji ?? null,
 		kanji: names?.kanji ?? null
 	};
@@ -110,10 +112,10 @@ function parseSilks(silks: BasicImageType | null | undefined): string | null {
 	return InsertImage(null, silks.name, silks.path, silks.url);
 }
 
-function parseRaceRecord(raceRecord: RaceRecord, infoboxId: string): void {
+function parseRaceRecord(raceRecord: RaceRecord, profileId: string): void {
 	const raceRecordRow: TRacehorseRaceRecord = {
 		id: `racehorse_race_record-${irlPageTables.tables.racehorseRaceRecords.rows.length}`,
-		infoboxId,
+		profileId,
 		starts: raceRecord.starts,
 		wins: raceRecord.wins,
 		places: raceRecord.places,
@@ -123,10 +125,10 @@ function parseRaceRecord(raceRecord: RaceRecord, infoboxId: string): void {
 	insertToTable(irlPageTables.tables.racehorseRaceRecords, raceRecordRow.id, raceRecordRow);
 }
 
-function parseEarnings(earnings: Earnings, infoboxId: string): void {
+function parseEarnings(earnings: Earnings, profileId: string): void {
 	const earningsRow: TRacehorseEarnings = {
 		id: `racehorse_earnings-${irlPageTables.tables.racehorseEarnings.rows.length}`,
-		infoboxId,
+		profileId,
 		amount: earnings.amount,
 		currency: earnings.currency
 	};
@@ -149,74 +151,62 @@ function parseInfoboxImages(infoboxImages: RacehorseInfoboxImageEntry[], infobox
 	}
 }
 
-function parseExternal(externalLinks: IrlExternalTypes, infoboxId: string): void {
-	const externalId = `racehorse_external-${irlPageTables.tables.racehorseExternals.rows.length}`;
+function parseExternal(externalLinks: IrlExternalTypes, infoboxId: string): string {
+	const externalLinksId = `racehorse_external_links-${irlPageTables.tables.racehorseExternalLinks.rows.length}`;
 
-	const externalRow: TRacehorseExternal = {
-		id: externalId,
+	const externalRow: TRacehorseExternalLinks = {
+		id: externalLinksId,
 		infoboxId,
 		wikipedia: externalLinks.wikipedia ?? null,
 		anilist: externalLinks.anilist ?? null
 	};
 
-	insertToTable(irlPageTables.tables.racehorseExternals, externalId, externalRow);
+	insertToTable(irlPageTables.tables.racehorseExternalLinks, externalLinksId, externalRow);
 
 	if (externalLinks.others) {
 		for (const url of externalLinks.others) {
 			const otherRow: TRacehorseExternalOther = {
 				id: `racehorse_external_other-${irlPageTables.tables.racehorseExternalOthers.rows.length}`,
-				externalId,
+				externalLinksId,
 				url
 			};
 
 			insertToTable(irlPageTables.tables.racehorseExternalOthers, otherRow.id, otherRow);
 		}
 	}
+
+	return externalLinksId;
 }
 
-function parseOwners(owners: string[], infoboxId: string): void {
+function parseOwners(owners: string[], profileId: string): void {
 	for (const ownerName of owners) {
-		const ownerRow: TOwner = {
-			id: `owner-${irlPageTables.tables.owners.rows.length}`,
+		const ownerRow: TRacehorseOwner = {
+			id: `racehorse_owner-${irlPageTables.tables.racehorseOwners.rows.length}`,
+			profileId,
 			name: ownerName
 		};
 
-		const ownerId = insertToTable(irlPageTables.tables.owners, ownerName, ownerRow);
-
-		const ownerLink: TRacehorseInfoBox_Owner = {
-			id: `racehorse_infobox_owner-${irlPageTables.tables.racehorseInfoBox_Owners.rows.length}`,
-			infoboxId,
-			ownerId
-		};
-
-		insertToTable(irlPageTables.tables.racehorseInfoBox_Owners, ownerLink.id, ownerLink);
+		insertToTable(irlPageTables.tables.racehorseOwners, ownerRow.id, ownerRow);
 	}
 }
 
-function parseTrainers(trainers: string[], infoboxId: string): void {
+function parseTrainers(trainers: string[], profileId: string): void {
 	for (const trainerName of trainers) {
-		const trainerRow: TTrainer = {
-			id: `trainer-${irlPageTables.tables.trainers.rows.length}`,
+		const trainerRow: TRacehorseTrainer = {
+			id: `racehorse_trainer-${irlPageTables.tables.racehorseTrainers.rows.length}`,
+			profileId,
 			name: trainerName
 		};
 
-		const trainerId = insertToTable(irlPageTables.tables.trainers, trainerName, trainerRow);
-
-		const trainerLink: TRacehorseInfoBox_Trainer = {
-			id: `racehorse_infobox_trainer-${irlPageTables.tables.racehorseInfoBox_Trainers.rows.length}`,
-			infoboxId,
-			trainerId
-		};
-
-		insertToTable(irlPageTables.tables.racehorseInfoBox_Trainers, trainerLink.id, trainerLink);
+		insertToTable(irlPageTables.tables.racehorseTrainers, trainerRow.id, trainerRow);
 	}
 }
 
-function parseMayorWins(mayorWins: string[], infoboxId: string): void {
+function parseMayorWins(mayorWins: string[], profileId: string): void {
 	for (const mayorWin of mayorWins) {
 		const mayorWinRow: TRacehorseMayorWin = {
 			id: `racehorse_mayor_win-${irlPageTables.tables.racehorseMayorWins.rows.length}`,
-			infoboxId,
+			profileId,
 			name: mayorWin
 		};
 

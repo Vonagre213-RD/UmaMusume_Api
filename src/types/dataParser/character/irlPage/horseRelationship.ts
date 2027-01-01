@@ -11,5 +11,5 @@ export type THorseRelationshipEntry = {
 	horseRelationshipId: string;
 	parentEntryId: string | null;
 	name: string;
-	relationshipType: string;
+	relationshipType: string | null;
 };

@@ -1,7 +1,7 @@
 import type { TNameInOtherLanguage, TNameNote } from "../../../types/dataParser/character/mainPage/names.js";
 import type { CharacterMainPage } from "../../../types/models/character.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { mainPageTables } from "./mainPageTables.js";
+import { mainPageTables } from "../../../variables/dataParserTables/character/mainPageTables.js";
 
 export function parseNamesInOtherLanguages(mainPage: CharacterMainPage): void {
 	if (mainPage.namesInOtherLanguages) {

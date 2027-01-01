@@ -1,4 +1,4 @@
-import type { TTable } from "../character/mainPage/tables.js";
+import type { TTable } from "../../variables/dataParserTables/tableTypes.js";
 
 interface WithId {
 	id: string;

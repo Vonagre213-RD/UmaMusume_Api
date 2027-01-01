@@ -11,6 +11,7 @@ import { parseRaces } from "./races/parseRaces.js";
 import { parseScenarios } from "./scenarios/parseScenarios.js";
 import { parseSkills } from "./skills/parseSkills.js";
 import { parseSupports } from "./supports/parseSupports.js";
+import { parseTrainees } from "./trainee/parseTrainees.js";
 
 export function webDataParser(): void {
     console.log(chalk.cyan("[Start] Parsing data..."));
@@ -41,6 +42,9 @@ export function webDataParser(): void {
 
     console.log(chalk.cyan("[Skills] Parsing skills..."));
     parseSkills();
+
+    console.log(chalk.cyan("[Trainees] Parsing trainees..."));
+    parseTrainees();
 
     console.log(chalk.cyan("[Images] Parsing images..."));
     fs.writeFileSync(`${PATHS.parsedPaths.basicImages}/basicImages.json`, JSON.stringify(basicImagesTable, null, 2));

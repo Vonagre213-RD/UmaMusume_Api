@@ -1,26 +1,27 @@
-import type { TRelationship_Character, TRelationshipEntry } from "../../../types/dataParser/character/mainPage/relationship.js";
+import type { TRelationshipEntry, TRelationshipEntryCharacter } from "../../../types/dataParser/character/mainPage/relationship.js";
 import type { TRelationshipTriviaLink, TTriviaEntry } from "../../../types/dataParser/character/mainPage/trivia.js";
 import type { CharacterMainPage, TriviaEntry } from "../../../types/models/character.js";
-import { charactersIdReference } from "../../dataIndexing/dataIndexing.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { mainPageTables } from "./mainPageTables.js";
+import { mainPageTables } from "../../../variables/dataParserTables/character/mainPageTables.js";
 
 export function parseRelationships(mainPage: CharacterMainPage): void {
 	if (mainPage.relationships) {
+		const mainPageId = `main_page-${mainPageTables.tables.mainPages.rows.length}`;
 		for (const entry of mainPage.relationships) {
-			const relationshipEntry = { id: `relationship_entry-${mainPageTables.tables.relationshipEntries.rows.length}` };
+			const relationshipEntry: TRelationshipEntry = {
+				id: `relationship_entry-${mainPageTables.tables.relationshipEntries.rows.length}`,
+				mainPageId
+			};
 			insertToTable<TRelationshipEntry>(mainPageTables.tables.relationshipEntries, relationshipEntry.id, relationshipEntry);
 
 			for (const name of entry.characterName) {
-				const characterId = charactersIdReference.get(name.trim());
-
-				const relationship_character: TRelationship_Character = {
-					id: `relationship_character-${mainPageTables.tables.relationshipCharacters.rows.length}`,
+				const relationship_character: TRelationshipEntryCharacter = {
+					id: `relationship_entry_character-${mainPageTables.tables.relationshipEntryCharacters.rows.length}`,
 					relationshipEntryId: relationshipEntry.id,
-					characterId: characterId ?? "character-0"
+					characterName: name.trim()
 				};
 
-				insertToTable<TRelationship_Character>(mainPageTables.tables.relationshipCharacters, relationship_character.id, relationship_character);
+				insertToTable<TRelationshipEntryCharacter>(mainPageTables.tables.relationshipEntryCharacters, relationship_character.id, relationship_character);
 
 				for (const fact of entry.facts) {
 					parseRelationShipTriviaEntry(fact, relationshipEntry.id, null);

@@ -9,15 +9,18 @@ import { scrapeMainPage } from "./main_page/scrape_main_page.js";
 
 export async function scrapeUmaInformation(uma_page_url: string, mainSite: Page, gallerySite: Page, realLifeSite: Page): Promise<Character> {
     const character: Character = createCharacterPlaceholderObject();
+    const fixedUrl = uma_page_url.startsWith("https//") ? uma_page_url.replace("https//", "https://") : uma_page_url;
+    const baseUrl = fixedUrl.startsWith("http") ? fixedUrl : `${UMAMUSUME_WIKI_BASE_URL}${fixedUrl}`;
+    const pageSlug = baseUrl.replace(`${UMAMUSUME_WIKI_BASE_URL}/`, "");
 
-    await mainSite.goto(`${UMAMUSUME_WIKI_BASE_URL}${uma_page_url}`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime, waitUntil: "load" });
-    await gallerySite.goto(`${UMAMUSUME_WIKI_BASE_URL}${uma_page_url}/Gallery`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime, waitUntil: "load" });
-    await realLifeSite.goto(`${UMAMUSUME_WIKI_BASE_URL}/IRL:${uma_page_url.replace("/", "")}`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime, waitUntil: "load" });
+    await mainSite.goto(baseUrl, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime, waitUntil: "load" });
+    await gallerySite.goto(`${baseUrl}/Gallery`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime, waitUntil: "load" });
+    await realLifeSite.goto(`${UMAMUSUME_WIKI_BASE_URL}/IRL:${pageSlug}`, { timeout: CONFIGURATION_DATA.config.defaultTimeoutTime, waitUntil: "load" });
 
     const tasks = [];
 
     const getMainPage = (async () => {
-        character.name = uma_page_url.replace("/", "").replaceAll("_", " ").replaceAll("%27", "'");
+        character.name = pageSlug.replaceAll("_", " ").replaceAll("%27", "'");
 
         if (character.name === "Trainer") {
             character.name = "Team Spica Trainer";

@@ -1,7 +1,7 @@
 import type { TIrlPageCategory } from "../../../types/dataParser/character/irlPage/irlPageCategory.js";
 import type { IrlPage } from "../../../types/models/irl_page/irl_page.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { irlPageTables } from "./irlPageTables.js";
+import { irlPageTables } from "../../../variables/dataParserTables/character/irlPageTables.js";
 
 export function parsePageCategoriesIrl(page: IrlPage): void {
 	const categories = page.categories;

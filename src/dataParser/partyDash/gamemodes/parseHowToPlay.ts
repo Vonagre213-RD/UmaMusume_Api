@@ -1,6 +1,6 @@
 import type { HowToPlaySection } from "../../../types/models/party_dash/gamemodes.js";
 import { insertToTable } from "../../helpers/insertToTable.js";
-import { gamemodesTables } from "./gamemodesTables.js";
+import { gamemodesTables } from "../../../variables/dataParserTables/partyDash/gamemodesTables.js";
 
 export function parseHowToPlay(howToPlay: HowToPlaySection): string {
 	const row = {
