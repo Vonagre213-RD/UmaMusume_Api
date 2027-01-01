@@ -11,12 +11,15 @@ This project wouldn't have been possible without the data offered by [Uma Musume
 
 >took me like 6 months to finish the first version version because I've been too lazy
 
+note: Really liked doing this program (when I wasn't being lazy) pretty cool, also useful atleast in my case since I like doing random things and this api provides me with ton of data I can use without internet.
+
 
 ## Requirements
 
 - Node.js 22.5 or newer (the project uses `node:sqlite`)
 - pnpm
 - Playwright browsers like chromium (though no need to worry, it downloads automatically when downloading playwright dependency)
+- make sure to have enough storage if you use the local storage, this program downloads images in your disk, if not it still serves the public urls from the original sources
 
 ## Installation
 
